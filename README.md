@@ -1,98 +1,53 @@
-# 🎵 MUSICKLY – Feel the Music. Master Every Swara.
+# MUSICKLY – AI ASSISTED CARNATIC MUSIC LEARNING PLATFORM
 
-### AI-Assisted Carnatic Music Learning Platform
+## Feel the Music. Master Every Swara.
 
-MUSICKLY is an AI-assisted Carnatic music learning platform designed to make traditional Indian music education accessible, interactive, and engaging. It combines gamified learning, real-time pitch detection and correction, voice-to-swara recognition, and emotion-based Raga matching to help learners improve their musical skills while preserving Tamil Isai and Indian classical music traditions.
+## Problem Statement
 
----
+Traditional Indian classical music education lacks accessible and engaging digital learning platforms. Most existing music applications primarily focus on Western music, leaving a gap in structured Carnatic music education. Beginners often struggle with pitch recognition, maintaining accurate swaras, and understanding ragas. Limited access to music teachers and less engaging traditional learning methods also affect the interest of younger generations in Tamil Isai and Indian classical music.
 
-## 🚀 Key Features
+## Description
 
-- 🎼 **Swara Recognition:** Helps learners identify musical swaras through voice input.
-- 🎤 **Pitch Detection & Correction:** Provides real-time feedback on singing accuracy.
-- 🎹 **Hardware Integration:** Supports electronic keyboard input to detect played notes and identify incorrect swaras.
-- 🎮 **Gamified Learning:** Makes music education engaging through challenges, levels, rewards, and progression.
-- 🎭 **Emotion & Raga Matching:** Helps learners understand the emotional connection of Tamil Ragas.
-- 🏆 **Interactive Challenges:** Encourages continuous practice through missions and leaderboards.
+MUSICKLY is an AI-assisted Carnatic music learning platform designed to make traditional Indian music education accessible, interactive, and engaging. It combines voice-to-swara recognition, real-time pitch detection and correction, emotion-based Raga matching, and gamified learning experiences. The platform also integrates an electronic keyboard to capture played notes, identify corresponding swaras, and provide immediate feedback when an incorrect note is detected. MUSICKLY aims to improve musical learning while preserving Tamil Isai and Indian classical music traditions.
 
-## 💡 Problem Statement
+## Key Features
 
-Traditional Indian classical music education lacks accessible and engaging digital learning platforms. Existing music applications predominantly focus on Western music, creating a gap in structured Carnatic music education.
+- **Voice-to-Swara Recognition:** Identifies musical swaras from the learner's voice.
+- **Real-Time Pitch Detection:** Analyzes pitch and provides feedback on singing accuracy.
+- **Sour Note Detection:** Identifies incorrect notes by comparing played swaras with expected swaras.
+- **Keyboard Hardware Integration:** Connects an electronic keyboard to capture notes and display real-time swara feedback.
+- **Emotion & Raga Matching:** Helps learners understand the emotional connection between music and Carnatic ragas.
+- **Gamified Learning:** Provides interactive challenges, levels, rewards, and missions.
+- **Leaderboards:** Encourages consistent learning through competitive challenges.
 
-Learners also face difficulties in recognizing pitches, maintaining correct swaras, and understanding traditional musical concepts.
+## Technologies Used
 
-## 💡 Our Solution
+- **Frontend:** React.js, Vite
+- **UI / Styling:** Tailwind CSS
+- **Backend:** Python, FastAPI
+- **Database:** Supabase / SQLite
+- **Audio Processing:** Librosa
+- **Pitch Tracking:** Librosa, CompIAM
+- **Music Analysis:** Music Information Retrieval (MIR)
+- **Hardware Integration:** Electronic Keyboard / MIDI Input
 
-MUSICKLY bridges traditional Carnatic music education with modern technology by providing an interactive learning environment that combines AI-assisted music recognition, hardware integration, and gamification.
+## Tools Used
 
-Our goal is to make learning Indian classical music enjoyable, accessible, and effective for beginners and music enthusiasts.
+- Visual Studio Code – Development environment
+- Git – Version control
+- GitHub – Source code management and collaboration
 
-## 🔌 Hardware Integration
+## Team Members
 
-MUSICKLY introduces keyboard-based hardware integration for interactive swara detection.
+| Name | Roll Number | Role |
+|---|---|---|
+| BAVITHRAN G | 7376252IT124 | To be assigned |
+| KRISHNAKUMAR S | 7376252AD221 | To be assigned |
+| DINESH S | 7376252AL121 | To be assigned |
+| DHARSINI SHREE D | 7376252IT148 | To be assigned |
+| VARSHINI T | 7376252IT374 | To be assigned |
+| VARSHINI M | 7376252IT373 | To be assigned |
 
-### How It Works
+## How to Run
 
-1. Connect an electronic MIDI keyboard to a computer.
-2. Play a musical note using the keyboard.
-3. The system receives the keyboard input.
-4. The played note is mapped to its corresponding swara.
-5. The system compares it with the expected swara.
-6. Real-time feedback is displayed to identify correct and incorrect notes.
-
-**Expected Feedback:**
-- ✅ Correct Swara
-- ❌ Sour Note Detected
-
-## 🛠️ Technology Stack
-
-| Component | Technologies |
-|---|---|
-| Frontend | HTML, CSS, JavaScript |
-| Backend | Python, Flask |
-| Audio Processing | Librosa |
-| Pitch Tracking | pYIN |
-| Music Intelligence | Music Information Retrieval (MIR) |
-| Hardware Integration | Electronic / MIDI Keyboard |
-
-## 🌟 Innovation
-
-- Integration of Indian classical music learning with gamification.
-- Voice-to-swara recognition for musical practice.
-- Real-time pitch detection and correction.
-- Keyboard-based hardware interaction for swara identification.
-- Emotion-based Raga learning.
-- Focus on Tamil Isai and cultural preservation.
-
-## 🎯 Domains
-
-- Music Technology
-- Artificial Intelligence
-- Music Information Retrieval
-- Web Development
-- Audio Engineering
-- Educational Technology
-
-## 🔮 Future Enhancements
-
-- Advanced Raga identification.
-- Tala and rhythm recognition.
-- Improved voice and instrument-based swara comparison.
-- Personalized learning paths.
-- Advanced performance tracking and analytics.
-- Expanded regional language support.
-
-## 🌱 Sustainability & Impact
-
-MUSICKLY aims to preserve and promote Indian classical music by making traditional music education accessible through technology. It also creates opportunities for learners across different regions to explore and practice Carnatic music.
-
-## 👥 Team MUSICKLY
-
-Built with passion for music, technology, innovation, and cultural preservation.
-
-**HackSprint Project**
-
----
-
-### 🎶 MUSICKLY
-**Feel the Music. Master Every Swara.**
+To be added.
