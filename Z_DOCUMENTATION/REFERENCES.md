@@ -1,0 +1,5 @@
+- React + Vite
+- FastAPI documentation
+- Supabase React guide
+- Web MIDI API
+- Librosa documentation
