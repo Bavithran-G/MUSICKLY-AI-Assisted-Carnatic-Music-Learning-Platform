@@ -1,0 +1,51 @@
+﻿{
+  "base_shruti": {
+    "label": "C4 (Reference Sruti)",
+    "sa_hz": 261.63
+  },
+  "lessons": [
+    {
+      "id": "sarali-1-arohanam",
+      "title": "Sarali Varisai 1 - Arohanam",
+      "raga": "Mayamalavagowla",
+      "level": "Beginner",
+      "xp_reward": 50,
+      "swaras": ["Sa", "Ri1", "Ga3", "Ma1", "Pa", "Dha1", "Ni3", "Sa'"],
+      "tip": "Hold Sa and Pa steady before moving between Ri1 and Ga3."
+    },
+    {
+      "id": "sarali-1-avarohanam",
+      "title": "Sarali Varisai 1 - Avarohanam",
+      "raga": "Mayamalavagowla",
+      "level": "Beginner",
+      "xp_reward": 50,
+      "swaras": ["Sa'", "Ni3", "Dha1", "Pa", "Ma1", "Ga3", "Ri1", "Sa"],
+      "tip": "Descend smoothly and land cleanly on Madhya Sthayi Sa."
+    }
+  ],
+  "swaras": [
+    { "id": "Sa", "name": "Shadjam", "ratio": 1.0 },
+    { "id": "Ri1", "name": "Shuddha Rishabham", "ratio": 1.0667 },
+    { "id": "Ga3", "name": "Antara Gandharam", "ratio": 1.25 },
+    { "id": "Ma1", "name": "Shuddha Madhyamam", "ratio": 1.3333 },
+    { "id": "Pa", "name": "Panchamam", "ratio": 1.5 },
+    { "id": "Dha1", "name": "Shuddha Dhaivatam", "ratio": 1.6 },
+    { "id": "Ni3", "name": "Kakali Nishadam", "ratio": 1.875 }
+  ],
+  "raga_quiz": [
+    {
+      "id": "q1",
+      "prompt": "Which raga is commonly associated with devotion, calmness, and evening reflection?",
+      "options": ["Mayamalavagowla", "Kalyani", "Mohanam", "Hamsadhwani"],
+      "answer": "Mohanam",
+      "emotion": "Joyful & Calm"
+    },
+    {
+      "id": "q2",
+      "prompt": "Which scale is traditionally the first raga taught to Carnatic beginners?",
+      "options": ["Mayamalavagowla", "Bhairavi", "Todi", "Kharaharapriya"],
+      "answer": "Mayamalavagowla",
+      "emotion": "Structured & Classical"
+    }
+  ]
+}
