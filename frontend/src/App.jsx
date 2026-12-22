@@ -1,7 +1,10 @@
 
 import ShrutiCheck from './pages/ShrutiCheck/ShrutiCheck'
 import Academy from './pages/Academy/Academy'
-import { NavLink, Routes, Route } from 'react-router-dom'
+import PianoStudio from './pages/PianoStudio/PianoStudio'
+import SourNoteGame from './pages/Games/SourNoteGame'
+import FloatingDock from './components/FloatingDock/FloatingDock'
+import { NavLink, Routes, Route, useLocation, useNavigate } from 'react-router-dom'
 import { useEffect, useState } from 'react'
 import { getApiStatus } from './services/api'
 import {
@@ -70,6 +73,29 @@ function Placeholder({ title }) {
 
 function App() {
   const [backendStatus, setBackendStatus] = useState('connecting')
+  const location = useLocation()
+  const navigate = useNavigate()
+
+  const dockItems = [
+    ...navigation.map((item, idx) => ({
+      id: item.path,
+      label: item.name,
+      icon: item.icon,
+      href: item.path,
+      isActive: location.pathname === item.path,
+      dividerBefore: idx === 1 || idx === 4,
+      onClick: () => navigate(item.path),
+    })),
+    {
+      id: '/settings',
+      label: 'Settings',
+      icon: Settings,
+      href: '/settings',
+      isActive: location.pathname === '/settings',
+      dividerBefore: true,
+      onClick: () => navigate('/settings'),
+    },
+  ]
 
   useEffect(() => {
     getApiStatus()
@@ -85,40 +111,6 @@ function App() {
 
   return (
     <div className="app-layout">
-      <aside className="sidebar">
-        <div className="brand">
-          <div className="brand-icon"><Music2 size={25} /></div>
-          <span>MUSICKLY</span>
-        </div>
-
-        <p className="nav-label">MENU</p>
-
-        <nav className="navigation">
-          {navigation.map((item) => {
-            const Icon = item.icon
-
-            return (
-              <NavLink
-                to={item.path}
-                end={item.path === '/'}
-                className={({ isActive }) =>
-                  isActive ? 'nav-link active' : 'nav-link'
-                }
-                key={item.path}
-              >
-                <Icon size={19} />
-                <span>{item.name}</span>
-              </NavLink>
-            )
-          })}
-        </nav>
-
-        <div className="sidebar-bottom">
-          <Settings size={19} />
-          <span>Settings</span>
-        </div>
-      </aside>
-
       <main className="main-area">
         <header className="topbar">
           <div className="connection-status">
@@ -130,13 +122,16 @@ function App() {
 
         <Routes>
           <Route path="/" element={<Dashboard />} />
-          <Route path="/piano" element={<Placeholder title="Piano Studio" />} />
+          <Route path="/piano" element={<PianoStudio />} />
           <Route path="/shruti" element={<ShrutiCheck />} />
           <Route path="/academy" element={<Academy />} />
           <Route path="/vocal" element={<Placeholder title="Vocal Studio" />} />
-          <Route path="/games" element={<Placeholder title="Music Games" />} />
+          <Route path="/games" element={<SourNoteGame />} />
+          <Route path="/settings" element={<Placeholder title="Settings" />} />
         </Routes>
       </main>
+
+      <FloatingDock items={dockItems} />
     </div>
   )
 }

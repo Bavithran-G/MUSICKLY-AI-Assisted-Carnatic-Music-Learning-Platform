@@ -2,15 +2,15 @@
 .app-layout {
   min-height: 100vh;
   display: flex;
-  background: #f8f7fc;
-  color: #252238;
+  background: #F7F7F7;
+  color: #1F1F1F;
 }
 
 .sidebar {
   width: 245px;
   flex-shrink: 0;
-  background: #211b35;
-  color: white;
+  background: #1F1F1F;
+  color: #FFFFFF;
   padding: 28px 18px;
   display: flex;
   flex-direction: column;
@@ -27,15 +27,15 @@
 }
 
 .brand-icon {
-  background: #a78bfa;
-  color: #211b35;
+  background: #F2762E;
+  color: #FFFFFF;
   padding: 10px;
   border-radius: 12px;
   display: flex;
 }
 
 .nav-label {
-  color: #a59bb9;
+  color: #A8A29E;
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 2px;
@@ -62,8 +62,8 @@
 
 .nav-link:hover,
 .nav-link.active {
-  background: #a78bfa;
-  color: #211b35;
+  background: #F2762E;
+  color: #FFFFFF;
 }
 
 .sidebar-bottom {
@@ -252,4 +252,72 @@
 
 .status-dot.offline {
   background: #dc2626;
+}
+
+.main-area {
+  padding-bottom: 96px;
+}
+
+/* =========================================
+   Apple-Inspired Liquid Glass Design System
+   ========================================= */
+:root {
+  --lg-bg: rgba(255, 255, 255, 0.55);
+  --lg-bg-strong: rgba(255, 255, 255, 0.72);
+  --lg-border: rgba(255, 255, 255, 0.75);
+  --lg-shadow: 0 12px 32px rgba(0, 0, 0, 0.08), inset 0 1px 1px rgba(255, 255, 255, 0.9);
+  --lg-blur: blur(18px) saturate(180%);
+  --lg-radius: 20px;
+}
+
+.main-area {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  padding-bottom: 110px;
+}
+
+.topbar {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.page-content {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.welcome {
+  text-align: center;
+  margin: 0 auto 40px;
+  max-width: 720px;
+}
+
+.section-title {
+  text-align: center;
+}
+
+.feature-card,
+.world-section,
+.rewards-card,
+.lesson-loop-container,
+.comp-sidebar,
+.comp-viewer,
+.question-card,
+.academy-state-card {
+  background: var(--lg-bg) !important;
+  backdrop-filter: var(--lg-blur);
+  -webkit-backdrop-filter: var(--lg-blur);
+  border: 1px solid var(--lg-border) !important;
+  box-shadow: var(--lg-shadow) !important;
+  border-radius: var(--lg-radius) !important;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-3px);
+  background: var(--lg-bg-strong) !important;
 }

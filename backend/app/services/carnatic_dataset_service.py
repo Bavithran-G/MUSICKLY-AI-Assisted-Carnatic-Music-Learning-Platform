@@ -78,8 +78,19 @@ def _resolve_lesson_navigation(lesson_id: str) -> dict[str, Any]:
         if idx + 1 < len(sequence):
             next_id = sequence[idx + 1]
 
-    prerequisites = [edge["from"] for edge in edges if edge.get("to") == lesson_id and "from" in edge]
-    unlocks = [edge["to"] for edge in edges if edge.get("from") == lesson_id and "to" in edge]
+    prerequisites: list[str] = []
+    unlocks: list[str] = []
+    for edge in edges:
+        if isinstance(edge, (list, tuple)) and len(edge) >= 2:
+            src, dst = edge[0], edge[1]
+        elif isinstance(edge, dict):
+            src, dst = edge.get("from"), edge.get("to")
+        else:
+            continue
+        if dst == lesson_id and src:
+            prerequisites.append(src)
+        if src == lesson_id and dst:
+            unlocks.append(dst)
 
     return {
         "previous_lesson_id": prev_id,

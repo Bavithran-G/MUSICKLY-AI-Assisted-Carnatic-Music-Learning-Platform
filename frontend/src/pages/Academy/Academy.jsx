@@ -1,27 +1,33 @@
 import { useEffect, useMemo, useState } from 'react'
 import {
-  BookOpen,
+  AlertTriangle,
+  Award,
   CheckCircle2,
-  ChevronLeft,
-  ChevronRight,
-  Clock,
+  Flame,
   Headphones,
   HelpCircle,
-  Lock,
+  Map,
   Mic,
   Music,
   Sparkles,
-  AlertTriangle,
+  Star,
+  Target,
+  Zap,
 } from 'lucide-react'
 import {
+  completeLessonReward,
   getAssessment,
   getComposition,
   getCompositions,
   getCurriculum,
+  getGamificationState,
   getLesson,
   getRagas,
   getTalas,
+  recordChallengeReward,
 } from '../../services/api'
+import LearningPath from './LearningPath'
+import LessonLoop from './LessonLoop'
 import './Academy.css'
 
 const STORAGE_KEY = 'musickly_completed_lessons_v1'
@@ -36,7 +42,7 @@ function loadCompletedLessons() {
 }
 
 export default function Academy() {
-  const [activeTab, setActiveTab] = useState('curriculum') // 'curriculum' | 'lesson' | 'compositions' | 'assessment'
+  const [activeTab, setActiveTab] = useState('path') // 'path' | 'lesson' | 'compositions' | 'assessment'
   const [curriculum, setCurriculum] = useState(null)
   const [ragasMap, setRagasMap] = useState({})
   const [talasMap, setTalasMap] = useState({})
@@ -45,7 +51,15 @@ export default function Academy() {
   const [error, setError] = useState(null)
 
   const [selectedLevel, setSelectedLevel] = useState(1)
-  const [completedLessons, setCompletedLessons] = useState(loadCompletedLessons)
+  const [gamification, setGamification] = useState({
+    total_xp: 0,
+    level_info: { level: 1, name: 'Musical Beginner', min_xp: 0, next_level: { name: 'Swara Explorer', min_xp: 100 } },
+    current_streak: 0,
+    completed_lessons: {},
+    achievements: [],
+    daily_quests: [],
+  })
+  const [xpToast, setXpToast] = useState(null)
 
   // Lesson state
   const [activeLesson, setActiveLesson] = useState(null)
@@ -64,9 +78,10 @@ export default function Academy() {
   const [answers, setAnswers] = useState({})
   const [revealedQuestions, setRevealedQuestions] = useState({})
 
-  useEffect(() => {
-    localStorage.setItem(STORAGE_KEY, JSON.stringify(completedLessons))
-  }, [completedLessons])
+  const completedLessons = useMemo(
+    () => Object.keys(gamification.completed_lessons || {}),
+    [gamification]
+  )
 
   useEffect(() => {
     let cancelled = false
@@ -74,15 +89,17 @@ export default function Academy() {
       setLoading(true)
       setError(null)
       try {
-        const [curr, compRes, ragasRes, talasRes] = await Promise.all([
+        const [curr, compRes, ragasRes, talasRes, gamState] = await Promise.all([
           getCurriculum(),
           getCompositions(),
           getRagas(),
           getTalas(),
+          getGamificationState(),
         ])
         if (cancelled) return
         setCurriculum(curr)
         setCompositionsIndex(compRes.compositions || [])
+        setGamification(gamState)
 
         const rMap = {}
         ;(ragasRes.ragas || ragasRes || []).forEach((r) => {
@@ -96,7 +113,7 @@ export default function Academy() {
         })
         setTalasMap(tMap)
       } catch (err) {
-        if (!cancelled) setError(err.message || 'Failed to load Carnatic dataset')
+        if (!cancelled) setError(err.message || 'Failed to load Carnatic Academy')
       } finally {
         if (!cancelled) setLoading(false)
       }
@@ -111,8 +128,11 @@ export default function Academy() {
     const map = {}
     if (!curriculum?.prerequisite_edges) return map
     for (const edge of curriculum.prerequisite_edges) {
-      if (!map[edge.to]) map[edge.to] = []
-      map[edge.to].push(edge.from)
+      const fromId = Array.isArray(edge) ? edge[0] : edge?.from
+      const toId = Array.isArray(edge) ? edge[1] : edge?.to
+      if (!fromId || !toId) continue
+      if (!map[toId]) map[toId] = []
+      map[toId].push(fromId)
     }
     return map
   }, [curriculum])
@@ -122,10 +142,21 @@ export default function Academy() {
     return reqs.every((reqId) => completedLessons.includes(reqId))
   }
 
-  const toggleLessonComplete = (lessonId) => {
-    setCompletedLessons((prev) =>
-      prev.includes(lessonId) ? prev.filter((id) => id !== lessonId) : [...prev, lessonId]
-    )
+  const showToast = (msg) => {
+    setXpToast(msg)
+    setTimeout(() => setXpToast(null), 3500)
+  }
+
+  const toggleLessonComplete = async (lessonId) => {
+    try {
+      const updated = await completeLessonReward(lessonId, 3)
+      setGamification(updated)
+      if (updated.earned_xp > 0) {
+        showToast(`+${updated.earned_xp} XP earned!`)
+      }
+    } catch (err) {
+      console.error(err)
+    }
   }
 
   const openLesson = async (lessonId) => {
@@ -172,11 +203,6 @@ export default function Academy() {
     }
   }
 
-  const levelModules = useMemo(() => {
-    if (!curriculum?.modules) return []
-    return curriculum.modules.filter((m) => m.level === selectedLevel)
-  }, [curriculum, selectedLevel])
-
   const compositionKinds = useMemo(() => {
     const kinds = new Set(compositionsIndex.map((c) => c.kind).filter(Boolean))
     return ['all', ...Array.from(kinds)]
@@ -186,6 +212,13 @@ export default function Academy() {
     if (selectedKind === 'all') return compositionsIndex
     return compositionsIndex.filter((c) => c.kind === selectedKind)
   }, [compositionsIndex, selectedKind])
+
+  const xp = gamification.total_xp || 0
+  const stars = Object.values(gamification.completed_lessons || {}).reduce(
+    (sum, s) => sum + s,
+    0
+  )
+  const levelInfo = gamification.level_info || { level: 1, name: 'Musical Beginner' }
 
   if (loading) {
     return (
@@ -211,144 +244,82 @@ export default function Academy() {
 
   return (
     <div className="page-content academy-page">
+      {xpToast && <div className="xp-toast">{xpToast}</div>}
+
       <div className="academy-header">
         <div>
-          <span className="eyebrow">CARNATIC MUSIC ACADEMY · DATASET v1.0.0-rc1</span>
-          <h1>{curriculum?.title || 'MUSICKLY Carnatic Music Course'}</h1>
+          <span className="eyebrow">CARNATIC MUSIC ADVENTURE</span>
+          <h1>MUSICKLY Academy</h1>
         </div>
-        <div className="academy-tabs">
-          <button
-            className={activeTab === 'curriculum' ? 'tab-btn active' : 'tab-btn'}
-            onClick={() => setActiveTab('curriculum')}
-          >
-            <BookOpen size={16} /> Curriculum
-          </button>
-          <button
-            className={activeTab === 'lesson' ? 'tab-btn active' : 'tab-btn'}
-            onClick={() => {
-              if (!activeLesson && curriculum?.sequence?.[0]) {
-                openLesson(curriculum.sequence[0])
-              } else {
-                setActiveTab('lesson')
-              }
-            }}
-          >
-            <Sparkles size={16} /> Lesson
-          </button>
-          <button
-            className={activeTab === 'compositions' ? 'tab-btn active' : 'tab-btn'}
-            onClick={() => setActiveTab('compositions')}
-          >
-            <Music size={16} /> Compositions ({compositionsIndex.length})
-          </button>
-          <button
-            className={activeTab === 'assessment' ? 'tab-btn active' : 'tab-btn'}
-            onClick={() => openAssessmentForLevel(selectedLevel)}
-          >
-            <HelpCircle size={16} /> Assessments
-          </button>
+
+        <div className="gamification-bar">
+          <div className="stat-pill level">
+            <Award size={16} />{' '}
+            <span>
+              Lv. {levelInfo.level} · {levelInfo.name}
+            </span>
+          </div>
+          <div className="stat-pill xp">
+            <Zap size={16} /> <span>{xp} XP</span>
+          </div>
+          <div className="stat-pill stars">
+            <Star size={16} /> <span>{stars} Stars</span>
+          </div>
+          <div className="stat-pill streak">
+            <Flame size={16} /> <span>{gamification.current_streak || 0} Day Streak</span>
+          </div>
         </div>
       </div>
 
-      {/* A & B: Learning Dashboard + Curriculum Explorer */}
-      {activeTab === 'curriculum' && (
-        <div className="academy-curriculum">
-          <div className="level-grid">
-            {(curriculum?.levels || []).map((lvl) => {
-              const lvlLessons = (curriculum.modules || [])
-                .filter((m) => m.level === lvl.level)
-                .flatMap((m) => m.lesson_ids || [])
-              const doneCount = lvlLessons.filter((id) => completedLessons.includes(id)).length
-              const pct = lvlLessons.length ? Math.round((doneCount / lvlLessons.length) * 100) : 0
+      <div className="academy-tabs">
+        <button
+          className={activeTab === 'path' ? 'tab-btn active' : 'tab-btn'}
+          onClick={() => setActiveTab('path')}
+        >
+          <Map size={16} /> Learning Path
+        </button>
+        <button
+          className={activeTab === 'lesson' ? 'tab-btn active' : 'tab-btn'}
+          onClick={() => {
+            if (!activeLesson && curriculum?.sequence?.[0]) {
+              openLesson(curriculum.sequence[0])
+            } else {
+              setActiveTab('lesson')
+            }
+          }}
+        >
+          <Sparkles size={16} /> Current Lesson
+        </button>
+        <button
+          className={activeTab === 'compositions' ? 'tab-btn active' : 'tab-btn'}
+          onClick={() => setActiveTab('compositions')}
+        >
+          <Music size={16} /> Practice Pieces ({compositionsIndex.length})
+        </button>
+        <button
+          className={activeTab === 'assessment' ? 'tab-btn active' : 'tab-btn'}
+          onClick={() => openAssessmentForLevel(selectedLevel)}
+        >
+          <HelpCircle size={16} /> Challenges
+        </button>
+        <button
+          className={activeTab === 'rewards' ? 'tab-btn active' : 'tab-btn'}
+          onClick={() => setActiveTab('rewards')}
+        >
+          <Target size={16} /> Quests &amp; Badges
+        </button>
+      </div>
 
-              return (
-                <button
-                  key={lvl.level}
-                  className={selectedLevel === lvl.level ? 'level-card active' : 'level-card'}
-                  onClick={() => setSelectedLevel(lvl.level)}
-                >
-                  <div className="level-card-top">
-                    <span className="level-badge">Level {lvl.level}</span>
-                    <span className="level-hours">
-                      <Clock size={13} /> {lvl.estimated_hours}h
-                    </span>
-                  </div>
-                  <h3>{lvl.name}</h3>
-                  <p>{lvl.lesson_count} lessons</p>
-                  <div className="progress-track">
-                    <div className="progress-fill" style={{ width: `${pct}%` }} />
-                  </div>
-                  <span className="progress-label">
-                    {doneCount}/{lvlLessons.length} completed
-                  </span>
-                </button>
-              )
-            })}
-          </div>
-
-          <div className="modules-list">
-            {levelModules.map((mod) => (
-              <div className="module-card" key={mod.module_id}>
-                <div className="module-header">
-                  <div>
-                    <span className="module-id">{mod.module_id}</span>
-                    <h2>{mod.title}</h2>
-                    {mod.goal && <p className="module-goal">{mod.goal}</p>}
-                  </div>
-                  <button
-                    className="btn-secondary"
-                    onClick={() => openAssessmentForLevel(mod.level)}
-                  >
-                    Module Quiz
-                  </button>
-                </div>
-
-                <div className="lesson-list">
-                  {(mod.lesson_ids || []).map((lessonId) => {
-                    const unlocked = isLessonUnlocked(lessonId)
-                    const completed = completedLessons.includes(lessonId)
-                    return (
-                      <div
-                        key={lessonId}
-                        className={`lesson-row ${unlocked ? '' : 'locked'} ${
-                          completed ? 'completed' : ''
-                        }`}
-                      >
-                        <div className="lesson-row-info">
-                          {completed ? (
-                            <CheckCircle2 size={18} className="icon-done" />
-                          ) : unlocked ? (
-                            <BookOpen size={18} className="icon-open" />
-                          ) : (
-                            <Lock size={18} className="icon-locked" />
-                          )}
-                          <div>
-                            <span className="lesson-id-tag">{lessonId}</span>
-                            {!unlocked && (
-                              <span className="prereq-note">
-                                Requires: {(prereqMap[lessonId] || []).join(', ')}
-                              </span>
-                            )}
-                          </div>
-                        </div>
-                        <button
-                          className="btn-primary-sm"
-                          disabled={!unlocked}
-                          onClick={() => openLesson(lessonId)}
-                        >
-                          {completed ? 'Review' : unlocked ? 'Start' : 'Locked'}
-                        </button>
-                      </div>
-                    )
-                  })}
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
+      {activeTab === 'path' && (
+        <LearningPath
+          curriculum={curriculum}
+          completedLessons={completedLessons}
+          isLessonUnlocked={isLessonUnlocked}
+          onOpenLesson={openLesson}
+          onOpenAssessment={openAssessmentForLevel}
+        />
       )}
 
-      {/* C: Interactive Lesson Experience */}
       {activeTab === 'lesson' && (
         <div className="academy-lesson">
           {lessonLoading ? (
@@ -356,161 +327,24 @@ export default function Academy() {
           ) : lessonError ? (
             <div className="academy-state-card error">{lessonError}</div>
           ) : activeLesson ? (
-            <div className="lesson-container">
-              <div className="lesson-top-bar">
-                <button className="btn-secondary" onClick={() => setActiveTab('curriculum')}>
-                  <ChevronLeft size={16} /> Back to Curriculum
-                </button>
-                <div className="lesson-meta-badges">
-                  <span className="badge">{activeLesson.lesson_id}</span>
-                  <span className="badge">
-                    <Clock size={13} /> {activeLesson.estimated_duration_minutes} min
-                  </span>
-                  {activeLesson.verification_status && (
-                    <span className={`badge status-${activeLesson.verification_status}`}>
-                      {activeLesson.verification_status}
-                    </span>
-                  )}
-                </div>
-              </div>
-
-              <h2>{activeLesson.title}</h2>
-              <p className="lesson-subtitle">
-                Level {activeLesson.level} · {activeLesson.module_title}
-              </p>
-
-              {activeLesson.learning_objectives?.length > 0 && (
-                <section className="lesson-section">
-                  <h3>Learning Objectives</h3>
-                  <ul>
-                    {activeLesson.learning_objectives.map((obj, idx) => (
-                      <li key={idx}>{obj}</li>
-                    ))}
-                  </ul>
-                </section>
-              )}
-
-              {activeLesson.theory?.length > 0 && (
-                <section className="lesson-section">
-                  <h3>Theory</h3>
-                  <div className="theory-cards">
-                    {activeLesson.theory.map((item, idx) => (
-                      <div className="theory-card" key={idx}>
-                        <h4>{item.heading}</h4>
-                        <p>{item.body}</p>
-                      </div>
-                    ))}
-                  </div>
-                </section>
-              )}
-
-              {activeLesson.practical_exercises?.length > 0 && (
-                <section className="lesson-section">
-                  <h3>Practical Exercises</h3>
-                  <div className="exercise-cards">
-                    {activeLesson.practical_exercises.map((ex) => (
-                      <div className="exercise-card" key={ex.exercise_id}>
-                        <div className="exercise-head">
-                          <strong>{ex.title}</strong>
-                          <span className="badge">{ex.exercise_id}</span>
-                        </div>
-                        <p>{ex.instructions}</p>
-                      </div>
-                    ))}
-                  </div>
-                </section>
-              )}
-
-              {activeLesson.composition_ids?.length > 0 && (
-                <section className="lesson-section">
-                  <h3>Referenced Compositions</h3>
-                  <div className="chip-row">
-                    {activeLesson.composition_ids.map((cid) => (
-                      <button
-                        key={cid}
-                        className="chip-btn"
-                        onClick={() => openComposition(cid)}
-                      >
-                        <Music size={14} /> {cid}
-                      </button>
-                    ))}
-                  </div>
-                </section>
-              )}
-
-              <div className="lesson-two-col">
-                {activeLesson.common_mistakes?.length > 0 && (
-                  <section className="lesson-section">
-                    <h3>Common Mistakes</h3>
-                    <ul>
-                      {activeLesson.common_mistakes.map((m, idx) => (
-                        <li key={idx}>{m}</li>
-                      ))}
-                    </ul>
-                  </section>
-                )}
-
-                {activeLesson.revision_points?.length > 0 && (
-                  <section className="lesson-section">
-                    <h3>Revision Points</h3>
-                    <ul>
-                      {activeLesson.revision_points.map((r, idx) => (
-                        <li key={idx}>{r}</li>
-                      ))}
-                    </ul>
-                  </section>
-                )}
-              </div>
-
-              <div className="lesson-footer-nav">
-                <button
-                  className="btn-secondary"
-                  disabled={!activeLesson.navigation?.previous_lesson_id}
-                  onClick={() => openLesson(activeLesson.navigation.previous_lesson_id)}
-                >
-                  <ChevronLeft size={16} /> Previous
-                </button>
-
-                <button
-                  className={
-                    completedLessons.includes(activeLesson.lesson_id)
-                      ? 'btn-completed'
-                      : 'btn-primary'
-                  }
-                  onClick={() => toggleLessonComplete(activeLesson.lesson_id)}
-                >
-                  <CheckCircle2 size={16} />
-                  {completedLessons.includes(activeLesson.lesson_id)
-                    ? 'Completed'
-                    : 'Mark as Complete'}
-                </button>
-
-                <button
-                  className="btn-secondary"
-                  onClick={() => openAssessmentForLevel(activeLesson.level)}
-                >
-                  Practice Quiz
-                </button>
-
-                <button
-                  className="btn-primary"
-                  disabled={!activeLesson.navigation?.next_lesson_id}
-                  onClick={() => openLesson(activeLesson.navigation.next_lesson_id)}
-                >
-                  Next <ChevronRight size={16} />
-                </button>
-              </div>
-            </div>
+            <LessonLoop
+              lesson={activeLesson}
+              isCompleted={completedLessons.includes(activeLesson.lesson_id)}
+              onToggleComplete={toggleLessonComplete}
+              onBackToPath={() => setActiveTab('path')}
+              onOpenLesson={openLesson}
+              onOpenComposition={openComposition}
+              onOpenAssessment={openAssessmentForLevel}
+            />
           ) : null}
         </div>
       )}
 
-      {/* D: Composition Practice */}
       {activeTab === 'compositions' && (
         <div className="academy-compositions">
           <div className="comp-sidebar">
             <div className="comp-filter">
-              <label>Type</label>
+              <label>Category</label>
               <select
                 value={selectedKind}
                 onChange={(e) => setSelectedKind(e.target.value)}
@@ -533,7 +367,7 @@ export default function Academy() {
                 >
                   <span className="comp-title">{c.title}</span>
                   <span className="comp-meta">
-                    {ragasMap[c.raga_id]?.name || c.raga_id} · {talasMap[c.tala_id]?.name || c.tala_id}
+                    {ragasMap[c.raga_id]?.name || 'Raga'} · {talasMap[c.tala_id]?.name || 'Tala'}
                   </span>
                 </button>
               ))}
@@ -542,29 +376,23 @@ export default function Academy() {
 
           <div className="comp-viewer">
             {compLoading ? (
-              <div className="academy-state-card">Loading composition notation...</div>
+              <div className="academy-state-card">Loading notation...</div>
             ) : activeComposition ? (
               <div>
                 <div className="comp-header">
                   <div>
-                    <span className="badge">{activeComposition.composition_id}</span>
                     <h2>{activeComposition.title}</h2>
                     <p>
                       Raga:{' '}
                       <strong>
-                        {ragasMap[activeComposition.raga_id]?.name || activeComposition.raga_id}
+                        {ragasMap[activeComposition.raga_id]?.name || 'Traditional'}
                       </strong>{' '}
                       · Tala:{' '}
                       <strong>
-                        {talasMap[activeComposition.tala_id]?.name || activeComposition.tala_id}
+                        {talasMap[activeComposition.tala_id]?.name || 'Traditional'}
                       </strong>
                     </p>
                   </div>
-                  {activeComposition.verification_status && (
-                    <span className={`badge status-${activeComposition.verification_status}`}>
-                      {activeComposition.verification_status}
-                    </span>
-                  )}
                 </div>
 
                 <div className="notation-sections">
@@ -588,11 +416,6 @@ export default function Academy() {
                                             key={key}
                                             className={`swara-slot ${isSelected ? 'selected' : ''}`}
                                             onClick={() => setActiveSlotKey(key)}
-                                            title={
-                                              slot.sthana !== null && slot.sthana !== undefined
-                                                ? `Sthana ${slot.sthana}, Octave ${slot.octave}`
-                                                : 'Karvai / Variable'
-                                            }
                                           >
                                             <span className="swara-char">
                                               {slot.display || slot.swara || ','}
@@ -620,23 +443,22 @@ export default function Academy() {
               </div>
             ) : (
               <div className="academy-state-card">
-                Select a composition from the left to view swara notation and sahitya.
+                Select a practice piece from the left to view swara notation and sahitya.
               </div>
             )}
           </div>
         </div>
       )}
 
-      {/* E: Assessment */}
       {activeTab === 'assessment' && (
         <div className="academy-assessment">
           <div className="assessment-header">
             <div>
               <h2>
-                Level {selectedLevel} Assessment
+                World {selectedLevel} Challenge
                 {assessmentBank?.name ? ` — ${assessmentBank.name}` : ''}
               </h2>
-              <p>{assessmentBank?.question_count || 0} questions available</p>
+              <p>{assessmentBank?.question_count || 0} challenges available</p>
             </div>
             <select
               value={selectedLevel}
@@ -644,14 +466,14 @@ export default function Academy() {
             >
               {[1, 2, 3, 4, 5].map((lvl) => (
                 <option key={lvl} value={lvl}>
-                  Level {lvl}
+                  World {lvl}
                 </option>
               ))}
             </select>
           </div>
 
           {assessmentLoading ? (
-            <div className="academy-state-card">Loading assessment questions...</div>
+            <div className="academy-state-card">Loading challenges...</div>
           ) : (
             <div className="questions-list">
               {(assessmentBank?.questions || []).slice(0, 25).map((q, idx) => {
@@ -662,10 +484,7 @@ export default function Academy() {
                 return (
                   <div className="question-card" key={q.question_id}>
                     <div className="question-top">
-                      <span className="badge">
-                        Q{idx + 1} · {q.type}
-                      </span>
-                      <span className="badge">{q.question_id}</span>
+                      <span className="badge">Challenge {idx + 1}</span>
                     </div>
                     <p className="question-prompt">{q.prompt}</p>
 
@@ -673,8 +492,8 @@ export default function Academy() {
                       <div className="unavailable-notice">
                         <Headphones size={16} />
                         <span>
-                          Listening assessment: audio recording is not yet available in this
-                          dataset release.
+                          Listening challenge: audio recording is not yet available in this
+                          release.
                         </span>
                       </div>
                     )}
@@ -683,7 +502,7 @@ export default function Academy() {
                       <div className="unavailable-notice">
                         <Mic size={16} />
                         <span>
-                          Singing rubric: requires live voice evaluation or teacher review.
+                          Singing challenge: practice with Shruti Check or a teacher.
                         </span>
                       </div>
                     )}
@@ -709,12 +528,23 @@ export default function Academy() {
                     <div className="question-actions">
                       <button
                         className="btn-secondary"
-                        onClick={() =>
+                        onClick={async () => {
                           setRevealedQuestions((prev) => ({
                             ...prev,
                             [q.question_id]: !prev[q.question_id],
                           }))
-                        }
+                          if (!revealedQuestions[q.question_id]) {
+                            try {
+                              const updated = await recordChallengeReward()
+                              setGamification(updated)
+                              if (updated.earned_xp > 0) {
+                                showToast(`+${updated.earned_xp} XP Daily Quest!`)
+                              }
+                            } catch {
+                              // ignore
+                            }
+                          }
+                        }}
                       >
                         {isRevealed ? 'Hide Answer' : 'Check Answer'}
                       </button>
@@ -736,6 +566,56 @@ export default function Academy() {
               })}
             </div>
           )}
+        </div>
+      )}
+
+      {activeTab === 'rewards' && (
+        <div className="rewards-section">
+          <div className="rewards-card">
+            <h3>
+              <Target size={18} /> Daily Musical Quests
+            </h3>
+            <div className="quests-list">
+              {(gamification.daily_quests || []).map((q) => (
+                <div
+                  key={q.id}
+                  className={`quest-row ${q.completed ? 'completed' : ''}`}
+                >
+                  <div className="quest-info">
+                    <CheckCircle2
+                      size={18}
+                      className={q.completed ? 'icon-done' : 'icon-locked'}
+                    />
+                    <span>{q.title}</span>
+                  </div>
+                  <span className="badge">+{q.xp} XP</span>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          <div className="rewards-card">
+            <h3>
+              <Award size={18} /> Collectible Achievements
+            </h3>
+            <div className="badges-grid">
+              {(gamification.achievements || []).map((a) => (
+                <div
+                  key={a.id}
+                  className={`badge-card ${a.unlocked ? 'unlocked' : 'locked'}`}
+                >
+                  <div className="badge-icon">
+                    <Award size={22} />
+                  </div>
+                  <div>
+                    <span className="badge-cat">{a.category}</span>
+                    <h4>{a.title}</h4>
+                    <p>{a.description}</p>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
         </div>
       )}
     </div>

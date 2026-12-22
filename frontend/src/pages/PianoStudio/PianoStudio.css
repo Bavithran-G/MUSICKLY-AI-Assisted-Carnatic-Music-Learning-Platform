@@ -1,0 +1,40 @@
+.piano-studio-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.piano-studio-header {
+  text-align: center;
+  max-width: 680px;
+}
+
+.piano-studio-header h1 {
+  margin: 6px 0 8px;
+  font-size: 32px;
+  color: #1F1F1F;
+}
+
+.piano-studio-subtitle {
+  margin: 0;
+  font-size: 14px;
+  color: #57534E;
+}
+
+.piano-iframe {
+  width: 100%;
+  height: 540px;
+  border: 0;
+  display: block;
+  background: transparent;
+}
+
+@media (max-width: 768px) {
+  .piano-iframe {
+    height: 440px;
+  }
+}

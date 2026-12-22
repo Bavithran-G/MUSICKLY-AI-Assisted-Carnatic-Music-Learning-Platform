@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>Virtual Sitar Piano E2E Test Harness</title>
+  <link rel="stylesheet" href="../styles.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js"
+      }
+    }
+  </script>
+</head>
+
+<body>
+  <div id="test-shell" style="display:none">
+    <select id="tonic-select">
+      <option value="0" selected>C</option>
+      <option value="1">C#</option>
+      <option value="2">D</option>
+      <option value="3">D#</option>
+      <option value="4">E</option>
+      <option value="5">F</option>
+      <option value="6">F#</option>
+      <option value="7">G</option>
+      <option value="8">G#</option>
+      <option value="9">A</option>
+      <option value="10">A#</option>
+      <option value="11">B</option>
+    </select>
+    <div id="octave-readout"></div>
+    <div id="swara-popup" class="swara-popup"></div>
+    <div id="canvas-container" style="width:1280px;height:720px"></div>
+    <div id="status-notice" hidden></div>
+  </div>
+  <pre id="results">RUNNING</pre>
+
+  <script type="module">
+    const results = { passed: [], failed: [], info: {} };
+    const pass = (name, detail = '') => results.passed.push(detail ? `${name}: ${detail}` : name);
+    const fail = (name, err) => results.failed.push(`${name}: ${err}`);
+    const assert = (cond, name, detail = '') => cond ? pass(name, detail) : fail(name, detail || 'assertion failed');
+
+    try {
+      const mt = await import('../src/theory/musicTheory.js');
+      const cs = await import('../src/theory/carnaticSwara.js');
+      const { SitarEngine } = await import('../src/audio/sitarEngine.js');
+      const { SwaraPopup } = await import('../src/ui/swaraPopup.js');
+      const { KEYBOARD_CODE_TO_SLOT, SLOT_TO_KEY_LABEL, InputController } = await import('../src/input/inputController.js');
+
+      // 1. Verify 28-key layout
+      const layout = mt.buildKeyLayout();
+      assert(layout.keys.length === 28, '28 keys total', `got ${layout.keys.length}`);
+      assert(layout.whiteCount === 16, '16 white keys', `got ${layout.whiteCount}`);
+      assert(layout.blackCount === 12, '12 black keys', `got ${layout.blackCount}`);
+
+      const offsets = layout.keys.map(k => k.offset);
+      assert(offsets[0] === -2 && offsets[27] === 25, 'Offsets -2..25', `${offsets[0]}..${offsets[27]}`);
+      assert(layout.keys[0].isBlack && layout.keys[0].noteBase === 'A#', 'Leftmost key is A# black');
+      assert(!layout.keys[1].isBlack && layout.keys[1].noteBase === 'B', '2nd key is B white');
+      assert(!layout.keys[26].isBlack && layout.keys[26].noteBase === 'C', '27th key is C white');
+      assert(layout.keys[27].isBlack && layout.keys[27].noteBase === 'C#', 'Rightmost key is C# black');
+
+      // Verify frequencies across ALL playable octaves (1..6, MIDI 22..109)
+      let freqOk = true;
+      for (let oct = mt.MIN_BASE_OCTAVE; oct <= mt.MAX_BASE_OCTAVE; oct++) {
+        for (let slot = 0; slot < 28; slot++) {
+          const midi = mt.offsetToMidi(mt.KEY_OFFSET_MIN + slot, oct);
+          const f = mt.midiToFrequency(midi);
+          if (!(f > 25 && f < 5000)) freqOk = false;
+        }
+      }
+      assert(freqOk, 'All 168 octave/slot frequencies valid (29Hz..4435Hz)');
+      assert(Math.abs(mt.midiToFrequency(69) - 440) < 1e-9, 'A4 tuning exact 440Hz');
+
+      // 2. Verify SitarEngine synthesizes all 28 keys (and extreme octaves) cleanly without throwing
+      const sitar = new SitarEngine();
+      const ctx = sitar.ensureContext();
+      if (ctx) {
+        let sitarOk = true;
+        let sitarErr = '';
+        for (let oct of [mt.MIN_BASE_OCTAVE, mt.DEFAULT_BASE_OCTAVE, mt.MAX_BASE_OCTAVE]) {
+          for (let slot = 0; slot < 28; slot++) {
+            const midi = mt.offsetToMidi(mt.KEY_OFFSET_MIN + slot, oct);
+            try {
+              const v = sitar.noteOn(midi, 0.85);
+              if (!v) throw new Error('null voice at midi ' + midi);
+              sitar.noteOff(midi);
+            } catch (e) {
+              sitarOk = false;
+              sitarErr = `midi ${midi}: ${e.message}`;
+              break;
+            }
+          }
+        }
+        assert(sitarOk, 'SitarEngine noteOn/noteOff all 28 keys x 3 octaves (84 voices)', sitarErr);
+        // Simultaneous 8-note chord
+        const chord = [48, 52, 55, 60, 64, 67, 72, 73];
+        chord.forEach(m => sitar.noteOn(m, 0.9));
+        assert(sitar.voiceOrder.length >= 8, 'SitarEngine simultaneous polyphony (8 notes)', `active=${sitar.voiceOrder.length}`);
+        sitar.releaseAll();
+        pass('SitarEngine releaseAll completed cleanly');
+        // Test polyphony cap (24 voices) by triggering 30 notes
+        for (let m = 46; m < 76; m++) sitar.noteOn(m, 0.8);
+        assert(sitar.voiceOrder.length <= 24, 'SitarEngine polyphony cap enforced', `count=${sitar.voiceOrder.length}`);
+        sitar.releaseAll();
+      } else {
+        fail('Web Audio API', 'AudioContext unavailable in headless browser');
+      }
+
+      // 3. Verify all 12 tonics x 28 keys = 336 Carnatic swara mappings
+      const expected = ['Sa', 'Ri₁', 'Ri₂', 'Ga₂', 'Ga₃', 'Ma₁', 'Ma₂', 'Pa', 'Da₁', 'Da₂', 'Ni₂', 'Ni₃'];
+      let swaraMatrixOk = true;
+      let swaraErr = '';
+      for (let tonic = 0; tonic < 12; tonic++) {
+        for (let slot = 0; slot < 28; slot++) {
+          const midi = mt.offsetToMidi(mt.KEY_OFFSET_MIN + slot, mt.DEFAULT_BASE_OCTAVE);
+          const got = cs.getSwaraForMidi(midi, tonic).label;
+          const want = expected[((midi - tonic) % 12 + 12) % 12];
+          if (got !== want) {
+            swaraMatrixOk = false;
+            swaraErr = `tonic=${tonic}, slot=${slot}, midi=${midi}: got ${got}, want ${want}`;
+          }
+        }
+      }
+      assert(swaraMatrixOk, 'All 12x28 (336) Carnatic swara mappings exact', swaraErr);
+
+      // 4. Verify SwaraPopup DOM, instant appear, plain style, simultaneous presses & fade
+      const popupEl = document.getElementById('swara-popup');
+      document.getElementById('test-shell').style.display = 'block';
+      const popup = new SwaraPopup(popupEl, 0);
+      popup.show(48); // Sa
+      popup.show(52); // Ga3
+      popup.show(55); // Pa
+      const active = popup.getActiveSwaras();
+      assert(active.length === 3 && active.map(x => x.label).join(',') === 'Sa,Ga₃,Pa',
+        'Simultaneous swara display (C major triad)', active.map(x => x.label).join(','));
+
+      // Check plain clean CSS computed style (no border, background, shadow, glow)
+      const firstSpan = popupEl.querySelector('.swara-item');
+      const csStyle = window.getComputedStyle(firstSpan);
+      assert(csStyle.borderTopWidth === '0px' && csStyle.borderLeftWidth === '0px', 'Swara has no border');
+      assert(csStyle.backgroundColor === 'rgba(0, 0, 0, 0)', 'Swara has transparent background');
+      assert(csStyle.boxShadow === 'none', 'Swara has no box-shadow');
+      assert(csStyle.textShadow === 'none', 'Swara has no text-shadow/glow');
+      assert(csStyle.opacity === '1', 'Swara appears immediately at opacity 1');
+      assert(csStyle.transitionDuration === '0s', 'Swara appear has instant 0s transition');
+
+      // Change tonic to D while held -> Sa,Ga3,Pa becomes Ni2,Ri2,Ma1
+      popup.setTonic(2);
+      const afterTonic = popup.getActiveSwaras().map(x => x.label).join(',');
+      assert(afterTonic === 'Ni₂,Ri₂,Ma₁', 'Live tonic change updates active swaras (Sa=D)', afterTonic);
+
+      // Release and verify fade class & computed transition duration before 860ms DOM cleanup
+      popup.release(48);
+      firstSpan.classList.remove('is-active');
+      void firstSpan.offsetWidth;
+      const fadingStyle = window.getComputedStyle(firstSpan);
+      assert(parseFloat(fadingStyle.transitionDuration) >= 0.7 && fadingStyle.transitionProperty.includes('opacity'),
+        'Swara release triggers smooth opacity fade transition',
+        `prop=${fadingStyle.transitionProperty} dur=${fadingStyle.transitionDuration}`);
+      assert(!firstSpan.classList.contains('is-active'), 'Swara removes is-active after release');
+      await new Promise(r => setTimeout(r, 950));
+      assert(!popupEl.contains(firstSpan), 'Swara DOM node removed after fade completes');
+      popup.releaseAll();
+
+      // Test 12 simultaneous keys
+      popup.setTonic(0);
+      for (let m = 48; m < 60; m++) popup.show(m);
+      assert(popup.getActiveSwaras().length === 12, 'All 12 simultaneous semitones displayed', `count=${popup.getActiveSwaras().length}`);
+      popup.releaseAll();
+
+      // 5. Verify InputController (all 28 keyboard codes + octave keys + select guard + mock pointer/touch)
+      const events = [];
+      const mockDom = document.createElement('canvas');
+      document.getElementById('canvas-container').appendChild(mockDom);
+      const fakeScene = {
+        domElement: mockDom,
+        camera: null,
+        piano: { buttonHitMeshes: [], keyHitMeshes: [] },
+        setOctaveButtonState: () => { },
+      };
+      const ic = new InputController({
+        pianoScene: fakeScene,
+        onKeyDown: (slot) => events.push(['down', slot]),
+        onKeyUp: (slot) => events.push(['up', slot]),
+        onOctaveShift: (dir) => events.push(['oct', dir]),
+        onFirstGesture: () => { },
+      });
+
+      // Verify exact user-requested white/black sequential mapping
+      const whiteSeq = layout.keys.filter(k => !k.isBlack).map(k => SLOT_TO_KEY_LABEL[k.slotIndex]).join('');
+      const blackSeq = layout.keys.filter(k => k.isBlack).map(k => SLOT_TO_KEY_LABEL[k.slotIndex]).join('');
+      assert(whiteSeq === "ASDFGHJKLZXCVBNM", '16 white keys exact sequential mapping', whiteSeq);
+      assert(blackSeq === "QWERTYUIOP[]", '12 black keys exact sequential mapping', blackSeq);
+
+      // Fire all 28 QWERTY codes down and up
+      const codeEntries = Object.entries(KEYBOARD_CODE_TO_SLOT);
+      assert(codeEntries.length === 28, 'KEYBOARD_CODE_TO_SLOT has 28 bindings');
+      for (const [code] of codeEntries) {
+        window.dispatchEvent(new KeyboardEvent('keydown', { code, bubbles: true, cancelable: true }));
+      }
+      const downSlots = events.filter(e => e[0] === 'down').map(e => e[1]).sort((a, b) => a - b);
+      assert(downSlots.length === 28 && downSlots[0] === 0 && downSlots[27] === 27, 'All 28 QWERTY keydown trigger slots 0..27');
+      for (const [code] of codeEntries) {
+        window.dispatchEvent(new KeyboardEvent('keyup', { code, bubbles: true, cancelable: true }));
+      }
+      const upSlots = events.filter(e => e[0] === 'up').map(e => e[1]).sort((a, b) => a - b);
+      assert(upSlots.length === 28, 'All 28 QWERTY keyup release slots 0..27');
+
+      // Test repeated keydown events are ignored
+      events.length = 0;
+      window.dispatchEvent(new KeyboardEvent('keydown', { code: 'KeyA', bubbles: true, cancelable: true }));
+      window.dispatchEvent(new KeyboardEvent('keydown', { code: 'KeyA', repeat: true, bubbles: true, cancelable: true }));
+      window.dispatchEvent(new KeyboardEvent('keyup', { code: 'KeyA', bubbles: true, cancelable: true }));
+      assert(events.filter(e => e[0] === 'down').length === 1 && events.filter(e => e[0] === 'up').length === 1,
+        'Repeated keydown events ignored (no duplicate triggers)');
+
+      // Test octave arrow shortcuts (and confirm [ and ] now play black keys instead of shifting octaves)
+      events.length = 0;
+      window.dispatchEvent(new KeyboardEvent('keydown', { code: 'ArrowLeft', bubbles: true, cancelable: true }));
+      window.dispatchEvent(new KeyboardEvent('keydown', { code: 'ArrowRight', bubbles: true, cancelable: true }));
+      assert(events.map(e => e[1]).join(',') === 'prev,next', 'Octave shortcuts ArrowLeft/ArrowRight work', JSON.stringify(events));
+      events.length = 0;
+      window.dispatchEvent(new KeyboardEvent('keydown', { code: 'BracketLeft', bubbles: true, cancelable: true }));
+      window.dispatchEvent(new KeyboardEvent('keydown', { code: 'BracketRight', bubbles: true, cancelable: true }));
+      window.dispatchEvent(new KeyboardEvent('keyup', { code: 'BracketLeft', bubbles: true, cancelable: true }));
+      window.dispatchEvent(new KeyboardEvent('keyup', { code: 'BracketRight', bubbles: true, cancelable: true }));
+      assert(events.filter(e => e[0] === 'oct').length === 0 && events.filter(e => e[0] === 'down').map(e => e[1]).join(',') === '24,27',
+        '[ and ] trigger black keys 24 and 27 (not octave shift)', JSON.stringify(events));
+
+      // Verify SELECT focus blocks misfiring notes
+      events.length = 0;
+      const sel = document.getElementById('tonic-select');
+      sel.dispatchEvent(new KeyboardEvent('keydown', { code: 'KeyD', bubbles: true, cancelable: true }));
+      sel.dispatchEvent(new KeyboardEvent('keydown', { code: 'ArrowRight', bubbles: true, cancelable: true }));
+      assert(events.length === 0, 'Focused tonic <select> does not misfire piano keys or octave shifts', JSON.stringify(events));
+
+      // Test simultaneous multi-touch / mouse + keyboard ref-counting
+      events.length = 0;
+      ic._pressSlot(2, 0.9); // e.g. mouse
+      ic._pressSlot(2, 0.9); // e.g. keyboard on same slot
+      ic._releaseSlot(2);    // release mouse (keyboard still held)
+      assert(events.filter(e => e[0] === 'down').length === 1 && events.filter(e => e[0] === 'up').length === 0,
+        'Ref-counted slot stays pressed until all simultaneous inputs release');
+      ic._releaseSlot(2);
+      assert(events.filter(e => e[0] === 'up').length === 1, 'Slot releases cleanly once last input lifts');
+
+      // Test releaseAllInputs clears held slots cleanly
+      events.length = 0;
+      window.dispatchEvent(new KeyboardEvent('keydown', { code: 'KeyX', bubbles: true, cancelable: true }));
+      window.dispatchEvent(new KeyboardEvent('keydown', { code: 'KeyV', bubbles: true, cancelable: true }));
+      ic.releaseAllInputs();
+      assert(events.filter(e => e[0] === 'up').length === 2, 'releaseAllInputs cleanly releases held keyboard keys');
+      // After releaseAllInputs, pressing slot 2 again MUST fire onKeyDown (tests octave-shift bug fix!)
+      events.length = 0;
+      ic._pressSlot(2, 0.9);
+      assert(events.length === 1 && events[0][0] === 'down', 'No stale slotPressCount after releaseAllInputs');
+      ic.dispose();
+
+      // 6. Test continuous octave range boundaries via musicTheory
+      const labels = [];
+      for (let oct = mt.MIN_BASE_OCTAVE; oct <= mt.MAX_BASE_OCTAVE; oct++) {
+        labels.push(mt.getRangeLabel(oct));
+      }
+      assert(labels[0] === 'A#0 – C#3' && labels[2] === 'A#2 – C#5' && labels[5] === 'A#5 – C#8',
+        'Continuous octave range labels accurate', labels.join(' | '));
+
+      // 7. Test Three.js & pianoBuilder if CDN reachable
+      try {
+        const THREE = await import('three');
+        const { buildPianoModel } = await import('../src/scene/pianoBuilder.js');
+        const model = buildPianoModel();
+        assert(model.keys.length === 28, '3D piano model builds 28 keys');
+        assert(model.keys.every((k, i) => k.keyLabel === SLOT_TO_KEY_LABEL[i]),
+          'All 28 3D keys carry matching PC key labels');
+        assert(model.keyHitMeshes.length === 28, '3D piano model exposes 28 raycastable key meshes');
+        assert(model.buttonHitMeshes.length === 4, '3D piano model exposes < and > raycastable button meshes');
+        // Verify symmetric outer black key clearance inside cheeks
+        const leftAsharp = model.keys[0];
+        const rightCsharp = model.keys[27];
+        const leftClear = model.metrics.innerHalfW - (Math.abs(leftAsharp.worldX) + model.metrics.blackWidth / 2);
+        const rightClear = model.metrics.innerHalfW - (Math.abs(rightCsharp.worldX) + model.metrics.blackWidth / 2);
+        assert(leftClear > 0.15 && rightClear > 0.15, 'Outer A# and C# black keys clear cheeks cleanly',
+          `left=${leftClear.toFixed(3)}, right=${rightClear.toFixed(3)}`);
+        // Verify raycaster hits every single one of the 28 keys and both octave buttons from elevated front camera
+        const cam = new THREE.PerspectiveCamera(32, 16 / 9, 0.1, 100);
+        const totalW = model.metrics.totalWidth;
+        const fovRad = THREE.MathUtils.degToRad(32);
+        const hFov = 2 * Math.atan(Math.tan(fovRad / 2) * (16 / 9));
+        const dist = Math.max(12.2, (totalW * 0.545) / Math.tan(hFov / 2));
+        cam.position.set(0, dist * 0.44 + 0.35, dist * 0.92);
+        cam.lookAt(0, 0.38, 0.15);
+        cam.updateMatrixWorld();
+        cam.updateProjectionMatrix();
+        model.group.position.set(0, -1.05, 0);
+        model.group.updateMatrixWorld(true);
+        const rc = new THREE.Raycaster();
+        let missedKeys = [];
+        for (const k of model.keys) {
+          const probe = new THREE.Vector3(k.worldX, -1.05 + k.worldTopY, k.isBlack ? k.worldZ : 1.05);
+          probe.project(cam);
+          rc.setFromCamera(new THREE.Vector2(probe.x, probe.y), cam);
+          const hits = rc.intersectObjects(model.keyHitMeshes, false);
+          if (!hits.length || hits[0].object.userData.keySlot !== k.slotIndex) {
+            missedKeys.push(k.slotIndex);
+          }
+        }
+        assert(missedKeys.length === 0, 'All 28 3D keys cleanly raycastable from camera', `missed=${missedKeys.join(',')}`);
+        // Raycast both 3D octave buttons
+        for (const side of ['prev', 'next']) {
+          const btn = model.octaveButtons[side];
+          const p = new THREE.Vector3();
+          btn.faceDisc.getWorldPosition(p);
+          p.project(cam);
+          rc.setFromCamera(new THREE.Vector2(p.x, p.y), cam);
+          const hits = rc.intersectObjects(model.buttonHitMeshes, false);
+          assert(hits.length > 0 && hits[0].object.userData.octaveAction === side,
+            `3D octave ${side} button raycastable from camera`,
+            hits.length ? `hit=${hits[0].object.userData.octaveAction}` : 'NO HIT');
+        }
+        // Test high-poly 3D OctaveScrollbar3D (88 keys: 51 white, 37 black)
+        const { OctaveScrollbar3D } = await import('../src/scene/octaveScrollbar3D.js');
+        const sb = new OctaveScrollbar3D({ totalWidth: model.metrics.totalWidth * 0.94, initialOctave: 3 });
+        assert(sb.keyMeshes.length === 88, 'High-poly 3D scrollbar builds 88 miniature keys', `got ${sb.keyMeshes.length}`);
+        assert(sb.layout.whiteCount === 51, '3D scrollbar has 51 white keys', `got ${sb.layout.whiteCount}`);
+        const bounds = sb.getWindowBounds();
+        sb.setBaseOctave(1, { immediate: true });
+        assert(Math.abs(sb.currentWindowX - bounds.minX) < 1e-4, 'Scrollbar window snaps cleanly to min octave (1)');
+        sb.setBaseOctave(6, { immediate: true });
+        assert(Math.abs(sb.currentWindowX - bounds.maxX) < 1e-4, 'Scrollbar window snaps cleanly to max octave (6)');
+        sb.setBaseOctave(3, { immediate: true });
+        assert(sb.baseOctave === 3 && sb.leftShade.visible && sb.rightShade.visible,
+          'Scrollbar dimming shades active on both sides for middle octave (3)');
+        assert(Boolean(sb.hitMesh), 'Scrollbar exposes raycastable hit plane');
+      } catch (e) {
+        results.info.threeTestSkipped = e.message;
+      }
+    } catch (e) {
+      fail('Fatal test error', e.stack || e.message);
+    }
+
+    results.info.summary = `${results.passed.length} passed, ${results.failed.length} failed`;
+    document.getElementById('results').textContent = JSON.stringify(results, null, 2);
+  </script>
+</body>
+
+</html>

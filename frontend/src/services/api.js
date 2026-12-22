@@ -61,3 +61,25 @@ export function getRagas() {
 export function getTalas() {
   return fetchJson('/api/learning/reference/talas')
 }
+
+export function getGamificationState() {
+  return fetchJson('/api/gamification/state')
+}
+
+export async function completeLessonReward(lessonId, stars = 1) {
+  const response = await fetch(`${API_BASE_URL}/api/gamification/lesson-complete`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ lesson_id: lessonId, stars }),
+  })
+  if (!response.ok) throw new Error('Failed to save lesson progress')
+  return response.json()
+}
+
+export async function recordChallengeReward() {
+  const response = await fetch(`${API_BASE_URL}/api/gamification/challenge-activity`, {
+    method: 'POST',
+  })
+  if (!response.ok) throw new Error('Failed to record challenge activity')
+  return response.json()
+}
