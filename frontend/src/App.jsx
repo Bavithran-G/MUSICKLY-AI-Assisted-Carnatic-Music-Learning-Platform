@@ -7,7 +7,9 @@ import SourNoteGame from './pages/Games/SourNoteGame'
 import GameFrame from './pages/Games/GameFrame'
 import SwaraLokamGame from './pages/Games/SwaraLokam/SwaraLokamGame'
 import SettingsPage from './pages/Settings/Settings'
+import VocalStudio from './pages/VocalStudio/VocalStudio'
 import FloatingDock from './components/FloatingDock/FloatingDock'
+import FloatingShrutiBox from './components/FloatingShrutiBox/FloatingShrutiBox'
 import { NavLink, Routes, Route, useLocation, useNavigate } from 'react-router-dom'
 import { useEffect, useState } from 'react'
 import { getApiStatus } from './services/api'
@@ -165,7 +167,7 @@ function App() {
           <Route path="/piano" element={<PianoStudio />} />
           <Route path="/shruti" element={<ShrutiCheck />} />
           <Route path="/academy" element={<Academy />} />
-          <Route path="/vocal" element={<Placeholder title="Vocal Studio" />} />
+          <Route path="/vocal" element={<VocalStudio />} />
           <Route path="/games" element={<GamesCorner />} />
           <Route path="/games/sour-note" element={<SourNoteGame />} />
           <Route
@@ -186,6 +188,7 @@ function App() {
       </main>
 
       <FloatingDock items={dockItems} />
+      <FloatingShrutiBox />
     </div>
   )
 }

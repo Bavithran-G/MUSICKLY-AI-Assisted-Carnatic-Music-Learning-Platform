@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shruti Box — Independent Test Runner</title>
+  <link rel="stylesheet" href="../src/ui/shrutiBox.css" />
+  <style>
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      background: #1b1008;
+      color: #f5e6cf;
+      margin: 0;
+      padding: 28px;
+      line-height: 1.5;
+    }
+    h1 { margin-top: 0; color: #f0cf8b; }
+    .panel {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(240, 207, 139, 0.25);
+      border-radius: 12px;
+      padding: 16px 20px;
+      margin-bottom: 20px;
+      max-width: 820px;
+    }
+    .pass { color: #8fe39c; }
+    .fail { color: #ff8c7a; font-weight: 600; }
+    ul { list-style: none; padding: 0; margin: 0; }
+    li { padding: 4px 0; border-bottom: 1px solid rgba(255,255,255,0.06); }
+    button {
+      padding: 8px 16px;
+      border-radius: 8px;
+      border: 1px solid #d4a657;
+      background: #5a341c;
+      color: #f8eedc;
+      cursor: pointer;
+      font-weight: 600;
+    }
+    button:hover { background: #744424; }
+    pre {
+      background: rgba(0,0,0,0.35);
+      padding: 12px;
+      border-radius: 8px;
+      overflow-x: auto;
+      font-size: 0.84rem;
+    }
+  </style>
+</head>
+<body>
+  <h1>Shruti Box / Tambura — Test Runner</h1>
+
+  <div class="panel">
+    <h2>Unit &amp; Component Tests</h2>
+    <p id="summary">Running tests…</p>
+    <ul id="results"></ul>
+  </div>
+
+  <div class="panel">
+    <h2>Real Audio Sample Inspection (CC0 Tambura MP3s)</h2>
+    <p>Click below to decode both downloaded CC0 Tambura MP3 samples in Web Audio and inspect duration, detected fundamental pitch, cents offset, and auto-trimmed seamless loop region.</p>
+    <button id="inspect-btn" type="button">Decode &amp; Analyze Audio Samples</button>
+    <pre id="audio-report">Waiting for click…</pre>
+  </div>
+
+  <div class="panel">
+    <h2>Live Mounted Component</h2>
+    <div id="test-mount"></div>
+  </div>
+
+  <script type="module">
+    import {
+      CHROMATIC_NOTES,
+      computePlaybackRate,
+      getNoteInfo,
+      normalizePitchClass,
+    } from '../src/theory/notes.js';
+    import {
+      DEFAULT_SAMPLES,
+      ShrutiBoxEngine,
+      detectFundamentalPitch,
+      findActiveLoopRegion,
+    } from '../src/audio/shrutiBoxEngine.js';
+    import { ShrutiBox } from '../src/ui/shrutiBoxComponent.js';
+
+    const resultsEl = document.getElementById('results');
+    const summaryEl = document.getElementById('summary');
+    let passed = 0;
+    let failed = 0;
+
+    function test(name, fn) {
+      const li = document.createElement('li');
+      try {
+        fn();
+        passed++;
+        li.className = 'pass';
+        li.textContent = `✓ ${name}`;
+      } catch (err) {
+        failed++;
+        li.className = 'fail';
+        li.textContent = `✗ ${name}: ${err.message}`;
+      }
+      resultsEl.appendChild(li);
+    }
+
+    function assert(cond, msg) {
+      if (!cond) throw new Error(msg || 'Assertion failed');
+    }
+
+    // 1. Note definitions
+    test('CHROMATIC_NOTES contains all 12 notes in order', () => {
+      const expected = ['C', 'C#', 'D', 'D#', 'E', 'F', 'F#', 'G', 'G#', 'A', 'A#', 'B'];
+      const actual = CHROMATIC_NOTES.map((n) => n.name);
+      assert(actual.length === 12, `Expected 12 notes, got ${actual.length}`);
+      assert(actual.join(',') === expected.join(','), `Mismatch: ${actual.join(',')}`);
+    });
+
+    test('normalizePitchClass wraps negative and overflow indices', () => {
+      assert(normalizePitchClass(-1) === 11, '-1 should normalize to 11');
+      assert(normalizePitchClass(12) === 0, '12 should normalize to 0');
+      assert(normalizePitchClass(14) === 2, '14 should normalize to 2');
+    });
+
+    test('getNoteInfo supports sharps and enharmonic flats', () => {
+      assert(getNoteInfo('C#').index === 1, 'C# -> 1');
+      assert(getNoteInfo('Db').index === 1, 'Db -> 1');
+      assert(getNoteInfo('Eb').index === 3, 'Eb -> 3');
+      assert(getNoteInfo('G#').index === 8, 'G# -> 8');
+      assert(getNoteInfo('Bb').index === 10, 'Bb -> 10');
+    });
+
+    test('computePlaybackRate returns 1.0 when target equals base', () => {
+      const r = computePlaybackRate(4, 4, 0);
+      assert(Math.abs(r - 1.0) < 1e-6, `Expected 1.0, got ${r}`);
+    });
+
+    test('computePlaybackRate stays within nearest octave [-6, +5] semitones', () => {
+      for (let t = 0; t < 12; t++) {
+        for (let b = 0; b < 12; b++) {
+          const r = computePlaybackRate(t, b, 0);
+          assert(r >= Math.pow(2, -6 / 12) - 1e-6, `Rate too low: ${r}`);
+          assert(r <= Math.pow(2, 5 / 12) + 1e-6, `Rate too high: ${r}`);
+        }
+      }
+    });
+
+    // 2. Component DOM & single-selection tests
+    const mount = document.getElementById('test-mount');
+    const engine = new ShrutiBoxEngine({ initialNote: 'C', initialVolume: 0.6 });
+    const component = new ShrutiBox(mount, { engine, showSampleSelector: true });
+
+    test('Component renders 12 clickable note buttons', () => {
+      const btns = mount.querySelectorAll('.sbx-note-btn');
+      assert(btns.length === 12, `Expected 12 buttons, got ${btns.length}`);
+    });
+
+    test('Only one tonic is selected at a time', () => {
+      engine.setNote('G', { autoPlay: false });
+      const selected = mount.querySelectorAll('.sbx-note-btn.is-selected');
+      const pressed = mount.querySelectorAll('.sbx-note-btn[aria-pressed="true"]');
+      assert(selected.length === 1, `Expected 1 selected, got ${selected.length}`);
+      assert(pressed.length === 1, `Expected 1 aria-pressed=true, got ${pressed.length}`);
+      assert(selected[0].dataset.note === '7', `Expected G (7), got ${selected[0].dataset.note}`);
+
+      engine.setNote('D#', { autoPlay: false });
+      const selected2 = mount.querySelectorAll('.sbx-note-btn.is-selected');
+      assert(selected2.length === 1, `Expected 1 selected after switch, got ${selected2.length}`);
+      assert(selected2[0].dataset.note === '3', `Expected D# (3), got ${selected2[0].dataset.note}`);
+    });
+
+    test('Volume slider clamps and reflects engine volume', () => {
+      engine.setVolume(1.4);
+      assert(engine.getState().volume === 1, 'Expected clamp to 1');
+      engine.setVolume(-0.2);
+      assert(engine.getState().volume === 0, 'Expected clamp to 0');
+      engine.setVolume(0.75);
+      const slider = mount.querySelector('[data-role="volume-slider"]');
+      assert(Math.abs(Number(slider.value) - 0.75) < 1e-6, 'Slider should reflect 0.75');
+    });
+
+    test('DEFAULT_SAMPLES points to real CC0 MP3 asset', () => {
+      assert(DEFAULT_SAMPLES.length >= 1, 'Expected at least 1 CC0 sample');
+      assert(DEFAULT_SAMPLES.every((s) => s.url.endsWith('.mp3')), 'Expected MP3 URLs');
+    });
+
+    summaryEl.innerHTML = failed === 0
+      ? `<strong class="pass">All ${passed} tests passed.</strong>`
+      : `<strong class="fail">${failed} failed, ${passed} passed.</strong>`;
+
+    // Expose test summary for automation
+    window.__shrutiBoxTestResults = { passed, failed };
+
+    // 3. Real audio sample analyzer
+    document.getElementById('inspect-btn').addEventListener('click', async () => {
+      const reportEl = document.getElementById('audio-report');
+      reportEl.textContent = 'Decoding MP3 samples…';
+      try {
+        const ctx = new (window.AudioContext || window.webkitAudioContext)();
+        const lines = [];
+        for (const s of DEFAULT_SAMPLES) {
+          const resp = await fetch(s.url);
+          if (!resp.ok) throw new Error(`HTTP ${resp.status} for ${s.url}`);
+          const buf = await ctx.decodeAudioData(await resp.arrayBuffer());
+          const pitch = detectFundamentalPitch(buf);
+          const loop = findActiveLoopRegion(buf, s.trimStartSec, s.trimEndSec);
+          lines.push(JSON.stringify({
+            id: s.id,
+            source: s.sourceLabel,
+            durationSec: Number(buf.duration.toFixed(2)),
+            sampleRate: buf.sampleRate,
+            channels: buf.numberOfChannels,
+            detectedPitch: {
+              ...pitch,
+              frequency: Number(pitch.frequency.toFixed(2)),
+              confidence: Number(pitch.confidence.toFixed(3)),
+            },
+            loopRegion: {
+              startSec: Number(loop.startSec.toFixed(2)),
+              endSec: Number(loop.endSec.toFixed(2)),
+              windowSec: Number((loop.endSec - loop.startSec).toFixed(2)),
+            },
+          }, null, 2));
+        }
+        await ctx.close();
+        reportEl.textContent = lines.join('\n\n');
+      } catch (err) {
+        reportEl.textContent = `Error: ${err.message}`;
+      }
+    });
+  </script>
+</body>
+</html>
