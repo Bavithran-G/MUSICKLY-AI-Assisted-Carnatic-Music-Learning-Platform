@@ -82,3 +82,7 @@ frontend/tree_output.txt
 *.sw?
 .DS_Store
 Thumbs.db
+
+# Archives & Local Runtime DB
+*.zip
+backend/app/database/gamification.db
