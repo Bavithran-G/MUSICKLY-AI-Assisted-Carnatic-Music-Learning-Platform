@@ -69,6 +69,13 @@ function init() {
     pianoScene.setKeyPressed(slotIndex, true);
     sitar.noteOn(midi, velocity);
     swaraPopup.show(midi);
+
+    if (window.parent && window.parent !== window) {
+      window.parent.postMessage(
+        { type: 'VSP_NOTE_ON', midi, slotIndex, baseOctave, tonicPitchClass },
+        '*'
+      );
+    }
   };
 
   const handleKeyUp = (slotIndex) => {
@@ -152,6 +159,35 @@ function init() {
       activeSwaras: swaraPopup.getActiveSwaras(),
       activeSlots: Array.from(activeSlotMidi.entries()),
     }),
+    sitar,
+    playMidi: (midi, durationMs = 450, velocity = 0.85) => {
+      sitar.unlock();
+      sitar.noteOn(midi, velocity);
+      setTimeout(() => sitar.noteOff(midi), durationMs);
+    },
+    playMidiVisual: (midi, durationMs = 450, velocity = 0.85) => {
+      sitar.unlock();
+      let targetMidi = midi;
+      const minMidi = offsetToMidi(KEY_OFFSET_MIN, baseOctave);
+      const maxMidi = offsetToMidi(KEY_OFFSET_MIN + TOTAL_KEYS - 1, baseOctave);
+      while (targetMidi < minMidi && targetMidi + 12 <= maxMidi) targetMidi += 12;
+      while (targetMidi > maxMidi && targetMidi - 12 >= minMidi) targetMidi -= 12;
+      const slotIndex = targetMidi - minMidi;
+      const inRange = slotIndex >= 0 && slotIndex < TOTAL_KEYS;
+
+      if (inRange) {
+        pianoScene.setKeyPressed(slotIndex, true);
+        swaraPopup.show(targetMidi);
+      }
+      sitar.noteOn(targetMidi, velocity);
+      setTimeout(() => {
+        if (inRange) {
+          pianoScene.setKeyPressed(slotIndex, false);
+          swaraPopup.release(targetMidi);
+        }
+        sitar.noteOff(targetMidi);
+      }, durationMs);
+    },
     pressSlot: handleKeyDown,
     releaseSlot: handleKeyUp,
     shiftOctave: handleOctaveShift,

@@ -455,7 +455,8 @@ select:focus-visible,.pill-btn:focus-visible,.undo-btn:focus-visible,.cta-btn:fo
   </div>
 
   <div class="switchers">
-    <select id="raga" aria-label="Choose raga">
+    <span id="ragaBadge" style="font-weight:700;padding:6px 12px;border-radius:10px;background:rgba(242,118,46,0.12);color:#c2410c;"></span>
+    <select id="raga" aria-label="Choose raga" style="display:none;">
       <option value="Mayamalavagowla">Mayamalavagowla</option>
       <option value="Mohanam">Mohanam</option>
       <option value="Kalyani">Kalyani</option>
@@ -762,6 +763,7 @@ let advanceTimer=null,lastHintAt=0,wrongTimer=null,wrongTileIdx=null;
 
 function generateBoard(seed,keepPrev){
   const rName=$('raga').value,mode=$('lesson').value;
+  const badge=$('ragaBadge'); if(badge) badge.textContent='Raga: '+rName;
   const r=RAGAS[rName],prof=difficultyFor(level),rng=mulberry32(seed);
   let best=null,bestScore=-Infinity;
   for(let i=0;i<14;i++){
