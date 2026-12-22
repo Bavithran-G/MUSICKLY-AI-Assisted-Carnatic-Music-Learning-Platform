@@ -1,0 +1,212 @@
+{
+ "lesson_id": "LSN-L3-M12-009",
+ "title": "Geetham 8: Janakasutha (Sāvēri)",
+ "level": 3,
+ "level_key": "intermediate",
+ "level_name": "Intermediate",
+ "module_id": "M12",
+ "module_title": "Geethams",
+ "sequence_number": 65,
+ "sequence_in_module": 9,
+ "learning_objectives": [
+  "Sing Geetham 8 in swaras and sahityam with tala",
+  "Recognise the phrases of Sāvēri",
+  "Explain the meaning of the sahityam"
+ ],
+ "prerequisites": [
+  "LSN-L3-M12-008"
+ ],
+ "estimated_duration_minutes": 40,
+ "concepts": [],
+ "concepts_reviewed": [],
+ "theory": [],
+ "practical_exercises": [
+  {
+   "exercise_id": "EX-L3-M12-009-01",
+   "lesson_id": "LSN-L3-M12-009",
+   "title": "Geetham 8 swaras",
+   "exercise_type": "singing_practice",
+   "difficulty": "medium",
+   "instructions": [
+    "Switch on a tambura or shruti app at your chosen Sa.",
+    "Keep the tala with the hand.",
+    "Sing the swaras line by line, two āvartanams at a time.",
+    "Repeat until the whole geetham is fluent."
+   ],
+   "composition_ids": [
+    "COMP-GEETHAM-08"
+   ],
+   "expected_outcome": "Swaras sung correctly.",
+   "answer": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      39,
+      40
+     ],
+     "printed_pages": [
+      31,
+      32
+     ],
+     "locator": "Geetham 8",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "audio_resource_placeholder": {
+    "placeholder_id": "AUD-L3-M12-009-01",
+    "description": "Geetham 8 (Sāvēri) sung with swaras and sahityam",
+    "status": "not_available",
+    "required_for": "EX-L3-M12-009-01"
+   },
+   "verification_status": "partially_verified"
+  },
+  {
+   "exercise_id": "EX-L3-M12-009-02",
+   "lesson_id": "LSN-L3-M12-009",
+   "title": "Geetham 8 sahityam",
+   "exercise_type": "singing_practice",
+   "difficulty": "medium",
+   "instructions": [
+    "Sing the same lines with sahityam; hold syllables over '-'."
+   ],
+   "composition_ids": [
+    "COMP-GEETHAM-08"
+   ],
+   "expected_outcome": "Sahityam aligned with swaras and tala.",
+   "answer": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      39,
+      40
+     ],
+     "printed_pages": [
+      31,
+      32
+     ],
+     "locator": "Geetham 8",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "exercise_id": "EX-L3-M12-009-03",
+   "lesson_id": "LSN-L3-M12-009",
+   "title": "Meaning of Geetham 8",
+   "exercise_type": "reading",
+   "difficulty": "easy",
+   "instructions": [
+    "Read the meaning in reference/geetham_meanings.json and summarise it in one sentence."
+   ],
+   "composition_ids": [],
+   "expected_outcome": "One-sentence summary.",
+   "answer": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      64,
+      68
+     ],
+     "printed_pages": [
+      56,
+      60
+     ],
+     "locator": "Meanings of Geethas",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  }
+ ],
+ "composition_ids": [
+  "COMP-GEETHAM-08"
+ ],
+ "common_mistakes": [
+  "Learning sahityam before the swaras are secure.",
+  "Dropping held syllables marked '-' (each still takes its akshara).",
+  "Forgetting to return to the opening line at a bracketed marker."
+ ],
+ "revision_points": [
+  "Janakasutha: Sāvēri, ārōhanam S R1 M1 P D1 Ṡ / avarōhanam Ṡ N2 D1 P M1 G2 R1 S (book labels; modern: S R1 M1 P D1 Ṡ / Ṡ N3 D1 P M1 G3 R1 S).",
+  "Tala: Chatusra jathi Rūpaka = 6 aksharas per āvartanam."
+ ],
+ "assessment": {
+  "question_ids": [
+   "Q-L3-M12-009-01",
+   "Q-L3-M12-009-02",
+   "Q-L3-M12-009-03",
+   "Q-L3-M12-009-04",
+   "Q-L3-M12-009-05"
+  ],
+  "pass_mark_percent": 70
+ },
+ "audio_resource_placeholders": [
+  {
+   "placeholder_id": "AUD-L3-M12-009-01",
+   "description": "Geetham 8 (Sāvēri) sung with swaras and sahityam",
+   "status": "not_available",
+   "required_for": "EX-L3-M12-009-01"
+  }
+ ],
+ "previous_lesson_id": "LSN-L3-M12-008",
+ "next_lesson_id": "LSN-L3-M12-010",
+ "content_basis": "book",
+ "source_references": [
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    39,
+    40
+   ],
+   "printed_pages": [
+    31,
+    32
+   ],
+   "locator": "Geetham 8",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    64,
+    68
+   ],
+   "printed_pages": [
+    56,
+    60
+   ],
+   "locator": "Meanings of Geethas",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    39,
+    40
+   ],
+   "printed_pages": [
+    31,
+    32
+   ],
+   "locator": "Janakasutha",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  }
+ ],
+ "verification_status": "partially_verified"
+}

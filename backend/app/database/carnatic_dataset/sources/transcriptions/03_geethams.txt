@@ -1,0 +1,393 @@
+# Lesson 8 Geethams. Each printed row = 2 avartanams. Line after swara row starting with > is sahitya, one syllable/hold per akshara token.
+# @sec marks numbered sections as printed; @ret = return marker printed at the end of a section.
+
+@piece GEETHAM-01 pdf=32 raga=MALAHARI tala=RUPAKA_CHATHURASRA kind=geetham title="Sree Gananatha"
+@sec 1
+M P | D S' S' R' || R' S' | D P M P ||
+> Sree - | Ga na nā tha || sin dhū | - ra var na ||
+R M | P D M P || D P | M G R S ||
+> ka ru | Nā sā ga ra || ka ri | va dha - na ||
+S , | R M G R || S R | G R S , ||
+> lam - | bō - dha ra || la ku | mi ka rā - ||
+R M | P D M P || D P | M G R S ||
+> am - | bā - su tha || a ma | ra vi nu tha ||
+S , | R M G R || S R | G R S , ||
+> Lam - | bō - dha ra || la ku | mi ka rā - ||
+@sec 2
+M P | D S' S' R' || R' S' | D P M P ||
+> Sid dha | chā - ra na || ga na | sē - vi tha ||
+R M | P D M P || D P | M G R S ||
+> Sid dhi | vi nā ya ka || thē - | na mō na mō ||
+@ret Lam
+@sec 3
+M P | D S' S' R' || R' S' | D P M P ||
+> Sa ka | la vi dyā - || - dhi | pū - ji tha ||
+R M | P D M P || D P | M G R S ||
+> Sa - | rvō - ttha ma || thē - | na mō na mō ||
+@ret Lam
+
+@piece GEETHAM-02 pdf=33 raga=MALAHARI tala=RUPAKA_CHATHURASRA kind=geetham title="Kunda Goura"
+@sec 1
+D P | M G R S || R M | P D M P ||
+> Kun da | Gou - - ra || Gou - | Ri - va ra ||
+D R' | R' S' D P || D P | M G R S ||
+> Man - | di rā - ya || mā - | na ma ku ta ||
+S , | R , R , || D P | M G R S ||
+> Man - | dā - ra - || ku su | mā - ka ra ||
+S R | M , G R || S R | G R S , ||
+> Ma ka | ran - dam - || vā - | si thu vā - ||
+@sec 2
+D P | M G R S || R M | P D M P ||
+> Hē ma | ku - - ta || sim - | hā - sa na ||
+D R' | R' S' D P || D P | M G R S ||
+> Vi ru | pā - - ksha || ka ru | nā - ka ra ||
+@ret Man
+@sec 3
+D P | M G R S || R M | P D M P ||
+> Chan da | mā - - ma || man - | dā - gi ni ||
+D R' | R' S' D P || D P | M G R S ||
+> Man - | di rā - ya || mā - | na ma ku ta ||
+@ret Man
+
+@piece GEETHAM-03 pdf=34 raga=MALAHARI tala=TRIPUTA_TISRA kind=geetham title="Kereya Neeranu"
+@sec 1
+D S' S' | D P | M P || D D P | M M | P , ||
+> Ke re ya | nee - | ra nu || ke re ge | chal - | li - ||
+D D S' | D P | M P || D D P | M G | R S ||
+> Va ra va | pa de | da va || ran - te | kā - | ni rō ||
+S R R | S R | S R || D D P | M G | R S ||
+> Ha ri ya | ka ru | na do || lā - da | bhā - | gya va ||
+D P D | S' , | D P || D D P | M G | R S ||
+> Ha ri sa | ma - | rpa ne || mā - di | ba du | ki rō ||
+S R R | S R | S R || D D P | M G | R S ||
+> Ha ri ya | ka ru | na do || lā - do | bha - | gya va ||
+@sec 2
+D S' S' | D P | M P || D D P | M M | P , ||
+> Sree - pu | ran - | da ra || vi ta la | rā - | yā - ||
+D D S' | D P | M P || D D P | M G | R S ||
+> Cha ra na | ka ma | la va || nō - di | ba du | ki rō ||
+S R R | S R | S R || D D P | M G | R S ||
+> Ha ri ya | ka ru | na do || lā - da | bhā - | gya va ||
+D P D | S' , | D P || D D P | M G | R S ||
+> Ha ri sa | ma - | rpa na || mā - di | ba du | ki rō ||
+S R R | S R | S R || D D P | M G | R S ||
+> Ha ri ya | ka ru | na do || lā - da | bha - | gya va ||
+
+@piece GEETHAM-04 pdf=35-36 raga=MALAHARI tala=TRIPUTA_TISRA kind=geetham title="Padumanabha"
+@sec 1
+R S D. | S , | S , || M G R | M M | P , ||
+> Pa du ma | nā - | bhā - || pa ra ma | pu ru | shā - ||
+S D , | D P | M P || D D P | M G | R S ||
+> Pa ram - | jō - | - thi || swa rū - | pā - | - - ||
+R S D. | S , | S , || M G R | M M | P , ||
+> vi du ra | van - | dhiā - || vi ma la | cha ri | thā - ||
+S D , | D P | M P || D D P | M G | R S ||
+> vi hang - | gā - | - di || rō - ha | na - | - - ||
+P M P | D S' | D S' || R' S' D | D S' | D P ||
+> U dha dhi | ni vā | - sa || u ra ga | sa ya | - na ||
+D D P | P , | P M || R M M | P , | P , ||
+> u - nna | thō - | nna tha || ma hi - | mā - | - - ||
+D D P | P , | P M || R , M | M G | R S ||
+> Ya du ku | lō - | ttha ma || ye - gna | ra - | ksha ka ||
+S , S | D D | D P || P , P | M G | R S ||
+> a - gna | si - | ksha ka || Rā - ma | nā - | - ma ||
+@ret Paduma
+@sec 2
+D S' , | D P | M P || D D P | M G | R S ||
+> Vi bhee - | sha na | pā - || la kā - | na mō | na mō ||
+D S' , | D P | M P || D D P | M G | R S ||
+> i bha - | va ra | da - || ya ka - | na mō | na mō ||
+P M P | D S' | D S' || R' S' D | D S' | D P ||
+> Su bha - | pra da | su ma || nō - ra | da - | - du ||
+D D P | P , | P M || R M M | P , | P , ||
+> rē - ndra | ma - | nō - || ran - ja | na - | - - ||
+D D P | P , | P M || R , M | M G | R S ||
+> A bhi - | na - | va pu || ran - da | ra - | - vi ||
+S , S | D D | D P || P , P | M G | R S ||
+> tal - la | bhal - | la re || Rā - ma | nā - | - ma ||
+@end To stop with Padumanabha
+
+@piece GEETHAM-05 pdf=36-37 raga=SUDDHA_SAVERI tala=TRIPUTA_TISRA kind=geetham title="Analekara"
+@sec 1
+R' M' R' | R' S' | D S' || S' , S' | D P | M P ||
+> A - na | lē - | ka rā || un - ni | pō - | la di ||
+D D S' | D , | D P || P M R | D D | D P ||
+> sa ka la | shā - | sthra pu || rā - na | di - | nam - ||
+P , P | D D | D P || P , P | M P | D P ||
+> thā - la | di - | nam - || thā - la | pa ri | ga thu ||
+P M R | S R | S R || P M P | S R | S R ||
+> rē - rē | a - | - - || a - - | a - | - - ||
+P P D | P P | M R || R S R | M , | M , ||
+> a - - | a - | - - || sē - thu | vā - | ha - ||
+@sec 2
+D P D | S' , | S' , || R' R' S' | D P | M P ||
+> pa ri ga | tham - | nam - || ja tā - | jū - | - ta ||
+D D S' | D , | D P || P M R | D D | D P ||
+> sa ka la | shā - | sthra pu || rā - na | di - | nam - ||
+P , P | D D | D P || P , P | M P | D P ||
+> Thā - la | di - | nam - || thā - la | pa ri | ga thu ||
+P M R | S R | S R || P M P | S R | S R ||
+> rē - rē | a - | - - || a - - | a - | - - ||
+P P D | P P | M R || R S R | M , | M , ||
+> a - - | a - | - - || sē - thu | vā - | ha - ||
+D P D | S' , | S' , ||
+> pa ri ga | tham - | nam - ||
+
+@piece GEETHAM-06 pdf=37-38 raga=MOHANA tala=RUPAKA_CHATHURASRA kind=geetham title="Varaveena"
+G G | P , P , || D P | S' , S' , ||
+> Va ra | vee - nā - || mru du | pā - ni - ||
+R' S' | D D P , || D P | G G R , ||
+> va na | ru ha lō - || cha na | rā - ni - ||
+G P | D S' D , || D P | G G R , ||
+> su ru | chi ra pam - || ba ra | vē - ni - ||
+G G | D P G , || P G | G R S , ||
+> su ra | nu tha kal - || yā - | - - ni - ||
+G G | G G R G || P G | P , P , ||
+> ni ru | pa ma shu bha || gu na | lō - lā - ||
+G G | D P D , || D P | S' ,? S' , ||
+> ni ra | tha ja yā - || pra da | śee - lā - ||
+D G' | R' R' S' S' || D S' | D D D P ||
+> va ra | dā - pri ya || Ran ga | nā - ya ki ||
+G P | D S' D P || D P | G G R S ||
+> vā - | nchi tha pha la || dā - | - - ya ki ||
+S G | G , G , || G R | P G R , ||
+> sa ra | si - jā - || sa na | ja na ni - ||
+S R | S G R S ||
+> Ja ya | ja ya ja ya ||
+@end To stop with Mrudupani
+
+@piece GEETHAM-07 pdf=38-39 raga=KALYANI tala=TRIPUTA_TISRA kind=geetham title="Kamalajadala"
+S' S' S' | N D | N S' || N D P | D P | M P ||
+> Ka ma la | ja - | da la || vi ma la | su na | ya na ||
+G M P | P D | D N || D P M | P G | R S ||
+> ka ri va | ra da | ka ru || nā - mbu | dē - | - - ||
+D. D. D. | G G | G , || M P , | M G | R S ||
+> ka ru na | śā ra | dē - || ka ma - | lā - | - - ||
+R , , | S , | , , || G M P | M P | D P ||
+> kā - - | nthā - | - - || kē - śi | na ra | kā - ||
+N D P | D P | M P || G M P | P D | D N ||
+> su ra vi | bē - | da na || va ra da | vē - | - la ||
+D P M | P G | R S || D. D. D. | G G | G , ||
+> su ra pu | rō - | ttha ma || ka ru na | śā ra | dē - ||
+M P , | M G | R S || R , , | S , | , , ||
+> Ka ma - | lā - | - - || kā - - | nthā - | - - ||
+
+@piece GEETHAM-08 pdf=39-40 raga=SAVERI tala=RUPAKA_CHATHURASRA kind=geetham title="Janakasutha"
+D. S | R M M , || M G | G , R S ||
+> Ja na | ka su thā - || ku cha | kum - ku ma ||
+G , | R R G , || R R | S D. S , ||
+> Pan - | ki tha lā - || ncha nu | rē - rē - ||
+D D | P M P , || P M | G R S R ||
+> Ba li | ha ru rē - || kha ga | vā - ha na ||
+P. M | G R R M || G R | S , S , ||
+> Kā - | nchi - pu ri || ni la | yā - - - ||
+S R | S , N. D. || S R | M , G R ||
+> Ka ri | ra - ksha ka || bhu ja | vi - kra ma ||
+M , | P D P M || P D | P , P P ||
+> Kā - | mi tha pha la || dā - | - - ya ka ||
+R R | M M P , || D P | D P P M ||
+> Ka ri | va ra dā - || kal - | yā - - na ||
+P D | S' , N D || N D | P D M , ||
+> Pe run | dē - vi ma || nō - | ha ru rē - ||
+D P | P M G R || R M | G R S , ||
+> Ka ri | gi ri ni - || vā - | - su rē - ||
+
+@piece GEETHAM-09 pdf=40-41 raga=KAMBOJI tala=ADI kind=geetham title="Mandaradhara" tala_alt=TRIPUTA_CHATHURASRA
+S' , N P | D D | S' , ||
+> Man - da ra | dha ra | rē - ||
+D S' R' G' | M' G' | G' R' ||
+> Mō - ksha mu | rā - | - rē ||
+S' R' S' S' | N N | D P ||
+> Dhai - thia ku | lā - | ntha ka ||
+D D P M | G M | P , ||
+> Pā - va na | mū ru | thē - ||
+G P D S' | N N | D P ||
+> Pa da shu bha | rē - | - ka ||
+D D P P | M G | R S ||
+> Ma ku ta ma | yū - | - ra ||
+G P P D | D S' | S' R' ||
+> Ā - - - | a - | - - ||
+R' P' M' G' | R' G' | R' S' ||
+> A - - - | a - | - - ||
+S' R' S' S' | N N | D P ||
+> Dhai - thia ku | lā - | ntha ka ||
+D D P M | G M | P , ||
+> Pā - va na | mū ru | thē - ||
+G P D S' | N N | D P ||
+> Pa da shu bha | rē - | - ka ||
+D D P P | M G | R S ||
+> Ma ku ta ma | yū - | - ra ||
+S' , N P | D D | S' , ||
+> Man - da ra | dha ra | rē - ||
+
+@piece GEETHAM-10 pdf=41-42 raga=ARABHI tala=TRIPUTA_TISRA kind=geetham title="Rere Sri Ramachandra"
+P , P | M M | P , || M G R | S R | M G ||
+> Rē - rē | sree - | Rā - || - - ma | chan - | - - ||
+R R S | S D. | R S || R , , | R , | S R ||
+> - - - | - - | - - || ndrā - - | - - | ra ghu ||
+M G R | R S | S , || P M M | P , | P , ||
+> Vam - śa | thi la | kā - || Rā - gha | vēn - | drā - ||
+P M P | M G | R R || M G R | S R | S S ||
+> Ā - - | - - | - - || ā - - | - - | - - ||
+S D. R | S R | S S || D. S , | D. D. | D. P. ||
+> Ā - - | - - | - - || ā - - | sri tha | ja na ||
+P. M. P. | D. S | S , || R S R | M G | R R ||
+> Pō - sha | ku - | rē - || See - - | thā - | - ma ||
+M G R | M M | P M || P , P | P , | P , ||
+> nō - - | ran - | ja nu || rē - rē | dhee - | rā - ||
+P M P | D S' | S' R' || M' G' R' | S' R' | S' S' ||
+> Rā - va | nā - | su ra || an - tha | ku - | rē - ||
+S' D R' | S' R' | S' S' || D S' , | D D | D P ||
+> Ā - - | yi ya | yi ya || ā - - | yi ya | yi ya ||
+P M P | D S' | S' , || S' , S' | D D | P , ||
+> Ā - - | yi ya | rē - || dee - na | ja na | man - ||
+P M P | M G | R R ||
+> dā - ru | mā - | ma va ||
+@end To stop with Vamsathilaka
+
+@piece GEETHAM-11 pdf=42-44 raga=ANANDA_BHAIRAVI tala=ADI kind=geetham title="Kamalasulochana" tala_alt=TRIPUTA_CHATHURASRA
+N D N S' | S' , | N S' ||
+> Ka ma la su | lō - | cha na ||
+G' R' S' N | N D | P M ||
+> vi ma la tha | tā - | gi ni ||
+P P P D | N D | P M ||
+> ma rā - la | gā - | mi ni ||
+M P M P | G R | S , ||
+> ka ri ha ra | ma - | dhyē - ||
+S , N. , | S G | G M ||
+> bim - bā - | - - | na na ||
+G M P M | G R | S , ||
+> vi du man - | da la | rē - ||
+P , M G | M , | G R ||
+> chan - dā na | kum - | ku ma ||
+G , R N. | S , | S , ||
+> sam - ka li | thā - | - - ||
+P P M G | M M | G R ||
+> Pa ri ma la | ka - | sthū ri ||
+G G R N. | S , | S , ||
+> Thi la ka tha | rē - | rē - ||
+S G R G | M G | M , ||
+> Jā - - ji | śai - | yā - ||
+P N D N | P D | N S' ||
+> Ka cha ku cha | gha na | ja ga ||
+G' R' S' N | N D | P M ||
+> nam - - - | bō - | - ja ||
+P P P D | N D | P M ||
+> Ma ra - la | gā - | mi ni ||
+M P M P | G R | S , ||
+> Ka ri ha ra | ma - | dhyē - ||
+S , N. , | S G | G M ||
+> Bim - bā - | - - | na na ||
+G M P M | G R | S , ||
+> vi du man - | da la | rē - ||
+
+@piece GEETHAM-12 pdf=44-45 raga=SHREE tala=DHRUVA_CHATHURASRA kind=geetham title="Meenakshi Jaya Kamakshi"
+M M P , | P , | N P N N | S' , S' , ||
+> Mee - nā - | kshi - | ja ya kā - | mā - kshi - ||
+G' R' S' S' | N P | M P N N | S' , S' , ||
+> Kan - ka ti | - ka | vā - mā - | kshi - - - ||
+R' , G' R' | S' , | R' , S' , | S' S' N P ||
+> A - pra ti | pa - | pra - bhā - | vō - nna tha ||
+P S' N P | S' N | P M P N | P P M , ||
+> ma dhu ra ma | dhu ra | sā - lam - | kā - ra - ||
+R , M , | P , | N S' R' , | R' G' R' S' ||
+> Ōm - kā - | ra - | ka li thā - | lā - - bha ||
+R' , P' M' | , P' | R' P' P' M' | R' G' R' S' ||
+> Yu - ddha mi | - thra | ma du kai - | - - da pa ||
+G' R' S' S' | N P | N P P M | R G R S ||
+> Kan - da chan | - da | dan - da nu | jā - - nu ||
+@ret Meenakshi jaya
+S N. P. N. | N. S | R M M P | N P P M ||
+> Ma da yā - | - - | - - va lu | yā - na na ||
+R , P P | M R | R G R S | S , S , ||
+> Kā - rthi kē | - ya | ja na ni - | jē - ya - ||
+R , R G | R S | N. S R G | R R S N. ||
+> Kā - thiā - | ya ni | kā - li ru | drā - - ni ||
+P. , N. , | S , | M. P. N. N. | S , S , ||
+> Vee - nā - | nig - | vā - - - | - - ni - ||
+N. S R G | R S | S R M P | N P M P ||
+> Kā - ra na | ka ra | na ka śi ka | ram - ja ya ||
+P N P , | M , | P P M , | R G R S ||
+> Mu di rā - | bam - | ma du rā - | pri ya yi ya ||
+R P M R | P M | R M M P | N P P M ||
+> Aa yi ya thi | yi ya | a yi yam - | vā - yi ya ||
+R M P N | S' N | P N S' R' | R' G' R' S' ||
+> A yi ya thi | yi ya | a yi yam - | vā - yi ya ||
+R M P N | P M | P P M , | R G R S ||
+> A - - - | - - | am - bō - | yi ya yi ya ||
+S' , S' S' | N P | N P P M | R G R S ||
+> Śok - ka nā | - da | swā - - mi | mū - ru thē ||
+@ret Meenakshi jaya
+
+@piece GEETHAM-13 pdf=46 raga=BHAIRAVI tala=DHRUVA_CHATHURASRA kind=geetham title="Shree Rama Chandra"
+G R G M | P , | M G R G | M P M , ||
+> Shree - Rā - | ma - | chan - dra - | sri tha pā - ||
+P D N N | D P | M N D P | M G R S ||
+> - ri jā - | - tha | sa ma - - | - - - stha ||
+S R S P | M P | G R G M | G G R S ||
+> kal - - yā | - na | gu nā - bhi | rā - - ma ||
+R R G G | M M | G G R G | M P M M ||
+> See - tha - | mu kha | am - - - | bō - ru ha ||
+P D D N | N S' | P D N S' | R' G' R' S' ||
+> san - - - | - cha | ree - - - | - - - ka ||
+N R' S' G' | R' S' | N N D M | P D N S' ||
+> ni ran - tha | ram - | man - ga la | mā - - tha ||
+P D P S' | N S' | P D M P | G , R S ||
+> nō - - thu | - - | - - - - | - - - - ||
+@end To stop with Shree Rama
+
+@piece LAKSHANA-GEETHAM-01 pdf=47-49 raga=HARI_KEDARAGOWLA tala=TRIPUTA_TISRA kind=lakshana_geetham title="Sree Natha Guruche"
+S N. S | R M | M G || R M G | R M | M P ||
+> Shree - - | nā - | - tha || gu ru - | chē - | - - ||
+D D P | M G | G R || S , S | S , | N. S ||
+> ma nō - | bhee - | - shta || ba - la | ku - | rē - ||
+R , M | M G | G R || S' S' R' | S' N | D P ||
+> dhee - ru | rē - | - - || ni ja pa | rā - | kra ma ||
+P D P | M G | R S || R , M | P , | N D ||
+> dē - vu | rē - | rē - || jā - nu | rej - | jā - ||
+D , P | N , | S' R' || S' S' S' | N D | D P ||
+> - - nu | jā - | - nu || thu ja sa | mā - | - nu ||
+P D P | M G | R S || S' , S' | N , | N D ||
+> kō - nu | rē - | rē - || Nan - da | gō - | - pa ||
+P , M | P N | N S' || R' , M' | M' G' | R' P' ||
+> nan - da | nu - | rē - || man - da | hā - | - sa ||
+M' G' R' | S' , | , , ||
+> va da nu | rē - | - - ||
+S' , R' | R' , | R' S' || S' , R' | S' N | D P ||
+> Kā - li | yan - | da na || ka - ncha | lō - | cha na ||
+S' , S' | S' , | N S' || R' , M' | M' G' | R' S' ||
+> Kam - sa | him - | sa ka || kā - ra | nu - | rē - ||
+M' G' , | G' R' | S' , || G' R' S' | S' R' | M' G' ||
+> Rā - - | gā - | nga - || Ha ri - | kē - | da - ||
+S' R' S' | N D | D P || S' S' , | N D | D P ||
+> ra - - | gou - | - la || u pā - | - nga | Ba la ||
+D D P | M G | G R || R , M | P , | N D ||
+> ham - sa | Mā - | hu ri || Dē - - | va - | kri ya ||
+D , P | N , | S' R' || R , M | M G | R M ||
+> Ā - - | ndhā - | - li || Chā - - | yā - | - tha ||
+P , P | N N | S' , || N D P | D P | P M ||
+> ram - gi | ni - | Nā - || rā - ya | na gou | - la ||
+M G R | S , | S R || M G R | G , | R S ||
+> Na ta - | nā - | rā - || ya ni - | Bā - | - na ||
+N D P | M G | R S || S' , S' | N , | N D ||
+> Bhū - cha | krā - | dhi pa || Nan - da | gō - | - pa ||
+P , M | P N | N S' || R' , M' | M' G' | R' P' ||
+> Nan - da | nu - | rē - || man - da | hā - | - sa ||
+M' G' R' | S' , | , , ||
+> Va da nu | rē - | - - ||
+S N. S | R M | M G || R M G | R M | M P ||
+> Bhā - - | shā - | - nga || kā - - | mbō - | - ji ||
+D D P | M G | G R || S , S | S , | N. S ||
+> Kan - - | nā - | da - || Ee - śa | mā - | nō - ||
+R M , | M G | R S || S' S' R' | S' N | D P ||
+> ha - ri | Su ra | ti - || Ya du ku | la - | kām - ||
+P D P | M G | R S || R , M | P , | N D ||
+> bō - ji | A tā | - nā || Nā - ga | ru - | rē - ||
+D , P | N , | S' R' || S' S' S' | N D | D P ||
+> Jai - yi | yai - | yi - || Thu ja sa | mā - | - nu ||
+P D P | M G | R S || S' , S' | N , | N D ||
+> Kō - nu | rē - | rē - || Nan - da | gō - | - pa ||
+P , M | P N | N S' || R' , M' | M' G' | R' P' ||
+> nan - da | nu - | rē - || man - da | hā - | - sa ||
+M' G' R' | S' , | , , ||
+> va da nu | rē - | - - ||

@@ -1,0 +1,415 @@
+
+.shruti-page {
+  max-width: 1250px;
+}
+
+.shruti-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 32px;
+}
+
+.shruti-heading h1 {
+  font-size: clamp(32px, 4vw, 42px);
+  margin: 12px 0;
+  color: #28213c;
+}
+
+.shruti-heading p {
+  color: #77718a;
+  font-size: 14px;
+}
+
+.shruti-heading-icon {
+  width: 65px;
+  height: 65px;
+  display: grid;
+  place-items: center;
+  background: #ede7ff;
+  color: #805bd0;
+  border-radius: 18px;
+}
+
+.shruti-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.7fr) minmax(260px, 0.9fr);
+  gap: 24px;
+  align-items: start;
+}
+
+.shruti-main-card,
+.reference-card,
+.instructions-card {
+  background: white;
+  border: 1px solid #eeeaf5;
+  border-radius: 18px;
+  padding: 28px;
+}
+
+.card-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.card-eyebrow {
+  color: #8966dc;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.8px;
+}
+
+.card-heading h2 {
+  margin: 8px 0 0;
+  font-size: 22px;
+  color: #28213c;
+}
+
+.live-indicator {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  color: #918ba0;
+}
+
+.live-indicator span {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #aaa4b5;
+}
+
+.live-indicator.active {
+  color: #16a34a;
+}
+
+.live-indicator.active span {
+  background: #16a34a;
+  box-shadow: 0 0 0 4px #16a34a20;
+}
+
+.pitch-display {
+  text-align: center;
+  padding: 36px 15px 30px;
+  margin-top: 20px;
+  background: #faf9fd;
+  border: 1px solid #f0edf6;
+  border-radius: 16px;
+}
+
+.pitch-note {
+  font-size: 76px;
+  line-height: 1.1;
+  font-weight: 800;
+  letter-spacing: -3px;
+  color: #8b7aa9;
+}
+
+.pitch-frequency {
+  margin-top: 10px;
+  color: #77718a;
+  font-size: 19px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.pitch-message {
+  margin-top: 15px;
+  font-size: 13px;
+  font-weight: 800;
+  color: #89839a;
+}
+
+.pitch-display.correct .pitch-note,
+.pitch-display.correct .pitch-message {
+  color: #16a34a;
+}
+
+.pitch-display.flat .pitch-note,
+.pitch-display.flat .pitch-message {
+  color: #d97706;
+}
+
+.pitch-display.sharp .pitch-note,
+.pitch-display.sharp .pitch-message {
+  color: #dc4444;
+}
+
+.meter-section {
+  margin-top: 30px;
+}
+
+.meter-labels,
+.meter-scale {
+  display: flex;
+  justify-content: space-between;
+  font-size: 10px;
+  font-weight: 800;
+  color: #89839a;
+}
+
+.meter-labels {
+  margin-bottom: 12px;
+}
+
+.pitch-meter {
+  position: relative;
+  display: flex;
+  height: 13px;
+  border-radius: 20px;
+  background: #eeeaf5;
+  overflow: visible;
+}
+
+.meter-zone {
+  height: 100%;
+}
+
+.flat-zone {
+  width: 40%;
+  background: #f2c47b;
+  border-radius: 20px 0 0 20px;
+}
+
+.correct-zone {
+  width: 20%;
+  background: #39b879;
+}
+
+.sharp-zone {
+  width: 40%;
+  background: #ed9999;
+  border-radius: 0 20px 20px 0;
+}
+
+.meter-pointer {
+  position: absolute;
+  top: -10px;
+  height: 33px;
+  width: 3px;
+  background: #29213c;
+  transform: translateX(-50%);
+  transition: left 0.1s linear;
+  z-index: 2;
+}
+
+.meter-pointer div {
+  width: 11px;
+  height: 11px;
+  background: #29213c;
+  border: 2px solid white;
+  border-radius: 50%;
+  position: absolute;
+  top: -2px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.meter-scale {
+  margin-top: 15px;
+  font-weight: 500;
+}
+
+.pitch-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-top: 35px;
+  padding: 20px 0;
+  border-top: 1px solid #eeeaf5;
+  border-bottom: 1px solid #eeeaf5;
+}
+
+.pitch-stats div {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.pitch-stats span {
+  color: #89839a;
+  font-size: 11px;
+}
+
+.pitch-stats strong {
+  color: #302944;
+  font-size: 15px;
+  font-variant-numeric: tabular-nums;
+}
+
+.mic-button {
+  width: 100%;
+  margin-top: 25px;
+  min-height: 52px;
+  border: none;
+  border-radius: 12px;
+  background: #805bd0;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.mic-button:hover {
+  background: #6945bd;
+  transform: translateY(-2px);
+}
+
+.mic-button.stop {
+  background: #dc4444;
+}
+
+.mic-instruction {
+  text-align: center;
+  font-size: 11px;
+  color: #89839a;
+  line-height: 1.6;
+  margin-bottom: 0;
+}
+
+.shruti-side {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.side-card-icon {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  background: #f0ebff;
+  color: #805bd0;
+  border-radius: 12px;
+  margin-bottom: 17px;
+}
+
+.reference-card h3,
+.instructions-card h3 {
+  margin: 0 0 9px;
+  color: #302944;
+  font-size: 17px;
+}
+
+.reference-card p {
+  color: #89839a;
+  font-size: 12px;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.reference-card label {
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  color: #77718a;
+  margin-bottom: 8px;
+}
+
+.reference-card input[type="number"] {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #e7e1f0;
+  border-radius: 9px;
+  outline: none;
+  color: #302944;
+  font-weight: 700;
+}
+
+.reference-card input:focus {
+  border-color: #a78bfa;
+}
+
+.reference-card input[type="range"] {
+  width: 100%;
+  margin: 20px 0 10px;
+  accent-color: #805bd0;
+}
+
+.reference-hint {
+  font-size: 11px;
+  color: #89839a;
+}
+
+.instructions-card ol {
+  padding-left: 19px;
+  margin: 20px 0 0;
+  color: #77718a;
+  font-size: 12px;
+  line-height: 2.2;
+}
+
+.shruti-tip {
+  background: #f0ebff;
+  padding: 20px;
+  border-radius: 15px;
+  color: #60469a;
+}
+
+.shruti-tip strong {
+  font-size: 13px;
+}
+
+.shruti-tip p {
+  font-size: 12px;
+  line-height: 1.8;
+  margin-bottom: 0;
+}
+
+.shruti-error {
+  margin-top: 18px;
+  padding: 12px;
+  border-radius: 9px;
+  background: #fff0f0;
+  color: #c43d3d;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+@media (max-width: 850px) {
+  .shruti-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .shruti-side {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .shruti-tip {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 600px) {
+  .shruti-heading-icon {
+    display: none;
+  }
+
+  .shruti-main-card,
+  .reference-card,
+  .instructions-card {
+    padding: 20px;
+  }
+
+  .shruti-side {
+    grid-template-columns: 1fr;
+  }
+
+  .pitch-stats {
+    gap: 8px;
+  }
+
+  .pitch-stats strong {
+    font-size: 12px;
+  }
+}

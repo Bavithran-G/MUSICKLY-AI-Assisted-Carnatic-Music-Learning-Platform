@@ -1,0 +1,56 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://musickly.example/schema/raga.schema.json",
+ "title": "Raga",
+ "type": "object",
+ "required": [
+  "id",
+  "name",
+  "parent_mela_id",
+  "arohanam",
+  "avarohanam",
+  "source_references",
+  "verification_status"
+ ],
+ "properties": {
+  "id": {
+   "type": "string",
+   "pattern": "^RAGA-"
+  },
+  "parent_mela_id": {
+   "type": "string",
+   "pattern": "^MELA-[0-9]{2}$"
+  },
+  "arohanam": {
+   "type": "object",
+   "required": [
+    "book",
+    "modern"
+   ]
+  },
+  "avarohanam": {
+   "type": "object",
+   "required": [
+    "book",
+    "modern"
+   ]
+  },
+  "source_references": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "$ref": "source_reference.schema.json"
+   }
+  },
+  "verification_status": {
+   "enum": [
+    "verified_primary",
+    "verified_secondary",
+    "cross_verified",
+    "partially_verified",
+    "requires_review",
+    "unverified"
+   ]
+  }
+ }
+}

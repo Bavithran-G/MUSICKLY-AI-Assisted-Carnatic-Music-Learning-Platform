@@ -1,0 +1,186 @@
+{
+ "title": "MUSICKLY Carnatic Music Dataset — QA and verification report",
+ "date": "2026-12-21",
+ "version": "1.0.0-rc1",
+ "stats": {
+  "compositions": {
+   "total": 100,
+   "by_kind": {
+    "sarali_varisai": 14,
+    "jantai_varisai": 9,
+    "dhattu_varisai": 2,
+    "mel_sthayi_varisai": 5,
+    "saptha_tala_alankaram": 8,
+    "geetham": 13,
+    "lakshana_geetham": 1,
+    "swarajathi": 3,
+    "nottuswaram": 5,
+    "bruga_varisai": 5,
+    "suladi_alankaram": 35
+   },
+   "avartanams": 924,
+   "review_items": 30
+  },
+  "lessons": {
+   "total": 109,
+   "by_level": {
+    "1": {
+     "name": "Absolute Beginner",
+     "lessons": 18,
+     "hours": 5.9
+    },
+    "2": {
+     "name": "Beginner",
+     "lessons": 31,
+     "hours": 13.2
+    },
+    "3": {
+     "name": "Intermediate",
+     "lessons": 39,
+     "hours": 21.0
+    },
+    "4": {
+     "name": "Upper Intermediate",
+     "lessons": 10,
+     "hours": 4.3
+    },
+    "5": {
+     "name": "Advanced",
+     "lessons": 11,
+     "hours": 6.7
+    }
+   },
+   "by_basis": {
+    "book": 69,
+    "external": 21,
+    "mixed": 13,
+    "pedagogy": 6
+   },
+   "by_status": {
+    "partially_verified": 82,
+    "requires_review": 27
+   },
+   "exercises": 160,
+   "total_hours": 51.1
+  },
+  "questions": {
+   "total": 464,
+   "by_type": {
+    "arrange": 7,
+    "mcq": 197,
+    "true_false": 9,
+    "conceptual": 16,
+    "match": 5,
+    "listening": 6,
+    "fill_blank": 176,
+    "identify_raga": 8,
+    "singing": 40
+   },
+   "by_status": {
+    "requires_review": 52,
+    "partially_verified": 412
+   }
+  },
+  "concepts": {
+   "total": 72,
+   "by_status": {
+    "partially_verified": 47,
+    "requires_review": 25
+   }
+  },
+  "unresolved": {
+   "total": 44,
+   "by_category": {
+    "notation_print_issue": 30,
+    "transcription_proofread": 1,
+    "terminology_variant": 1,
+    "attribution": 3,
+    "title": 1,
+    "language": 1,
+    "pronunciation_key": 1,
+    "external_content": 1,
+    "raga_variants": 1,
+    "ambiguous_swaras": 1,
+    "audit_correction": 1,
+    "permission": 1,
+    "audio": 1
+   }
+  },
+  "audio_placeholders": 81,
+  "validation": {
+   "errors": 0,
+   "warnings": 4,
+   "json_files": 245,
+   "unique_ids": 1028,
+   "slots": 10503
+  }
+ },
+ "checks": [
+  {
+   "check": "JSON syntax and UTF-8",
+   "result": "pass",
+   "detail": "245 files parse as standard JSON in UTF-8."
+  },
+  {
+   "check": "Schema conformance",
+   "result": "pass",
+   "detail": "All lessons, compositions, concepts, questions, ragas, talas and melakartas validate against schema/*.json."
+  },
+  {
+   "check": "Unique IDs",
+   "result": "pass",
+   "detail": "1028 IDs, no duplicates."
+  },
+  {
+   "check": "Broken references",
+   "result": "pass",
+   "detail": "Every LSN/COMP/CON/RAGA/TALA/MELA/SRC/Q/EX reference resolves."
+  },
+  {
+   "check": "Prerequisite graph",
+   "result": "pass",
+   "detail": "Acyclic; every prerequisite precedes its lesson; levels non-decreasing along the sequence."
+  },
+  {
+   "check": "Tala arithmetic",
+   "result": "pass with 4 warnings",
+   "detail": "Every āvartanam of 99 pieces totals its tala's aksharas and every segment matches its anga. Loya (35-tala no. 29) prints 19 for 18 in all 4 lines; logged."
+  },
+  {
+   "check": "Swara-in-raga check",
+   "result": "pass",
+   "detail": "Every notated swara letter occurs in its raga's printed ārōhanam/avarōhanam."
+  },
+  {
+   "check": "Source traceability",
+   "result": "pass",
+   "detail": "Every lesson, exercise, concept, question and composition has at least one source reference; all 80 book pages are cited."
+  },
+  {
+   "check": "Transcription accuracy",
+   "result": "partial",
+   "detail": "One manual reading pass from page images; spot re-check of Jantai 6, Geetham 8, Sura and Makara against the scan found one sequencing error (two-column pages in the 35 alankaras read row-wise), which was fixed for all affected pieces. No human proofread yet."
+  },
+  {
+   "check": "Factual accuracy (book content)",
+   "result": "partial",
+   "detail": "Book facts stored as printed; known print issues logged with proposals, not silently corrected."
+  },
+  {
+   "check": "Factual accuracy (external content)",
+   "result": "not verified",
+   "detail": "21 external lessons and 25 concepts rely on established knowledge; marked requires_review."
+  },
+  {
+   "check": "Duplicate content",
+   "result": "pass",
+   "detail": "Concepts stored once in reference/concepts.json; lessons embed only term and definition; notation stored once per piece."
+  },
+  {
+   "check": "Copyright and originality",
+   "result": "pass with note",
+   "detail": "Explanations are original wording. Book notation, tables and meanings reproduced under the owner's stated permission."
+  }
+ ],
+ "release_recommendation": "Levels 1-3 are content-complete from the book and ready for human proofreading. Levels 4-5 need external sourcing and recordings before learner release."
+}

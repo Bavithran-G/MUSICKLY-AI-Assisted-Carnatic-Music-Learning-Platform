@@ -1,0 +1,145 @@
+{
+ "lesson_id": "LSN-L5-M18-005",
+ "title": "Gati and eduppu",
+ "level": 5,
+ "level_key": "advanced",
+ "level_name": "Advanced",
+ "module_id": "M18",
+ "module_title": "Advanced tala and laya",
+ "sequence_number": 103,
+ "sequence_in_module": 5,
+ "learning_objectives": [
+  "Sing in tisra, chatusra and khanda gati",
+  "Start phrases on and off the beat"
+ ],
+ "prerequisites": [
+  "LSN-L5-M18-004"
+ ],
+ "estimated_duration_minutes": 35,
+ "concepts": [
+  {
+   "concept_id": "CON-GATI",
+   "term": "Gati (nadai)",
+   "definition": "The subdivision of each beat: tisra (3), chatusra (4), khanda (5), misra (7) or sankeerna (9) units per beat."
+  },
+  {
+   "concept_id": "CON-EDUPPU",
+   "term": "Eduppu",
+   "definition": "The point in the tala cycle where a line or composition starts: on the beat (samam), before it (atīta) or after it (anāgata)."
+  }
+ ],
+ "concepts_reviewed": [],
+ "theory": [],
+ "practical_exercises": [
+  {
+   "exercise_id": "EX-L5-M18-005-01",
+   "lesson_id": "LSN-L5-M18-005",
+   "title": "Gati switching",
+   "exercise_type": "tala_practice",
+   "difficulty": "hard",
+   "instructions": [
+    "Keep Ādi tala with your right hand: beat + 3 finger counts, beat + wave, beat + wave (8 aksharas).",
+    "Recite 'ta ki ta' (3 per akshara) for one cycle, 'ta ka di mi' (4) for one, 'ta ka ta ki ta' (5) for one.",
+    "Compare with Note 3 (tisra) and Swarajathi 2 charanam 5 (khanda)."
+   ],
+   "composition_ids": [
+    "COMP-NOTE-03",
+    "COMP-SWARAJATHI-02"
+   ],
+   "expected_outcome": "Clean gati changes.",
+   "answer": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      58,
+      53
+     ],
+     "printed_pages": [
+      50,
+      45
+     ],
+     "locator": "Thisragathi; Kanda Gathi",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": "Solkattu syllables",
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "partially_verified"
+  }
+ ],
+ "composition_ids": [],
+ "common_mistakes": [],
+ "revision_points": [
+  "The subdivision of each beat: tisra (3), chatusra (4), khanda (5), misra (7) or sankeerna (9) units per beat.",
+  "The point in the tala cycle where a line or composition starts: on the beat (samam), before it (atīta) or after it (anāgata)."
+ ],
+ "assessment": {
+  "question_ids": [
+   "Q-L5-M18-005-01",
+   "Q-L5-M18-005-02",
+   "Q-L5-M18-005-03"
+  ],
+  "pass_mark_percent": 70
+ },
+ "audio_resource_placeholders": [],
+ "previous_lesson_id": "LSN-L5-M18-004",
+ "next_lesson_id": "LSN-L5-M19-001",
+ "content_basis": "mixed",
+ "source_references": [
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    58,
+    53
+   ],
+   "printed_pages": [
+    50,
+    45
+   ],
+   "locator": "Thisragathi; Kanda Gathi",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-EK-001",
+   "source_type": "established_knowledge",
+   "locator": "Solkattu syllables",
+   "verification_status": "requires_review",
+   "evidence": "established_knowledge"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    58,
+    59,
+    53
+   ],
+   "printed_pages": [
+    50,
+    51,
+    45
+   ],
+   "locator": "Thisragathi, Kanda Gathi headings",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-EK-001",
+   "source_type": "established_knowledge",
+   "locator": null,
+   "verification_status": "requires_review",
+   "evidence": "established_knowledge"
+  }
+ ],
+ "verification_status": "partially_verified"
+}

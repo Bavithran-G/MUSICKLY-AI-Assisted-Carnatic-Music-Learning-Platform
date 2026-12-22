@@ -1,0 +1,185 @@
+{
+ "lesson_id": "LSN-L1-M04-002",
+ "title": "Laghu and drutam with the hand",
+ "level": 1,
+ "level_key": "absolute_beginner",
+ "level_name": "Absolute Beginner",
+ "module_id": "M04",
+ "module_title": "Beat and tala basics",
+ "sequence_number": 13,
+ "sequence_in_module": 2,
+ "learning_objectives": [
+  "Show a 4-count laghu and a drutam with the hand"
+ ],
+ "prerequisites": [
+  "LSN-L1-M04-001"
+ ],
+ "estimated_duration_minutes": 20,
+ "concepts": [
+  {
+   "concept_id": "CON-LAGHU",
+   "term": "Laghu",
+   "definition": "The variable anga: a beat followed by finger counts. Its length depends on the jathi (3, 4, 5, 7 or 9 aksharas)."
+  },
+  {
+   "concept_id": "CON-DRUTAM",
+   "term": "Drutam",
+   "definition": "A two-akshara anga: a beat and a wave of the hand. Symbol O (written 0₂)."
+  }
+ ],
+ "concepts_reviewed": [],
+ "theory": [
+  {
+   "heading": "Hand actions",
+   "body": "Laghu (chatusra): beat the palm on the thigh, then count little, ring and middle fingers (4 aksharas). Drutam: beat, then turn the palm up (wave) (2 aksharas).",
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      21
+     ],
+     "printed_pages": [
+      13
+     ],
+     "locator": "Laghu, drutam definitions",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ]
+  }
+ ],
+ "practical_exercises": [
+  {
+   "exercise_id": "EX-L1-M04-002-01",
+   "lesson_id": "LSN-L1-M04-002",
+   "title": "Hand drill",
+   "exercise_type": "tala_practice",
+   "difficulty": "easy",
+   "instructions": [
+    "Do laghu (beat-1-2-3) then drutam (beat-wave) 10 times, counting aloud."
+   ],
+   "composition_ids": [],
+   "expected_outcome": "Smooth, even hand actions.",
+   "answer": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      21
+     ],
+     "printed_pages": [
+      13
+     ],
+     "locator": "Lesson 5",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Teaching method",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    }
+   ],
+   "audio_resource_placeholder": {
+    "placeholder_id": "AUD-L1-M04-002-01",
+    "description": "Video of Ādi tala hand actions",
+    "status": "not_available",
+    "required_for": "EX-L1-M04-002-01"
+   },
+   "verification_status": "partially_verified"
+  }
+ ],
+ "composition_ids": [],
+ "common_mistakes": [],
+ "revision_points": [
+  "The variable anga: a beat followed by finger counts. Its length depends on the jathi (3, 4, 5, 7 or 9 aksharas).",
+  "A two-akshara anga: a beat and a wave of the hand. Symbol O (written 0₂)."
+ ],
+ "assessment": {
+  "question_ids": [
+   "Q-L1-M04-002-01",
+   "Q-L1-M04-002-02",
+   "Q-L1-M04-002-03"
+  ],
+  "pass_mark_percent": 70
+ },
+ "audio_resource_placeholders": [
+  {
+   "placeholder_id": "AUD-L1-M04-002-01",
+   "description": "Video of Ādi tala hand actions",
+   "status": "not_available",
+   "required_for": "EX-L1-M04-002-01"
+  }
+ ],
+ "previous_lesson_id": "LSN-L1-M04-001",
+ "next_lesson_id": "LSN-L1-M04-003",
+ "content_basis": "book",
+ "source_references": [
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    21
+   ],
+   "printed_pages": [
+    13
+   ],
+   "locator": "Laghu, drutam definitions",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    21
+   ],
+   "printed_pages": [
+    13
+   ],
+   "locator": "Lesson 5",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-PED-001",
+   "source_type": "pedagogical_design",
+   "locator": "Teaching method",
+   "verification_status": "requires_review",
+   "evidence": "pedagogy"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    21,
+    22
+   ],
+   "printed_pages": [
+    13,
+    14
+   ],
+   "locator": "Laghu definition and jathis",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    21
+   ],
+   "printed_pages": [
+    13
+   ],
+   "locator": "Drutam definition",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  }
+ ],
+ "verification_status": "partially_verified"
+}

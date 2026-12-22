@@ -1,0 +1,4110 @@
+{
+ "rule": "Melas 1-36 use M1, 37-72 use M2. Within each half, index i = (n-1) mod 36: Ri-Ga pair = [(R1,G1),(R1,G2),(R1,G3),(R2,G2),(R2,G3),(R3,G3)][i div 6], Da-Ni pair = [(D1,N1),(D1,N2),(D1,N3),(D2,N2),(D2,N3),(D3,N3)][i mod 6]. Chakra = ceil(n/6).",
+ "book_scheme_note": "swaras_book_scheme converts to the book's 1/2 labels; a '*' marks a position the book names only by its other name (e.g. modern G1 = book R2 position).",
+ "melakartas": [
+  {
+   "number": 1,
+   "chakra_number": 1,
+   "chakra": "Indu",
+   "madhyamam": "suddha",
+   "swaras_modern": [
+    "S",
+    "R1",
+    "G1",
+    "M1",
+    "P",
+    "D1",
+    "N1"
+   ],
+   "sthanas": [
+    0,
+    1,
+    2,
+    5,
+    7,
+    8,
+    9
+   ],
+   "vivadi": true,
+   "id": "MELA-01",
+   "name_book": "Kanakāngi",
+   "swaras_book_scheme": [
+    "S",
+    "R1",
+    "G1*",
+    "M1",
+    "P",
+    "D1",
+    "N1*"
+   ],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      8
+     ],
+     "printed_pages": [],
+     "locator": "Melakartha Rāgās list, no. 1",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "Swaras, chakra and vivadi status computed with the standard melakarta rule",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "number": 2,
+   "chakra_number": 1,
+   "chakra": "Indu",
+   "madhyamam": "suddha",
+   "swaras_modern": [
+    "S",
+    "R1",
+    "G1",
+    "M1",
+    "P",
+    "D1",
+    "N2"
+   ],
+   "sthanas": [
+    0,
+    1,
+    2,
+    5,
+    7,
+    8,
+    10
+   ],
+   "vivadi": true,
+   "id": "MELA-02",
+   "name_book": "Rathnāngi",
+   "swaras_book_scheme": [
+    "S",
+    "R1",
+    "G1*",
+    "M1",
+    "P",
+    "D1",
+    "N1"
+   ],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      8
+     ],
+     "printed_pages": [],
+     "locator": "Melakartha Rāgās list, no. 2",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "Swaras, chakra and vivadi status computed with the standard melakarta rule",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "number": 3,
+   "chakra_number": 1,
+   "chakra": "Indu",
+   "madhyamam": "suddha",
+   "swaras_modern": [
+    "S",
+    "R1",
+    "G1",
+    "M1",
+    "P",
+    "D1",
+    "N3"
+   ],
+   "sthanas": [
+    0,
+    1,
+    2,
+    5,
+    7,
+    8,
+    11
+   ],
+   "vivadi": true,
+   "id": "MELA-03",
+   "name_book": "Gānamoorthy",
+   "swaras_book_scheme": [
+    "S",
+    "R1",
+    "G1*",
+    "M1",
+    "P",
+    "D1",
+    "N2"
+   ],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      8
+     ],
+     "printed_pages": [],
+     "locator": "Melakartha Rāgās list, no. 3",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "Swaras, chakra and vivadi status computed with the standard melakarta rule",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "number": 4,
+   "chakra_number": 1,
+   "chakra": "Indu",
+   "madhyamam": "suddha",
+   "swaras_modern": [
+    "S",
+    "R1",
+    "G1",
+    "M1",
+    "P",
+    "D2",
+    "N2"
+   ],
+   "sthanas": [
+    0,
+    1,
+    2,
+    5,
+    7,
+    9,
+    10
+   ],
+   "vivadi": true,
+   "id": "MELA-04",
+   "name_book": "Vanaspathy",
+   "swaras_book_scheme": [
+    "S",
+    "R1",
+    "G1*",
+    "M1",
+    "P",
+    "D2",
+    "N1"
+   ],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      8
+     ],
+     "printed_pages": [],
+     "locator": "Melakartha Rāgās list, no. 4",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "Swaras, chakra and vivadi status computed with the standard melakarta rule",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "number": 5,
+   "chakra_number": 1,
+   "chakra": "Indu",
+   "madhyamam": "suddha",
+   "swaras_modern": [
+    "S",
+    "R1",
+    "G1",
+    "M1",
+    "P",
+    "D2",
+    "N3"
+   ],
+   "sthanas": [
+    0,
+    1,
+    2,
+    5,
+    7,
+    9,
+    11
+   ],
+   "vivadi": true,
+   "id": "MELA-05",
+   "name_book": "Mānavathy",
+   "swaras_book_scheme": [
+    "S",
+    "R1",
+    "G1*",
+    "M1",
+    "P",
+    "D2",
+    "N2"
+   ],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      8
+     ],
+     "printed_pages": [],
+     "locator": "Melakartha Rāgās list, no. 5",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "Swaras, chakra and vivadi status computed with the standard melakarta rule",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "number": 6,
+   "chakra_number": 1,
+   "chakra": "Indu",
+   "madhyamam": "suddha",
+   "swaras_modern": [
+    "S",
+    "R1",
+    "G1",
+    "M1",
+    "P",
+    "D3",
+    "N3"
+   ],
+   "sthanas": [
+    0,
+    1,
+    2,
+    5,
+    7,
+    10,
+    11
+   ],
+   "vivadi": true,
+   "id": "MELA-06",
+   "name_book": "Thānaroopy",
+   "swaras_book_scheme": [
+    "S",
+    "R1",
+    "G1*",
+    "M1",
+    "P",
+    "D3*",
+    "N2"
+   ],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      8
+     ],
+     "printed_pages": [],
+     "locator": "Melakartha Rāgās list, no. 6",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "Swaras, chakra and vivadi status computed with the standard melakarta rule",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "number": 7,
+   "chakra_number": 2,
+   "chakra": "Nētra",
+   "madhyamam": "suddha",
+   "swaras_modern": [
+    "S",
+    "R1",
+    "G2",
+    "M1",
+    "P",
+    "D1",
+    "N1"
+   ],
+   "sthanas": [
+    0,
+    1,
+    3,
+    5,
+    7,
+    8,
+    9
+   ],
+   "vivadi": true,
+   "id": "MELA-07",
+   "name_book": "Sēnāvathy",
+   "swaras_book_scheme": [
+    "S",
+    "R1",
+    "G1",
+    "M1",
+    "P",
+    "D1",
+    "N1*"
+   ],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      8
+     ],
+     "printed_pages": [],
+     "locator": "Melakartha Rāgās list, no. 7",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "Swaras, chakra and vivadi status computed with the standard melakarta rule",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "number": 8,
+   "chakra_number": 2,
+   "chakra": "Nētra",
+   "madhyamam": "suddha",
+   "swaras_modern": [
+    "S",
+    "R1",
+    "G2",
+    "M1",
+    "P",
+    "D1",
+    "N2"
+   ],
+   "sthanas": [
+    0,
+    1,
+    3,
+    5,
+    7,
+    8,
+    10
+   ],
+   "vivadi": false,
+   "id": "MELA-08",
+   "name_book": "Hanumathōdi",
+   "swaras_book_scheme": [
+    "S",
+    "R1",
+    "G1",
+    "M1",
+    "P",
+    "D1",
+    "N1"
+   ],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      8
+     ],
+     "printed_pages": [],
+     "locator": "Melakartha Rāgās list, no. 8",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "Swaras, chakra and vivadi status computed with the standard melakarta rule",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "number": 9,
+   "chakra_number": 2,
+   "chakra": "Nētra",
+   "madhyamam": "suddha",
+   "swaras_modern": [
+    "S",
+    "R1",
+    "G2",
+    "M1",
+    "P",
+    "D1",
+    "N3"
+   ],
+   "sthanas": [
+    0,
+    1,
+    3,
+    5,
+    7,
+    8,
+    11
+   ],
+   "vivadi": false,
+   "id": "MELA-09",
+   "name_book": "Dhēnuka",
+   "swaras_book_scheme": [
+    "S",
+    "R1",
+    "G1",
+    "M1",
+    "P",
+    "D1",
+    "N2"
+   ],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      8
+     ],
+     "printed_pages": [],
+     "locator": "Melakartha Rāgās list, no. 9",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "Swaras, chakra and vivadi status computed with the standard melakarta rule",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "number": 10,
+   "chakra_number": 2,
+   "chakra": "Nētra",
+   "madhyamam": "suddha",
+   "swaras_modern": [
+    "S",
+    "R1",
+    "G2",
+    "M1",
+    "P",
+    "D2",
+    "N2"
+   ],
+   "sthanas": [
+    0,
+    1,
+    3,
+    5,
+    7,
+    9,
+    10
+   ],
+   "vivadi": false,
+   "id": "MELA-10",
+   "name_book": "Nātakapriya",
+   "swaras_book_scheme": [
+    "S",
+    "R1",
+    "G1",
+    "M1",
+    "P",
+    "D2",
+    "N1"
+   ],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      8
+     ],
+     "printed_pages": [],
+     "locator": "Melakartha Rāgās list, no. 10",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "Swaras, chakra and vivadi status computed with the standard melakarta rule",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "number": 11,
+   "chakra_number": 2,
+   "chakra": "Nētra",
+   "madhyamam": "suddha",
+   "swaras_modern": [
+    "S",
+    "R1",
+    "G2",
+    "M1",
+    "P",
+    "D2",
+    "N3"
+   ],
+   "sthanas": [
+    0,
+    1,
+    3,
+    5,
+    7,
+    9,
+    11
+   ],
+   "vivadi": false,
+   "id": "MELA-11",
+   "name_book": "Kōkilapriya",
+   "swaras_book_scheme": [
+    "S",
+    "R1",
+    "G1",
+    "M1",
+    "P",
+    "D2",
+    "N2"
+   ],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      8
+     ],
+     "printed_pages": [],
+     "locator": "Melakartha Rāgās list, no. 11",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "Swaras, chakra and vivadi status computed with the standard melakarta rule",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "number": 12,
+   "chakra_number": 2,
+   "chakra": "Nētra",
+   "madhyamam": "suddha",
+   "swaras_modern": [
+    "S",
+    "R1",
+    "G2",
+    "M1",
+    "P",
+    "D3",
+    "N3"
+   ],
+   "sthanas": [
+    0,
+    1,
+    3,
+    5,
+    7,
+    10,
+    11
+   ],
+   "vivadi": true,
+   "id": "MELA-12",
+   "name_book": "Roopavathy",
+   "swaras_book_scheme": [
+    "S",
+    "R1",
+    "G1",
+    "M1",
+    "P",
+    "D3*",
+    "N2"
+   ],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      8
+     ],
+     "printed_pages": [],
+     "locator": "Melakartha Rāgās list, no. 12",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "Swaras, chakra and vivadi status computed with the standard melakarta rule",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "number": 13,
+   "chakra_number": 3,
+   "chakra": "Agni",
+   "madhyamam": "suddha",
+   "swaras_modern": [
+    "S",
+    "R1",
+    "G3",
+    "M1",
+    "P",
+    "D1",
+    "N1"
+   ],
+   "sthanas": [
+    0,
+    1,
+    4,
+    5,
+    7,
+    8,
+    9
+   ],
+   "vivadi": true,
+   "id": "MELA-13",
+   "name_book": "Gāyakapriya",
+   "swaras_book_scheme": [
+    "S",
+    "R1",
+    "G2",
+    "M1",
+    "P",
+    "D1",
+    "N1*"
+   ],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      8
+     ],
+     "printed_pages": [],
+     "locator": "Melakartha Rāgās list, no. 13",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "Swaras, chakra and vivadi status computed with the standard melakarta rule",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "number": 14,
+   "chakra_number": 3,
+   "chakra": "Agni",
+   "madhyamam": "suddha",
+   "swaras_modern": [
+    "S",
+    "R1",
+    "G3",
+    "M1",
+    "P",
+    "D1",
+    "N2"
+   ],
+   "sthanas": [
+    0,
+    1,
+    4,
+    5,
+    7,
+    8,
+    10
+   ],
+   "vivadi": false,
+   "id": "MELA-14",
+   "name_book": "Vagulābharanam",
+   "swaras_book_scheme": [
+    "S",
+    "R1",
+    "G2",
+    "M1",
+    "P",
+    "D1",
+    "N1"
+   ],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      8
+     ],
+     "printed_pages": [],
+     "locator": "Melakartha Rāgās list, no. 14",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "Swaras, chakra and vivadi status computed with the standard melakarta rule",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "number": 15,
+   "chakra_number": 3,
+   "chakra": "Agni",
+   "madhyamam": "suddha",
+   "swaras_modern": [
+    "S",
+    "R1",
+    "G3",
+    "M1",
+    "P",
+    "D1",
+    "N3"
+   ],
+   "sthanas": [
+    0,
+    1,
+    4,
+    5,
+    7,
+    8,
+    11
+   ],
+   "vivadi": false,
+   "id": "MELA-15",
+   "name_book": "Māyāmālavagoula",
+   "swaras_book_scheme": [
+    "S",
+    "R1",
+    "G2",
+    "M1",
+    "P",
+    "D1",
+    "N2"
+   ],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      8
+     ],
+     "printed_pages": [],
+     "locator": "Melakartha Rāgās list, no. 15",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "Swaras, chakra and vivadi status computed with the standard melakarta rule",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "number": 16,
+   "chakra_number": 3,
+   "chakra": "Agni",
+   "madhyamam": "suddha",
+   "swaras_modern": [
+    "S",
+    "R1",
+    "G3",
+    "M1",
+    "P",
+    "D2",
+    "N2"
+   ],
+   "sthanas": [
+    0,
+    1,
+    4,
+    5,
+    7,
+    9,
+    10
+   ],
+   "vivadi": false,
+   "id": "MELA-16",
+   "name_book": "Chakravākam",
+   "swaras_book_scheme": [
+    "S",
+    "R1",
+    "G2",
+    "M1",
+    "P",
+    "D2",
+    "N1"
+   ],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      8
+     ],
+     "printed_pages": [],
+     "locator": "Melakartha Rāgās list, no. 16",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "Swaras, chakra and vivadi status computed with the standard melakarta rule",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "number": 17,
+   "chakra_number": 3,
+   "chakra": "Agni",
+   "madhyamam": "suddha",
+   "swaras_modern": [
+    "S",
+    "R1",
+    "G3",
+    "M1",
+    "P",
+    "D2",
+    "N3"
+   ],
+   "sthanas": [
+    0,
+    1,
+    4,
+    5,
+    7,
+    9,
+    11
+   ],
+   "vivadi": false,
+   "id": "MELA-17",
+   "name_book": "Sooryakāntham",
+   "swaras_book_scheme": [
+    "S",
+    "R1",
+    "G2",
+    "M1",
+    "P",
+    "D2",
+    "N2"
+   ],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      8
+     ],
+     "printed_pages": [],
+     "locator": "Melakartha Rāgās list, no. 17",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "Swaras, chakra and vivadi status computed with the standard melakarta rule",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "number": 18,
+   "chakra_number": 3,
+   "chakra": "Agni",
+   "madhyamam": "suddha",
+   "swaras_modern": [
+    "S",
+    "R1",
+    "G3",
+    "M1",
+    "P",
+    "D3",
+    "N3"
+   ],
+   "sthanas": [
+    0,
+    1,
+    4,
+    5,
+    7,
+    10,
+    11
+   ],
+   "vivadi": true,
+   "id": "MELA-18",
+   "name_book": "Hātakāmbari",
+   "swaras_book_scheme": [
+    "S",
+    "R1",
+    "G2",
+    "M1",
+    "P",
+    "D3*",
+    "N2"
+   ],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      8
+     ],
+     "printed_pages": [],
+     "locator": "Melakartha Rāgās list, no. 18",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "Swaras, chakra and vivadi status computed with the standard melakarta rule",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "number": 19,
+   "chakra_number": 4,
+   "chakra": "Vēda",
+   "madhyamam": "suddha",
+   "swaras_modern": [
+    "S",
+    "R2",
+    "G2",
+    "M1",
+    "P",
+    "D1",
+    "N1"
+   ],
+   "sthanas": [
+    0,
+    2,
+    3,
+    5,
+    7,
+    8,
+    9
+   ],
+   "vivadi": true,
+   "id": "MELA-19",
+   "name_book": "Jhankāradhwani",
+   "swaras_book_scheme": [
+    "S",
+    "R2",
+    "G1",
+    "M1",
+    "P",
+    "D1",
+    "N1*"
+   ],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      8
+     ],
+     "printed_pages": [],
+     "locator": "Melakartha Rāgās list, no. 19",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "Swaras, chakra and vivadi status computed with the standard melakarta rule",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "number": 20,
+   "chakra_number": 4,
+   "chakra": "Vēda",
+   "madhyamam": "suddha",
+   "swaras_modern": [
+    "S",
+    "R2",
+    "G2",
+    "M1",
+    "P",
+    "D1",
+    "N2"
+   ],
+   "sthanas": [
+    0,
+    2,
+    3,
+    5,
+    7,
+    8,
+    10
+   ],
+   "vivadi": false,
+   "id": "MELA-20",
+   "name_book": "Natabhairavi",
+   "swaras_book_scheme": [
+    "S",
+    "R2",
+    "G1",
+    "M1",
+    "P",
+    "D1",
+    "N1"
+   ],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      8
+     ],
+     "printed_pages": [],
+     "locator": "Melakartha Rāgās list, no. 20",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "Swaras, chakra and vivadi status computed with the standard melakarta rule",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "number": 21,
+   "chakra_number": 4,
+   "chakra": "Vēda",
+   "madhyamam": "suddha",
+   "swaras_modern": [
+    "S",
+    "R2",
+    "G2",
+    "M1",
+    "P",
+    "D1",
+    "N3"
+   ],
+   "sthanas": [
+    0,
+    2,
+    3,
+    5,
+    7,
+    8,
+    11
+   ],
+   "vivadi": false,
+   "id": "MELA-21",
+   "name_book": "Keeravāni",
+   "swaras_book_scheme": [
+    "S",
+    "R2",
+    "G1",
+    "M1",
+    "P",
+    "D1",
+    "N2"
+   ],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      8
+     ],
+     "printed_pages": [],
+     "locator": "Melakartha Rāgās list, no. 21",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "Swaras, chakra and vivadi status computed with the standard melakarta rule",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "number": 22,
+   "chakra_number": 4,
+   "chakra": "Vēda",
+   "madhyamam": "suddha",
+   "swaras_modern": [
+    "S",
+    "R2",
+    "G2",
+    "M1",
+    "P",
+    "D2",
+    "N2"
+   ],
+   "sthanas": [
+    0,
+    2,
+    3,
+    5,
+    7,
+    9,
+    10
+   ],
+   "vivadi": false,
+   "id": "MELA-22",
+   "name_book": "Kharaharapriya",
+   "swaras_book_scheme": [
+    "S",
+    "R2",
+    "G1",
+    "M1",
+    "P",
+    "D2",
+    "N1"
+   ],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      8
+     ],
+     "printed_pages": [],
+     "locator": "Melakartha Rāgās list, no. 22",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "Swaras, chakra and vivadi status computed with the standard melakarta rule",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "number": 23,
+   "chakra_number": 4,
+   "chakra": "Vēda",
+   "madhyamam": "suddha",
+   "swaras_modern": [
+    "S",
+    "R2",
+    "G2",
+    "M1",
+    "P",
+    "D2",
+    "N3"
+   ],
+   "sthanas": [
+    0,
+    2,
+    3,
+    5,
+    7,
+    9,
+    11
+   ],
+   "vivadi": false,
+   "id": "MELA-23",
+   "name_book": "Gowrimanōhari",
+   "swaras_book_scheme": [
+    "S",
+    "R2",
+    "G1",
+    "M1",
+    "P",
+    "D2",
+    "N2"
+   ],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      8
+     ],
+     "printed_pages": [],
+     "locator": "Melakartha Rāgās list, no. 23",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "Swaras, chakra and vivadi status computed with the standard melakarta rule",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "number": 24,
+   "chakra_number": 4,
+   "chakra": "Vēda",
+   "madhyamam": "suddha",
+   "swaras_modern": [
+    "S",
+    "R2",
+    "G2",
+    "M1",
+    "P",
+    "D3",
+    "N3"
+   ],
+   "sthanas": [
+    0,
+    2,
+    3,
+    5,
+    7,
+    10,
+    11
+   ],
+   "vivadi": true,
+   "id": "MELA-24",
+   "name_book": "Varunapriya",
+   "swaras_book_scheme": [
+    "S",
+    "R2",
+    "G1",
+    "M1",
+    "P",
+    "D3*",
+    "N2"
+   ],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      8
+     ],
+     "printed_pages": [],
+     "locator": "Melakartha Rāgās list, no. 24",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "Swaras, chakra and vivadi status computed with the standard melakarta rule",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "number": 25,
+   "chakra_number": 5,
+   "chakra": "Bāna",
+   "madhyamam": "suddha",
+   "swaras_modern": [
+    "S",
+    "R2",
+    "G3",
+    "M1",
+    "P",
+    "D1",
+    "N1"
+   ],
+   "sthanas": [
+    0,
+    2,
+    4,
+    5,
+    7,
+    8,
+    9
+   ],
+   "vivadi": true,
+   "id": "MELA-25",
+   "name_book": "Māraranjani",
+   "swaras_book_scheme": [
+    "S",
+    "R2",
+    "G2",
+    "M1",
+    "P",
+    "D1",
+    "N1*"
+   ],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      8
+     ],
+     "printed_pages": [],
+     "locator": "Melakartha Rāgās list, no. 25",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "Swaras, chakra and vivadi status computed with the standard melakarta rule",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "number": 26,
+   "chakra_number": 5,
+   "chakra": "Bāna",
+   "madhyamam": "suddha",
+   "swaras_modern": [
+    "S",
+    "R2",
+    "G3",
+    "M1",
+    "P",
+    "D1",
+    "N2"
+   ],
+   "sthanas": [
+    0,
+    2,
+    4,
+    5,
+    7,
+    8,
+    10
+   ],
+   "vivadi": false,
+   "id": "MELA-26",
+   "name_book": "Chārukēsi",
+   "swaras_book_scheme": [
+    "S",
+    "R2",
+    "G2",
+    "M1",
+    "P",
+    "D1",
+    "N1"
+   ],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      8
+     ],
+     "printed_pages": [],
+     "locator": "Melakartha Rāgās list, no. 26",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "Swaras, chakra and vivadi status computed with the standard melakarta rule",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "number": 27,
+   "chakra_number": 5,
+   "chakra": "Bāna",
+   "madhyamam": "suddha",
+   "swaras_modern": [
+    "S",
+    "R2",
+    "G3",
+    "M1",
+    "P",
+    "D1",
+    "N3"
+   ],
+   "sthanas": [
+    0,
+    2,
+    4,
+    5,
+    7,
+    8,
+    11
+   ],
+   "vivadi": false,
+   "id": "MELA-27",
+   "name_book": "Sarasāngi",
+   "swaras_book_scheme": [
+    "S",
+    "R2",
+    "G2",
+    "M1",
+    "P",
+    "D1",
+    "N2"
+   ],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      8
+     ],
+     "printed_pages": [],
+     "locator": "Melakartha Rāgās list, no. 27",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "Swaras, chakra and vivadi status computed with the standard melakarta rule",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "number": 28,
+   "chakra_number": 5,
+   "chakra": "Bāna",
+   "madhyamam": "suddha",
+   "swaras_modern": [
+    "S",
+    "R2",
+    "G3",
+    "M1",
+    "P",
+    "D2",
+    "N2"
+   ],
+   "sthanas": [
+    0,
+    2,
+    4,
+    5,
+    7,
+    9,
+    10
+   ],
+   "vivadi": false,
+   "id": "MELA-28",
+   "name_book": "Harikāmbōji",
+   "swaras_book_scheme": [
+    "S",
+    "R2",
+    "G2",
+    "M1",
+    "P",
+    "D2",
+    "N1"
+   ],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      8
+     ],
+     "printed_pages": [],
+     "locator": "Melakartha Rāgās list, no. 28",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "Swaras, chakra and vivadi status computed with the standard melakarta rule",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "number": 29,
+   "chakra_number": 5,
+   "chakra": "Bāna",
+   "madhyamam": "suddha",
+   "swaras_modern": [
+    "S",
+    "R2",
+    "G3",
+    "M1",
+    "P",
+    "D2",
+    "N3"
+   ],
+   "sthanas": [
+    0,
+    2,
+    4,
+    5,
+    7,
+    9,
+    11
+   ],
+   "vivadi": false,
+   "id": "MELA-29",
+   "name_book": "Dheerasankarābaranam",
+   "swaras_book_scheme": [
+    "S",
+    "R2",
+    "G2",
+    "M1",
+    "P",
+    "D2",
+    "N2"
+   ],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      8
+     ],
+     "printed_pages": [],
+     "locator": "Melakartha Rāgās list, no. 29",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "Swaras, chakra and vivadi status computed with the standard melakarta rule",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "number": 30,
+   "chakra_number": 5,
+   "chakra": "Bāna",
+   "madhyamam": "suddha",
+   "swaras_modern": [
+    "S",
+    "R2",
+    "G3",
+    "M1",
+    "P",
+    "D3",
+    "N3"
+   ],
+   "sthanas": [
+    0,
+    2,
+    4,
+    5,
+    7,
+    10,
+    11
+   ],
+   "vivadi": true,
+   "id": "MELA-30",
+   "name_book": "Nāgānandini",
+   "swaras_book_scheme": [
+    "S",
+    "R2",
+    "G2",
+    "M1",
+    "P",
+    "D3*",
+    "N2"
+   ],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      8
+     ],
+     "printed_pages": [],
+     "locator": "Melakartha Rāgās list, no. 30",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "Swaras, chakra and vivadi status computed with the standard melakarta rule",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "number": 31,
+   "chakra_number": 6,
+   "chakra": "Rutu",
+   "madhyamam": "suddha",
+   "swaras_modern": [
+    "S",
+    "R3",
+    "G3",
+    "M1",
+    "P",
+    "D1",
+    "N1"
+   ],
+   "sthanas": [
+    0,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9
+   ],
+   "vivadi": true,
+   "id": "MELA-31",
+   "name_book": "Yāgapriya",
+   "swaras_book_scheme": [
+    "S",
+    "R3*",
+    "G2",
+    "M1",
+    "P",
+    "D1",
+    "N1*"
+   ],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      8
+     ],
+     "printed_pages": [],
+     "locator": "Melakartha Rāgās list, no. 31",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "Swaras, chakra and vivadi status computed with the standard melakarta rule",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "number": 32,
+   "chakra_number": 6,
+   "chakra": "Rutu",
+   "madhyamam": "suddha",
+   "swaras_modern": [
+    "S",
+    "R3",
+    "G3",
+    "M1",
+    "P",
+    "D1",
+    "N2"
+   ],
+   "sthanas": [
+    0,
+    3,
+    4,
+    5,
+    7,
+    8,
+    10
+   ],
+   "vivadi": true,
+   "id": "MELA-32",
+   "name_book": "Rāgavardhani",
+   "swaras_book_scheme": [
+    "S",
+    "R3*",
+    "G2",
+    "M1",
+    "P",
+    "D1",
+    "N1"
+   ],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      8
+     ],
+     "printed_pages": [],
+     "locator": "Melakartha Rāgās list, no. 32",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "Swaras, chakra and vivadi status computed with the standard melakarta rule",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "number": 33,
+   "chakra_number": 6,
+   "chakra": "Rutu",
+   "madhyamam": "suddha",
+   "swaras_modern": [
+    "S",
+    "R3",
+    "G3",
+    "M1",
+    "P",
+    "D1",
+    "N3"
+   ],
+   "sthanas": [
+    0,
+    3,
+    4,
+    5,
+    7,
+    8,
+    11
+   ],
+   "vivadi": true,
+   "id": "MELA-33",
+   "name_book": "Gāngēyabhooshani",
+   "swaras_book_scheme": [
+    "S",
+    "R3*",
+    "G2",
+    "M1",
+    "P",
+    "D1",
+    "N2"
+   ],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      8
+     ],
+     "printed_pages": [],
+     "locator": "Melakartha Rāgās list, no. 33",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "Swaras, chakra and vivadi status computed with the standard melakarta rule",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "number": 34,
+   "chakra_number": 6,
+   "chakra": "Rutu",
+   "madhyamam": "suddha",
+   "swaras_modern": [
+    "S",
+    "R3",
+    "G3",
+    "M1",
+    "P",
+    "D2",
+    "N2"
+   ],
+   "sthanas": [
+    0,
+    3,
+    4,
+    5,
+    7,
+    9,
+    10
+   ],
+   "vivadi": true,
+   "id": "MELA-34",
+   "name_book": "Vāgadeeswari",
+   "swaras_book_scheme": [
+    "S",
+    "R3*",
+    "G2",
+    "M1",
+    "P",
+    "D2",
+    "N1"
+   ],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      8
+     ],
+     "printed_pages": [],
+     "locator": "Melakartha Rāgās list, no. 34",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "Swaras, chakra and vivadi status computed with the standard melakarta rule",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "number": 35,
+   "chakra_number": 6,
+   "chakra": "Rutu",
+   "madhyamam": "suddha",
+   "swaras_modern": [
+    "S",
+    "R3",
+    "G3",
+    "M1",
+    "P",
+    "D2",
+    "N3"
+   ],
+   "sthanas": [
+    0,
+    3,
+    4,
+    5,
+    7,
+    9,
+    11
+   ],
+   "vivadi": true,
+   "id": "MELA-35",
+   "name_book": "Soolini",
+   "swaras_book_scheme": [
+    "S",
+    "R3*",
+    "G2",
+    "M1",
+    "P",
+    "D2",
+    "N2"
+   ],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      8
+     ],
+     "printed_pages": [],
+     "locator": "Melakartha Rāgās list, no. 35",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "Swaras, chakra and vivadi status computed with the standard melakarta rule",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "number": 36,
+   "chakra_number": 6,
+   "chakra": "Rutu",
+   "madhyamam": "suddha",
+   "swaras_modern": [
+    "S",
+    "R3",
+    "G3",
+    "M1",
+    "P",
+    "D3",
+    "N3"
+   ],
+   "sthanas": [
+    0,
+    3,
+    4,
+    5,
+    7,
+    10,
+    11
+   ],
+   "vivadi": true,
+   "id": "MELA-36",
+   "name_book": "Chalanātai",
+   "swaras_book_scheme": [
+    "S",
+    "R3*",
+    "G2",
+    "M1",
+    "P",
+    "D3*",
+    "N2"
+   ],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      8
+     ],
+     "printed_pages": [],
+     "locator": "Melakartha Rāgās list, no. 36",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "Swaras, chakra and vivadi status computed with the standard melakarta rule",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "number": 37,
+   "chakra_number": 7,
+   "chakra": "Rishi",
+   "madhyamam": "prati",
+   "swaras_modern": [
+    "S",
+    "R1",
+    "G1",
+    "M2",
+    "P",
+    "D1",
+    "N1"
+   ],
+   "sthanas": [
+    0,
+    1,
+    2,
+    6,
+    7,
+    8,
+    9
+   ],
+   "vivadi": true,
+   "id": "MELA-37",
+   "name_book": "Sālakam",
+   "swaras_book_scheme": [
+    "S",
+    "R1",
+    "G1*",
+    "M2",
+    "P",
+    "D1",
+    "N1*"
+   ],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      8
+     ],
+     "printed_pages": [],
+     "locator": "Melakartha Rāgās list, no. 37",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "Swaras, chakra and vivadi status computed with the standard melakarta rule",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "number": 38,
+   "chakra_number": 7,
+   "chakra": "Rishi",
+   "madhyamam": "prati",
+   "swaras_modern": [
+    "S",
+    "R1",
+    "G1",
+    "M2",
+    "P",
+    "D1",
+    "N2"
+   ],
+   "sthanas": [
+    0,
+    1,
+    2,
+    6,
+    7,
+    8,
+    10
+   ],
+   "vivadi": true,
+   "id": "MELA-38",
+   "name_book": "Jalārnavam",
+   "swaras_book_scheme": [
+    "S",
+    "R1",
+    "G1*",
+    "M2",
+    "P",
+    "D1",
+    "N1"
+   ],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      8
+     ],
+     "printed_pages": [],
+     "locator": "Melakartha Rāgās list, no. 38",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "Swaras, chakra and vivadi status computed with the standard melakarta rule",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "number": 39,
+   "chakra_number": 7,
+   "chakra": "Rishi",
+   "madhyamam": "prati",
+   "swaras_modern": [
+    "S",
+    "R1",
+    "G1",
+    "M2",
+    "P",
+    "D1",
+    "N3"
+   ],
+   "sthanas": [
+    0,
+    1,
+    2,
+    6,
+    7,
+    8,
+    11
+   ],
+   "vivadi": true,
+   "id": "MELA-39",
+   "name_book": "Jālavarāli",
+   "swaras_book_scheme": [
+    "S",
+    "R1",
+    "G1*",
+    "M2",
+    "P",
+    "D1",
+    "N2"
+   ],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      8
+     ],
+     "printed_pages": [],
+     "locator": "Melakartha Rāgās list, no. 39",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "Swaras, chakra and vivadi status computed with the standard melakarta rule",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "number": 40,
+   "chakra_number": 7,
+   "chakra": "Rishi",
+   "madhyamam": "prati",
+   "swaras_modern": [
+    "S",
+    "R1",
+    "G1",
+    "M2",
+    "P",
+    "D2",
+    "N2"
+   ],
+   "sthanas": [
+    0,
+    1,
+    2,
+    6,
+    7,
+    9,
+    10
+   ],
+   "vivadi": true,
+   "id": "MELA-40",
+   "name_book": "Navaneetham",
+   "swaras_book_scheme": [
+    "S",
+    "R1",
+    "G1*",
+    "M2",
+    "P",
+    "D2",
+    "N1"
+   ],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      8
+     ],
+     "printed_pages": [],
+     "locator": "Melakartha Rāgās list, no. 40",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "Swaras, chakra and vivadi status computed with the standard melakarta rule",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "number": 41,
+   "chakra_number": 7,
+   "chakra": "Rishi",
+   "madhyamam": "prati",
+   "swaras_modern": [
+    "S",
+    "R1",
+    "G1",
+    "M2",
+    "P",
+    "D2",
+    "N3"
+   ],
+   "sthanas": [
+    0,
+    1,
+    2,
+    6,
+    7,
+    9,
+    11
+   ],
+   "vivadi": true,
+   "id": "MELA-41",
+   "name_book": "Pāvani",
+   "swaras_book_scheme": [
+    "S",
+    "R1",
+    "G1*",
+    "M2",
+    "P",
+    "D2",
+    "N2"
+   ],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      8
+     ],
+     "printed_pages": [],
+     "locator": "Melakartha Rāgās list, no. 41",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "Swaras, chakra and vivadi status computed with the standard melakarta rule",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "number": 42,
+   "chakra_number": 7,
+   "chakra": "Rishi",
+   "madhyamam": "prati",
+   "swaras_modern": [
+    "S",
+    "R1",
+    "G1",
+    "M2",
+    "P",
+    "D3",
+    "N3"
+   ],
+   "sthanas": [
+    0,
+    1,
+    2,
+    6,
+    7,
+    10,
+    11
+   ],
+   "vivadi": true,
+   "id": "MELA-42",
+   "name_book": "Raghupriya",
+   "swaras_book_scheme": [
+    "S",
+    "R1",
+    "G1*",
+    "M2",
+    "P",
+    "D3*",
+    "N2"
+   ],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      8
+     ],
+     "printed_pages": [],
+     "locator": "Melakartha Rāgās list, no. 42",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "Swaras, chakra and vivadi status computed with the standard melakarta rule",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "number": 43,
+   "chakra_number": 8,
+   "chakra": "Vasu",
+   "madhyamam": "prati",
+   "swaras_modern": [
+    "S",
+    "R1",
+    "G2",
+    "M2",
+    "P",
+    "D1",
+    "N1"
+   ],
+   "sthanas": [
+    0,
+    1,
+    3,
+    6,
+    7,
+    8,
+    9
+   ],
+   "vivadi": true,
+   "id": "MELA-43",
+   "name_book": "Gavāmbōdhi",
+   "swaras_book_scheme": [
+    "S",
+    "R1",
+    "G1",
+    "M2",
+    "P",
+    "D1",
+    "N1*"
+   ],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      8
+     ],
+     "printed_pages": [],
+     "locator": "Melakartha Rāgās list, no. 43",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "Swaras, chakra and vivadi status computed with the standard melakarta rule",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "number": 44,
+   "chakra_number": 8,
+   "chakra": "Vasu",
+   "madhyamam": "prati",
+   "swaras_modern": [
+    "S",
+    "R1",
+    "G2",
+    "M2",
+    "P",
+    "D1",
+    "N2"
+   ],
+   "sthanas": [
+    0,
+    1,
+    3,
+    6,
+    7,
+    8,
+    10
+   ],
+   "vivadi": false,
+   "id": "MELA-44",
+   "name_book": "Bhavapriya",
+   "swaras_book_scheme": [
+    "S",
+    "R1",
+    "G1",
+    "M2",
+    "P",
+    "D1",
+    "N1"
+   ],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      8
+     ],
+     "printed_pages": [],
+     "locator": "Melakartha Rāgās list, no. 44",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "Swaras, chakra and vivadi status computed with the standard melakarta rule",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "number": 45,
+   "chakra_number": 8,
+   "chakra": "Vasu",
+   "madhyamam": "prati",
+   "swaras_modern": [
+    "S",
+    "R1",
+    "G2",
+    "M2",
+    "P",
+    "D1",
+    "N3"
+   ],
+   "sthanas": [
+    0,
+    1,
+    3,
+    6,
+    7,
+    8,
+    11
+   ],
+   "vivadi": false,
+   "id": "MELA-45",
+   "name_book": "Subhapanthuvarāli",
+   "swaras_book_scheme": [
+    "S",
+    "R1",
+    "G1",
+    "M2",
+    "P",
+    "D1",
+    "N2"
+   ],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      8
+     ],
+     "printed_pages": [],
+     "locator": "Melakartha Rāgās list, no. 45",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "Swaras, chakra and vivadi status computed with the standard melakarta rule",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "number": 46,
+   "chakra_number": 8,
+   "chakra": "Vasu",
+   "madhyamam": "prati",
+   "swaras_modern": [
+    "S",
+    "R1",
+    "G2",
+    "M2",
+    "P",
+    "D2",
+    "N2"
+   ],
+   "sthanas": [
+    0,
+    1,
+    3,
+    6,
+    7,
+    9,
+    10
+   ],
+   "vivadi": false,
+   "id": "MELA-46",
+   "name_book": "Shadvithamārgini",
+   "swaras_book_scheme": [
+    "S",
+    "R1",
+    "G1",
+    "M2",
+    "P",
+    "D2",
+    "N1"
+   ],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      8
+     ],
+     "printed_pages": [],
+     "locator": "Melakartha Rāgās list, no. 46",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "Swaras, chakra and vivadi status computed with the standard melakarta rule",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "number": 47,
+   "chakra_number": 8,
+   "chakra": "Vasu",
+   "madhyamam": "prati",
+   "swaras_modern": [
+    "S",
+    "R1",
+    "G2",
+    "M2",
+    "P",
+    "D2",
+    "N3"
+   ],
+   "sthanas": [
+    0,
+    1,
+    3,
+    6,
+    7,
+    9,
+    11
+   ],
+   "vivadi": false,
+   "id": "MELA-47",
+   "name_book": "Suvarnāngi",
+   "swaras_book_scheme": [
+    "S",
+    "R1",
+    "G1",
+    "M2",
+    "P",
+    "D2",
+    "N2"
+   ],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      8
+     ],
+     "printed_pages": [],
+     "locator": "Melakartha Rāgās list, no. 47",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "Swaras, chakra and vivadi status computed with the standard melakarta rule",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "number": 48,
+   "chakra_number": 8,
+   "chakra": "Vasu",
+   "madhyamam": "prati",
+   "swaras_modern": [
+    "S",
+    "R1",
+    "G2",
+    "M2",
+    "P",
+    "D3",
+    "N3"
+   ],
+   "sthanas": [
+    0,
+    1,
+    3,
+    6,
+    7,
+    10,
+    11
+   ],
+   "vivadi": true,
+   "id": "MELA-48",
+   "name_book": "Divyamani",
+   "swaras_book_scheme": [
+    "S",
+    "R1",
+    "G1",
+    "M2",
+    "P",
+    "D3*",
+    "N2"
+   ],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      8
+     ],
+     "printed_pages": [],
+     "locator": "Melakartha Rāgās list, no. 48",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "Swaras, chakra and vivadi status computed with the standard melakarta rule",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "number": 49,
+   "chakra_number": 9,
+   "chakra": "Brahma",
+   "madhyamam": "prati",
+   "swaras_modern": [
+    "S",
+    "R1",
+    "G3",
+    "M2",
+    "P",
+    "D1",
+    "N1"
+   ],
+   "sthanas": [
+    0,
+    1,
+    4,
+    6,
+    7,
+    8,
+    9
+   ],
+   "vivadi": true,
+   "id": "MELA-49",
+   "name_book": "Davalāmbari",
+   "swaras_book_scheme": [
+    "S",
+    "R1",
+    "G2",
+    "M2",
+    "P",
+    "D1",
+    "N1*"
+   ],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      8
+     ],
+     "printed_pages": [],
+     "locator": "Melakartha Rāgās list, no. 49",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "Swaras, chakra and vivadi status computed with the standard melakarta rule",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "number": 50,
+   "chakra_number": 9,
+   "chakra": "Brahma",
+   "madhyamam": "prati",
+   "swaras_modern": [
+    "S",
+    "R1",
+    "G3",
+    "M2",
+    "P",
+    "D1",
+    "N2"
+   ],
+   "sthanas": [
+    0,
+    1,
+    4,
+    6,
+    7,
+    8,
+    10
+   ],
+   "vivadi": false,
+   "id": "MELA-50",
+   "name_book": "Nāmanārāyani",
+   "swaras_book_scheme": [
+    "S",
+    "R1",
+    "G2",
+    "M2",
+    "P",
+    "D1",
+    "N1"
+   ],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      8
+     ],
+     "printed_pages": [],
+     "locator": "Melakartha Rāgās list, no. 50",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "Swaras, chakra and vivadi status computed with the standard melakarta rule",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "number": 51,
+   "chakra_number": 9,
+   "chakra": "Brahma",
+   "madhyamam": "prati",
+   "swaras_modern": [
+    "S",
+    "R1",
+    "G3",
+    "M2",
+    "P",
+    "D1",
+    "N3"
+   ],
+   "sthanas": [
+    0,
+    1,
+    4,
+    6,
+    7,
+    8,
+    11
+   ],
+   "vivadi": false,
+   "id": "MELA-51",
+   "name_book": "Kāmavardhani",
+   "swaras_book_scheme": [
+    "S",
+    "R1",
+    "G2",
+    "M2",
+    "P",
+    "D1",
+    "N2"
+   ],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      8
+     ],
+     "printed_pages": [],
+     "locator": "Melakartha Rāgās list, no. 51",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "Swaras, chakra and vivadi status computed with the standard melakarta rule",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "number": 52,
+   "chakra_number": 9,
+   "chakra": "Brahma",
+   "madhyamam": "prati",
+   "swaras_modern": [
+    "S",
+    "R1",
+    "G3",
+    "M2",
+    "P",
+    "D2",
+    "N2"
+   ],
+   "sthanas": [
+    0,
+    1,
+    4,
+    6,
+    7,
+    9,
+    10
+   ],
+   "vivadi": false,
+   "id": "MELA-52",
+   "name_book": "Rāmapriya",
+   "swaras_book_scheme": [
+    "S",
+    "R1",
+    "G2",
+    "M2",
+    "P",
+    "D2",
+    "N1"
+   ],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      8
+     ],
+     "printed_pages": [],
+     "locator": "Melakartha Rāgās list, no. 52",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "Swaras, chakra and vivadi status computed with the standard melakarta rule",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "number": 53,
+   "chakra_number": 9,
+   "chakra": "Brahma",
+   "madhyamam": "prati",
+   "swaras_modern": [
+    "S",
+    "R1",
+    "G3",
+    "M2",
+    "P",
+    "D2",
+    "N3"
+   ],
+   "sthanas": [
+    0,
+    1,
+    4,
+    6,
+    7,
+    9,
+    11
+   ],
+   "vivadi": false,
+   "id": "MELA-53",
+   "name_book": "Gamanāsrama",
+   "swaras_book_scheme": [
+    "S",
+    "R1",
+    "G2",
+    "M2",
+    "P",
+    "D2",
+    "N2"
+   ],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      8
+     ],
+     "printed_pages": [],
+     "locator": "Melakartha Rāgās list, no. 53",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "Swaras, chakra and vivadi status computed with the standard melakarta rule",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "number": 54,
+   "chakra_number": 9,
+   "chakra": "Brahma",
+   "madhyamam": "prati",
+   "swaras_modern": [
+    "S",
+    "R1",
+    "G3",
+    "M2",
+    "P",
+    "D3",
+    "N3"
+   ],
+   "sthanas": [
+    0,
+    1,
+    4,
+    6,
+    7,
+    10,
+    11
+   ],
+   "vivadi": true,
+   "id": "MELA-54",
+   "name_book": "Viswambari",
+   "swaras_book_scheme": [
+    "S",
+    "R1",
+    "G2",
+    "M2",
+    "P",
+    "D3*",
+    "N2"
+   ],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      8
+     ],
+     "printed_pages": [],
+     "locator": "Melakartha Rāgās list, no. 54",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "Swaras, chakra and vivadi status computed with the standard melakarta rule",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "number": 55,
+   "chakra_number": 10,
+   "chakra": "Disi",
+   "madhyamam": "prati",
+   "swaras_modern": [
+    "S",
+    "R2",
+    "G2",
+    "M2",
+    "P",
+    "D1",
+    "N1"
+   ],
+   "sthanas": [
+    0,
+    2,
+    3,
+    6,
+    7,
+    8,
+    9
+   ],
+   "vivadi": true,
+   "id": "MELA-55",
+   "name_book": "Syāmalāngi",
+   "swaras_book_scheme": [
+    "S",
+    "R2",
+    "G1",
+    "M2",
+    "P",
+    "D1",
+    "N1*"
+   ],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      8
+     ],
+     "printed_pages": [],
+     "locator": "Melakartha Rāgās list, no. 55",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "Swaras, chakra and vivadi status computed with the standard melakarta rule",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "number": 56,
+   "chakra_number": 10,
+   "chakra": "Disi",
+   "madhyamam": "prati",
+   "swaras_modern": [
+    "S",
+    "R2",
+    "G2",
+    "M2",
+    "P",
+    "D1",
+    "N2"
+   ],
+   "sthanas": [
+    0,
+    2,
+    3,
+    6,
+    7,
+    8,
+    10
+   ],
+   "vivadi": false,
+   "id": "MELA-56",
+   "name_book": "Shanmukapriya",
+   "swaras_book_scheme": [
+    "S",
+    "R2",
+    "G1",
+    "M2",
+    "P",
+    "D1",
+    "N1"
+   ],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      8
+     ],
+     "printed_pages": [],
+     "locator": "Melakartha Rāgās list, no. 56",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "Swaras, chakra and vivadi status computed with the standard melakarta rule",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "number": 57,
+   "chakra_number": 10,
+   "chakra": "Disi",
+   "madhyamam": "prati",
+   "swaras_modern": [
+    "S",
+    "R2",
+    "G2",
+    "M2",
+    "P",
+    "D1",
+    "N3"
+   ],
+   "sthanas": [
+    0,
+    2,
+    3,
+    6,
+    7,
+    8,
+    11
+   ],
+   "vivadi": false,
+   "id": "MELA-57",
+   "name_book": "Simhēndramadhyamam",
+   "swaras_book_scheme": [
+    "S",
+    "R2",
+    "G1",
+    "M2",
+    "P",
+    "D1",
+    "N2"
+   ],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      8
+     ],
+     "printed_pages": [],
+     "locator": "Melakartha Rāgās list, no. 57",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "Swaras, chakra and vivadi status computed with the standard melakarta rule",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "number": 58,
+   "chakra_number": 10,
+   "chakra": "Disi",
+   "madhyamam": "prati",
+   "swaras_modern": [
+    "S",
+    "R2",
+    "G2",
+    "M2",
+    "P",
+    "D2",
+    "N2"
+   ],
+   "sthanas": [
+    0,
+    2,
+    3,
+    6,
+    7,
+    9,
+    10
+   ],
+   "vivadi": false,
+   "id": "MELA-58",
+   "name_book": "Hēmavathy",
+   "swaras_book_scheme": [
+    "S",
+    "R2",
+    "G1",
+    "M2",
+    "P",
+    "D2",
+    "N1"
+   ],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      8
+     ],
+     "printed_pages": [],
+     "locator": "Melakartha Rāgās list, no. 58",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "Swaras, chakra and vivadi status computed with the standard melakarta rule",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "number": 59,
+   "chakra_number": 10,
+   "chakra": "Disi",
+   "madhyamam": "prati",
+   "swaras_modern": [
+    "S",
+    "R2",
+    "G2",
+    "M2",
+    "P",
+    "D2",
+    "N3"
+   ],
+   "sthanas": [
+    0,
+    2,
+    3,
+    6,
+    7,
+    9,
+    11
+   ],
+   "vivadi": false,
+   "id": "MELA-59",
+   "name_book": "Dharmavathy",
+   "swaras_book_scheme": [
+    "S",
+    "R2",
+    "G1",
+    "M2",
+    "P",
+    "D2",
+    "N2"
+   ],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      8
+     ],
+     "printed_pages": [],
+     "locator": "Melakartha Rāgās list, no. 59",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "Swaras, chakra and vivadi status computed with the standard melakarta rule",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "number": 60,
+   "chakra_number": 10,
+   "chakra": "Disi",
+   "madhyamam": "prati",
+   "swaras_modern": [
+    "S",
+    "R2",
+    "G2",
+    "M2",
+    "P",
+    "D3",
+    "N3"
+   ],
+   "sthanas": [
+    0,
+    2,
+    3,
+    6,
+    7,
+    10,
+    11
+   ],
+   "vivadi": true,
+   "id": "MELA-60",
+   "name_book": "Neethimathy",
+   "swaras_book_scheme": [
+    "S",
+    "R2",
+    "G1",
+    "M2",
+    "P",
+    "D3*",
+    "N2"
+   ],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      8
+     ],
+     "printed_pages": [],
+     "locator": "Melakartha Rāgās list, no. 60",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "Swaras, chakra and vivadi status computed with the standard melakarta rule",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "number": 61,
+   "chakra_number": 11,
+   "chakra": "Rudra",
+   "madhyamam": "prati",
+   "swaras_modern": [
+    "S",
+    "R2",
+    "G3",
+    "M2",
+    "P",
+    "D1",
+    "N1"
+   ],
+   "sthanas": [
+    0,
+    2,
+    4,
+    6,
+    7,
+    8,
+    9
+   ],
+   "vivadi": true,
+   "id": "MELA-61",
+   "name_book": "Kanthāmany",
+   "swaras_book_scheme": [
+    "S",
+    "R2",
+    "G2",
+    "M2",
+    "P",
+    "D1",
+    "N1*"
+   ],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      8
+     ],
+     "printed_pages": [],
+     "locator": "Melakartha Rāgās list, no. 61",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "Swaras, chakra and vivadi status computed with the standard melakarta rule",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "number": 62,
+   "chakra_number": 11,
+   "chakra": "Rudra",
+   "madhyamam": "prati",
+   "swaras_modern": [
+    "S",
+    "R2",
+    "G3",
+    "M2",
+    "P",
+    "D1",
+    "N2"
+   ],
+   "sthanas": [
+    0,
+    2,
+    4,
+    6,
+    7,
+    8,
+    10
+   ],
+   "vivadi": false,
+   "id": "MELA-62",
+   "name_book": "Rishabhapriya",
+   "swaras_book_scheme": [
+    "S",
+    "R2",
+    "G2",
+    "M2",
+    "P",
+    "D1",
+    "N1"
+   ],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      8
+     ],
+     "printed_pages": [],
+     "locator": "Melakartha Rāgās list, no. 62",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "Swaras, chakra and vivadi status computed with the standard melakarta rule",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "number": 63,
+   "chakra_number": 11,
+   "chakra": "Rudra",
+   "madhyamam": "prati",
+   "swaras_modern": [
+    "S",
+    "R2",
+    "G3",
+    "M2",
+    "P",
+    "D1",
+    "N3"
+   ],
+   "sthanas": [
+    0,
+    2,
+    4,
+    6,
+    7,
+    8,
+    11
+   ],
+   "vivadi": false,
+   "id": "MELA-63",
+   "name_book": "Lathāngi",
+   "swaras_book_scheme": [
+    "S",
+    "R2",
+    "G2",
+    "M2",
+    "P",
+    "D1",
+    "N2"
+   ],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      8
+     ],
+     "printed_pages": [],
+     "locator": "Melakartha Rāgās list, no. 63",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "Swaras, chakra and vivadi status computed with the standard melakarta rule",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "number": 64,
+   "chakra_number": 11,
+   "chakra": "Rudra",
+   "madhyamam": "prati",
+   "swaras_modern": [
+    "S",
+    "R2",
+    "G3",
+    "M2",
+    "P",
+    "D2",
+    "N2"
+   ],
+   "sthanas": [
+    0,
+    2,
+    4,
+    6,
+    7,
+    9,
+    10
+   ],
+   "vivadi": false,
+   "id": "MELA-64",
+   "name_book": "Vāchaspathy",
+   "swaras_book_scheme": [
+    "S",
+    "R2",
+    "G2",
+    "M2",
+    "P",
+    "D2",
+    "N1"
+   ],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      8
+     ],
+     "printed_pages": [],
+     "locator": "Melakartha Rāgās list, no. 64",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "Swaras, chakra and vivadi status computed with the standard melakarta rule",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "number": 65,
+   "chakra_number": 11,
+   "chakra": "Rudra",
+   "madhyamam": "prati",
+   "swaras_modern": [
+    "S",
+    "R2",
+    "G3",
+    "M2",
+    "P",
+    "D2",
+    "N3"
+   ],
+   "sthanas": [
+    0,
+    2,
+    4,
+    6,
+    7,
+    9,
+    11
+   ],
+   "vivadi": false,
+   "id": "MELA-65",
+   "name_book": "Mēchakalyāni",
+   "swaras_book_scheme": [
+    "S",
+    "R2",
+    "G2",
+    "M2",
+    "P",
+    "D2",
+    "N2"
+   ],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      8
+     ],
+     "printed_pages": [],
+     "locator": "Melakartha Rāgās list, no. 65",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "Swaras, chakra and vivadi status computed with the standard melakarta rule",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "number": 66,
+   "chakra_number": 11,
+   "chakra": "Rudra",
+   "madhyamam": "prati",
+   "swaras_modern": [
+    "S",
+    "R2",
+    "G3",
+    "M2",
+    "P",
+    "D3",
+    "N3"
+   ],
+   "sthanas": [
+    0,
+    2,
+    4,
+    6,
+    7,
+    10,
+    11
+   ],
+   "vivadi": true,
+   "id": "MELA-66",
+   "name_book": "Chithrāmbari",
+   "swaras_book_scheme": [
+    "S",
+    "R2",
+    "G2",
+    "M2",
+    "P",
+    "D3*",
+    "N2"
+   ],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      8
+     ],
+     "printed_pages": [],
+     "locator": "Melakartha Rāgās list, no. 66",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "Swaras, chakra and vivadi status computed with the standard melakarta rule",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "number": 67,
+   "chakra_number": 12,
+   "chakra": "Āditya",
+   "madhyamam": "prati",
+   "swaras_modern": [
+    "S",
+    "R3",
+    "G3",
+    "M2",
+    "P",
+    "D1",
+    "N1"
+   ],
+   "sthanas": [
+    0,
+    3,
+    4,
+    6,
+    7,
+    8,
+    9
+   ],
+   "vivadi": true,
+   "id": "MELA-67",
+   "name_book": "Sucharithram",
+   "swaras_book_scheme": [
+    "S",
+    "R3*",
+    "G2",
+    "M2",
+    "P",
+    "D1",
+    "N1*"
+   ],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      8
+     ],
+     "printed_pages": [],
+     "locator": "Melakartha Rāgās list, no. 67",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "Swaras, chakra and vivadi status computed with the standard melakarta rule",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "number": 68,
+   "chakra_number": 12,
+   "chakra": "Āditya",
+   "madhyamam": "prati",
+   "swaras_modern": [
+    "S",
+    "R3",
+    "G3",
+    "M2",
+    "P",
+    "D1",
+    "N2"
+   ],
+   "sthanas": [
+    0,
+    3,
+    4,
+    6,
+    7,
+    8,
+    10
+   ],
+   "vivadi": true,
+   "id": "MELA-68",
+   "name_book": "Jōthiswaroopini",
+   "swaras_book_scheme": [
+    "S",
+    "R3*",
+    "G2",
+    "M2",
+    "P",
+    "D1",
+    "N1"
+   ],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      8
+     ],
+     "printed_pages": [],
+     "locator": "Melakartha Rāgās list, no. 68",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "Swaras, chakra and vivadi status computed with the standard melakarta rule",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "number": 69,
+   "chakra_number": 12,
+   "chakra": "Āditya",
+   "madhyamam": "prati",
+   "swaras_modern": [
+    "S",
+    "R3",
+    "G3",
+    "M2",
+    "P",
+    "D1",
+    "N3"
+   ],
+   "sthanas": [
+    0,
+    3,
+    4,
+    6,
+    7,
+    8,
+    11
+   ],
+   "vivadi": true,
+   "id": "MELA-69",
+   "name_book": "Dhāthuvardhani",
+   "swaras_book_scheme": [
+    "S",
+    "R3*",
+    "G2",
+    "M2",
+    "P",
+    "D1",
+    "N2"
+   ],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      8
+     ],
+     "printed_pages": [],
+     "locator": "Melakartha Rāgās list, no. 69",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "Swaras, chakra and vivadi status computed with the standard melakarta rule",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "number": 70,
+   "chakra_number": 12,
+   "chakra": "Āditya",
+   "madhyamam": "prati",
+   "swaras_modern": [
+    "S",
+    "R3",
+    "G3",
+    "M2",
+    "P",
+    "D2",
+    "N2"
+   ],
+   "sthanas": [
+    0,
+    3,
+    4,
+    6,
+    7,
+    9,
+    10
+   ],
+   "vivadi": true,
+   "id": "MELA-70",
+   "name_book": "Nāsikābhooshani",
+   "swaras_book_scheme": [
+    "S",
+    "R3*",
+    "G2",
+    "M2",
+    "P",
+    "D2",
+    "N1"
+   ],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      8
+     ],
+     "printed_pages": [],
+     "locator": "Melakartha Rāgās list, no. 70",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "Swaras, chakra and vivadi status computed with the standard melakarta rule",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "number": 71,
+   "chakra_number": 12,
+   "chakra": "Āditya",
+   "madhyamam": "prati",
+   "swaras_modern": [
+    "S",
+    "R3",
+    "G3",
+    "M2",
+    "P",
+    "D2",
+    "N3"
+   ],
+   "sthanas": [
+    0,
+    3,
+    4,
+    6,
+    7,
+    9,
+    11
+   ],
+   "vivadi": true,
+   "id": "MELA-71",
+   "name_book": "Kōsalam",
+   "swaras_book_scheme": [
+    "S",
+    "R3*",
+    "G2",
+    "M2",
+    "P",
+    "D2",
+    "N2"
+   ],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      8
+     ],
+     "printed_pages": [],
+     "locator": "Melakartha Rāgās list, no. 71",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "Swaras, chakra and vivadi status computed with the standard melakarta rule",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "number": 72,
+   "chakra_number": 12,
+   "chakra": "Āditya",
+   "madhyamam": "prati",
+   "swaras_modern": [
+    "S",
+    "R3",
+    "G3",
+    "M2",
+    "P",
+    "D3",
+    "N3"
+   ],
+   "sthanas": [
+    0,
+    3,
+    4,
+    6,
+    7,
+    10,
+    11
+   ],
+   "vivadi": true,
+   "id": "MELA-72",
+   "name_book": "Rasikapriya",
+   "swaras_book_scheme": [
+    "S",
+    "R3*",
+    "G2",
+    "M2",
+    "P",
+    "D3*",
+    "N2"
+   ],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      8
+     ],
+     "printed_pages": [],
+     "locator": "Melakartha Rāgās list, no. 72",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "Swaras, chakra and vivadi status computed with the standard melakarta rule",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  }
+ ]
+}

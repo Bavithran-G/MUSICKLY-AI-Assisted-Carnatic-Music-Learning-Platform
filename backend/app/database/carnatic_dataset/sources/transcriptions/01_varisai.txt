@@ -1,0 +1,273 @@
+# Transcribed from scan of Ganamrutha Bodhini. Token = one akshara. ' = tara dot above, . = mandra dot below, , = karvai.
+# ## = header fields. Lines starting with > are sahitya (syllable per akshara).
+
+@piece SARALI-01 pdf=9 raga=MAYAMALAVAGOWLA tala=ADI kind=sarali_varisai
+S R G M | P D | N S' ||
+S' N D P | M G | R S ||
+
+@piece SARALI-02 pdf=9
+S R S R | S R | G M ||
+S R G M | P D | N S' ||
+S' N S' N | S' N | D P ||
+S' N D P | M G | R S ||
+
+@piece SARALI-03 pdf=9
+S R G S | R G | S R ||
+S R G M | P D | N S' ||
+S' N D S' | N D | S' N ||
+S' N D P | M G | R S ||
+
+@piece SARALI-04 pdf=9
+S R G M | S R | G M ||
+S R G M | P D | N S' ||
+S' N D P | S' N | D P ||
+S' N D P | M G | R S ||
+
+@piece SARALI-05 pdf=10
+S R G M | P , | S R ||
+S R G M | P D | N S' ||
+S' N D P | M , | S' N ||
+S' N D P | M G | R S ||
+
+@piece SARALI-06 pdf=10
+S R G M | P D | S R ||
+S R G M | P D | N S' ||
+S' N D P | M G | S' N ||
+S' N D P | M G | R S ||
+
+@piece SARALI-07 pdf=10
+S R G M | P D | N , ||
+S R G M | P D | N S' ||
+S' N D P | M G | R , ||
+S' N D P | M G | R S ||
+
+@piece SARALI-08 pdf=10
+S R G M | P M | G R ||
+S R G M | P D | N S' ||
+S' N D P | M P | D N ||
+S' N D P | M G | R S ||
+
+@piece SARALI-09 pdf=10
+S R G M | P M | D P ||
+S R G M | P D | N S' ||
+S' N D P | M P | G M ||
+S' N D P | M G | R S ||
+
+@piece SARALI-10 pdf=11
+S R G M | P , | G M ||
+P , , , | P , | , , ||
+G M P D | N D | P M ||
+G M P G | M G | R S ||
+
+@piece SARALI-11 pdf=11
+S' , N D | N , | D P ||
+D , P M | P , | P , ||
+G M P D | N D | P M ||
+G M P G | M G | R S ||
+
+@piece SARALI-12 pdf=11
+S' S' N D | N N | D P ||
+D D P M | P , | P , ||
+G M P D | N D | P M ||
+G M P G | M G | R S ||
+
+@piece SARALI-13 pdf=11
+S R G R | G , | G M ||
+P M P , | D P | D , ||
+M P D P | D N | D P ||
+M P D P | M G | R S ||
+
+@piece SARALI-14 pdf=11
+S R G M | P , | P , ||
+D D P , | M M | P , ||
+D N S' , | S' N | D P ||
+S' N D P | M G | R S ||
+
+@piece JANTAI-01 pdf=12 raga=MAYAMALAVAGOWLA tala=ADI kind=jantai_varisai
+SS RR GG MM | PP DD | NN S'S' ||
+S'S' NN DD PP | MM GG | RR SS ||
+
+@piece JANTAI-02 pdf=12
+SS RR GG MM | RR GG | MM PP ||
+GG MM PP DD | MM PP | DD NN ||
+PP DD NN S'S' | S'S' NN | DD PP ||
+NN DD PP MM | DD PP | MM GG ||
+PP MM GG RR | MM GG | RR SS ||
+
+@piece JANTAI-03 pdf=13
+SS R-S SR SR | SS RR | GG MM ||
+RR G-R RG RG | RR GG | MM PP ||
+GG M-G GM GM | GG MM | PP DD ||
+MM P-M MP MP | MM PP | DD NN ||
+PP D-P PD PD | PP DD | NN S'S' ||
+S'S' N-S' S'N S'N | S'S' NN | DD PP ||
+NN D-N ND ND | NN DD | PP MM ||
+DD P-D DP DP | DD PP | MM GG ||
+PP M-P PM PM | PP MM | GG RR ||
+MM G-M MG MG | MM GG | RR SS ||
+
+@piece JANTAI-04 pdf=13
+SS RR G-S RG | SS RR | GG MM ||
+RR GG M-R GM | RR GG | MM PP ||
+GG MM P-G MP | GG MM | PP DD ||
+MM PP D-M PD | MM PP | DD NN ||
+PP DD N-P DN | PP DD | NN S'S' ||
+S'S' NN D-S' ND | S'S' NN | DD PP ||
+NN DD P-N DP | NN DD | PP MM ||
+DD PP M-D PM | DD PP | MM GG ||
+PP MM G-P MG | PP MM | GG RR ||
+MM GG R-M GR | MM GG | RR SS ||
+
+@piece JANTAI-05 pdf=14
+SS RR GG RR | SS RR | GG MM ||
+RR GG MM GG | RR GG | MM PP ||
+GG MM PP MM | GG MM | PP DD ||
+MM PP DD PP | MM PP | DD NN ||
+PP DD NN DD | PP DD | NN S'S' ||
+S'S' NN DD NN | S'S' NN | DD PP ||
+NN DD PP DD | NN DD | PP MM ||
+DD PP MM PP | DD PP | MM GG ||
+PP MM GG MM | PP MM | GG RR ||
+MM GG RR GG | MM GG | RR SS ||
+
+@piece JANTAI-06 pdf=14
+SS ,-R R, GG | SS RR | GG MM ||
+RR ,-G G, MM | RR GG | MM PP ||
+GG ,-M M, PP | GG MM | PP DD ||
+MM ,-P P, DD | MM PP | DD NN ||
+PP ,-D D, NN | PP DD | NN S'S' ||
+S'S' ,-N N, DD | S'S' NN | DD PP ||
+NN ,-D D, PP | NN DD | PP MM ||
+DD ,-P P, MM | DD PP | MM GG ||
+PP ,-M M, GG | PP MM | GG RR ||
+MM ,-G G, RR | MM GG | RR SS ||
+
+@piece JANTAI-07 pdf=15
+S, S-R ,R GG | SS RR | GG MM ||
+R, R-G ,G MM | RR GG | MM PP ||
+G, G-M ,M PP | GG MM | PP DD ||
+M, M-P ,P DD | MM PP | DD NN ||
+P, P-D ,D NN | PP DD | NN S'S' ||
+S', S'-N ,N DD | S'S' NN | DD PP ||
+N, N-D ,D PP | NN DD | PP MM ||
+D, D-P ,P MM | DD PP | MM GG ||
+P, P-M ,M GG | PP MM | GG RR ||
+M, M-G ,G RR | MM GG | RR SS ||
+
+@piece JANTAI-08 pdf=15
+SS S-R RR GG | SS RR | GG MM ||
+RR R-G GG MM | RR GG | MM PP ||
+GG G-M MM PP | GG MM | PP DD ||
+MM M-P PP DD | MM PP | DD NN ||
+PP P-D DD NN | PP DD | NN S'S' ||
+S'S' S'-N NN DD | S'S' NN | DD PP ||
+NN N-D DD PP | NN DD | PP MM ||
+DD D-P PP MM | DD PP | MM GG ||
+PP P-M MM GG | PP MM | GG RR ||
+MM M-G GG RR | MM GG | RR SS ||
+
+@piece JANTAI-09 pdf=16
+SS MM GG RR | SS RR | GG MM ||
+RR PP MM GG | RR GG | MM PP ||
+GG DD PP MM | GG MM | PP DD ||
+MM NN DD PP | MM PP | DD NN ||
+PP S'S' NN DD | PP DD | NN S'S' ||
+S'S' PP DD NN | S'S' NN | DD PP ||
+NN MM PP DD | NN DD | PP MM ||
+DD GG MM PP | DD PP | MM GG ||
+PP RR GG MM | PP MM | GG RR ||
+MM SS RR GG | MM GG | RR SS ||
+
+@piece DHATTU-01 pdf=17 raga=MAYAMALAVAGOWLA tala=ADI kind=dhattu_varisai
+S R S G | R G | R M ||
+S M G R | S R | G M ||
+R G R M | G M | G P ||
+R P M G | R G | M P ||
+G M G P | M P | M D ||
+G D P M | G M | P D ||
+M P M D | P D | P N ||
+M N D P | M P | D N ||
+P D P N | D N | D S' ||
+P S' N D | P D | N S' ||
+S' N S' D | N D | N P ||
+S' P D N | S' N | D P ||
+N D N P | D P | D M ||
+N M P D | N D | P M ||
+D P D M | P M | P G ||
+D G M P | D P | M G ||
+P M P G | M G | M R ||
+P R G M | P M | G R ||
+M G M R | G R | G S ||
+M S R G | M G | R S ||
+
+@piece DHATTU-02 pdf=18
+S M G M | R G | S R ||
+S G R G | S R | G M ||
+R P M P | G M | R G ||
+R M G M | R G | M P ||
+G D P D | M P | G M ||
+G P M P | G M | P D ||
+M N D N | P D | M P ||
+M D P D | M P | D N ||
+P S' N S' | D N | P D ||
+P N D N | P D | N S' ||
+S' P D P | N D | S' N ||
+S' D N D | S' N | D P ||
+N M P M | D P | N D ||
+N P D P | N D | P M ||
+D G M G | P M | D P ||
+D M P M | D P | M G ||
+P R G R | M G | P M ||
+P G M G | P M | G R ||
+M S R S | G R | M G ||
+M R G R | M G | R S ||
+
+@piece MELSTHAYI-01 pdf=19 raga=MAYAMALAVAGOWLA tala=ADI kind=mel_sthayi_varisai
+S R G M | P D | N S' ||
+S' , , , | S' , | , , ||
+D N S' R' | S' N | D P ||
+S' N D P | M G | R S ||
+
+@piece MELSTHAYI-02 pdf=19
+S R G M | P D | N S' ||
+S' , , , | S' , | , , ||
+D N S' R' | S' S' | R' S' ||
+S' R' S' N | D P | M P ||
+D N S' R' | S' N | D P ||
+S' N D P | M G | R S ||
+
+@piece MELSTHAYI-03 pdf=19
+S R G M | P D | N S' ||
+S' , , , | S' , | , , ||
+D N S' R' | G' R' | S' R' ||
+S' R' S' N | D P | M P ||
+D N S' R' | S' S' | R' S' ||
+S' R' S' N | D P | M P ||
+D N S' R' | S' N | D P ||
+S' N D P | M G | R S ||
+
+@piece MELSTHAYI-04 pdf=20
+S R G M | P D | N S' ||
+S' , , , | S' , | , , ||
+D N S' R' | G' M' | G' R' ||
+S' R' S' N | D P | M P ||
+D N S' R' | G' R' | S' R' ||
+S' R' S' N | D P | M P ||
+D N S' R' | S' S' | R' S' ||
+S' R' S' N | D P | M P ||
+D N S' R' | S' N | D P ||
+S' N D P | M G | R S ||
+
+@piece MELSTHAYI-05 pdf=20
+S R G M | P D | N S' ||
+S' , , , | S' , | , , ||
+D N S' R' | G' M' | P' M' ||
+G' R' S' N | D P | M P ||
+D N S' R' | G' M' | G' R' ||
+S' R' S' N | D P | M P ||
+D N S' R' | G' R' | S' R' ||
+S' R' S' N | D P | M P ||
+D N S' R' | S' S' | R' S' ||
+S' R' S' N | D P | M P ||
+D N S' R' | S' N | D P ||
+S' N D P | M G | R S ||

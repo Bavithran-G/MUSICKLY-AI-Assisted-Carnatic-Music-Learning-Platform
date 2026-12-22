@@ -1,0 +1,135 @@
+{
+ "lesson_id": "LSN-L3-M13-004",
+ "title": "Swarajathi 3: Rāvē (Ānanda Bhairavi) (Ānanda Bhairavi)",
+ "level": 3,
+ "level_key": "intermediate",
+ "level_name": "Intermediate",
+ "module_id": "M13",
+ "module_title": "Swarajathis, jathiswaram and notes",
+ "sequence_number": 75,
+ "sequence_in_module": 4,
+ "learning_objectives": [
+  "Sing Swarajathi 3 with all sections",
+  "Return correctly to the pallavi"
+ ],
+ "prerequisites": [
+  "LSN-L3-M13-003"
+ ],
+ "estimated_duration_minutes": 50,
+ "concepts": [],
+ "concepts_reviewed": [],
+ "theory": [],
+ "practical_exercises": [
+  {
+   "exercise_id": "EX-L3-M13-004-01",
+   "lesson_id": "LSN-L3-M13-004",
+   "title": "Swarajathi 3",
+   "exercise_type": "singing_practice",
+   "difficulty": "hard",
+   "instructions": [
+    "Switch on a tambura or shruti app at your chosen Sa.",
+    "Each akshara holds a group of swaras; keep Ādi tala steady.",
+    "Learn the pallavi first, then one charanam at a time, singing swaras then sahityam.",
+    "After each charanam return to the pallavi as marked."
+   ],
+   "composition_ids": [
+    "COMP-SWARAJATHI-03"
+   ],
+   "expected_outcome": "Full swarajathi with tala.",
+   "answer": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      54,
+      55
+     ],
+     "printed_pages": [
+      46,
+      47
+     ],
+     "locator": "Swarajathi 3",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "audio_resource_placeholder": {
+    "placeholder_id": "AUD-L3-M13-004-01",
+    "description": "Swarajathi 3 (Ānanda Bhairavi)",
+    "status": "not_available",
+    "required_for": "EX-L3-M13-004-01"
+   },
+   "verification_status": "partially_verified"
+  }
+ ],
+ "composition_ids": [
+  "COMP-SWARAJATHI-03"
+ ],
+ "common_mistakes": [
+  "Learning sahityam before the swaras are secure.",
+  "Dropping held syllables marked '-' (each still takes its akshara).",
+  "Forgetting to return to the opening line at a bracketed marker.",
+  "Rushing groups of 3-5 swaras inside one akshara; keep the tala steady and fit the group to it."
+ ],
+ "revision_points": [
+  "Rave Memaguva: Ānanda Bhairavi, ārōhanam S G1 R2 G1 M1 P D2 P Ṡ / avarōhanam Ṡ N1 D2 P M1 G1 R2 S (book labels; modern: S G2 R2 G2 M1 P D2 P Ṡ / Ṡ N2 D2 P M1 G2 R2 S).",
+  "Tala: Ādi = 8 aksharas per āvartanam.",
+  "Return marker(s) printed: (Rā) = go back to the line beginning with that syllable."
+ ],
+ "assessment": {
+  "question_ids": [
+   "Q-L3-M13-004-01",
+   "Q-L3-M13-004-02",
+   "Q-L3-M13-004-03",
+   "Q-L3-M13-004-04",
+   "Q-L3-M13-004-05",
+   "Q-L3-M13-004-06"
+  ],
+  "pass_mark_percent": 70
+ },
+ "audio_resource_placeholders": [
+  {
+   "placeholder_id": "AUD-L3-M13-004-01",
+   "description": "Swarajathi 3 (Ānanda Bhairavi)",
+   "status": "not_available",
+   "required_for": "EX-L3-M13-004-01"
+  }
+ ],
+ "previous_lesson_id": "LSN-L3-M13-003",
+ "next_lesson_id": "LSN-L3-M13-005",
+ "content_basis": "book",
+ "source_references": [
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    54,
+    55
+   ],
+   "printed_pages": [
+    46,
+    47
+   ],
+   "locator": "Swarajathi 3",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    54,
+    55
+   ],
+   "printed_pages": [
+    46,
+    47
+   ],
+   "locator": "Rave Memaguva",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  }
+ ],
+ "verification_status": "partially_verified"
+}

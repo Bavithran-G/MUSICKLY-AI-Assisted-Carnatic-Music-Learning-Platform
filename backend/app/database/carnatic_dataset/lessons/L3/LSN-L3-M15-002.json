@@ -1,0 +1,93 @@
+{
+ "lesson_id": "LSN-L3-M15-002",
+ "title": "How to learn a varnam",
+ "level": 3,
+ "level_key": "intermediate",
+ "level_name": "Intermediate",
+ "module_id": "M15",
+ "module_title": "Varnam",
+ "sequence_number": 86,
+ "sequence_in_module": 2,
+ "learning_objectives": [
+  "Plan the learning of a varnam in two speeds"
+ ],
+ "prerequisites": [
+  "LSN-L3-M15-001"
+ ],
+ "estimated_duration_minutes": 20,
+ "concepts": [],
+ "concepts_reviewed": [],
+ "theory": [
+  {
+   "heading": "Two speeds",
+   "body": "Varnams are practised in first and second speed so that phrases become fluent. Choose a beginner varnam (commonly an Ādi tala varnam) from a teacher or published notation.",
+   "source_references": [
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": null,
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ]
+  }
+ ],
+ "practical_exercises": [
+  {
+   "exercise_id": "EX-L3-M15-002-01",
+   "lesson_id": "LSN-L3-M15-002",
+   "title": "Explain it back",
+   "exercise_type": "conceptual",
+   "difficulty": "easy",
+   "instructions": [
+    "In 3-4 sentences, explain How to learn a varnam to a friend who has never learnt music.",
+    "Give one example from the book or this lesson."
+   ],
+   "composition_ids": [],
+   "expected_outcome": "A correct plain-language explanation with an example.",
+   "answer": null,
+   "source_references": [
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Review exercise",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    }
+   ],
+   "verification_status": "requires_review"
+  }
+ ],
+ "composition_ids": [],
+ "common_mistakes": [],
+ "revision_points": [
+  "Plan the learning of a varnam in two speeds"
+ ],
+ "assessment": {
+  "question_ids": [
+   "Q-L3-M15-002-01"
+  ],
+  "pass_mark_percent": 70
+ },
+ "audio_resource_placeholders": [],
+ "previous_lesson_id": "LSN-L3-M15-001",
+ "next_lesson_id": "LSN-L3-M15-003",
+ "content_basis": "external",
+ "source_references": [
+  {
+   "source_id": "SRC-EK-001",
+   "source_type": "established_knowledge",
+   "locator": null,
+   "verification_status": "requires_review",
+   "evidence": "established_knowledge"
+  },
+  {
+   "source_id": "SRC-PED-001",
+   "source_type": "pedagogical_design",
+   "locator": "Review exercise",
+   "verification_status": "requires_review",
+   "evidence": "pedagogy"
+  }
+ ],
+ "verification_status": "requires_review"
+}

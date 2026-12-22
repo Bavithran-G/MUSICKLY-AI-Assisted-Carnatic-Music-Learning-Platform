@@ -1,0 +1,171 @@
+{
+ "lesson_id": "LSN-L1-M01-002",
+ "title": "How Carnatic music is learnt",
+ "level": 1,
+ "level_key": "absolute_beginner",
+ "level_name": "Absolute Beginner",
+ "module_id": "M01",
+ "module_title": "Orientation to Carnatic music",
+ "sequence_number": 2,
+ "sequence_in_module": 2,
+ "learning_objectives": [
+  "Explain why notation supports but does not replace a teacher",
+  "Describe the role of daily practice"
+ ],
+ "prerequisites": [
+  "LSN-L1-M01-001"
+ ],
+ "estimated_duration_minutes": 15,
+ "concepts": [
+  {
+   "concept_id": "CON-ORAL-TRADITION",
+   "term": "Oral tradition and notation",
+   "definition": "Carnatic music is taught mainly by listening and imitating a teacher; written notation supports memory but does not capture everything."
+  }
+ ],
+ "concepts_reviewed": [],
+ "theory": [
+  {
+   "heading": "Oral tradition",
+   "body": "Carnatic music has always been taught by a teacher singing and a student repeating. The book's commendations note that this oral method is traditional, and that printed notation saves class time and avoids copying mistakes.",
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      4,
+      6
+     ],
+     "printed_pages": [],
+     "locator": "Appreciations",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ]
+  },
+  {
+   "heading": "What notation cannot show",
+   "body": "Notation records swaras, timing and lyrics. It does not show gamakas (ornaments) or exact intonation. Use the notation in this course together with a teacher or reference recordings.",
+   "source_references": [
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": null,
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ]
+  },
+  {
+   "heading": "Practice routine",
+   "body": "Short daily practice beats long occasional sessions. A typical beginner routine: 5 minutes of Sa-Pa-Sa with drone, 15 minutes of the current varisai in three speeds, 5 minutes of revision.",
+   "source_references": [
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Teaching method",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    }
+   ]
+  }
+ ],
+ "practical_exercises": [
+  {
+   "exercise_id": "EX-L1-M01-002-01",
+   "lesson_id": "LSN-L1-M01-002",
+   "title": "Plan your practice week",
+   "exercise_type": "planning",
+   "difficulty": "easy",
+   "instructions": [
+    "Write a 7-day plan with 20-30 minutes a day.",
+    "Reserve time for drone work, the current exercise and revision."
+   ],
+   "composition_ids": [],
+   "expected_outcome": "A written practice plan.",
+   "answer": null,
+   "source_references": [
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Teaching method",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    }
+   ],
+   "verification_status": "requires_review"
+  }
+ ],
+ "composition_ids": [],
+ "common_mistakes": [
+  "Learning only from notation without listening.",
+  "Practising long hours once a week instead of a little every day."
+ ],
+ "revision_points": [
+  "Notation supports memory; listening and imitation remain essential.",
+  "Gamakas are learnt by ear."
+ ],
+ "assessment": {
+  "question_ids": [
+   "Q-L1-M01-002-01",
+   "Q-L1-M01-002-02",
+   "Q-L1-M01-002-03"
+  ],
+  "pass_mark_percent": 70
+ },
+ "audio_resource_placeholders": [],
+ "previous_lesson_id": "LSN-L1-M01-001",
+ "next_lesson_id": "LSN-L1-M01-003",
+ "content_basis": "mixed",
+ "source_references": [
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    4,
+    6
+   ],
+   "printed_pages": [],
+   "locator": "Appreciations",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-EK-001",
+   "source_type": "established_knowledge",
+   "locator": null,
+   "verification_status": "requires_review",
+   "evidence": "established_knowledge"
+  },
+  {
+   "source_id": "SRC-PED-001",
+   "source_type": "pedagogical_design",
+   "locator": "Teaching method",
+   "verification_status": "requires_review",
+   "evidence": "pedagogy"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    6
+   ],
+   "printed_pages": [],
+   "locator": "Alathur V. Venkatesa Iyer: music education traditionally oral",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    4
+   ],
+   "printed_pages": [],
+   "locator": "P. Sambamoorthy: books save blackboard time and avoid copying errors",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  }
+ ],
+ "verification_status": "partially_verified"
+}

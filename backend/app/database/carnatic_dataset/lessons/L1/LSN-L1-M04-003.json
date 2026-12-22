@@ -1,0 +1,158 @@
+{
+ "lesson_id": "LSN-L1-M04-003",
+ "title": "Ādi tala",
+ "level": 1,
+ "level_key": "absolute_beginner",
+ "level_name": "Absolute Beginner",
+ "module_id": "M04",
+ "module_title": "Beat and tala basics",
+ "sequence_number": 14,
+ "sequence_in_module": 3,
+ "learning_objectives": [
+  "Keep Ādi tala at a steady speed"
+ ],
+ "prerequisites": [
+  "LSN-L1-M04-002"
+ ],
+ "estimated_duration_minutes": 20,
+ "concepts": [
+  {
+   "concept_id": "CON-ADI-TALA",
+   "term": "Ādi tala",
+   "definition": "The most common Carnatic tala: chatusra-jathi triputa tala, 8 aksharas = laghu (4) + drutam (2) + drutam (2)."
+  }
+ ],
+ "concepts_reviewed": [],
+ "theory": [
+  {
+   "heading": "Ādi = chatusra triputa",
+   "body": "Ādi tala = laghu (4) + drutam (2) + drutam (2) = 8 aksharas. The book uses it for all first lessons and calls it 'Chathurasra Jathi Triputa Thalam or Adi Thalam'.",
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      9,
+      40
+     ],
+     "printed_pages": [
+      1,
+      32
+     ],
+     "locator": "Lesson 1 header; Geetham 9 header",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ]
+  }
+ ],
+ "practical_exercises": [
+  {
+   "exercise_id": "EX-L1-M04-003-01",
+   "lesson_id": "LSN-L1-M04-003",
+   "title": "Ādi tala with metronome",
+   "exercise_type": "tala_practice",
+   "difficulty": "easy",
+   "instructions": [
+    "Keep Ādi tala with your right hand: beat + 3 finger counts, beat + wave, beat + wave (8 aksharas).",
+    "Set a metronome to 60 and keep 10 cycles without stopping."
+   ],
+   "composition_ids": [],
+   "expected_outcome": "10 steady cycles.",
+   "answer": null,
+   "source_references": [
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Teaching method",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    }
+   ],
+   "verification_status": "requires_review"
+  }
+ ],
+ "composition_ids": [],
+ "common_mistakes": [],
+ "revision_points": [
+  "The most common Carnatic tala: chatusra-jathi triputa tala, 8 aksharas = laghu (4) + drutam (2) + drutam (2)."
+ ],
+ "assessment": {
+  "question_ids": [
+   "Q-L1-M04-003-01",
+   "Q-L1-M04-003-02",
+   "Q-L1-M04-003-03"
+  ],
+  "pass_mark_percent": 70
+ },
+ "audio_resource_placeholders": [],
+ "previous_lesson_id": "LSN-L1-M04-002",
+ "next_lesson_id": "LSN-L1-M04-004",
+ "content_basis": "book",
+ "source_references": [
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    9,
+    40
+   ],
+   "printed_pages": [
+    1,
+    32
+   ],
+   "locator": "Lesson 1 header; Geetham 9 header",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-PED-001",
+   "source_type": "pedagogical_design",
+   "locator": "Teaching method",
+   "verification_status": "requires_review",
+   "evidence": "pedagogy"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    9
+   ],
+   "printed_pages": [
+    1
+   ],
+   "locator": "Lesson 1 header 'Mēlam 15 Ādhi Tālam'",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    40,
+    42
+   ],
+   "printed_pages": [
+    32,
+    34
+   ],
+   "locator": "Geetham 9, 11 headers",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    21
+   ],
+   "printed_pages": [
+    13
+   ],
+   "locator": "Triputa = 1 0 0",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  }
+ ],
+ "verification_status": "partially_verified"
+}

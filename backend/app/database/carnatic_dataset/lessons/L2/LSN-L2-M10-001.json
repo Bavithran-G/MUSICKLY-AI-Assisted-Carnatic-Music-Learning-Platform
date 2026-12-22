@@ -1,0 +1,179 @@
+{
+ "lesson_id": "LSN-L2-M10-001",
+ "title": "Alankāram: Chatusra jathi Dhruva tala",
+ "level": 2,
+ "level_key": "beginner",
+ "level_name": "Beginner",
+ "module_id": "M10",
+ "module_title": "Saptha tala alankāras",
+ "sequence_number": 43,
+ "sequence_in_module": 1,
+ "learning_objectives": [
+  "Keep Chatusra jathi Dhruva tala with the hand",
+  "Sing the alankāram in three kālas"
+ ],
+ "prerequisites": [
+  "LSN-L2-M09-004"
+ ],
+ "estimated_duration_minutes": 30,
+ "concepts": [
+  {
+   "concept_id": "CON-ALANKARAM",
+   "term": "Alankāram",
+   "definition": "Swara exercises set to each of the Saptha talas, sung in three speeds and in different ragas."
+  }
+ ],
+ "concepts_reviewed": [
+  "CON-SAPTA-TALAS"
+ ],
+ "theory": [],
+ "practical_exercises": [
+  {
+   "exercise_id": "EX-L2-M10-001-01",
+   "lesson_id": "LSN-L2-M10-001",
+   "title": "Chatusra jathi Dhruva alankāram",
+   "exercise_type": "singing_practice",
+   "difficulty": "medium",
+   "instructions": [
+    "Switch on a tambura or shruti app at your chosen Sa.",
+    "Practise the tala's hand actions alone first (Chatusra jathi Dhruva).",
+    "Sing the alankāram in first kāla, then second and third.",
+    "Then sing it in another raga you know, as the book advises."
+   ],
+   "composition_ids": [
+    "COMP-ALANKARA7-01-DHRUVA"
+   ],
+   "expected_outcome": "Alankāram sung with correct tala in three kālas.",
+   "answer": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      22,
+      23
+     ],
+     "printed_pages": [
+      14,
+      15
+     ],
+     "locator": "Lesson 6",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      27
+     ],
+     "printed_pages": [
+      19
+     ],
+     "locator": "'to be sung in Three kālās and in different Rāgās'",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "audio_resource_placeholder": {
+    "placeholder_id": "AUD-L2-M10-001-01",
+    "description": "Chatusra jathi Dhruva alankāram with tala shown",
+    "status": "not_available",
+    "required_for": "EX-L2-M10-001-01"
+   },
+   "verification_status": "partially_verified"
+  }
+ ],
+ "composition_ids": [
+  "COMP-ALANKARA7-01-DHRUVA"
+ ],
+ "common_mistakes": [
+  "Losing the anudrutam (single beat) in Jhampa.",
+  "Counting the wrong number of fingers for khanda or misra laghu."
+ ],
+ "revision_points": [
+  "Saptha Tala Alankaram DHRUVA: Māyāmālavagowla, ārōhanam S R1 G2 M1 P D1 N2 Ṡ / avarōhanam Ṡ N2 D1 P M1 G2 R1 S (book labels; modern: S R1 G3 M1 P D1 N3 Ṡ / Ṡ N3 D1 P M1 G3 R1 S).",
+  "Tala: Chatusra jathi Dhruva = 14 aksharas per āvartanam."
+ ],
+ "assessment": {
+  "question_ids": [
+   "Q-L2-M10-001-01",
+   "Q-L2-M10-001-02",
+   "Q-L2-M10-001-03",
+   "Q-L2-M10-001-04"
+  ],
+  "pass_mark_percent": 70
+ },
+ "audio_resource_placeholders": [
+  {
+   "placeholder_id": "AUD-L2-M10-001-01",
+   "description": "Chatusra jathi Dhruva alankāram with tala shown",
+   "status": "not_available",
+   "required_for": "EX-L2-M10-001-01"
+  }
+ ],
+ "previous_lesson_id": "LSN-L2-M09-004",
+ "next_lesson_id": "LSN-L2-M10-002",
+ "content_basis": "book",
+ "source_references": [
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    22,
+    23
+   ],
+   "printed_pages": [
+    14,
+    15
+   ],
+   "locator": "Lesson 6",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    27
+   ],
+   "printed_pages": [
+    19
+   ],
+   "locator": "'to be sung in Three kālās and in different Rāgās'",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    22,
+    27
+   ],
+   "printed_pages": [
+    14,
+    19
+   ],
+   "locator": "Lesson 6",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    22,
+    23
+   ],
+   "printed_pages": [
+    14,
+    15
+   ],
+   "locator": "Saptha Tala Alankaram DHRUVA",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  }
+ ],
+ "verification_status": "partially_verified"
+}

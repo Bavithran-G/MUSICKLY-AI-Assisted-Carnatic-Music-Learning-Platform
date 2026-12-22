@@ -1,0 +1,162 @@
+{
+ "lesson_id": "LSN-L3-M13-001",
+ "title": "Swarajathi form",
+ "level": 3,
+ "level_key": "intermediate",
+ "level_name": "Intermediate",
+ "module_id": "M13",
+ "module_title": "Swarajathis, jathiswaram and notes",
+ "sequence_number": 72,
+ "sequence_in_module": 1,
+ "learning_objectives": [
+  "Name the sections of a swarajathi"
+ ],
+ "prerequisites": [
+  "LSN-L3-M12-015"
+ ],
+ "estimated_duration_minutes": 20,
+ "concepts": [
+  {
+   "concept_id": "CON-SWARAJATHI",
+   "term": "Swarajathi",
+   "definition": "A composition with pallavi (and sometimes anupallavi) and several charanams, each charanam sung first in swaras and then with sahityam."
+  },
+  {
+   "concept_id": "CON-PALLAVI",
+   "term": "Pallavi",
+   "definition": "The opening section of a composition, which returns after each later section."
+  },
+  {
+   "concept_id": "CON-ANUPALLAVI",
+   "term": "Anupallavi",
+   "definition": "The second section of a composition, usually rising to a higher register, sung after the pallavi."
+  },
+  {
+   "concept_id": "CON-CHARANAM",
+   "term": "Charanam",
+   "definition": "A later section of a composition (there may be several), each usually followed by a return to the pallavi."
+  }
+ ],
+ "concepts_reviewed": [],
+ "theory": [],
+ "practical_exercises": [
+  {
+   "exercise_id": "EX-L3-M13-001-01",
+   "lesson_id": "LSN-L3-M13-001",
+   "title": "Explain it back",
+   "exercise_type": "conceptual",
+   "difficulty": "easy",
+   "instructions": [
+    "In 3-4 sentences, explain Swarajathi, Pallavi, Anupallavi, Charanam to a friend who has never learnt music.",
+    "Give one example from the book or this lesson."
+   ],
+   "composition_ids": [],
+   "expected_outcome": "A correct plain-language explanation with an example.",
+   "answer": null,
+   "source_references": [
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Review exercise",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    }
+   ],
+   "verification_status": "requires_review"
+  }
+ ],
+ "composition_ids": [],
+ "common_mistakes": [],
+ "revision_points": [
+  "A composition with pallavi (and sometimes anupallavi) and several charanams, each charanam sung first in swaras and then with sahityam.",
+  "The opening section of a composition, which returns after each later section.",
+  "The second section of a composition, usually rising to a higher register, sung after the pallavi."
+ ],
+ "assessment": {
+  "question_ids": [
+   "Q-L3-M13-001-01",
+   "Q-L3-M13-001-02",
+   "Q-L3-M13-001-03"
+  ],
+  "pass_mark_percent": 70
+ },
+ "audio_resource_placeholders": [],
+ "previous_lesson_id": "LSN-L3-M12-015",
+ "next_lesson_id": "LSN-L3-M13-002",
+ "content_basis": "mixed",
+ "source_references": [
+  {
+   "source_id": "SRC-PED-001",
+   "source_type": "pedagogical_design",
+   "locator": "Review exercise",
+   "verification_status": "requires_review",
+   "evidence": "pedagogy"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    49,
+    55
+   ],
+   "printed_pages": [
+    41,
+    47
+   ],
+   "locator": "Lesson 9",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-EK-001",
+   "source_type": "established_knowledge",
+   "locator": "Performance practice of singing swara then sahitya",
+   "verification_status": "requires_review",
+   "evidence": "established_knowledge"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    49,
+    50
+   ],
+   "printed_pages": [
+    41,
+    42
+   ],
+   "locator": "Swarajathi 1 Pallavi and (Rā) markers",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    54
+   ],
+   "printed_pages": [
+    46
+   ],
+   "locator": "Swarajathi 3 Anupallavi",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    50,
+    53
+   ],
+   "printed_pages": [
+    42,
+    45
+   ],
+   "locator": "Swarajathi charanams",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  }
+ ],
+ "verification_status": "partially_verified"
+}

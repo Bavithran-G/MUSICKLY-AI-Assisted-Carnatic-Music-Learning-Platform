@@ -1,0 +1,496 @@
+{
+ "seven_swaras": [
+  {
+   "letter": "S",
+   "name": "Shadjam",
+   "solfa": "Sa",
+   "tamil_name_book": "Kural",
+   "european_solfa_book": "Doh",
+   "prakriti": true
+  },
+  {
+   "letter": "R",
+   "name": "Rishabham",
+   "solfa": "Ri",
+   "tamil_name_book": "Uzhai",
+   "european_solfa_book": "Ray",
+   "prakriti": false
+  },
+  {
+   "letter": "G",
+   "name": "Gāndhāram",
+   "solfa": "Ga",
+   "tamil_name_book": "Kaikilai",
+   "european_solfa_book": "Me",
+   "prakriti": false
+  },
+  {
+   "letter": "M",
+   "name": "Madhyamam",
+   "solfa": "Ma",
+   "tamil_name_book": "Thuttham",
+   "european_solfa_book": "Fa",
+   "prakriti": false
+  },
+  {
+   "letter": "P",
+   "name": "Panchamam",
+   "solfa": "Pa",
+   "tamil_name_book": "Ili",
+   "european_solfa_book": "Soh",
+   "prakriti": true
+  },
+  {
+   "letter": "D",
+   "name": "Dhaivatam",
+   "solfa": "Da",
+   "tamil_name_book": "Vilari",
+   "european_solfa_book": "Lah",
+   "prakriti": false
+  },
+  {
+   "letter": "N",
+   "name": "Nishādam",
+   "solfa": "Ni",
+   "tamil_name_book": "Thāram",
+   "european_solfa_book": "Si or Te",
+   "prakriti": false
+  }
+ ],
+ "seven_swaras_source": [
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    28
+   ],
+   "printed_pages": [
+    20
+   ],
+   "locator": "Lesson 7",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  }
+ ],
+ "tamil_names_review_note": "Book maps Ri = Uzhai, Ma = Thuttham. Other Tamil Isai sources map Ri = Thuttham, Ma = Uzhai. Requires expert decision (see verification/unresolved_items.json).",
+ "sthanas": [
+  {
+   "sthana": 0,
+   "semitones_above_sa": 0,
+   "modern_labels": [
+    "S"
+   ],
+   "book_label": "S",
+   "names": [
+    "Shadjam"
+   ],
+   "book_komal_teevra": null,
+   "european_equivalent_if_sa_is_C": "C",
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      29
+     ],
+     "printed_pages": [
+      21
+     ],
+     "locator": "Lesson 7 swara table, row 1",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "sthana": 1,
+   "semitones_above_sa": 1,
+   "modern_labels": [
+    "R1"
+   ],
+   "book_label": "R1",
+   "names": [
+    "Suddha Rishabham"
+   ],
+   "book_komal_teevra": "komal",
+   "european_equivalent_if_sa_is_C": "D-flat",
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      29
+     ],
+     "printed_pages": [
+      21
+     ],
+     "locator": "Lesson 7 swara table, row 2",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "sthana": 2,
+   "semitones_above_sa": 2,
+   "modern_labels": [
+    "R2",
+    "G1"
+   ],
+   "book_label": "R2",
+   "names": [
+    "Chatusruti Rishabham",
+    "Suddha Gandharam"
+   ],
+   "book_komal_teevra": "teevra",
+   "european_equivalent_if_sa_is_C": "D",
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      29
+     ],
+     "printed_pages": [
+      21
+     ],
+     "locator": "Lesson 7 swara table, row 3",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "sthana": 3,
+   "semitones_above_sa": 3,
+   "modern_labels": [
+    "G2",
+    "R3"
+   ],
+   "book_label": "G1",
+   "names": [
+    "Sadharana Gandharam",
+    "Shatsruti Rishabham"
+   ],
+   "book_komal_teevra": "komal",
+   "european_equivalent_if_sa_is_C": "E-flat",
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      29
+     ],
+     "printed_pages": [
+      21
+     ],
+     "locator": "Lesson 7 swara table, row 4",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "sthana": 4,
+   "semitones_above_sa": 4,
+   "modern_labels": [
+    "G3"
+   ],
+   "book_label": "G2",
+   "names": [
+    "Antara Gandharam"
+   ],
+   "book_komal_teevra": "teevra",
+   "european_equivalent_if_sa_is_C": "E",
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      29
+     ],
+     "printed_pages": [
+      21
+     ],
+     "locator": "Lesson 7 swara table, row 5",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "sthana": 5,
+   "semitones_above_sa": 5,
+   "modern_labels": [
+    "M1"
+   ],
+   "book_label": "M1",
+   "names": [
+    "Suddha Madhyamam"
+   ],
+   "book_komal_teevra": "komal",
+   "european_equivalent_if_sa_is_C": "F",
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      29
+     ],
+     "printed_pages": [
+      21
+     ],
+     "locator": "Lesson 7 swara table, row 6",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "sthana": 6,
+   "semitones_above_sa": 6,
+   "modern_labels": [
+    "M2"
+   ],
+   "book_label": "M2",
+   "names": [
+    "Prati Madhyamam"
+   ],
+   "book_komal_teevra": "teevra",
+   "european_equivalent_if_sa_is_C": "F-sharp",
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      29
+     ],
+     "printed_pages": [
+      21
+     ],
+     "locator": "Lesson 7 swara table, row 7",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "sthana": 7,
+   "semitones_above_sa": 7,
+   "modern_labels": [
+    "P"
+   ],
+   "book_label": "P",
+   "names": [
+    "Panchamam"
+   ],
+   "book_komal_teevra": null,
+   "european_equivalent_if_sa_is_C": "G",
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      29
+     ],
+     "printed_pages": [
+      21
+     ],
+     "locator": "Lesson 7 swara table, row 8",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "sthana": 8,
+   "semitones_above_sa": 8,
+   "modern_labels": [
+    "D1"
+   ],
+   "book_label": "D1",
+   "names": [
+    "Suddha Dhaivatam"
+   ],
+   "book_komal_teevra": "komal",
+   "european_equivalent_if_sa_is_C": "A-flat",
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      29
+     ],
+     "printed_pages": [
+      21
+     ],
+     "locator": "Lesson 7 swara table, row 9",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "sthana": 9,
+   "semitones_above_sa": 9,
+   "modern_labels": [
+    "D2",
+    "N1"
+   ],
+   "book_label": "D2",
+   "names": [
+    "Chatusruti Dhaivatam",
+    "Suddha Nishadam"
+   ],
+   "book_komal_teevra": "teevra",
+   "european_equivalent_if_sa_is_C": "A",
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      29
+     ],
+     "printed_pages": [
+      21
+     ],
+     "locator": "Lesson 7 swara table, row 10",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "sthana": 10,
+   "semitones_above_sa": 10,
+   "modern_labels": [
+    "N2",
+    "D3"
+   ],
+   "book_label": "N1",
+   "names": [
+    "Kaisiki Nishadam",
+    "Shatsruti Dhaivatam"
+   ],
+   "book_komal_teevra": "komal",
+   "european_equivalent_if_sa_is_C": "B-flat",
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      29
+     ],
+     "printed_pages": [
+      21
+     ],
+     "locator": "Lesson 7 swara table, row 11",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "sthana": 11,
+   "semitones_above_sa": 11,
+   "modern_labels": [
+    "N3"
+   ],
+   "book_label": "N2",
+   "names": [
+    "Kakali Nishadam"
+   ],
+   "book_komal_teevra": "teevra",
+   "european_equivalent_if_sa_is_C": "B",
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      29
+     ],
+     "printed_pages": [
+      21
+     ],
+     "locator": "Lesson 7 swara table, row 12",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  }
+ ],
+ "same_note_pairs": [
+  [
+   "Chatusruti Rishabham",
+   "Suddha Gāndhāram"
+  ],
+  [
+   "Sādhārana Gāndhāram",
+   "Shatsruti Rishabham"
+  ],
+  [
+   "Chatusruti Dhaivatam",
+   "Suddha Nishādam"
+  ],
+  [
+   "Kaisiki Nishādam",
+   "Shatsruti Dhaivatam"
+  ]
+ ],
+ "same_note_rule": "The two names of one position do not occur together in a raga (book PDF p.30).",
+ "label_mapping": {
+  "book_to_modern": {
+   "R1": "R1",
+   "R2": "R2",
+   "G1": "G2",
+   "G2": "G3",
+   "M1": "M1",
+   "M2": "M2",
+   "D1": "D1",
+   "D2": "D2",
+   "N1": "N2",
+   "N2": "N3"
+  },
+  "explanation": "The book numbers each vikriti swara 1 (komal) or 2 (teevra) by pitch. Modern 16-name notation numbers by name. Ga and Ni labels differ: book G1/G2 = modern G2/G3; book N1/N2 = modern N2/N3. R3, G1, D3, N1 (modern) are the alternate names of shared positions and do not appear in the book's raga headers."
+ },
+ "european_caveat": "European equivalents assume Sa = C and equal temperament; Carnatic Sa is movable and intonation/gamaka differ. Use only as an analogy.",
+ "source_references": [
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    28,
+    29,
+    30
+   ],
+   "printed_pages": [
+    20,
+    21,
+    22
+   ],
+   "locator": "Lesson 7",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-DERIVED-001",
+   "source_type": "derived_computation",
+   "locator": "label_mapping derived from the book's table and the standard 16-name scheme",
+   "verification_status": "partially_verified",
+   "evidence": "computed"
+  }
+ ],
+ "verification_status": "partially_verified"
+}

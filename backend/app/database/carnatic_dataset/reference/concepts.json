@@ -1,0 +1,2391 @@
+{
+ "count": 72,
+ "concepts": [
+  {
+   "concept_id": "CON-CARNATIC-MUSIC",
+   "term": "Carnatic music",
+   "aliases": [],
+   "level": 1,
+   "definition": "The classical art music tradition of South India, built on raga (melody) and tala (rhythm cycle), and centred on composed songs and improvisation.",
+   "detailed_explanation": "Indian classical music has two major traditions: Carnatic (South India) and Hindustani (North India). Both use ragas and talas but differ in repertoire, ornamentation and concert form. Carnatic music is largely vocal in conception: even instrumentalists play compositions with lyrics in mind. Learning traditionally moves from exercises (abhyāsa gānam) to concert pieces (sabhā gānam).",
+   "examples": [
+    "Composers such as Tyagaraja, Muthuswami Dikshitar and Syama Sastri wrote much of the concert repertoire."
+   ],
+   "related_concept_ids": [
+    "CON-ABHYASA-GANAM",
+    "CON-RAGA",
+    "CON-TALA"
+   ],
+   "variation_note": null,
+   "source_references": [
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": "Standard description of the tradition.",
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      3,
+      4
+     ],
+     "printed_pages": [],
+     "locator": "Foreword/appreciations describe the book as for beginners in 'Lakshana Sangeetha' and Abhyasa gana",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "concept_id": "CON-ABHYASA-GANAM",
+   "term": "Abhyāsa gānam",
+   "aliases": [
+    "Abhyasa gana"
+   ],
+   "level": 1,
+   "definition": "Practice music: the graded exercises and simple pieces a student learns before concert repertoire.",
+   "detailed_explanation": "Abhyāsa gānam covers varisais, alankaras, geethams, swarajathis, jathiswarams and varnams. The book under study teaches this stage, from the seven swaras up to swarajathis and notes (nottuswarams). Concert music (sabhā gānam) such as kritis and improvisation builds on it.",
+   "examples": [
+    "Sarali varisai, jantai varisai, alankaras and geethams are all abhyāsa gānam."
+   ],
+   "related_concept_ids": [
+    "CON-SABHA-GANAM"
+   ],
+   "variation_note": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      4
+     ],
+     "printed_pages": [],
+     "locator": "P. Sambamoorthy's appreciation: 'lessons in Abhyasa gana upto the stage of Varnas'",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      7
+     ],
+     "printed_pages": [],
+     "locator": "Preface: lessons from Saptha Swaras up to Swarajathis and notes",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "concept_id": "CON-SABHA-GANAM",
+   "term": "Sabhā gānam",
+   "aliases": [
+    "Sabha gana"
+   ],
+   "level": 4,
+   "definition": "Concert music: compositions and improvisation presented to an audience, such as kritis, varnams, ālāpana and kalpanaswaram.",
+   "detailed_explanation": "Once the voice, pitch and rhythm are secure through abhyāsa gānam, the student learns pieces meant for performance. Here interpretation, gamaka and manodharma (creative improvisation) matter as much as correct notes.",
+   "examples": [],
+   "related_concept_ids": [
+    "CON-ABHYASA-GANAM",
+    "CON-KRITI",
+    "CON-MANODHARMA"
+   ],
+   "variation_note": null,
+   "source_references": [
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": null,
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "requires_review"
+  },
+  {
+   "concept_id": "CON-ORAL-TRADITION",
+   "term": "Oral tradition and notation",
+   "aliases": [],
+   "level": 1,
+   "definition": "Carnatic music is taught mainly by listening and imitating a teacher; written notation supports memory but does not capture everything.",
+   "detailed_explanation": "The book's own commendations note that music was traditionally taught orally, and that printed notation saves class time and prevents copying errors. Notation shows swaras and rhythm but not the exact gamakas (ornaments) and intonation, which are learnt by ear. Use the notation in this dataset together with a teacher or reference recordings.",
+   "examples": [],
+   "related_concept_ids": [
+    "CON-NOTATION-SYMBOLS",
+    "CON-GAMAKA"
+   ],
+   "variation_note": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      6
+     ],
+     "printed_pages": [],
+     "locator": "Alathur V. Venkatesa Iyer: music education traditionally oral",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      4
+     ],
+     "printed_pages": [],
+     "locator": "P. Sambamoorthy: books save blackboard time and avoid copying errors",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "concept_id": "CON-NADA",
+   "term": "Nāda",
+   "aliases": [
+    "Nada"
+   ],
+   "level": 1,
+   "definition": "Musical sound: sound that is pleasant and steady enough to be used as music.",
+   "detailed_explanation": "Traditional theory treats nāda as the basis of all music. For a beginner the practical point is simple: music is built from steady, sustained tones rather than noise. A tambura drone is a continuous nāda that the singer tunes to.",
+   "examples": [],
+   "related_concept_ids": [
+    "CON-SHRUTI"
+   ],
+   "variation_note": null,
+   "source_references": [
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": "Concept not covered in the book.",
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "requires_review"
+  },
+  {
+   "concept_id": "CON-SHRUTI",
+   "term": "Shruti",
+   "aliases": [
+    "Sruthi",
+    "Sruti"
+   ],
+   "level": 1,
+   "definition": "(1) The reference pitch (the singer's Sa) to which everything is tuned; (2) in theory, a fine pitch interval.",
+   "detailed_explanation": "In everyday use, 'shruti' means the base pitch: 'What is your shruti?' asks which keyboard pitch you take as Sa. The tambura or electronic shruti box sounds Sa and Pa (or Sa and Ma) continuously. In theory texts the word also names fine pitch divisions (a scheme of 22 shrutis is often cited). The book uses the word loosely for the 12 notes ('12 notes (sruthis or swaras)', PDF p.28).",
+   "examples": [
+    "A male singer might choose Sa = C (shruti 1); a female singer often around G or G#."
+   ],
+   "related_concept_ids": [
+    "CON-SA-MOVABLE",
+    "CON-TAMBURA"
+   ],
+   "variation_note": "The number and tuning of shrutis (e.g. the 22-shruti scheme) is debated among musicologists; the dataset does not take a position.",
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      28
+     ],
+     "printed_pages": [
+      20
+     ],
+     "locator": "'12 notes (sruthis or swaras)'",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": "Reference-pitch meaning and the 22-shruti scheme are not in the book.",
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "requires_review"
+  },
+  {
+   "concept_id": "CON-SA-MOVABLE",
+   "term": "Sa is movable (relative pitch)",
+   "aliases": [],
+   "level": 1,
+   "definition": "Sa is not a fixed frequency. Each performer chooses a comfortable base pitch and all other swaras are sung relative to it.",
+   "detailed_explanation": "The book lists European equivalents (Sa = C, Ri = D-flat, etc., PDF p.29). This only holds if Sa is set at C. Carnatic music is relative: if your Sa is G, your Pa is D. Intonation also differs from a piano's equal temperament, and many swaras are sung with gamaka. Treat the European table as an approximate analogy.",
+   "examples": [
+    "With Sa = D, Pa sounds at A."
+   ],
+   "related_concept_ids": [
+    "CON-SHRUTI",
+    "CON-SWARA-STHANA"
+   ],
+   "variation_note": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      28,
+      29
+     ],
+     "printed_pages": [
+      20,
+      21
+     ],
+     "locator": "European equivalents table",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": "Relative pitch principle",
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "requires_review"
+  },
+  {
+   "concept_id": "CON-TAMBURA",
+   "term": "Tambura (drone)",
+   "aliases": [
+    "Thambura",
+    "Tanpura"
+   ],
+   "level": 1,
+   "definition": "A long-necked plucked instrument that sounds a continuous drone of Sa and Pa (or Ma, or Ni) to give the singer a fixed reference.",
+   "detailed_explanation": "The book pictures the tambura among Carnatic instruments (PDF p.80). Today many learners use an electronic tambura or app. Practise every exercise with the drone on so that your Sa and Pa stay true.",
+   "examples": [],
+   "related_concept_ids": [
+    "CON-SHRUTI"
+   ],
+   "variation_note": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      80
+     ],
+     "printed_pages": [],
+     "locator": "Instrument illustration 'Thambura'",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": "Function of the drone",
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "concept_id": "CON-SWARA",
+   "term": "Swara",
+   "aliases": [
+    "Swaram"
+   ],
+   "level": 1,
+   "definition": "A musical note. Carnatic music has seven basic swaras: Sa, Ri, Ga, Ma, Pa, Da, Ni.",
+   "detailed_explanation": "Each swara has a full name and a solfa syllable: Shadjam (S, Sa), Rishabham (R, Ri), Gāndhāram (G, Ga), Madhyamam (M, Ma), Panchamam (P, Pa), Dhaivatam (D, Da), Nishādam (N, Ni). Notation uses the capital letters S R G M P D N.",
+   "examples": [
+    "S R G M P D N Ṡ is the ascending scale written in letters."
+   ],
+   "related_concept_ids": [
+    "CON-SAPTA-SWARAS"
+   ],
+   "variation_note": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      28
+     ],
+     "printed_pages": [
+      20
+     ],
+     "locator": "Lesson 7 table: swara names, solfa letters, pronunciation",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "concept_id": "CON-SAPTA-SWARAS",
+   "term": "Sapta swaras",
+   "aliases": [
+    "Saptha swaras"
+   ],
+   "level": 1,
+   "definition": "The seven swaras Sa Ri Ga Ma Pa Da Ni taken together.",
+   "detailed_explanation": "'Sapta' means seven. Above Ni the series repeats from Sa in the next octave (tara sthāyi Sa, written Ṡ). The book also gives the ancient Tamil names Kural, Uzhai, Kaikilai, Thuttham, Ili, Vilari, Thāram for Sa to Ni.",
+   "examples": [],
+   "related_concept_ids": [
+    "CON-SWARA",
+    "CON-TAMIL-SWARA-NAMES"
+   ],
+   "variation_note": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      28
+     ],
+     "printed_pages": [
+      20
+     ],
+     "locator": "Lesson 7",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "concept_id": "CON-TAMIL-SWARA-NAMES",
+   "term": "Tamil names of the seven swaras",
+   "aliases": [],
+   "level": 2,
+   "definition": "Names used in ancient Tamil music for the seven notes: Kural, Thuttham, Kaikilai, Uzhai, Ili, Vilari, Thāram (assignment varies by source).",
+   "detailed_explanation": "The book assigns Sa = Kural, Ri = Uzhai, Ga = Kaikilai, Ma = Thuttham, Pa = Ili, Da = Vilari, Ni = Thāram (PDF p.28). Several Tamil Isai sources give Ri = Thuttham and Ma = Uzhai instead. The dataset records the book's mapping as printed and flags the difference for expert review.",
+   "examples": [],
+   "related_concept_ids": [],
+   "variation_note": "Book: Ri = Uzhai, Ma = Thuttham. Alternative: Ri = Thuttham, Ma = Uzhai. Unresolved.",
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      28
+     ],
+     "printed_pages": [
+      20
+     ],
+     "locator": "Lesson 7 paragraph on Tamil names",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": "Alternative mapping found in Tamil Isai literature",
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "requires_review"
+  },
+  {
+   "concept_id": "CON-PRAKRITI-VIKRITI",
+   "term": "Prakriti and vikriti swaras",
+   "aliases": [
+    "Prakrithi",
+    "Vikrithi"
+   ],
+   "level": 1,
+   "definition": "Prakriti swaras (Sa and Pa) have one fixed position each. Vikriti swaras (Ri, Ga, Ma, Da, Ni) occur in more than one position.",
+   "detailed_explanation": "The book explains that Sa and Pa are fixed, while the other five each have a lower (komal) and higher (teevra) form, giving 10 + 2 = 12 notes. Which form a raga uses is part of its identity.",
+   "examples": [
+    "Māyāmālavagowla uses the lower Ri (Suddha Rishabham); Sankarābharanam uses the higher one (Chatusruti Rishabham)."
+   ],
+   "related_concept_ids": [
+    "CON-SWARA-STHANA"
+   ],
+   "variation_note": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      28
+     ],
+     "printed_pages": [
+      20
+     ],
+     "locator": "Lesson 7: Prakrithi and Vikrithi swaras",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "concept_id": "CON-STHAYI",
+   "term": "Sthāyi (octave register)",
+   "aliases": [
+    "Sthayi",
+    "Octave"
+   ],
+   "level": 1,
+   "definition": "A register or octave. The book names five: anumandra, mandra, madhya, tāra and ati-tāra.",
+   "detailed_explanation": "Madhya sthāyi is the middle, most comfortable octave and is written without dots. One dot below a letter means mandra (lower) sthāyi; two dots below, anumandra. One dot above means tāra (upper) sthāyi; two dots above, ati-tāra. Most singing uses mandra, madhya and tāra.",
+   "examples": [
+    "Ṡ = upper Sa; Ṇ = lower Ni."
+   ],
+   "related_concept_ids": [
+    "CON-NOTATION-SYMBOLS"
+   ],
+   "variation_note": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      31
+     ],
+     "printed_pages": [
+      23
+     ],
+     "locator": "Sthāyis and dot notation",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "concept_id": "CON-NOTATION-SYMBOLS",
+   "term": "Notation symbols",
+   "aliases": [],
+   "level": 1,
+   "definition": "Marks used in written Carnatic notation: comma for an extra akshara of duration, single bar for anga divisions, double bar for the end of the tala cycle.",
+   "detailed_explanation": "In the book: ',' adds one akshara kāla; ',,' or ';' adds two; '|' separates laghu and drutam; '||' ends the tala āvartanam. A hyphen near swaras splits a group; under sahityam it means the syllable continues. Swaras are capital letters, one akshara each unless grouped.",
+   "examples": [
+    "S , , ,  = Sa held for four aksharas."
+   ],
+   "related_concept_ids": [
+    "CON-AKSHARA",
+    "CON-AVARTANAM"
+   ],
+   "variation_note": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      31
+     ],
+     "printed_pages": [
+      23
+     ],
+     "locator": "The common symbols used in Carnatic music; NOTE on commas",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "concept_id": "CON-AKSHARA",
+   "term": "Akshara (beat unit)",
+   "aliases": [
+    "Akshara kala",
+    "Akshara kāla"
+   ],
+   "level": 1,
+   "definition": "The basic counting unit of a tala; each count of the hand is one akshara.",
+   "detailed_explanation": "The book measures every anga in aksharas: anudrutam 1, drutam 2, chatusra laghu 4 (PDF p.21). In first-speed exercises one swara lasts one akshara.",
+   "examples": [],
+   "related_concept_ids": [
+    "CON-ANGA",
+    "CON-KALA"
+   ],
+   "variation_note": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      21
+     ],
+     "printed_pages": [
+      13
+     ],
+     "locator": "Lesson 5 anga definitions",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "concept_id": "CON-TALA",
+   "term": "Tala",
+   "aliases": [
+    "Thalam",
+    "Talam",
+    "Thala"
+   ],
+   "level": 1,
+   "definition": "A repeating rhythmic cycle, shown with hand beats, finger counts and waves, within which music is sung.",
+   "detailed_explanation": "A tala is built from parts called angas. Each complete cycle is one āvartanam. The book teaches the seven Saptha talas and five jathis, which together give 35 talas.",
+   "examples": [],
+   "related_concept_ids": [
+    "CON-ANGA",
+    "CON-SAPTA-TALAS",
+    "CON-AVARTANAM"
+   ],
+   "variation_note": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      21,
+      22
+     ],
+     "printed_pages": [
+      13,
+      14
+     ],
+     "locator": "Lesson 5",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "concept_id": "CON-AVARTANAM",
+   "term": "Āvartanam",
+   "aliases": [
+    "Avartham",
+    "Avartanam"
+   ],
+   "level": 1,
+   "definition": "One complete cycle of a tala. In notation it ends with a double bar '||'.",
+   "detailed_explanation": "Adi tala's āvartanam has 8 aksharas. Every line of Sarali varisai in the book is exactly one āvartanam.",
+   "examples": [],
+   "related_concept_ids": [
+    "CON-TALA"
+   ],
+   "variation_note": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      31
+     ],
+     "printed_pages": [
+      23
+     ],
+     "locator": "'||' indicates the ending of Thala Avartham",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "concept_id": "CON-ADI-TALA",
+   "term": "Ādi tala",
+   "aliases": [
+    "Adi tala",
+    "Ādhi tālam",
+    "Chatusra jathi triputa"
+   ],
+   "level": 1,
+   "definition": "The most common Carnatic tala: chatusra-jathi triputa tala, 8 aksharas = laghu (4) + drutam (2) + drutam (2).",
+   "detailed_explanation": "Count: beat + little, ring and middle finger counts (laghu, 4); beat + wave (drutam, 2); beat + wave (drutam, 2). The book uses Ādi tala for all of Lessons 1–4. Geethams 9 and 11 give 'Chathurasra Jathi Triputa Thalam or Adi Thalam', showing these are the same.",
+   "examples": [
+    "S R G M | P D | N Ṡ ||"
+   ],
+   "related_concept_ids": [
+    "CON-TALA",
+    "CON-LAGHU",
+    "CON-DRUTAM"
+   ],
+   "variation_note": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      9
+     ],
+     "printed_pages": [
+      1
+     ],
+     "locator": "Lesson 1 header 'Mēlam 15 Ādhi Tālam'",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      40,
+      42
+     ],
+     "printed_pages": [
+      32,
+      34
+     ],
+     "locator": "Geetham 9, 11 headers",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      21
+     ],
+     "printed_pages": [
+      13
+     ],
+     "locator": "Triputa = 1 0 0",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "concept_id": "CON-KALA",
+   "term": "Kāla (speed)",
+   "aliases": [
+    "Kala",
+    "Speed",
+    "Kālam"
+   ],
+   "level": 1,
+   "definition": "Speed level: how many swaras are sung in one akshara. First kāla = 1, second = 2, third = 4 for Sarali varisai.",
+   "detailed_explanation": "The book shows Sarali varisai in three kālas (PDF p.12) and Jantai varisai with 2, 4 and 8 swaras per akshara (p.16). The tala speed stays the same; only the number of swaras per beat doubles.",
+   "examples": [
+    "First kāla: S | R | G | M; second: SR | GM; third: SRGM | PDNṠ."
+   ],
+   "related_concept_ids": [
+    "CON-AKSHARA"
+   ],
+   "variation_note": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      12
+     ],
+     "printed_pages": [
+      4
+     ],
+     "locator": "Sarali in three kalas",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      16
+     ],
+     "printed_pages": [
+      8
+     ],
+     "locator": "Jantai in three kalas",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "concept_id": "CON-SWARA-STHANA",
+   "term": "Swara sthāna",
+   "aliases": [
+    "Swarasthanam"
+   ],
+   "level": 2,
+   "definition": "The exact position (pitch slot) of a swara within the octave. There are 12 sthānas.",
+   "detailed_explanation": "Sa (0) and Pa (7) are fixed. Ri, Ga, Ma, Da and Ni each take one of two or three positions. The book's table (PDF p.29) lists the 12 sthānas with their names and European equivalents.",
+   "examples": [
+    "Sthāna 1 = Suddha Rishabham; sthāna 6 = Prati Madhyamam."
+   ],
+   "related_concept_ids": [
+    "CON-16-SWARA-NAMES",
+    "CON-NOTATION-SCHEMES"
+   ],
+   "variation_note": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      29
+     ],
+     "printed_pages": [
+      21
+     ],
+     "locator": "12-sthana table",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "concept_id": "CON-16-SWARA-NAMES",
+   "term": "Sixteen swara names",
+   "aliases": [],
+   "level": 2,
+   "definition": "Twelve sthānas carry 16 names because four positions have two names each.",
+   "detailed_explanation": "The shared positions are: Chatusruti Rishabham = Suddha Gāndhāram; Sādhārana Gāndhāram = Shatsruti Rishabham; Chatusruti Dhaivatam = Suddha Nishādam; Kaisiki Nishādam = Shatsruti Dhaivatam. The book states that the two names of one position never occur together in the same raga (PDF p.30).",
+   "examples": [],
+   "related_concept_ids": [
+    "CON-SWARA-STHANA",
+    "CON-MELAKARTA"
+   ],
+   "variation_note": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      29,
+      30
+     ],
+     "printed_pages": [
+      21,
+      22
+     ],
+     "locator": "Same-note pairs; '16 swaras'",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "concept_id": "CON-NOTATION-SCHEMES",
+   "term": "Book numbering vs modern numbering of swaras",
+   "aliases": [],
+   "level": 2,
+   "definition": "The book marks swaras 1 (komal, lower) and 2 (teevra, higher). Modern texts number by name: R1 R2 R3, G1 G2 G3, D1 D2 D3, N1 N2 N3.",
+   "detailed_explanation": "Most labels agree, but Ga and Ni do not. Book G1 = Sādhārana Gāndhāram = modern G2. Book G2 = Antara Gāndhāram = modern G3. Book N1 = Kaisiki Nishādam = modern N2. Book N2 = Kākali Nishādam = modern N3. This dataset stores both labels on every swara so the printed text is preserved and pitches are unambiguous.",
+   "examples": [
+    "Malahari avarohanam as printed: Ṡ D1 P M1 G2 R1 S. In modern labels: Ṡ D1 P M1 G3 R1 S."
+   ],
+   "related_concept_ids": [
+    "CON-SWARA-STHANA"
+   ],
+   "variation_note": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      29,
+      30
+     ],
+     "printed_pages": [
+      21,
+      22
+     ],
+     "locator": "Komal/teevra table and note on numbers 1 and 2",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "Mapping table in reference/swaras.json",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "concept_id": "CON-KOMAL-TEEVRA",
+   "term": "Komal and teevra",
+   "aliases": [],
+   "level": 2,
+   "definition": "Komal = the lower variety of a vikriti swara; teevra = the higher variety (terms the book borrows from Hindustani usage).",
+   "detailed_explanation": "The book labels R1, G1, M1, D1, N1 as komal ('Ko') and R2, G2, M2, D2, N2 as teevra ('Thee'). Carnatic texts more often use the names Suddha, Chatusruti, Sādhārana and so on.",
+   "examples": [],
+   "related_concept_ids": [
+    "CON-NOTATION-SCHEMES"
+   ],
+   "variation_note": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      28,
+      29
+     ],
+     "printed_pages": [
+      20,
+      21
+     ],
+     "locator": "Komal or Theevra column",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "concept_id": "CON-ARO-AVA",
+   "term": "Ārōhanam and avarōhanam",
+   "aliases": [
+    "Arohana",
+    "Avarohana",
+    "Arōhanam",
+    "Avarōhanam"
+   ],
+   "level": 2,
+   "definition": "The ascending (ārōhanam) and descending (avarōhanam) order of swaras that a raga uses.",
+   "detailed_explanation": "The book defines them simply as the ascending and descending order of swaras and illustrates them with a staircase diagram (PDF p.30). Every geetham heading in the book prints the raga's ārōhanam and avarōhanam. The two may differ: Malahari omits Ga going up but uses it coming down.",
+   "examples": [
+    "Malahari: S R1 M1 P D1 Ṡ / Ṡ D1 P M1 G2 R1 S (book labels)."
+   ],
+   "related_concept_ids": [
+    "CON-RAGA"
+   ],
+   "variation_note": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      30
+     ],
+     "printed_pages": [
+      22
+     ],
+     "locator": "Definitions and diagram",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      32
+     ],
+     "printed_pages": [
+      24
+     ],
+     "locator": "Malahari header",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "concept_id": "CON-VARISAI",
+   "term": "Varisai",
+   "aliases": [
+    "Varisaigal",
+    "Varisa"
+   ],
+   "level": 2,
+   "definition": "Graded swara exercises sung in a fixed raga and tala to train pitch, voice and rhythm.",
+   "detailed_explanation": "The book's sequence is Sarali (Swarāvali), Jantai, Dhāttu and Upper Sthāyi varisai, all in Māyāmālavagowla and Ādi tala, followed later by Bruga Sādhaka varisai for fast phrases.",
+   "examples": [],
+   "related_concept_ids": [
+    "CON-SARALI",
+    "CON-JANTAI",
+    "CON-DHATTU",
+    "CON-MEL-STHAYI"
+   ],
+   "variation_note": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      9,
+      12,
+      17,
+      19,
+      60
+     ],
+     "printed_pages": [
+      1,
+      4,
+      9,
+      11,
+      52
+     ],
+     "locator": "Lessons 1-4, 11",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "concept_id": "CON-SARALI",
+   "term": "Sarali varisai (Swarāvali)",
+   "aliases": [
+    "Swaravali",
+    "Sarali varisaigal"
+   ],
+   "level": 2,
+   "definition": "Plain swara exercises in straight sequences, the first lessons of Carnatic music.",
+   "detailed_explanation": "The book gives 14 Sarali varisais (PDF pp.9-11). Each is four āvartanams of Ādi tala, rising to tāra Sa and returning.",
+   "examples": [],
+   "related_concept_ids": [
+    "CON-VARISAI"
+   ],
+   "variation_note": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      9,
+      10,
+      11
+     ],
+     "printed_pages": [
+      1,
+      2,
+      3
+     ],
+     "locator": "Lesson 1",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "concept_id": "CON-JANTAI",
+   "term": "Jantai varisai",
+   "aliases": [
+    "Janta varisai"
+   ],
+   "level": 2,
+   "definition": "Exercises in which every swara is sung twice in succession (jantai = pair).",
+   "detailed_explanation": "The second of each pair is articulated with a slight stress, which trains clean repetition. The book gives 9 jantai varisais (PDF pp.12-16) and sings two swaras per akshara as its first kāla.",
+   "examples": [],
+   "related_concept_ids": [
+    "CON-VARISAI"
+   ],
+   "variation_note": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      12,
+      16
+     ],
+     "printed_pages": [
+      4,
+      8
+     ],
+     "locator": "Lesson 2 and three-kala table",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "concept_id": "CON-DHATTU",
+   "term": "Dhāttu varisai",
+   "aliases": [
+    "Datu varisai",
+    "Dhattu varisaigal"
+   ],
+   "level": 2,
+   "definition": "Exercises that skip (leap) between swaras rather than moving step by step.",
+   "detailed_explanation": "Dhāttu means a jump. The book's two dhāttu varisais (PDF pp.17-18) zig-zag through the scale, training accurate intervals.",
+   "examples": [],
+   "related_concept_ids": [
+    "CON-VARISAI"
+   ],
+   "variation_note": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      17,
+      18
+     ],
+     "printed_pages": [
+      9,
+      10
+     ],
+     "locator": "Lesson 3",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "concept_id": "CON-MEL-STHAYI",
+   "term": "Mel sthāyi varisai",
+   "aliases": [
+    "Upper sthayi varisai",
+    "Hechu sthayi varisai"
+   ],
+   "level": 2,
+   "definition": "Exercises that extend into the upper (tāra) octave.",
+   "detailed_explanation": "The book's five Upper Sthāyi varisais (PDF pp.19-20) climb to tāra Ri, Ga, Ma and Pa, building range and control above Sa.",
+   "examples": [],
+   "related_concept_ids": [
+    "CON-STHAYI",
+    "CON-VARISAI"
+   ],
+   "variation_note": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      19,
+      20
+     ],
+     "printed_pages": [
+      11,
+      12
+     ],
+     "locator": "Lesson 4",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "concept_id": "CON-MANDRA-STHAYI",
+   "term": "Mandra sthāyi practice",
+   "aliases": [
+    "Mandra sthayi varisai",
+    "Taggu sthayi"
+   ],
+   "level": 2,
+   "definition": "Exercises in the lower octave, below madhya Sa.",
+   "detailed_explanation": "The book has no separate mandra sthāyi varisai. Many teachers add one to strengthen the lower range. This dataset provides a practice method (not a traditional text) for review.",
+   "examples": [],
+   "related_concept_ids": [
+    "CON-STHAYI"
+   ],
+   "variation_note": null,
+   "source_references": [
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": "Mandra sthayi varisai is common in other syllabi; not in the book.",
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "requires_review"
+  },
+  {
+   "concept_id": "CON-ANGA",
+   "term": "Anga (tala component)",
+   "aliases": [],
+   "level": 2,
+   "definition": "A part of a tala. The book lists six: anudrutam, drutam, laghu, guru, plutam, kākapādam.",
+   "detailed_explanation": "Anudrutam: one beat, 1 akshara (symbol ◡). Drutam: beat and wave, 2 aksharas (O). Laghu: beat plus finger counts, 4 aksharas in chatusra jathi (|). Guru: 8 aksharas (8). Plutam: 12 (8 with a mark). Kākapādam: 16 (+). Only the first three occur in the Saptha talas.",
+   "examples": [],
+   "related_concept_ids": [
+    "CON-LAGHU",
+    "CON-DRUTAM",
+    "CON-ANUDRUTAM"
+   ],
+   "variation_note": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      21
+     ],
+     "printed_pages": [
+      13
+     ],
+     "locator": "Lesson 5: six angas",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "concept_id": "CON-LAGHU",
+   "term": "Laghu",
+   "aliases": [],
+   "level": 2,
+   "definition": "The variable anga: a beat followed by finger counts. Its length depends on the jathi (3, 4, 5, 7 or 9 aksharas).",
+   "detailed_explanation": "The book describes a beat and three finger counts starting from the little finger for the 4-akshara laghu. Symbol: | (written 1 in tala formulae, with the jathi count as subscript, e.g. 1₄).",
+   "examples": [],
+   "related_concept_ids": [
+    "CON-JATHI",
+    "CON-ANGA"
+   ],
+   "variation_note": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      21,
+      22
+     ],
+     "printed_pages": [
+      13,
+      14
+     ],
+     "locator": "Laghu definition and jathis",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "concept_id": "CON-DRUTAM",
+   "term": "Drutam",
+   "aliases": [],
+   "level": 2,
+   "definition": "A two-akshara anga: a beat and a wave of the hand. Symbol O (written 0₂).",
+   "detailed_explanation": null,
+   "examples": [],
+   "related_concept_ids": [
+    "CON-ANGA"
+   ],
+   "variation_note": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      21
+     ],
+     "printed_pages": [
+      13
+     ],
+     "locator": "Drutam definition",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "concept_id": "CON-ANUDRUTAM",
+   "term": "Anudrutam",
+   "aliases": [],
+   "level": 2,
+   "definition": "A one-akshara anga: a single beat. Symbol ◡ (written U₁ in the 35-tala headings).",
+   "detailed_explanation": "It occurs in Jhampa tala.",
+   "examples": [],
+   "related_concept_ids": [
+    "CON-ANGA"
+   ],
+   "variation_note": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      21,
+      75
+     ],
+     "printed_pages": [
+      13,
+      67
+     ],
+     "locator": "Anudrutam definition; Jhampa headings",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "concept_id": "CON-JATHI",
+   "term": "Jathi (laghu class)",
+   "aliases": [
+    "Jati",
+    "Jāthi"
+   ],
+   "level": 2,
+   "definition": "The class of laghu that fixes its count: Tisra 3, Chatusra 4, Khanda 5, Misra 7, Sankeerna 9.",
+   "detailed_explanation": "The book notes that a laghu is taken as chatusra unless stated otherwise. Combining 7 talas with 5 jathis gives 35 talas.",
+   "examples": [],
+   "related_concept_ids": [
+    "CON-LAGHU",
+    "CON-35-TALAS"
+   ],
+   "variation_note": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      21,
+      22
+     ],
+     "printed_pages": [
+      13,
+      14
+     ],
+     "locator": "Five jathis",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "concept_id": "CON-SAPTA-TALAS",
+   "term": "Saptha talas",
+   "aliases": [
+    "Suladi sapta talas",
+    "Saptha Thalas"
+   ],
+   "level": 2,
+   "definition": "The seven basic talas: Dhruva (1 0 1 1), Matya (1 0 1), Rūpaka (0 1), Jhampa (1 ◡ 0), Triputa (1 0 0), Ata (1 1 0 0), Eka (1).",
+   "detailed_explanation": "Here 1 = laghu, 0 = drutam, ◡ = anudrutam. With chatusra laghu, Dhruva has 4+2+4+4 = 14 aksharas (worked example in the book).",
+   "examples": [],
+   "related_concept_ids": [
+    "CON-35-TALAS"
+   ],
+   "variation_note": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      21,
+      22
+     ],
+     "printed_pages": [
+      13,
+      14
+     ],
+     "locator": "Saptha talas and worked example",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "concept_id": "CON-35-TALAS",
+   "term": "35 talas",
+   "aliases": [],
+   "level": 5,
+   "definition": "The 7 Saptha talas × 5 jathis. Each has a traditional name (e.g. Dhruva: Mani, Sama, Pramāna, Poorna, Bhuvana).",
+   "detailed_explanation": "The book prints an alankaram in each of the 35 talas with its name and akshara formula (PDF pp.70-79). Eka tala's tisra form carries no name in the book.",
+   "examples": [],
+   "related_concept_ids": [
+    "CON-SAPTA-TALAS",
+    "CON-JATHI"
+   ],
+   "variation_note": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      70,
+      79
+     ],
+     "printed_pages": [
+      62,
+      71
+     ],
+     "locator": "35 Alankaras",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "concept_id": "CON-ALANKARAM",
+   "term": "Alankāram",
+   "aliases": [
+    "Alankara",
+    "Alankaras"
+   ],
+   "level": 2,
+   "definition": "Swara exercises set to each of the Saptha talas, sung in three speeds and in different ragas.",
+   "detailed_explanation": "The book's Lesson 6 gives one alankaram for each Saptha tala in Māyāmālavagowla, and closes with the instruction to sing them in three kālas and in different ragas (PDF p.27).",
+   "examples": [],
+   "related_concept_ids": [
+    "CON-SAPTA-TALAS"
+   ],
+   "variation_note": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      22,
+      27
+     ],
+     "printed_pages": [
+      14,
+      19
+     ],
+     "locator": "Lesson 6",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "concept_id": "CON-RAGA",
+   "term": "Raga",
+   "aliases": [],
+   "level": 3,
+   "definition": "A melodic framework: a set of swaras with characteristic ascent, descent, phrases, ornaments and mood.",
+   "detailed_explanation": "The book defines raga as 'the combination of appropriate swaras in the Arohana and Avarohana' (PDF p.30). That is the starting point, not the whole definition: two ragas can share a scale and still differ in their typical phrases and gamakas. Learn a raga through its compositions as well as its scale.",
+   "examples": [],
+   "related_concept_ids": [
+    "CON-ARO-AVA",
+    "CON-JANAKA-JANYA",
+    "CON-GAMAKA"
+   ],
+   "variation_note": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      30
+     ],
+     "printed_pages": [
+      22
+     ],
+     "locator": "Raga definition",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": "Phrases, gamaka and mood as raga identity",
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "concept_id": "CON-MELAKARTA",
+   "term": "Melakarta",
+   "aliases": [
+    "Mela",
+    "Mēlakartha",
+    "Janaka raga"
+   ],
+   "level": 3,
+   "definition": "A parent scale using all seven swaras, one form of each, in strict ascending and descending order. There are 72.",
+   "detailed_explanation": "The 72 come from combining 6 Ri-Ga pairs × 6 Da-Ni pairs × 2 Ma. Melas 1-36 use Suddha Madhyamam; 37-72 use Prati Madhyamam. The book lists all 72 names (PDF p.8); their swaras are computed in this dataset from the standard rule.",
+   "examples": [
+    "Mela 15 Māyāmālavagowla; mela 29 Dheerasankarābharanam; mela 65 Mēchakalyāni."
+   ],
+   "related_concept_ids": [
+    "CON-JANAKA-JANYA",
+    "CON-CHAKRA"
+   ],
+   "variation_note": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      8
+     ],
+     "printed_pages": [],
+     "locator": "Melakartha Ragas list",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "Swaras computed with the standard 6x6x2 rule",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "concept_id": "CON-CHAKRA",
+   "term": "Chakra",
+   "aliases": [],
+   "level": 3,
+   "definition": "A group of six consecutive melakartas sharing the same Ri-Ga and Ma. There are 12 chakras.",
+   "detailed_explanation": "Chakra names (Indu, Nētra, Agni, Vēda, Bāna, Rutu, Rishi, Vasu, Brahma, Disi, Rudra, Āditya) relate to the numbers 1-12. Within a chakra the six melas differ only in Da-Ni.",
+   "examples": [],
+   "related_concept_ids": [
+    "CON-MELAKARTA"
+   ],
+   "variation_note": null,
+   "source_references": [
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": "Not in the book.",
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "requires_review"
+  },
+  {
+   "concept_id": "CON-KATAPAYADI",
+   "term": "Katapayādi rule",
+   "aliases": [],
+   "level": 3,
+   "definition": "A traditional code in which the first two syllables of a melakarta name give its number.",
+   "detailed_explanation": "Consonants map to digits; the first two are read in reverse. Example: Mā-yā → ma = 5, ya = 1 → reversed 15. It works for the Govindāchārya names used in the book's list.",
+   "examples": [
+    "Mā-yā-mālavagowla → 15; Kha-ra-harapriya → 22."
+   ],
+   "related_concept_ids": [
+    "CON-MELAKARTA"
+   ],
+   "variation_note": null,
+   "source_references": [
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": "Not in the book.",
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "requires_review"
+  },
+  {
+   "concept_id": "CON-JANAKA-JANYA",
+   "term": "Janaka and janya ragas",
+   "aliases": [],
+   "level": 3,
+   "definition": "Janaka = parent (melakarta) raga; janya = raga derived from a parent, usually by omitting or reordering swaras.",
+   "detailed_explanation": "Each geetham heading in the book says e.g. '15th Mela Janyam' (Malahari) or simply '65th Mēlam' (Kalyāni is itself a melakarta).",
+   "examples": [],
+   "related_concept_ids": [
+    "CON-MELAKARTA",
+    "CON-JANYA-TYPES"
+   ],
+   "variation_note": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      32,
+      38
+     ],
+     "printed_pages": [
+      24,
+      30
+     ],
+     "locator": "Geetham headers",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "concept_id": "CON-JANYA-TYPES",
+   "term": "Classes of janya ragas",
+   "aliases": [],
+   "level": 3,
+   "definition": "Varja (some swaras omitted), vakra (zig-zag order), upānga (only parent's swaras), bhāshānga (adds an outside swara).",
+   "detailed_explanation": "Omitted-note ragas are named by count: audava (5 swaras), shādava (6), sampoorna (7). Mōhana is audava in both directions; Malahari is audava-shādava; Kāmās has a vakra ārōhanam (S M G M P ...).",
+   "examples": [],
+   "related_concept_ids": [
+    "CON-JANAKA-JANYA"
+   ],
+   "variation_note": null,
+   "source_references": [
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": "Classification not in the book; ragas from book headers.",
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "requires_review"
+  },
+  {
+   "concept_id": "CON-GEETHAM",
+   "term": "Geetham",
+   "aliases": [
+    "Geetha",
+    "Githa"
+   ],
+   "level": 3,
+   "definition": "A short, simple song in a raga and tala, usually sung straight through with one syllable per swara and few ornaments.",
+   "detailed_explanation": "Geethams are the first songs with lyrics (sahityam) a student learns. They introduce raga phrases. The book gives 13 geethams and one lakshana geetham.",
+   "examples": [],
+   "related_concept_ids": [
+    "CON-SAHITYAM",
+    "CON-LAKSHANA-GEETHAM"
+   ],
+   "variation_note": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      32,
+      49
+     ],
+     "printed_pages": [
+      24,
+      41
+     ],
+     "locator": "Lesson 8",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "concept_id": "CON-LAKSHANA-GEETHAM",
+   "term": "Lakshana geetham",
+   "aliases": [],
+   "level": 3,
+   "definition": "A geetham whose words describe the features (lakshana) of a raga or of music theory.",
+   "detailed_explanation": "The book's lakshana geetham 'Sree Nātha Guruchē' (Hari Kēdāragowla) names many ragas in its text. The book notes it is really an instrumental piece in tāra sthāyi, printed in madhya sthāyi for easier singing (PDF p.69).",
+   "examples": [],
+   "related_concept_ids": [
+    "CON-GEETHAM"
+   ],
+   "variation_note": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      47,
+      69
+     ],
+     "printed_pages": [
+      39,
+      61
+     ],
+     "locator": "Lakshana Geetham and note",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "concept_id": "CON-SAHITYAM",
+   "term": "Sahityam",
+   "aliases": [
+    "Sahitya",
+    "Sahithya",
+    "Lyrics"
+   ],
+   "level": 3,
+   "definition": "The words (lyrics) of a composition, sung to the notated swaras.",
+   "detailed_explanation": "In notation, sahityam is printed under the swaras, one syllable per swara or akshara. A '-' under a swara means the previous syllable continues.",
+   "examples": [],
+   "related_concept_ids": [
+    "CON-GEETHAM"
+   ],
+   "variation_note": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      31
+     ],
+     "printed_pages": [
+      23
+     ],
+     "locator": "Hyphen with sahithyas indicates continuation",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "concept_id": "CON-SWARAJATHI",
+   "term": "Swarajathi",
+   "aliases": [
+    "Swarajati"
+   ],
+   "level": 3,
+   "definition": "A composition with pallavi (and sometimes anupallavi) and several charanams, each charanam sung first in swaras and then with sahityam.",
+   "detailed_explanation": "Swarajathis come after geethams and are longer and more varied in rhythm. The book gives three, in Bilahari, Kāmās and Ānanda Bhairavi.",
+   "examples": [],
+   "related_concept_ids": [
+    "CON-PALLAVI",
+    "CON-CHARANAM"
+   ],
+   "variation_note": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      49,
+      55
+     ],
+     "printed_pages": [
+      41,
+      47
+     ],
+     "locator": "Lesson 9",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": "Performance practice of singing swara then sahitya",
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "concept_id": "CON-JATHISWARAM",
+   "term": "Jathiswaram",
+   "aliases": [
+    "Jatiswaram"
+   ],
+   "level": 3,
+   "definition": "A composition sung entirely in swaras (no lyrics), with pallavi and charanams; widely used in Bharatanatyam.",
+   "detailed_explanation": "The book has no jathiswaram. It is listed so the curriculum is complete; notation must come from another source.",
+   "examples": [],
+   "related_concept_ids": [
+    "CON-SWARAJATHI"
+   ],
+   "variation_note": null,
+   "source_references": [
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": "Not in the book.",
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "requires_review"
+  },
+  {
+   "concept_id": "CON-NOTTUSWARAM",
+   "term": "Nottuswaram (Note)",
+   "aliases": [
+    "Notes",
+    "Nottu swaram"
+   ],
+   "level": 3,
+   "definition": "Short pieces by Muthuswami Dikshitar set to Western-style tunes, in Sankarābharanam with Sanskrit lyrics.",
+   "detailed_explanation": "The book calls them 'Notes' and gives five, all in Sankarābharanam. Each carries the composer's 'Guruguha' signature in its text. Their straightforward melodies make them good early songs.",
+   "examples": [],
+   "related_concept_ids": [
+    "CON-MUDRA"
+   ],
+   "variation_note": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      56,
+      59
+     ],
+     "printed_pages": [
+      48,
+      51
+     ],
+     "locator": "Lesson 10; Guruguha mudra in sahityam",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": "Western-tune origin",
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "concept_id": "CON-MUDRA",
+   "term": "Mudra (composer's signature)",
+   "aliases": [],
+   "level": 3,
+   "definition": "A word or phrase in the lyrics that identifies the composer.",
+   "detailed_explanation": "Examples in the book: 'Purandara Vitala' (Purandara Dāsa) in Geethams 3 and 4; 'Guruguha' (Muthuswami Dikshitar) in Notes 1-5; 'Chinnikrishnu' in the fifth charanam of the Kāmās swarajathi.",
+   "examples": [],
+   "related_concept_ids": [
+    "CON-NOTTUSWARAM"
+   ],
+   "variation_note": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      34,
+      36,
+      54,
+      56
+     ],
+     "printed_pages": [
+      26,
+      28,
+      46,
+      48
+     ],
+     "locator": "Sahitya text",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": "Mudra-composer associations",
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "concept_id": "CON-PALLAVI",
+   "term": "Pallavi",
+   "aliases": [],
+   "level": 3,
+   "definition": "The opening section of a composition, which returns after each later section.",
+   "detailed_explanation": "In the book, a return is printed as the first syllable in brackets, e.g. '(Rā)' after a charanam means: go back to the pallavi beginning 'Rā'.",
+   "examples": [],
+   "related_concept_ids": [
+    "CON-ANUPALLAVI",
+    "CON-CHARANAM"
+   ],
+   "variation_note": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      49,
+      50
+     ],
+     "printed_pages": [
+      41,
+      42
+     ],
+     "locator": "Swarajathi 1 Pallavi and (Rā) markers",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "concept_id": "CON-ANUPALLAVI",
+   "term": "Anupallavi",
+   "aliases": [],
+   "level": 3,
+   "definition": "The second section of a composition, usually rising to a higher register, sung after the pallavi.",
+   "detailed_explanation": null,
+   "examples": [],
+   "related_concept_ids": [
+    "CON-PALLAVI"
+   ],
+   "variation_note": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      54
+     ],
+     "printed_pages": [
+      46
+     ],
+     "locator": "Swarajathi 3 Anupallavi",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "concept_id": "CON-CHARANAM",
+   "term": "Charanam",
+   "aliases": [],
+   "level": 3,
+   "definition": "A later section of a composition (there may be several), each usually followed by a return to the pallavi.",
+   "detailed_explanation": null,
+   "examples": [],
+   "related_concept_ids": [
+    "CON-PALLAVI"
+   ],
+   "variation_note": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      50,
+      53
+     ],
+     "printed_pages": [
+      42,
+      45
+     ],
+     "locator": "Swarajathi charanams",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "concept_id": "CON-GATI",
+   "term": "Gati (nadai)",
+   "aliases": [
+    "Nadai",
+    "Gathi"
+   ],
+   "level": 3,
+   "definition": "The subdivision of each beat: tisra (3), chatusra (4), khanda (5), misra (7) or sankeerna (9) units per beat.",
+   "detailed_explanation": "The book marks 'Ādi Thālam Thisragathi' for Notes 3 and 5 (three swaras per akshara) and 'Kanda Gathi' for the fifth charanam of the Kāmās swarajathi (five per akshara).",
+   "examples": [],
+   "related_concept_ids": [
+    "CON-TALA",
+    "CON-JATHI"
+   ],
+   "variation_note": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      58,
+      59,
+      53
+     ],
+     "printed_pages": [
+      50,
+      51,
+      45
+     ],
+     "locator": "Thisragathi, Kanda Gathi headings",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "concept_id": "CON-GAMAKA",
+   "term": "Gamaka",
+   "aliases": [
+    "Gamakam"
+   ],
+   "level": 3,
+   "definition": "Ornamentation of a swara: oscillation, slide or inflection that gives a raga its character.",
+   "detailed_explanation": "Written notation in the book does not mark gamakas. The Bruga sādhaka varisais (PDF pp.60-63) train the fast, agile movements that underlie many gamakas. Ten classical types (dasavidha gamakas) are named in theory texts; teachers today often emphasise kampita (oscillation), jāru (slide), sphurita and nokku.",
+   "examples": [],
+   "related_concept_ids": [
+    "CON-BRIGA"
+   ],
+   "variation_note": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      60,
+      63
+     ],
+     "printed_pages": [
+      52,
+      55
+     ],
+     "locator": "Bruga varisai purpose",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": "Gamaka taxonomy",
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "requires_review"
+  },
+  {
+   "concept_id": "CON-BRIGA",
+   "term": "Briga (bruga)",
+   "aliases": [
+    "Bruga",
+    "Brika"
+   ],
+   "level": 3,
+   "definition": "Fast, crisp clusters of swaras that add brilliance to a phrase.",
+   "detailed_explanation": "The book's Bruga Sādhaka varisais (Lesson 11) are to be practised slowly then faster, in akāram, in Māyāmālavagowla, Kalyāni, Sankarābharanam, Kharaharapriya, Tōdi and other sampoorna ragas.",
+   "examples": [],
+   "related_concept_ids": [
+    "CON-GAMAKA",
+    "CON-AKARAM"
+   ],
+   "variation_note": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      60,
+      63
+     ],
+     "printed_pages": [
+      52,
+      55
+     ],
+     "locator": "Lesson 11 and closing instruction",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "concept_id": "CON-AKARAM",
+   "term": "Akāram",
+   "aliases": [
+    "Akara"
+   ],
+   "level": 2,
+   "definition": "Singing on the open vowel 'a' instead of swara names or words.",
+   "detailed_explanation": "Akāram builds an even, open tone and is how the book asks students to practise bruga varisais.",
+   "examples": [],
+   "related_concept_ids": [
+    "CON-BRIGA"
+   ],
+   "variation_note": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      63
+     ],
+     "printed_pages": [
+      55
+     ],
+     "locator": "'sung ... in Akara'",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "concept_id": "CON-VARNAM",
+   "term": "Varnam",
+   "aliases": [],
+   "level": 3,
+   "definition": "A composition bridging exercises and concert music, with pūrvāngam (pallavi, anupallavi, muktāyi swaram) and uttarāngam (charanam and chittaswarams).",
+   "detailed_explanation": "Tāna varnams are sung with swaras and sahityam and are usually in Ādi or Ata tala. They train raga phrases at two speeds and are commonly sung at the start of concerts. The book stops before varnams.",
+   "examples": [],
+   "related_concept_ids": [
+    "CON-SWARAJATHI"
+   ],
+   "variation_note": null,
+   "source_references": [
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": "Not in the book.",
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "requires_review"
+  },
+  {
+   "concept_id": "CON-KRITI",
+   "term": "Kriti",
+   "aliases": [
+    "Krithi",
+    "Keerthana"
+   ],
+   "level": 4,
+   "definition": "The main concert composition form, usually in pallavi, anupallavi and charanam(s), emphasising both melody and lyrics.",
+   "detailed_explanation": "Kritis may include sangatis (developing variations of a line), chittaswaram and other passages. Most of the concert repertoire of Tyagaraja, Dikshitar and Syama Sastri is kritis.",
+   "examples": [],
+   "related_concept_ids": [
+    "CON-SANGATI",
+    "CON-PALLAVI"
+   ],
+   "variation_note": null,
+   "source_references": [
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": "Not in the book.",
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "requires_review"
+  },
+  {
+   "concept_id": "CON-SANGATI",
+   "term": "Sangati",
+   "aliases": [
+    "Sangathi"
+   ],
+   "level": 4,
+   "definition": "A composed variation of a line in a kriti, each repetition adding ornaments or new phrases.",
+   "detailed_explanation": null,
+   "examples": [],
+   "related_concept_ids": [
+    "CON-KRITI"
+   ],
+   "variation_note": null,
+   "source_references": [
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": null,
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "requires_review"
+  },
+  {
+   "concept_id": "CON-CHITTASWARAM",
+   "term": "Chittaswaram",
+   "aliases": [],
+   "level": 4,
+   "definition": "A pre-composed passage of swaras attached to a kriti or varnam, usually sung after the anupallavi or charanam.",
+   "detailed_explanation": null,
+   "examples": [],
+   "related_concept_ids": [
+    "CON-KRITI"
+   ],
+   "variation_note": null,
+   "source_references": [
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": null,
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "requires_review"
+  },
+  {
+   "concept_id": "CON-MANODHARMA",
+   "term": "Manodharma sangeetham",
+   "aliases": [
+    "Manodharma"
+   ],
+   "level": 4,
+   "definition": "Creative improvisation within a raga and tala: ālāpana, tānam, niraval and kalpanaswaram.",
+   "detailed_explanation": "Improvisation draws on everything learnt in exercises and compositions. It is not free invention: it must stay within the raga's grammar and the tala.",
+   "examples": [],
+   "related_concept_ids": [
+    "CON-ALAPANA",
+    "CON-NIRAVAL",
+    "CON-KALPANASWARAM",
+    "CON-TANAM"
+   ],
+   "variation_note": null,
+   "source_references": [
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": null,
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "requires_review"
+  },
+  {
+   "concept_id": "CON-ALAPANA",
+   "term": "Ālāpana",
+   "aliases": [
+    "Alapana",
+    "Raga alapana"
+   ],
+   "level": 4,
+   "definition": "Unmetred improvisation that unfolds a raga, sung on vowels and syllables without tala.",
+   "detailed_explanation": "It typically starts in the lower-middle range, explores characteristic phrases, rises to the upper range and returns.",
+   "examples": [],
+   "related_concept_ids": [
+    "CON-MANODHARMA"
+   ],
+   "variation_note": null,
+   "source_references": [
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": null,
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "requires_review"
+  },
+  {
+   "concept_id": "CON-NIRAVAL",
+   "term": "Niraval",
+   "aliases": [
+    "Neraval"
+   ],
+   "level": 4,
+   "definition": "Improvised melodic variations on one line of a composition's lyrics, keeping the words in place in the tala.",
+   "detailed_explanation": null,
+   "examples": [],
+   "related_concept_ids": [
+    "CON-MANODHARMA"
+   ],
+   "variation_note": null,
+   "source_references": [
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": null,
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "requires_review"
+  },
+  {
+   "concept_id": "CON-KALPANASWARAM",
+   "term": "Kalpanaswaram",
+   "aliases": [
+    "Swarakalpana",
+    "Kalpana swaram"
+   ],
+   "level": 4,
+   "definition": "Improvised swara passages sung in tala, each ending by landing on a chosen point (eduppu) of the composition's line.",
+   "detailed_explanation": "Beginners start with short passages of half or one āvartanam ending on the line's starting point; advanced singers build long passages ending in a korvai.",
+   "examples": [],
+   "related_concept_ids": [
+    "CON-EDUPPU",
+    "CON-KORVAI"
+   ],
+   "variation_note": null,
+   "source_references": [
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": null,
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "requires_review"
+  },
+  {
+   "concept_id": "CON-EDUPPU",
+   "term": "Eduppu",
+   "aliases": [
+    "Graham"
+   ],
+   "level": 4,
+   "definition": "The point in the tala cycle where a line or composition starts: on the beat (samam), before it (atīta) or after it (anāgata).",
+   "detailed_explanation": null,
+   "examples": [],
+   "related_concept_ids": [
+    "CON-KALPANASWARAM"
+   ],
+   "variation_note": null,
+   "source_references": [
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": null,
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "requires_review"
+  },
+  {
+   "concept_id": "CON-KORVAI",
+   "term": "Korvai",
+   "aliases": [],
+   "level": 5,
+   "definition": "A rhythmic-melodic pattern repeated (often three times) to end a passage exactly on a target point in the tala.",
+   "detailed_explanation": null,
+   "examples": [],
+   "related_concept_ids": [
+    "CON-KALPANASWARAM"
+   ],
+   "variation_note": null,
+   "source_references": [
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": null,
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "requires_review"
+  },
+  {
+   "concept_id": "CON-TANAM",
+   "term": "Tānam",
+   "aliases": [
+    "Thanam"
+   ],
+   "level": 5,
+   "definition": "Rhythmic improvisation of a raga on syllables such as 'ta', 'nam', 'tom', with pulse but without tala.",
+   "detailed_explanation": null,
+   "examples": [],
+   "related_concept_ids": [
+    "CON-RTP"
+   ],
+   "variation_note": null,
+   "source_references": [
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": null,
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "requires_review"
+  },
+  {
+   "concept_id": "CON-RTP",
+   "term": "Ragam-tānam-pallavi",
+   "aliases": [
+    "RTP"
+   ],
+   "level": 5,
+   "definition": "The extended concert centrepiece: ālāpana, then tānam, then a single-line pallavi developed with niraval, tri-speed and kalpanaswaram.",
+   "detailed_explanation": null,
+   "examples": [],
+   "related_concept_ids": [
+    "CON-TANAM",
+    "CON-ALAPANA"
+   ],
+   "variation_note": null,
+   "source_references": [
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": null,
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "requires_review"
+  },
+  {
+   "concept_id": "CON-ALLIED-RAGAS",
+   "term": "Allied ragas",
+   "aliases": [],
+   "level": 5,
+   "definition": "Ragas that share most swaras but differ in phrases or one swara, which must be kept distinct.",
+   "detailed_explanation": "Example from the book's own repertoire: Malahari and Sāvēri use the same mela-15 swaras in ārōhanam (S R1 M1 P D1 Ṡ) but differ in avarōhanam (Sāvēri adds Ni, book N2 = Kākali) and in character.",
+   "examples": [],
+   "related_concept_ids": [
+    "CON-RAGA"
+   ],
+   "variation_note": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      32,
+      39
+     ],
+     "printed_pages": [
+      24,
+      31
+     ],
+     "locator": "Malahari and Saveri headers",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": "Allied raga concept",
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "requires_review"
+  },
+  {
+   "concept_id": "CON-CONCERT-FORMAT",
+   "term": "Carnatic concert format",
+   "aliases": [],
+   "level": 5,
+   "definition": "The customary order of a concert: varnam, short pieces, a main kriti with ālāpana, niraval and swaras, often an RTP, then lighter pieces.",
+   "detailed_explanation": "Order and items vary by artist and occasion.",
+   "examples": [],
+   "related_concept_ids": [
+    "CON-RTP"
+   ],
+   "variation_note": null,
+   "source_references": [
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": null,
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "requires_review"
+  }
+ ]
+}

@@ -1,0 +1,725 @@
+{
+ "level": 4,
+ "name": "Upper Intermediate",
+ "question_count": 21,
+ "module_quizzes": [
+  {
+   "quiz_id": "QUIZ-M16",
+   "module_id": "M16",
+   "title": "Kriti — module quiz",
+   "question_ids": [
+    "Q-L4-M16-001-01",
+    "Q-L4-M16-001-02",
+    "Q-L4-M16-002-01",
+    "Q-L4-M16-002-02",
+    "Q-L4-M16-003-01",
+    "Q-L4-M16-003-02",
+    "Q-L4-M16-004-01",
+    "Q-L4-M16-005-01"
+   ],
+   "pass_mark_percent": 70
+  },
+  {
+   "quiz_id": "QUIZ-M17",
+   "module_id": "M17",
+   "title": "Manodharma foundations — module quiz",
+   "question_ids": [
+    "Q-L4-M17-001-01",
+    "Q-L4-M17-001-02",
+    "Q-L4-M17-002-01",
+    "Q-L4-M17-002-02",
+    "Q-L4-M17-003-01",
+    "Q-L4-M17-003-02",
+    "Q-L4-M17-004-01",
+    "Q-L4-M17-004-02",
+    "Q-L4-M17-005-01",
+    "Q-L4-M17-005-02",
+    "Q-L4-M17-005-03",
+    "Q-L4-M17-005-04",
+    "Q-L4-M17-005-05"
+   ],
+   "pass_mark_percent": 70
+  }
+ ],
+ "questions": [
+  {
+   "question_id": "Q-L4-M16-001-01",
+   "lesson_id": "LSN-L4-M16-001",
+   "module_id": "M16",
+   "level": 4,
+   "question_type": "arrange",
+   "difficulty": "easy",
+   "prompt": "Arrange the usual sections of a kriti.",
+   "options": null,
+   "match_pairs": null,
+   "answer": [
+    "Pallavi",
+    "Anupallavi",
+    "Charanam"
+   ],
+   "explanation": "Standard order.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": null,
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "requires_review"
+  },
+  {
+   "question_id": "Q-L4-M16-001-02",
+   "lesson_id": "LSN-L4-M16-001",
+   "module_id": "M16",
+   "level": 4,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "Which statement best describes 'Kriti'?",
+   "options": [
+    "A composition sung entirely in swaras (no lyrics), with pallavi and charanams; widely used in Bharatanatyam.",
+    "A traditional code in which the first two syllables of a melakarta name give its number.",
+    "Improvised melodic variations on one line of a composition's lyrics, keeping the words in place in the tala.",
+    "The main concert composition form, usually in pallavi, anupallavi and charanam(s), emphasising both melody and lyrics."
+   ],
+   "match_pairs": null,
+   "answer": "The main concert composition form, usually in pallavi, anupallavi and charanam(s), emphasising both melody and lyrics.",
+   "explanation": "Kritis may include sangatis (developing variations of a line), chittaswaram and other passages. Most of the concert repertoire of Tyagaraja, Dikshitar and Syama Sastri is kritis.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": "Not in the book.",
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "requires_review"
+  },
+  {
+   "question_id": "Q-L4-M16-002-01",
+   "lesson_id": "LSN-L4-M16-002",
+   "module_id": "M16",
+   "level": 4,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "What is a sangati?",
+   "options": [
+    "An improvised swara passage",
+    "A composed variation of a line, adding ornament or phrase each time",
+    "A percussion solo",
+    "A tala anga"
+   ],
+   "match_pairs": null,
+   "answer": "A composed variation of a line, adding ornament or phrase each time",
+   "explanation": "Sangatis develop a line step by step.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": null,
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "requires_review"
+  },
+  {
+   "question_id": "Q-L4-M16-002-02",
+   "lesson_id": "LSN-L4-M16-002",
+   "module_id": "M16",
+   "level": 4,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "Which statement best describes 'Sangati'?",
+   "options": [
+    "A composed variation of a line in a kriti, each repetition adding ornaments or new phrases.",
+    "Concert music: compositions and improvisation presented to an audience, such as kritis, varnams, ālāpana and kalpanaswaram.",
+    "Fast, crisp clusters of swaras that add brilliance to a phrase.",
+    "Improvised melodic variations on one line of a composition's lyrics, keeping the words in place in the tala."
+   ],
+   "match_pairs": null,
+   "answer": "A composed variation of a line in a kriti, each repetition adding ornaments or new phrases.",
+   "explanation": "A composed variation of a line in a kriti, each repetition adding ornaments or new phrases.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": null,
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "requires_review"
+  },
+  {
+   "question_id": "Q-L4-M16-003-01",
+   "lesson_id": "LSN-L4-M16-003",
+   "module_id": "M16",
+   "level": 4,
+   "question_type": "true_false",
+   "difficulty": "easy",
+   "prompt": "A chittaswaram is pre-composed, not improvised.",
+   "options": [
+    "true",
+    "false"
+   ],
+   "match_pairs": null,
+   "answer": "true",
+   "explanation": "Chittaswarams are fixed swara passages.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": null,
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "requires_review"
+  },
+  {
+   "question_id": "Q-L4-M16-003-02",
+   "lesson_id": "LSN-L4-M16-003",
+   "module_id": "M16",
+   "level": 4,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "Which statement best describes 'Chittaswaram'?",
+   "options": [
+    "A composition bridging exercises and concert music, with pūrvāngam (pallavi, anupallavi, muktāyi swaram) and uttarāngam (charanam and chittaswarams).",
+    "A pre-composed passage of swaras attached to a kriti or varnam, usually sung after the anupallavi or charanam.",
+    "Creative improvisation within a raga and tala: ālāpana, tānam, niraval and kalpanaswaram.",
+    "The 7 Saptha talas × 5 jathis. Each has a traditional name (e.g. Dhruva: Mani, Sama, Pramāna, Poorna, Bhuvana)."
+   ],
+   "match_pairs": null,
+   "answer": "A pre-composed passage of swaras attached to a kriti or varnam, usually sung after the anupallavi or charanam.",
+   "explanation": "A pre-composed passage of swaras attached to a kriti or varnam, usually sung after the anupallavi or charanam.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": null,
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "requires_review"
+  },
+  {
+   "question_id": "Q-L4-M16-004-01",
+   "lesson_id": "LSN-L4-M16-004",
+   "module_id": "M16",
+   "level": 4,
+   "question_type": "conceptual",
+   "difficulty": "medium",
+   "prompt": "In Geetham 12, the meaning describes the goddess's eyes several times. How could this guide phrasing?",
+   "options": null,
+   "match_pairs": null,
+   "answer": "Give gentle emphasis and clear pronunciation to the words naming the eyes (akshi)",
+   "explanation": "Linking meaning to emphasis is a core interpretive skill.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      68
+     ],
+     "printed_pages": [
+      60
+     ],
+     "locator": "Meaning of Geetham 12",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Teaching method",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L4-M16-005-01",
+   "lesson_id": "LSN-L4-M16-005",
+   "module_id": "M16",
+   "level": 4,
+   "question_type": "arrange",
+   "difficulty": "medium",
+   "prompt": "Arrange the steps for learning a kriti.",
+   "options": null,
+   "match_pairs": null,
+   "answer": [
+    "Listen to a reference",
+    "Learn pallavi with sangatis",
+    "Learn anupallavi",
+    "Learn charanam",
+    "Record and compare"
+   ],
+   "explanation": "A practical sequence.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Teaching method",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    }
+   ],
+   "verification_status": "requires_review"
+  },
+  {
+   "question_id": "Q-L4-M17-001-01",
+   "lesson_id": "LSN-L4-M17-001",
+   "module_id": "M17",
+   "level": 4,
+   "question_type": "match",
+   "difficulty": "medium",
+   "prompt": "Match the improvisation to its feature.",
+   "options": null,
+   "match_pairs": [
+    [
+     "Ālāpana",
+     "no tala"
+    ],
+    [
+     "Niraval",
+     "keeps the lyric"
+    ],
+    [
+     "Kalpanaswaram",
+     "swara syllables in tala"
+    ],
+    [
+     "Tānam",
+     "rhythmic syllables without tala"
+    ]
+   ],
+   "answer": {
+    "Ālāpana": "no tala",
+    "Niraval": "keeps the lyric",
+    "Kalpanaswaram": "swara syllables in tala",
+    "Tānam": "rhythmic syllables without tala"
+   },
+   "explanation": "Standard definitions.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": null,
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "requires_review"
+  },
+  {
+   "question_id": "Q-L4-M17-001-02",
+   "lesson_id": "LSN-L4-M17-001",
+   "module_id": "M17",
+   "level": 4,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "Which statement best describes 'Manodharma sangeetham'?",
+   "options": [
+    "A rhythmic-melodic pattern repeated (often three times) to end a passage exactly on a target point in the tala.",
+    "Creative improvisation within a raga and tala: ālāpana, tānam, niraval and kalpanaswaram.",
+    "Ragas that share most swaras but differ in phrases or one swara, which must be kept distinct.",
+    "Rhythmic improvisation of a raga on syllables such as 'ta', 'nam', 'tom', with pulse but without tala."
+   ],
+   "match_pairs": null,
+   "answer": "Creative improvisation within a raga and tala: ālāpana, tānam, niraval and kalpanaswaram.",
+   "explanation": "Improvisation draws on everything learnt in exercises and compositions. It is not free invention: it must stay within the raga's grammar and the tala.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": null,
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "requires_review"
+  },
+  {
+   "question_id": "Q-L4-M17-002-01",
+   "lesson_id": "LSN-L4-M17-002",
+   "module_id": "M17",
+   "level": 4,
+   "question_type": "mcq",
+   "difficulty": "medium",
+   "prompt": "Which swaras (modern labels) may a Mōhana ālāpana use?",
+   "options": [
+    "S R1 G3 P D1",
+    "S R2 G3 P D2",
+    "S R2 M1 P D2",
+    "S R2 G2 M1 P"
+   ],
+   "match_pairs": null,
+   "answer": "S R2 G3 P D2",
+   "explanation": "Book header: S R2 G2 P D2 (book G2 = modern G3).",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      37
+     ],
+     "printed_pages": [
+      29
+     ],
+     "locator": "Mohana header",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "label mapping",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L4-M17-002-02",
+   "lesson_id": "LSN-L4-M17-002",
+   "module_id": "M17",
+   "level": 4,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "Which statement best describes 'Ālāpana'?",
+   "options": [
+    "A composed variation of a line in a kriti, each repetition adding ornaments or new phrases.",
+    "A short, simple song in a raga and tala, usually sung straight through with one syllable per swara and few ornaments.",
+    "Fast, crisp clusters of swaras that add brilliance to a phrase.",
+    "Unmetred improvisation that unfolds a raga, sung on vowels and syllables without tala."
+   ],
+   "match_pairs": null,
+   "answer": "Unmetred improvisation that unfolds a raga, sung on vowels and syllables without tala.",
+   "explanation": "It typically starts in the lower-middle range, explores characteristic phrases, rises to the upper range and returns.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": null,
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "requires_review"
+  },
+  {
+   "question_id": "Q-L4-M17-003-01",
+   "lesson_id": "LSN-L4-M17-003",
+   "module_id": "M17",
+   "level": 4,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "Which statement best describes 'Kalpanaswaram'?",
+   "options": [
+    "A composition with pallavi (and sometimes anupallavi) and several charanams, each charanam sung first in swaras and then with sahityam.",
+    "A melodic framework: a set of swaras with characteristic ascent, descent, phrases, ornaments and mood.",
+    "Improvised swara passages sung in tala, each ending by landing on a chosen point (eduppu) of the composition's line.",
+    "The second section of a composition, usually rising to a higher register, sung after the pallavi."
+   ],
+   "match_pairs": null,
+   "answer": "Improvised swara passages sung in tala, each ending by landing on a chosen point (eduppu) of the composition's line.",
+   "explanation": "Beginners start with short passages of half or one āvartanam ending on the line's starting point; advanced singers build long passages ending in a korvai.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": null,
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "requires_review"
+  },
+  {
+   "question_id": "Q-L4-M17-003-02",
+   "lesson_id": "LSN-L4-M17-003",
+   "module_id": "M17",
+   "level": 4,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "Which statement best describes 'Eduppu'?",
+   "options": [
+    "A composed variation of a line in a kriti, each repetition adding ornaments or new phrases.",
+    "A composition with pallavi (and sometimes anupallavi) and several charanams, each charanam sung first in swaras and then with sahityam.",
+    "The point in the tala cycle where a line or composition starts: on the beat (samam), before it (atīta) or after it (anāgata).",
+    "The words (lyrics) of a composition, sung to the notated swaras."
+   ],
+   "match_pairs": null,
+   "answer": "The point in the tala cycle where a line or composition starts: on the beat (samam), before it (atīta) or after it (anāgata).",
+   "explanation": "The point in the tala cycle where a line or composition starts: on the beat (samam), before it (atīta) or after it (anāgata).",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": null,
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "requires_review"
+  },
+  {
+   "question_id": "Q-L4-M17-004-01",
+   "lesson_id": "LSN-L4-M17-004",
+   "module_id": "M17",
+   "level": 4,
+   "question_type": "true_false",
+   "difficulty": "easy",
+   "prompt": "In niraval the words of the chosen line stay in their place in the tala.",
+   "options": [
+    "true",
+    "false"
+   ],
+   "match_pairs": null,
+   "answer": "true",
+   "explanation": "The melody varies; the lyric and its tala position stay.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": null,
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "requires_review"
+  },
+  {
+   "question_id": "Q-L4-M17-004-02",
+   "lesson_id": "LSN-L4-M17-004",
+   "module_id": "M17",
+   "level": 4,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "Which statement best describes 'Niraval'?",
+   "options": [
+    "Improvised melodic variations on one line of a composition's lyrics, keeping the words in place in the tala.",
+    "The opening section of a composition, which returns after each later section.",
+    "The subdivision of each beat: tisra (3), chatusra (4), khanda (5), misra (7) or sankeerna (9) units per beat.",
+    "The words (lyrics) of a composition, sung to the notated swaras."
+   ],
+   "match_pairs": null,
+   "answer": "Improvised melodic variations on one line of a composition's lyrics, keeping the words in place in the tala.",
+   "explanation": "Improvised melodic variations on one line of a composition's lyrics, keeping the words in place in the tala.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": null,
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "requires_review"
+  },
+  {
+   "question_id": "Q-L4-M17-005-01",
+   "lesson_id": "LSN-L4-M17-005",
+   "module_id": "M17",
+   "level": 4,
+   "question_type": "listening",
+   "difficulty": "hard",
+   "prompt": "Listen to the clip and name the raga.",
+   "options": [
+    "Malahari",
+    "Mōhana",
+    "Shree",
+    "Suddha Sāvēri"
+   ],
+   "match_pairs": null,
+   "answer": "Malahari",
+   "explanation": "Clip should feature characteristic phrases of Malahari.",
+   "composition_id": null,
+   "audio_resource_placeholder": {
+    "description": "15-30 second vocal or instrumental clip in Malahari, with drone",
+    "status": "not_available"
+   },
+   "source_references": [
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "listening item",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    }
+   ],
+   "verification_status": "requires_review"
+  },
+  {
+   "question_id": "Q-L4-M17-005-02",
+   "lesson_id": "LSN-L4-M17-005",
+   "module_id": "M17",
+   "level": 4,
+   "question_type": "listening",
+   "difficulty": "hard",
+   "prompt": "Listen to the clip and name the raga.",
+   "options": [
+    "Malahari",
+    "Mōhana",
+    "Shree",
+    "Suddha Sāvēri"
+   ],
+   "match_pairs": null,
+   "answer": "Mōhana",
+   "explanation": "Clip should feature characteristic phrases of Mōhana.",
+   "composition_id": null,
+   "audio_resource_placeholder": {
+    "description": "15-30 second vocal or instrumental clip in Mōhana, with drone",
+    "status": "not_available"
+   },
+   "source_references": [
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "listening item",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    }
+   ],
+   "verification_status": "requires_review"
+  },
+  {
+   "question_id": "Q-L4-M17-005-03",
+   "lesson_id": "LSN-L4-M17-005",
+   "module_id": "M17",
+   "level": 4,
+   "question_type": "listening",
+   "difficulty": "hard",
+   "prompt": "Listen to the clip and name the raga.",
+   "options": [
+    "Malahari",
+    "Mōhana",
+    "Shree",
+    "Suddha Sāvēri"
+   ],
+   "match_pairs": null,
+   "answer": "Suddha Sāvēri",
+   "explanation": "Clip should feature characteristic phrases of Suddha Sāvēri.",
+   "composition_id": null,
+   "audio_resource_placeholder": {
+    "description": "15-30 second vocal or instrumental clip in Suddha Sāvēri, with drone",
+    "status": "not_available"
+   },
+   "source_references": [
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "listening item",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    }
+   ],
+   "verification_status": "requires_review"
+  },
+  {
+   "question_id": "Q-L4-M17-005-04",
+   "lesson_id": "LSN-L4-M17-005",
+   "module_id": "M17",
+   "level": 4,
+   "question_type": "listening",
+   "difficulty": "hard",
+   "prompt": "Listen to the clip and name the raga.",
+   "options": [
+    "Malahari",
+    "Mōhana",
+    "Shree",
+    "Suddha Sāvēri"
+   ],
+   "match_pairs": null,
+   "answer": "Shree",
+   "explanation": "Clip should feature characteristic phrases of Shree.",
+   "composition_id": null,
+   "audio_resource_placeholder": {
+    "description": "15-30 second vocal or instrumental clip in Shree, with drone",
+    "status": "not_available"
+   },
+   "source_references": [
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "listening item",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    }
+   ],
+   "verification_status": "requires_review"
+  },
+  {
+   "question_id": "Q-L4-M17-005-05",
+   "lesson_id": "LSN-L4-M17-005",
+   "module_id": "M17",
+   "level": 4,
+   "question_type": "listening",
+   "difficulty": "hard",
+   "prompt": "Listen to the clip and name the raga.",
+   "options": [
+    "Kāmās",
+    "Malahari",
+    "Mōhana",
+    "Suddha Sāvēri"
+   ],
+   "match_pairs": null,
+   "answer": "Kāmās",
+   "explanation": "Clip should feature characteristic phrases of Kāmās.",
+   "composition_id": null,
+   "audio_resource_placeholder": {
+    "description": "15-30 second vocal or instrumental clip in Kāmās, with drone",
+    "status": "not_available"
+   },
+   "source_references": [
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "listening item",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    }
+   ],
+   "verification_status": "requires_review"
+  }
+ ]
+}

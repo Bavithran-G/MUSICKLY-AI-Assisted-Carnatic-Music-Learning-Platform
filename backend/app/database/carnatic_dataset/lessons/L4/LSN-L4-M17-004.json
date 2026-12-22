@@ -1,0 +1,86 @@
+{
+ "lesson_id": "LSN-L4-M17-004",
+ "title": "Niraval basics",
+ "level": 4,
+ "level_key": "upper_intermediate",
+ "level_name": "Upper Intermediate",
+ "module_id": "M17",
+ "module_title": "Manodharma foundations",
+ "sequence_number": 97,
+ "sequence_in_module": 4,
+ "learning_objectives": [
+  "Vary the melody of one line while keeping its words"
+ ],
+ "prerequisites": [
+  "LSN-L4-M17-003"
+ ],
+ "estimated_duration_minutes": 25,
+ "concepts": [
+  {
+   "concept_id": "CON-NIRAVAL",
+   "term": "Niraval",
+   "definition": "Improvised melodic variations on one line of a composition's lyrics, keeping the words in place in the tala."
+  }
+ ],
+ "concepts_reviewed": [],
+ "theory": [],
+ "practical_exercises": [
+  {
+   "exercise_id": "EX-L4-M17-004-01",
+   "lesson_id": "LSN-L4-M17-004",
+   "title": "Explain it back",
+   "exercise_type": "conceptual",
+   "difficulty": "easy",
+   "instructions": [
+    "In 3-4 sentences, explain Niraval to a friend who has never learnt music.",
+    "Give one example from the book or this lesson."
+   ],
+   "composition_ids": [],
+   "expected_outcome": "A correct plain-language explanation with an example.",
+   "answer": null,
+   "source_references": [
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Review exercise",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    }
+   ],
+   "verification_status": "requires_review"
+  }
+ ],
+ "composition_ids": [],
+ "common_mistakes": [],
+ "revision_points": [
+  "Improvised melodic variations on one line of a composition's lyrics, keeping the words in place in the tala."
+ ],
+ "assessment": {
+  "question_ids": [
+   "Q-L4-M17-004-01",
+   "Q-L4-M17-004-02"
+  ],
+  "pass_mark_percent": 70
+ },
+ "audio_resource_placeholders": [],
+ "previous_lesson_id": "LSN-L4-M17-003",
+ "next_lesson_id": "LSN-L4-M17-005",
+ "content_basis": "external",
+ "source_references": [
+  {
+   "source_id": "SRC-PED-001",
+   "source_type": "pedagogical_design",
+   "locator": "Review exercise",
+   "verification_status": "requires_review",
+   "evidence": "pedagogy"
+  },
+  {
+   "source_id": "SRC-EK-001",
+   "source_type": "established_knowledge",
+   "locator": null,
+   "verification_status": "requires_review",
+   "evidence": "established_knowledge"
+  }
+ ],
+ "verification_status": "requires_review"
+}

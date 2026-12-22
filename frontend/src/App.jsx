@@ -1,4 +1,6 @@
 
+import ShrutiCheck from './pages/ShrutiCheck/ShrutiCheck'
+import Academy from './pages/Academy/Academy'
 import { NavLink, Routes, Route } from 'react-router-dom'
 import { useEffect, useState } from 'react'
 import { getApiStatus } from './services/api'
@@ -129,8 +131,8 @@ function App() {
         <Routes>
           <Route path="/" element={<Dashboard />} />
           <Route path="/piano" element={<Placeholder title="Piano Studio" />} />
-          <Route path="/shruti" element={<Placeholder title="Shruti Check" />} />
-          <Route path="/academy" element={<Placeholder title="Academy" />} />
+          <Route path="/shruti" element={<ShrutiCheck />} />
+          <Route path="/academy" element={<Academy />} />
           <Route path="/vocal" element={<Placeholder title="Vocal Studio" />} />
           <Route path="/games" element={<Placeholder title="Music Games" />} />
         </Routes>

@@ -1,0 +1,248 @@
+{
+ "lesson_id": "LSN-L1-M02-003",
+ "title": "The seven swaras",
+ "level": 1,
+ "level_key": "absolute_beginner",
+ "level_name": "Absolute Beginner",
+ "module_id": "M02",
+ "module_title": "Nāda, shruti and swara",
+ "sequence_number": 6,
+ "sequence_in_module": 3,
+ "learning_objectives": [
+  "Name the seven swaras with full names and solfa syllables",
+  "Write them as letters"
+ ],
+ "prerequisites": [
+  "LSN-L1-M02-002"
+ ],
+ "estimated_duration_minutes": 25,
+ "concepts": [
+  {
+   "concept_id": "CON-SWARA",
+   "term": "Swara",
+   "definition": "A musical note. Carnatic music has seven basic swaras: Sa, Ri, Ga, Ma, Pa, Da, Ni."
+  },
+  {
+   "concept_id": "CON-SAPTA-SWARAS",
+   "term": "Sapta swaras",
+   "definition": "The seven swaras Sa Ri Ga Ma Pa Da Ni taken together."
+  },
+  {
+   "concept_id": "CON-TAMIL-SWARA-NAMES",
+   "term": "Tamil names of the seven swaras",
+   "definition": "Names used in ancient Tamil music for the seven notes: Kural, Thuttham, Kaikilai, Uzhai, Ili, Vilari, Thāram (assignment varies by source)."
+  }
+ ],
+ "concepts_reviewed": [],
+ "theory": [
+  {
+   "heading": "Names and letters",
+   "body": "Shadjam (S, Sa), Rishabham (R, Ri), Gāndhāram (G, Ga), Madhyamam (M, Ma), Panchamam (P, Pa), Dhaivatam (D, Da), Nishādam (N, Ni).",
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      28
+     ],
+     "printed_pages": [
+      20
+     ],
+     "locator": "Lesson 7 table",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ]
+  },
+  {
+   "heading": "Other names",
+   "body": "The book also gives ancient Tamil names (Kural for Sa ... Thāram for Ni) and European solfa (Doh, Ray, Me, Fa, Soh, Lah, Si/Te). The Tamil mapping for Ri and Ma differs between sources and is flagged for review.",
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      28
+     ],
+     "printed_pages": [
+      20
+     ],
+     "locator": "Lesson 7 paragraphs",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ]
+  }
+ ],
+ "practical_exercises": [
+  {
+   "exercise_id": "EX-L1-M02-003-01",
+   "lesson_id": "LSN-L1-M02-003",
+   "title": "Sing the scale slowly",
+   "exercise_type": "singing_practice",
+   "difficulty": "easy",
+   "instructions": [
+    "Switch on a tambura or shruti app at your chosen Sa.",
+    "Sing S R G M P D N Ṡ and back, one swara per slow count, in Māyāmālavagowla (copy your teacher or a recording).",
+    "Say the full name of each swara before you sing it, once through."
+   ],
+   "composition_ids": [
+    "COMP-SARALI-01"
+   ],
+   "expected_outcome": "Learner sings and names the seven swaras.",
+   "answer": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      9
+     ],
+     "printed_pages": [
+      1
+     ],
+     "locator": "Sarali 1",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Teaching method",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    }
+   ],
+   "audio_resource_placeholder": {
+    "placeholder_id": "AUD-L1-M02-003-01",
+    "description": "Māyāmālavagowla scale, slow, with drone",
+    "status": "not_available",
+    "required_for": "EX-L1-M02-003-01"
+   },
+   "verification_status": "partially_verified"
+  }
+ ],
+ "composition_ids": [],
+ "common_mistakes": [
+  "Confusing Ga and Da letters.",
+  "Forgetting that Ṡ (upper Sa) completes the octave."
+ ],
+ "revision_points": [
+  "S R G M P D N = Sa Ri Ga Ma Pa Da Ni.",
+  "Ṡ = upper Sa."
+ ],
+ "assessment": {
+  "question_ids": [
+   "Q-L1-M02-003-01",
+   "Q-L1-M02-003-02",
+   "Q-L1-M02-003-03"
+  ],
+  "pass_mark_percent": 70
+ },
+ "audio_resource_placeholders": [
+  {
+   "placeholder_id": "AUD-L1-M02-003-01",
+   "description": "Māyāmālavagowla scale, slow, with drone",
+   "status": "not_available",
+   "required_for": "EX-L1-M02-003-01"
+  }
+ ],
+ "previous_lesson_id": "LSN-L1-M02-002",
+ "next_lesson_id": "LSN-L1-M02-004",
+ "content_basis": "book",
+ "source_references": [
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    28
+   ],
+   "printed_pages": [
+    20
+   ],
+   "locator": "Lesson 7 table",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    28
+   ],
+   "printed_pages": [
+    20
+   ],
+   "locator": "Lesson 7 paragraphs",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    9
+   ],
+   "printed_pages": [
+    1
+   ],
+   "locator": "Sarali 1",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-PED-001",
+   "source_type": "pedagogical_design",
+   "locator": "Teaching method",
+   "verification_status": "requires_review",
+   "evidence": "pedagogy"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    28
+   ],
+   "printed_pages": [
+    20
+   ],
+   "locator": "Lesson 7 table: swara names, solfa letters, pronunciation",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    28
+   ],
+   "printed_pages": [
+    20
+   ],
+   "locator": "Lesson 7",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    28
+   ],
+   "printed_pages": [
+    20
+   ],
+   "locator": "Lesson 7 paragraph on Tamil names",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-EK-001",
+   "source_type": "established_knowledge",
+   "locator": "Alternative mapping found in Tamil Isai literature",
+   "verification_status": "requires_review",
+   "evidence": "established_knowledge"
+  }
+ ],
+ "verification_status": "partially_verified"
+}

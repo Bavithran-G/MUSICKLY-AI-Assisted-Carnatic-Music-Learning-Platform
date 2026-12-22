@@ -1,0 +1,280 @@
+{
+ "lesson_id": "LSN-L2-M07-012",
+ "title": "Mel sthāyi varisai 1-3",
+ "level": 2,
+ "level_key": "beginner",
+ "level_name": "Beginner",
+ "module_id": "M07",
+ "module_title": "Varisai in Māyāmālavagowla",
+ "sequence_number": 34,
+ "sequence_in_module": 12,
+ "learning_objectives": [
+  "Sing Melsthayi 01, Melsthayi 02, Melsthayi 03 accurately with tala",
+  "Keep pitch steady in all three kālas"
+ ],
+ "prerequisites": [
+  "LSN-L2-M07-011"
+ ],
+ "estimated_duration_minutes": 30,
+ "concepts": [],
+ "concepts_reviewed": [
+  "CON-VARISAI"
+ ],
+ "theory": [],
+ "practical_exercises": [
+  {
+   "exercise_id": "EX-L2-M07-012-01",
+   "lesson_id": "LSN-L2-M07-012",
+   "title": "Melsthayi 01",
+   "exercise_type": "singing_practice",
+   "difficulty": "easy",
+   "instructions": [
+    "Switch on a tambura or shruti app at your chosen Sa.",
+    "Keep Ādi tala with your right hand: beat + 3 finger counts, beat + wave, beat + wave (8 aksharas).",
+    "Sing slowly in first kāla until there are no mistakes.",
+    "Then sing in second kāla (2 swaras per akshara) and third kāla (4 per akshara) as in the book's kāla tables.",
+    "Focus: hold Ṡ , , , for the full line."
+   ],
+   "composition_ids": [
+    "COMP-MELSTHAYI-01"
+   ],
+   "expected_outcome": "MELSTHAYI-01 sung accurately in three kālas with tala.",
+   "answer": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      19
+     ],
+     "printed_pages": [
+      11
+     ],
+     "locator": "Mel sthāyi varisai 1-3",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Teaching method",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    }
+   ],
+   "audio_resource_placeholder": {
+    "placeholder_id": "AUD-L2-M07-012-01",
+    "description": "MELSTHAYI-01 in three kālas, Māyāmālavagowla, Ādi tala",
+    "status": "not_available",
+    "required_for": "EX-L2-M07-012-01"
+   },
+   "verification_status": "partially_verified"
+  },
+  {
+   "exercise_id": "EX-L2-M07-012-02",
+   "lesson_id": "LSN-L2-M07-012",
+   "title": "Melsthayi 02",
+   "exercise_type": "singing_practice",
+   "difficulty": "easy",
+   "instructions": [
+    "Switch on a tambura or shruti app at your chosen Sa.",
+    "Keep Ādi tala with your right hand: beat + 3 finger counts, beat + wave, beat + wave (8 aksharas).",
+    "Sing slowly in first kāla until there are no mistakes.",
+    "Then sing in second kāla (2 swaras per akshara) and third kāla (4 per akshara) as in the book's kāla tables.",
+    "Focus: hold Ṡ , , , for the full line."
+   ],
+   "composition_ids": [
+    "COMP-MELSTHAYI-02"
+   ],
+   "expected_outcome": "MELSTHAYI-02 sung accurately in three kālas with tala.",
+   "answer": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      19
+     ],
+     "printed_pages": [
+      11
+     ],
+     "locator": "Mel sthāyi varisai 1-3",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Teaching method",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    }
+   ],
+   "audio_resource_placeholder": {
+    "placeholder_id": "AUD-L2-M07-012-02",
+    "description": "MELSTHAYI-02 in three kālas, Māyāmālavagowla, Ādi tala",
+    "status": "not_available",
+    "required_for": "EX-L2-M07-012-02"
+   },
+   "verification_status": "partially_verified"
+  },
+  {
+   "exercise_id": "EX-L2-M07-012-03",
+   "lesson_id": "LSN-L2-M07-012",
+   "title": "Melsthayi 03",
+   "exercise_type": "singing_practice",
+   "difficulty": "easy",
+   "instructions": [
+    "Switch on a tambura or shruti app at your chosen Sa.",
+    "Keep Ādi tala with your right hand: beat + 3 finger counts, beat + wave, beat + wave (8 aksharas).",
+    "Sing slowly in first kāla until there are no mistakes.",
+    "Then sing in second kāla (2 swaras per akshara) and third kāla (4 per akshara) as in the book's kāla tables.",
+    "Focus: hold Ṡ , , , for the full line."
+   ],
+   "composition_ids": [
+    "COMP-MELSTHAYI-03"
+   ],
+   "expected_outcome": "MELSTHAYI-03 sung accurately in three kālas with tala.",
+   "answer": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      19
+     ],
+     "printed_pages": [
+      11
+     ],
+     "locator": "Mel sthāyi varisai 1-3",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Teaching method",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    }
+   ],
+   "audio_resource_placeholder": {
+    "placeholder_id": "AUD-L2-M07-012-03",
+    "description": "MELSTHAYI-03 in three kālas, Māyāmālavagowla, Ādi tala",
+    "status": "not_available",
+    "required_for": "EX-L2-M07-012-03"
+   },
+   "verification_status": "partially_verified"
+  }
+ ],
+ "composition_ids": [
+  "COMP-MELSTHAYI-01",
+  "COMP-MELSTHAYI-02",
+  "COMP-MELSTHAYI-03"
+ ],
+ "common_mistakes": [
+  "Rushing the karvai (commas).",
+  "Letting the hand tala drift when the swara pattern changes."
+ ],
+ "revision_points": [
+  "Practise slowly first; speed only when clean."
+ ],
+ "assessment": {
+  "question_ids": [
+   "Q-L2-M07-012-01",
+   "Q-L2-M07-012-02",
+   "Q-L2-M07-012-03",
+   "Q-L2-M07-012-04",
+   "Q-L2-M07-012-05",
+   "Q-L2-M07-012-06",
+   "Q-L2-M07-012-07",
+   "Q-L2-M07-012-08"
+  ],
+  "pass_mark_percent": 70
+ },
+ "audio_resource_placeholders": [
+  {
+   "placeholder_id": "AUD-L2-M07-012-01",
+   "description": "MELSTHAYI-01 in three kālas, Māyāmālavagowla, Ādi tala",
+   "status": "not_available",
+   "required_for": "EX-L2-M07-012-01"
+  },
+  {
+   "placeholder_id": "AUD-L2-M07-012-02",
+   "description": "MELSTHAYI-02 in three kālas, Māyāmālavagowla, Ādi tala",
+   "status": "not_available",
+   "required_for": "EX-L2-M07-012-02"
+  },
+  {
+   "placeholder_id": "AUD-L2-M07-012-03",
+   "description": "MELSTHAYI-03 in three kālas, Māyāmālavagowla, Ādi tala",
+   "status": "not_available",
+   "required_for": "EX-L2-M07-012-03"
+  }
+ ],
+ "previous_lesson_id": "LSN-L2-M07-011",
+ "next_lesson_id": "LSN-L2-M07-013",
+ "content_basis": "book",
+ "source_references": [
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    19
+   ],
+   "printed_pages": [
+    11
+   ],
+   "locator": "Mel sthāyi varisai 1-3",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-PED-001",
+   "source_type": "pedagogical_design",
+   "locator": "Teaching method",
+   "verification_status": "requires_review",
+   "evidence": "pedagogy"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    19
+   ],
+   "printed_pages": [
+    11
+   ],
+   "locator": "Mel (Upper) Sthayi Varisai 01",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    19
+   ],
+   "printed_pages": [
+    11
+   ],
+   "locator": "Mel (Upper) Sthayi Varisai 02",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    19
+   ],
+   "printed_pages": [
+    11
+   ],
+   "locator": "Mel (Upper) Sthayi Varisai 03",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  }
+ ],
+ "verification_status": "partially_verified"
+}

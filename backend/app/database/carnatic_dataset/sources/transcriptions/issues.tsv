@@ -1,0 +1,31 @@
+piece	pdf	location	printed	note	proposed
+ALANKARA7-04-JHAMPA	24	anga label over drutam	1₂	Print shows "1₂" above the drutam column; angam line says 1 ◡ 0 and total 7+1+2=10	0₂
+ALANKARA7-06-ATA	26	anga labels over druta columns	1₂ 1₂	Print shows "1₂" above both drutams; angam line says 1 1 0 0	0₂ 0₂
+ALANKARA7-07A-EKA	27	line 10 last swara	S with dot above (tara)	Descending line ending M G R; a tara S would be a leap; very likely a stray dot	S (madhya)
+GEETHAM-05	36	header avarohanam	Ava — first swara printed with tara dot, glyph reads like R	Avarohanam of Suddha Saveri normally begins at tara S	Ṡ D2 P M1 R2 S
+GEETHAM-05	36	line 3 first laghu	P  P (comma not visible)	Same line reprinted on p.37 shows P , P; transcribed from p.37	P , P
+GEETHAM-06	38	line 6 second avartanam akshara 2	Ṡ (gap) Ṡ ,	Only 3 symbols printed for 4 aksharas; sahitya śee - lā - implies karvai	Ṡ , Ṡ ,
+GEETHAM-07	39	line 3 sahitya	kama -	Two syllables printed as one under 2 swaras	ka ma -
+GEETHAM-08	39	header arohanam	Ārō — S1 R1 M1 P D1 Ṡ	Subscript 1 printed on S; Sa has no variants	S R1 M1 P D1 Ṡ
+GEETHAM-08	39	line 4 first swara	P with dot below (mandra P)	Phrase P M G R R M; a mandra P before madhya M is an unusual leap; dot may be a print mark	review against a teacher's version
+GEETHAM-12	44	line 6 (Yuddhamithra)	Ṙ , Ṗ Ṁ | , Ṗ | Ṙ Ṗ Ṗ Ṁ	Tara-sthayi P and M printed with dots above; very high range for vocal singing; confirm against a teacher's version	as printed
+GEETHAM-12	44	header avarohanam	Ṡ N1 P M1 R2 G1 R2 S	Recorded as printed; some sources give Shree avarohanam with a D phrase (S N P D N P M R G R S)	variant note
+LAKSHANA-GEETHAM-01	69	whole piece	madhya sthayi	Author's note (PDF p.69): composed for instrument / tara sthayi, printed in madhya sthayi for easy singing	store as adapted version
+LAKSHANA-GEETHAM-01	49	last line	Ṁ Ġ Ṙ | Ṡ , || , , ||	Double bar printed after Ṡ , ; earlier identical lines use single bar	Ṁ Ġ Ṙ | Ṡ , | , , ||
+SWARAJATHI-01	51	Charanam-3 avartanam 4 laghu	S R G D	Bilahari arohana skips M; G-D leap printed clearly; confirm	as printed
+SWARAJATHI-02	53-54	Charanam-5 sahitya	Khanda gathi syllable layout	Five-slot syllable alignment approximated from print; sahitya contains mudra 'chinnikrishnu' (Chinnikrishna Dasar)	verify alignment
+SWARAJATHI-02	53	Charanam-4 avartanam 4	dhiā na mu (3 syllables over 4 slots)	Hyphen likely missing	dhiā - na mu
+SWARAJATHI-03	55	end of piece	no return marker after Charanam-2	Earlier sections end with (Rā); last charanam has none printed	return to Pallavi (Rā) presumed
+NOTE-01	56	avartanam 4	double bar after first printed row	Print shows || after laghu row (M , P M ||); other avartanams use single bar	single bar
+NOTE-02	56	tala notation	3 groups per avartanam, no internal bar	Rupaka printed as 3 four-slot groups; interpreted as 2 aksharas per group (6 aksharas)	confirm counting convention
+NOTE-04	59	line 5 group 3	N Ṡ N S	Last S printed without tara dot before Ġ; likely Ṡ	N Ṡ N Ṡ
+NOTE-05	59	last avartanam	single bar at end	Ends with | instead of ||	||
+BRUGA-01	60	line 3 group 2	Ṡ N N .	Full stop printed where a comma (karvai) is expected	Ṡ N N ,
+ALANKARA35-04-POORNA	71	line 1 first laghu	S Ṙ G M P D Ṗ	Dots printed above R and P in an ascending madhya-sthayi phrase; treated as print specks	S R G M P D P
+ALANKARA35-22-ADI	77	line 5 first laghu	P S N D	S printed without tara dot; parallel exercise 17 (Makara) has P Ṡ N D	P Ṡ N D
+ALANKARA35-28-VITHALA	78	line 5 last drutam	S ,	Printed without tara dot while preceding drutam is Ṡ ,	Ṡ ,
+ALANKARA35-29-LOYA	78	first laghu of every line	8 symbols (e.g. S , R , G M P D)	Misra laghu should hold 7 aksharas (heading: 7+7+2+2=18); second laghu has 7. One comma appears extra	remove one karvai; confirm with teacher
+ALANKARA35-33-RATHA	79	bar lines	single bars between avartanams	Each 5-swara group is a full Eka avartanam; printed with | instead of ||	||
+ALANKARA35-18-CHANA	75	line 4	Ṡ . (full stop)	Full stop where karvai expected	Ṡ ,
+GEETHAM-05	36-37	sahitya 'sthrapu'	sthrapu printed under two swaras (D P)	Split editorially into two syllables for alignment	sthra pu
+GEETHAM-06	38	sahitya 'nchitha'	nchitha printed under two swaras (Ṡ D)	Split editorially into two syllables for alignment (vāñchita)	nchi tha

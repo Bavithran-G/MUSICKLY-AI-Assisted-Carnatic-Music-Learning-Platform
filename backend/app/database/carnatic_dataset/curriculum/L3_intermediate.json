@@ -1,0 +1,111 @@
+{
+ "level": 3,
+ "name": "Intermediate",
+ "modules": [
+  {
+   "module_id": "M11",
+   "level": 3,
+   "title": "Ragas and the melakarta system",
+   "goal": "Explain ragas, ārōhanam/avarōhanam, janaka/janya and the 72 melakartas.",
+   "lesson_ids": [
+    "LSN-L3-M11-001",
+    "LSN-L3-M11-002",
+    "LSN-L3-M11-003",
+    "LSN-L3-M11-004",
+    "LSN-L3-M11-005",
+    "LSN-L3-M11-006",
+    "LSN-L3-M11-007"
+   ],
+   "estimated_duration_minutes": 175,
+   "content_basis": [
+    "book",
+    "external",
+    "mixed"
+   ]
+  },
+  {
+   "module_id": "M12",
+   "level": 3,
+   "title": "Geethams",
+   "goal": "Sing the 13 geethams and the lakshana geetham of the book with correct raga and tala.",
+   "lesson_ids": [
+    "LSN-L3-M12-001",
+    "LSN-L3-M12-002",
+    "LSN-L3-M12-003",
+    "LSN-L3-M12-004",
+    "LSN-L3-M12-005",
+    "LSN-L3-M12-006",
+    "LSN-L3-M12-007",
+    "LSN-L3-M12-008",
+    "LSN-L3-M12-009",
+    "LSN-L3-M12-010",
+    "LSN-L3-M12-011",
+    "LSN-L3-M12-012",
+    "LSN-L3-M12-013",
+    "LSN-L3-M12-014",
+    "LSN-L3-M12-015"
+   ],
+   "estimated_duration_minutes": 565,
+   "content_basis": [
+    "book"
+   ]
+  },
+  {
+   "module_id": "M13",
+   "level": 3,
+   "title": "Swarajathis, jathiswaram and notes",
+   "goal": "Sing the book's three swarajathis and five notes; understand compositional form.",
+   "lesson_ids": [
+    "LSN-L3-M13-001",
+    "LSN-L3-M13-002",
+    "LSN-L3-M13-003",
+    "LSN-L3-M13-004",
+    "LSN-L3-M13-005",
+    "LSN-L3-M13-006",
+    "LSN-L3-M13-007",
+    "LSN-L3-M13-008",
+    "LSN-L3-M13-009"
+   ],
+   "estimated_duration_minutes": 305,
+   "content_basis": [
+    "book",
+    "external",
+    "mixed"
+   ]
+  },
+  {
+   "module_id": "M14",
+   "level": 3,
+   "title": "Gamaka foundations",
+   "goal": "Understand gamakas and train agility with the bruga varisais.",
+   "lesson_ids": [
+    "LSN-L3-M14-001",
+    "LSN-L3-M14-002",
+    "LSN-L3-M14-003",
+    "LSN-L3-M14-004"
+   ],
+   "estimated_duration_minutes": 130,
+   "content_basis": [
+    "book",
+    "external"
+   ]
+  },
+  {
+   "module_id": "M15",
+   "level": 3,
+   "title": "Varnam",
+   "goal": "Understand varnam form and how to learn one (notation from an external source).",
+   "lesson_ids": [
+    "LSN-L3-M15-001",
+    "LSN-L3-M15-002",
+    "LSN-L3-M15-003",
+    "LSN-L3-M15-004"
+   ],
+   "estimated_duration_minutes": 85,
+   "content_basis": [
+    "external",
+    "pedagogy"
+   ]
+  }
+ ]
+}

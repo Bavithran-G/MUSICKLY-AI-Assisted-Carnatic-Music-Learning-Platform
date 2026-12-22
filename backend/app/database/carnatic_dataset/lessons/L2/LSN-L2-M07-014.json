@@ -1,0 +1,108 @@
+{
+ "lesson_id": "LSN-L2-M07-014",
+ "title": "Mandra sthāyi practice",
+ "level": 2,
+ "level_key": "beginner",
+ "level_name": "Beginner",
+ "module_id": "M07",
+ "module_title": "Varisai in Māyāmālavagowla",
+ "sequence_number": 36,
+ "sequence_in_module": 14,
+ "learning_objectives": [
+  "Strengthen the lower octave"
+ ],
+ "prerequisites": [
+  "LSN-L2-M07-013"
+ ],
+ "estimated_duration_minutes": 20,
+ "concepts": [
+  {
+   "concept_id": "CON-MANDRA-STHAYI",
+   "term": "Mandra sthāyi practice",
+   "definition": "Exercises in the lower octave, below madhya Sa."
+  }
+ ],
+ "concepts_reviewed": [],
+ "theory": [
+  {
+   "heading": "Not in the book",
+   "body": "The book has no mandra sthāyi varisai. Many teachers add one. The exercise below is a practice method designed for this course, not a traditional composition.",
+   "source_references": [
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": null,
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ]
+  }
+ ],
+ "practical_exercises": [
+  {
+   "exercise_id": "EX-L2-M07-014-01",
+   "lesson_id": "LSN-L2-M07-014",
+   "title": "Descending below Sa",
+   "exercise_type": "voice_practice",
+   "difficulty": "medium",
+   "instructions": [
+    "Switch on a tambura or shruti app at your chosen Sa.",
+    "Sing S Ṇ Ḍ Ṗ | Ṗ Ḍ Ṇ S slowly, one swara per akshara in Ādi tala, in Māyāmālavagowla.",
+    "Then extend to Ṃ and Ġ only if comfortable."
+   ],
+   "composition_ids": [],
+   "expected_outcome": "Steady tone down to mandra Pa.",
+   "answer": null,
+   "source_references": [
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Practice method designed for this dataset; requires teacher review",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    }
+   ],
+   "verification_status": "requires_review"
+  }
+ ],
+ "composition_ids": [],
+ "common_mistakes": [],
+ "revision_points": [
+  "Exercises in the lower octave, below madhya Sa."
+ ],
+ "assessment": {
+  "question_ids": [
+   "Q-L2-M07-014-01",
+   "Q-L2-M07-014-02"
+  ],
+  "pass_mark_percent": 70
+ },
+ "audio_resource_placeholders": [],
+ "previous_lesson_id": "LSN-L2-M07-013",
+ "next_lesson_id": "LSN-L2-M08-001",
+ "content_basis": "external",
+ "source_references": [
+  {
+   "source_id": "SRC-EK-001",
+   "source_type": "established_knowledge",
+   "locator": null,
+   "verification_status": "requires_review",
+   "evidence": "established_knowledge"
+  },
+  {
+   "source_id": "SRC-PED-001",
+   "source_type": "pedagogical_design",
+   "locator": "Practice method designed for this dataset; requires teacher review",
+   "verification_status": "requires_review",
+   "evidence": "pedagogy"
+  },
+  {
+   "source_id": "SRC-EK-001",
+   "source_type": "established_knowledge",
+   "locator": "Mandra sthayi varisai is common in other syllabi; not in the book.",
+   "verification_status": "requires_review",
+   "evidence": "established_knowledge"
+  }
+ ],
+ "verification_status": "requires_review"
+}

@@ -1,0 +1,109 @@
+{
+ "lesson_id": "LSN-L3-M11-007",
+ "title": "Ragas of this book",
+ "level": 3,
+ "level_key": "intermediate",
+ "level_name": "Intermediate",
+ "module_id": "M11",
+ "module_title": "Ragas and the melakarta system",
+ "sequence_number": 56,
+ "sequence_in_module": 7,
+ "learning_objectives": [
+  "Recognise the 15 ragas used in the book by their scales"
+ ],
+ "prerequisites": [
+  "LSN-L3-M11-006"
+ ],
+ "estimated_duration_minutes": 30,
+ "concepts": [
+  {
+   "concept_id": "CON-ALLIED-RAGAS",
+   "term": "Allied ragas",
+   "definition": "Ragas that share most swaras but differ in phrases or one swara, which must be kept distinct."
+  }
+ ],
+ "concepts_reviewed": [
+  "CON-RAGA"
+ ],
+ "theory": [],
+ "practical_exercises": [
+  {
+   "exercise_id": "EX-L3-M11-007-01",
+   "lesson_id": "LSN-L3-M11-007",
+   "title": "Explain it back",
+   "exercise_type": "conceptual",
+   "difficulty": "easy",
+   "instructions": [
+    "In 3-4 sentences, explain Allied ragas, Raga to a friend who has never learnt music.",
+    "Give one example from the book or this lesson."
+   ],
+   "composition_ids": [],
+   "expected_outcome": "A correct plain-language explanation with an example.",
+   "answer": null,
+   "source_references": [
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Review exercise",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    }
+   ],
+   "verification_status": "requires_review"
+  }
+ ],
+ "composition_ids": [],
+ "common_mistakes": [],
+ "revision_points": [
+  "Ragas that share most swaras but differ in phrases or one swara, which must be kept distinct."
+ ],
+ "assessment": {
+  "question_ids": [
+   "Q-L3-M11-007-01",
+   "Q-L3-M11-007-02",
+   "Q-L3-M11-007-03",
+   "Q-L3-M11-007-04",
+   "Q-L3-M11-007-05",
+   "Q-L3-M11-007-06",
+   "Q-L3-M11-007-07",
+   "Q-L3-M11-007-08"
+  ],
+  "pass_mark_percent": 70
+ },
+ "audio_resource_placeholders": [],
+ "previous_lesson_id": "LSN-L3-M11-006",
+ "next_lesson_id": "LSN-L3-M12-001",
+ "content_basis": "book",
+ "source_references": [
+  {
+   "source_id": "SRC-PED-001",
+   "source_type": "pedagogical_design",
+   "locator": "Review exercise",
+   "verification_status": "requires_review",
+   "evidence": "pedagogy"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    32,
+    39
+   ],
+   "printed_pages": [
+    24,
+    31
+   ],
+   "locator": "Malahari and Saveri headers",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-EK-001",
+   "source_type": "established_knowledge",
+   "locator": "Allied raga concept",
+   "verification_status": "requires_review",
+   "evidence": "established_knowledge"
+  }
+ ],
+ "verification_status": "partially_verified"
+}

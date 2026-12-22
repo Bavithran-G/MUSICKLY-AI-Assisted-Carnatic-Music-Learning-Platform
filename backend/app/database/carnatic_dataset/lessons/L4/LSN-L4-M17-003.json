@@ -1,0 +1,123 @@
+{
+ "lesson_id": "LSN-L4-M17-003",
+ "title": "Kalpanaswaram basics",
+ "level": 4,
+ "level_key": "upper_intermediate",
+ "level_name": "Upper Intermediate",
+ "module_id": "M17",
+ "module_title": "Manodharma foundations",
+ "sequence_number": 96,
+ "sequence_in_module": 3,
+ "learning_objectives": [
+  "Sing half-āvartanam swara passages ending on a line's start"
+ ],
+ "prerequisites": [
+  "LSN-L4-M17-002"
+ ],
+ "estimated_duration_minutes": 30,
+ "concepts": [
+  {
+   "concept_id": "CON-KALPANASWARAM",
+   "term": "Kalpanaswaram",
+   "definition": "Improvised swara passages sung in tala, each ending by landing on a chosen point (eduppu) of the composition's line."
+  },
+  {
+   "concept_id": "CON-EDUPPU",
+   "term": "Eduppu",
+   "definition": "The point in the tala cycle where a line or composition starts: on the beat (samam), before it (atīta) or after it (anāgata)."
+  }
+ ],
+ "concepts_reviewed": [],
+ "theory": [],
+ "practical_exercises": [
+  {
+   "exercise_id": "EX-L4-M17-003-01",
+   "lesson_id": "LSN-L4-M17-003",
+   "title": "Kalpanaswaram in Mōhana",
+   "exercise_type": "improvisation",
+   "difficulty": "hard",
+   "instructions": [
+    "Switch on a tambura or shruti app at your chosen Sa.",
+    "Keep Ādi tala with your right hand: beat + 3 finger counts, beat + wave, beat + wave (8 aksharas).",
+    "Take the line 'Va ra | vee - nā -' of Geetham 6 as the landing point.",
+    "Sing 4 aksharas of swaras in Mōhana, then sing the line.",
+    "Extend to 8 aksharas."
+   ],
+   "composition_ids": [
+    "COMP-GEETHAM-06"
+   ],
+   "expected_outcome": "Swara passages that land on the line.",
+   "answer": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      37
+     ],
+     "printed_pages": [
+      29
+     ],
+     "locator": "Geetham 6",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Teaching method",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    }
+   ],
+   "verification_status": "partially_verified"
+  }
+ ],
+ "composition_ids": [],
+ "common_mistakes": [],
+ "revision_points": [
+  "Improvised swara passages sung in tala, each ending by landing on a chosen point (eduppu) of the composition's line.",
+  "The point in the tala cycle where a line or composition starts: on the beat (samam), before it (atīta) or after it (anāgata)."
+ ],
+ "assessment": {
+  "question_ids": [
+   "Q-L4-M17-003-01",
+   "Q-L4-M17-003-02"
+  ],
+  "pass_mark_percent": 70
+ },
+ "audio_resource_placeholders": [],
+ "previous_lesson_id": "LSN-L4-M17-002",
+ "next_lesson_id": "LSN-L4-M17-004",
+ "content_basis": "external",
+ "source_references": [
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    37
+   ],
+   "printed_pages": [
+    29
+   ],
+   "locator": "Geetham 6",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-PED-001",
+   "source_type": "pedagogical_design",
+   "locator": "Teaching method",
+   "verification_status": "requires_review",
+   "evidence": "pedagogy"
+  },
+  {
+   "source_id": "SRC-EK-001",
+   "source_type": "established_knowledge",
+   "locator": null,
+   "verification_status": "requires_review",
+   "evidence": "established_knowledge"
+  }
+ ],
+ "verification_status": "requires_review"
+}

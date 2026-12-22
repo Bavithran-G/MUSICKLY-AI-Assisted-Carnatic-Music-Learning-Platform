@@ -1,0 +1,47 @@
+# Lesson 11 Bruga Sadaka Varisai. Adi tala, 4 slots per akshara. Leading '-' = book's connecting dash.
+
+@piece BRUGA-01 pdf=60 raga=MAYAMALAVAGOWLA tala=ADI kind=bruga_varisai nadai=4
+RSS, GRR, MGG, PMM, | DPP, NDD, | S'NN, R'S'S', ||
+R'S'S', G'R'R', M'G'G', P'M'M', | P'M'M', M'G'G', | G'R'R', R'S'S', ||
+R'S'S', S'NN, NDD, DPP, | PMM, MGG, | GRR, RSS, ||
+
+@piece BRUGA-02 pdf=60
+S,RS S,,, R,GR R,,, | G,MG G,,, | M,PM M,,, ||
+P,DP P,,, D,ND D,,, | N,S'N N,,, | S',R'S' S',,, ||
+S',R'S' S',,, R',G'R' R',,, | G',M'G' G',,, | M',P'M' M',,, ||
+M',P'M' M',,, G',M'G' G',,, | R',G'R' R',,, | S',R'S' S',,, ||
+S',R'S' S',,, N,S'N N,,, | D,ND D,,, | P,DP P,,, ||
+M,PM M,,, G,MG G,,, | R,GR R,,, | S,RS S,,, ||
+
+@piece BRUGA-03 pdf=60-61
+S,RS S,RS S,,, -R,GR | R,GR R,,, | G,MG G,MG ||
+G,,, -M,PM M,PM M,,, | P,DP P,DP | P,,, -D,ND ||
+D,ND D,,, -N,S'N N,S'N | N,,, -S',R'S' | S',R'S' S',,, ||
+S',R'S' S',R'S' S',,, -R',G'R' | R',G'R' R',,, | G',M'G' G',M'G' ||
+G',,, -M',P'M' M',P'M' M',,, | M',P'M' M',P'M' | M',,, -G',M'G' ||
+G',M'G' G',,, -R',G'R' R',G'R' | R',,, -S',R'S' | S',R'S' S',,, ||
+S',R'S' S',R'S' S',,, -N,S'N | N,S'N N,,, | D,ND D,ND ||
+D,,, -P,DP P,DP P,,, | M,PM M,PM | M,,, -G,MG ||
+G,MG G,,, -R,GR R,GR | R,,, -S,RS | S,RS S,,, ||
+
+@piece BRUGA-04 pdf=61-62
+S,RS S,RS S,RS S,,, | R,GR R,GR | R,GR R,,, ||
+G,MG G,MG G,MG G,,, | M,PM M,PM | M,PM M,,, ||
+P,DP P,DP P,DP P,,, | D,ND D,ND | D,ND D,,, ||
+N,S'N N,S'N N,S'N N,,, | S',R'S' S',R'S' | S',R'S' S',,, ||
+S',R'S' S',R'S' S',R'S' S',,, | R',G'R' R',G'R' | R',G'R' R',,, ||
+G',M'G' G',M'G' G',M'G' G',,, | M',P'M' M',P'M' | M',P'M' M',,, ||
+M',P'M' M',P'M' M',P'M' M',,, | G',M'G' G',M'G' | G',M'G' G',,, ||
+R',G'R' R',G'R' R',G'R' R',,, | S',R'S' S',R'S' | S',R'S' S',,, ||
+S',R'S' S',R'S' S',R'S' S',,, | N,S'N N,S'N | N,S'N N,,, ||
+D,ND D,ND D,ND D,,, | P,DP P,DP | P,DP P,,, ||
+M,PM M,PM M,PM M,,, | G,MG G,MG | G,MG G,,, ||
+R,GR R,GR R,GR R,,, | S,RS S,RS | S,RS S,,, ||
+
+@piece BRUGA-05 pdf=63
+SRGR RSS, RGMG GRR, | GMPM MGG, | MPDP PMM, ||
+PDND DPP, DNS'N NDD, | NS'R'S' S'NN, | S'R'G'R' R'S'S', ||
+S'R'G'R' R'S'S', R'G'M'G' G'R'R', | G'M'P'M' M'G'G', | G'M'P'M' M'G'G', ||
+R'G'M'G' G'R'R', S'R'G'R' R'S'S', | S'R'G'R' R'S'S', | NS'R'S' S'NN, ||
+DNS'N NDD, PDND DPP, | MPDP PMM, | GMPM MGG, ||
+RGMG GRR, SRGR RSS, | SRGM PDNS' | S'NDP MGRS ||

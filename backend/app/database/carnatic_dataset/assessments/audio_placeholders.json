@@ -1,0 +1,491 @@
+{
+ "note": "No audio files exist in this dataset. Each entry describes a recording that must be produced or licensed.",
+ "placeholders": [
+  {
+   "placeholder_id": "AUD-L1-M01-001-01",
+   "description": "Short Carnatic vocal piece with drone and mridangam (any standard recording) in this dataset.",
+   "status": "not_available",
+   "required_for": "EX-L1-M01-001-01"
+  },
+  {
+   "placeholder_id": "AUD-L1-M01-003-01",
+   "description": "Three short recordings (veena, violin, mridangam)",
+   "status": "not_available",
+   "required_for": "EX-L1-M01-003-01"
+  },
+  {
+   "placeholder_id": "AUD-L1-M02-001-01",
+   "description": "Demonstration of choosing a shruti",
+   "status": "not_available",
+   "required_for": "EX-L1-M02-001-01"
+  },
+  {
+   "placeholder_id": "AUD-L1-M02-002-01",
+   "description": "Drone at C# with model Sa-Pa-Ṡ singing",
+   "status": "not_available",
+   "required_for": "EX-L1-M02-002-01"
+  },
+  {
+   "placeholder_id": "AUD-L1-M02-003-01",
+   "description": "Māyāmālavagowla scale, slow, with drone",
+   "status": "not_available",
+   "required_for": "EX-L1-M02-003-01"
+  },
+  {
+   "placeholder_id": "AUD-L1-M02-004-01",
+   "description": "Comparison of R1 and R2 against drone",
+   "status": "not_available",
+   "required_for": "EX-L1-M02-004-01"
+  },
+  {
+   "placeholder_id": "AUD-L1-M02-005-01",
+   "description": "Model long tones in Māyāmālavagowla",
+   "status": "not_available",
+   "required_for": "EX-L1-M02-005-01"
+  },
+  {
+   "placeholder_id": "AUD-L1-M03-003-01",
+   "description": "Sarali varisai 1, first speed",
+   "status": "not_available",
+   "required_for": "EX-L1-M03-003-01"
+  },
+  {
+   "placeholder_id": "AUD-L1-M04-002-01",
+   "description": "Video of Ādi tala hand actions",
+   "status": "not_available",
+   "required_for": "EX-L1-M04-002-01"
+  },
+  {
+   "placeholder_id": "AUD-L1-M04-004-01",
+   "description": "Sarali 1 with tala shown",
+   "status": "not_available",
+   "required_for": "EX-L1-M04-004-01"
+  },
+  {
+   "placeholder_id": "AUD-L1-M05-002-01",
+   "description": "Single swaras for echo practice",
+   "status": "not_available",
+   "required_for": "EX-L1-M05-002-01"
+  },
+  {
+   "placeholder_id": "AUD-L2-M07-002-01",
+   "description": "SARALI-01 in three kālas, Māyāmālavagowla, Ādi tala",
+   "status": "not_available",
+   "required_for": "EX-L2-M07-002-01"
+  },
+  {
+   "placeholder_id": "AUD-L2-M07-002-02",
+   "description": "SARALI-02 in three kālas, Māyāmālavagowla, Ādi tala",
+   "status": "not_available",
+   "required_for": "EX-L2-M07-002-02"
+  },
+  {
+   "placeholder_id": "AUD-L2-M07-002-03",
+   "description": "SARALI-03 in three kālas, Māyāmālavagowla, Ādi tala",
+   "status": "not_available",
+   "required_for": "EX-L2-M07-002-03"
+  },
+  {
+   "placeholder_id": "AUD-L2-M07-002-04",
+   "description": "SARALI-04 in three kālas, Māyāmālavagowla, Ādi tala",
+   "status": "not_available",
+   "required_for": "EX-L2-M07-002-04"
+  },
+  {
+   "placeholder_id": "AUD-L2-M07-003-01",
+   "description": "SARALI-05 in three kālas, Māyāmālavagowla, Ādi tala",
+   "status": "not_available",
+   "required_for": "EX-L2-M07-003-01"
+  },
+  {
+   "placeholder_id": "AUD-L2-M07-003-02",
+   "description": "SARALI-06 in three kālas, Māyāmālavagowla, Ādi tala",
+   "status": "not_available",
+   "required_for": "EX-L2-M07-003-02"
+  },
+  {
+   "placeholder_id": "AUD-L2-M07-003-03",
+   "description": "SARALI-07 in three kālas, Māyāmālavagowla, Ādi tala",
+   "status": "not_available",
+   "required_for": "EX-L2-M07-003-03"
+  },
+  {
+   "placeholder_id": "AUD-L2-M07-003-04",
+   "description": "SARALI-08 in three kālas, Māyāmālavagowla, Ādi tala",
+   "status": "not_available",
+   "required_for": "EX-L2-M07-003-04"
+  },
+  {
+   "placeholder_id": "AUD-L2-M07-003-05",
+   "description": "SARALI-09 in three kālas, Māyāmālavagowla, Ādi tala",
+   "status": "not_available",
+   "required_for": "EX-L2-M07-003-05"
+  },
+  {
+   "placeholder_id": "AUD-L2-M07-004-01",
+   "description": "SARALI-10 in three kālas, Māyāmālavagowla, Ādi tala",
+   "status": "not_available",
+   "required_for": "EX-L2-M07-004-01"
+  },
+  {
+   "placeholder_id": "AUD-L2-M07-004-02",
+   "description": "SARALI-11 in three kālas, Māyāmālavagowla, Ādi tala",
+   "status": "not_available",
+   "required_for": "EX-L2-M07-004-02"
+  },
+  {
+   "placeholder_id": "AUD-L2-M07-004-03",
+   "description": "SARALI-12 in three kālas, Māyāmālavagowla, Ādi tala",
+   "status": "not_available",
+   "required_for": "EX-L2-M07-004-03"
+  },
+  {
+   "placeholder_id": "AUD-L2-M07-004-04",
+   "description": "SARALI-13 in three kālas, Māyāmālavagowla, Ādi tala",
+   "status": "not_available",
+   "required_for": "EX-L2-M07-004-04"
+  },
+  {
+   "placeholder_id": "AUD-L2-M07-004-05",
+   "description": "SARALI-14 in three kālas, Māyāmālavagowla, Ādi tala",
+   "status": "not_available",
+   "required_for": "EX-L2-M07-004-05"
+  },
+  {
+   "placeholder_id": "AUD-L2-M07-006-01",
+   "description": "JANTAI-01 in three kālas, Māyāmālavagowla, Ādi tala",
+   "status": "not_available",
+   "required_for": "EX-L2-M07-006-01"
+  },
+  {
+   "placeholder_id": "AUD-L2-M07-006-02",
+   "description": "JANTAI-02 in three kālas, Māyāmālavagowla, Ādi tala",
+   "status": "not_available",
+   "required_for": "EX-L2-M07-006-02"
+  },
+  {
+   "placeholder_id": "AUD-L2-M07-006-03",
+   "description": "JANTAI-03 in three kālas, Māyāmālavagowla, Ādi tala",
+   "status": "not_available",
+   "required_for": "EX-L2-M07-006-03"
+  },
+  {
+   "placeholder_id": "AUD-L2-M07-007-01",
+   "description": "JANTAI-04 in three kālas, Māyāmālavagowla, Ādi tala",
+   "status": "not_available",
+   "required_for": "EX-L2-M07-007-01"
+  },
+  {
+   "placeholder_id": "AUD-L2-M07-007-02",
+   "description": "JANTAI-05 in three kālas, Māyāmālavagowla, Ādi tala",
+   "status": "not_available",
+   "required_for": "EX-L2-M07-007-02"
+  },
+  {
+   "placeholder_id": "AUD-L2-M07-007-03",
+   "description": "JANTAI-06 in three kālas, Māyāmālavagowla, Ādi tala",
+   "status": "not_available",
+   "required_for": "EX-L2-M07-007-03"
+  },
+  {
+   "placeholder_id": "AUD-L2-M07-008-01",
+   "description": "JANTAI-07 in three kālas, Māyāmālavagowla, Ādi tala",
+   "status": "not_available",
+   "required_for": "EX-L2-M07-008-01"
+  },
+  {
+   "placeholder_id": "AUD-L2-M07-008-02",
+   "description": "JANTAI-08 in three kālas, Māyāmālavagowla, Ādi tala",
+   "status": "not_available",
+   "required_for": "EX-L2-M07-008-02"
+  },
+  {
+   "placeholder_id": "AUD-L2-M07-008-03",
+   "description": "JANTAI-09 in three kālas, Māyāmālavagowla, Ādi tala",
+   "status": "not_available",
+   "required_for": "EX-L2-M07-008-03"
+  },
+  {
+   "placeholder_id": "AUD-L2-M07-010-01",
+   "description": "DHATTU-01 in three kālas, Māyāmālavagowla, Ādi tala",
+   "status": "not_available",
+   "required_for": "EX-L2-M07-010-01"
+  },
+  {
+   "placeholder_id": "AUD-L2-M07-010-02",
+   "description": "DHATTU-02 in three kālas, Māyāmālavagowla, Ādi tala",
+   "status": "not_available",
+   "required_for": "EX-L2-M07-010-02"
+  },
+  {
+   "placeholder_id": "AUD-L2-M07-012-01",
+   "description": "MELSTHAYI-01 in three kālas, Māyāmālavagowla, Ādi tala",
+   "status": "not_available",
+   "required_for": "EX-L2-M07-012-01"
+  },
+  {
+   "placeholder_id": "AUD-L2-M07-012-02",
+   "description": "MELSTHAYI-02 in three kālas, Māyāmālavagowla, Ādi tala",
+   "status": "not_available",
+   "required_for": "EX-L2-M07-012-02"
+  },
+  {
+   "placeholder_id": "AUD-L2-M07-012-03",
+   "description": "MELSTHAYI-03 in three kālas, Māyāmālavagowla, Ādi tala",
+   "status": "not_available",
+   "required_for": "EX-L2-M07-012-03"
+  },
+  {
+   "placeholder_id": "AUD-L2-M07-013-01",
+   "description": "MELSTHAYI-04 in three kālas, Māyāmālavagowla, Ādi tala",
+   "status": "not_available",
+   "required_for": "EX-L2-M07-013-01"
+  },
+  {
+   "placeholder_id": "AUD-L2-M07-013-02",
+   "description": "MELSTHAYI-05 in three kālas, Māyāmālavagowla, Ādi tala",
+   "status": "not_available",
+   "required_for": "EX-L2-M07-013-02"
+  },
+  {
+   "placeholder_id": "AUD-L2-M08-002-01",
+   "description": "Sarali 1 in three kālas",
+   "status": "not_available",
+   "required_for": "EX-L2-M08-002-01"
+  },
+  {
+   "placeholder_id": "AUD-L2-M10-001-01",
+   "description": "Chatusra jathi Dhruva alankāram with tala shown",
+   "status": "not_available",
+   "required_for": "EX-L2-M10-001-01"
+  },
+  {
+   "placeholder_id": "AUD-L2-M10-002-01",
+   "description": "Chatusra jathi Matya alankāram with tala shown",
+   "status": "not_available",
+   "required_for": "EX-L2-M10-002-01"
+  },
+  {
+   "placeholder_id": "AUD-L2-M10-003-01",
+   "description": "Chatusra jathi Rūpaka alankāram with tala shown",
+   "status": "not_available",
+   "required_for": "EX-L2-M10-003-01"
+  },
+  {
+   "placeholder_id": "AUD-L2-M10-004-01",
+   "description": "Misra jathi Jhampa alankāram with tala shown",
+   "status": "not_available",
+   "required_for": "EX-L2-M10-004-01"
+  },
+  {
+   "placeholder_id": "AUD-L2-M10-005-01",
+   "description": "Tisra jathi Triputa alankāram with tala shown",
+   "status": "not_available",
+   "required_for": "EX-L2-M10-005-01"
+  },
+  {
+   "placeholder_id": "AUD-L2-M10-006-01",
+   "description": "Khanda jathi Ata alankāram with tala shown",
+   "status": "not_available",
+   "required_for": "EX-L2-M10-006-01"
+  },
+  {
+   "placeholder_id": "AUD-L2-M10-007-01",
+   "description": "Eka (Chatusra and Sankeerna) alankāram with tala shown",
+   "status": "not_available",
+   "required_for": "EX-L2-M10-007-01"
+  },
+  {
+   "placeholder_id": "AUD-L3-M12-002-01",
+   "description": "Geetham 1 (Malahari) sung with swaras and sahityam",
+   "status": "not_available",
+   "required_for": "EX-L3-M12-002-01"
+  },
+  {
+   "placeholder_id": "AUD-L3-M12-003-01",
+   "description": "Geetham 2 (Malahari) sung with swaras and sahityam",
+   "status": "not_available",
+   "required_for": "EX-L3-M12-003-01"
+  },
+  {
+   "placeholder_id": "AUD-L3-M12-004-01",
+   "description": "Geetham 3 (Malahari) sung with swaras and sahityam",
+   "status": "not_available",
+   "required_for": "EX-L3-M12-004-01"
+  },
+  {
+   "placeholder_id": "AUD-L3-M12-005-01",
+   "description": "Geetham 4 (Malahari) sung with swaras and sahityam",
+   "status": "not_available",
+   "required_for": "EX-L3-M12-005-01"
+  },
+  {
+   "placeholder_id": "AUD-L3-M12-006-01",
+   "description": "Geetham 5 (Suddha Sāvēri) sung with swaras and sahityam",
+   "status": "not_available",
+   "required_for": "EX-L3-M12-006-01"
+  },
+  {
+   "placeholder_id": "AUD-L3-M12-007-01",
+   "description": "Geetham 6 (Mōhana) sung with swaras and sahityam",
+   "status": "not_available",
+   "required_for": "EX-L3-M12-007-01"
+  },
+  {
+   "placeholder_id": "AUD-L3-M12-008-01",
+   "description": "Geetham 7 (Kalyāni) sung with swaras and sahityam",
+   "status": "not_available",
+   "required_for": "EX-L3-M12-008-01"
+  },
+  {
+   "placeholder_id": "AUD-L3-M12-009-01",
+   "description": "Geetham 8 (Sāvēri) sung with swaras and sahityam",
+   "status": "not_available",
+   "required_for": "EX-L3-M12-009-01"
+  },
+  {
+   "placeholder_id": "AUD-L3-M12-010-01",
+   "description": "Geetham 9 (Kāmbōji) sung with swaras and sahityam",
+   "status": "not_available",
+   "required_for": "EX-L3-M12-010-01"
+  },
+  {
+   "placeholder_id": "AUD-L3-M12-011-01",
+   "description": "Geetham 10 (Ārabhi) sung with swaras and sahityam",
+   "status": "not_available",
+   "required_for": "EX-L3-M12-011-01"
+  },
+  {
+   "placeholder_id": "AUD-L3-M12-012-01",
+   "description": "Geetham 11 (Ānanda Bhairavi) sung with swaras and sahityam",
+   "status": "not_available",
+   "required_for": "EX-L3-M12-012-01"
+  },
+  {
+   "placeholder_id": "AUD-L3-M12-013-01",
+   "description": "Geetham 12 (Shree) sung with swaras and sahityam",
+   "status": "not_available",
+   "required_for": "EX-L3-M12-013-01"
+  },
+  {
+   "placeholder_id": "AUD-L3-M12-014-01",
+   "description": "Geetham 13 (Bhairavi) sung with swaras and sahityam",
+   "status": "not_available",
+   "required_for": "EX-L3-M12-014-01"
+  },
+  {
+   "placeholder_id": "AUD-L3-M12-015-01",
+   "description": "Lakshana geetham sung",
+   "status": "not_available",
+   "required_for": "EX-L3-M12-015-01"
+  },
+  {
+   "placeholder_id": "AUD-L3-M13-002-01",
+   "description": "Swarajathi 1 (Bilahari)",
+   "status": "not_available",
+   "required_for": "EX-L3-M13-002-01"
+  },
+  {
+   "placeholder_id": "AUD-L3-M13-003-01",
+   "description": "Swarajathi 2 (Kāmās)",
+   "status": "not_available",
+   "required_for": "EX-L3-M13-003-01"
+  },
+  {
+   "placeholder_id": "AUD-L3-M13-004-01",
+   "description": "Swarajathi 3 (Ānanda Bhairavi)",
+   "status": "not_available",
+   "required_for": "EX-L3-M13-004-01"
+  },
+  {
+   "placeholder_id": "AUD-L3-M13-007-01",
+   "description": "NOTE-01 in Sankarābharanam",
+   "status": "not_available",
+   "required_for": "EX-L3-M13-007-01"
+  },
+  {
+   "placeholder_id": "AUD-L3-M13-007-02",
+   "description": "NOTE-02 in Sankarābharanam",
+   "status": "not_available",
+   "required_for": "EX-L3-M13-007-02"
+  },
+  {
+   "placeholder_id": "AUD-L3-M13-008-01",
+   "description": "NOTE-03 in Sankarābharanam",
+   "status": "not_available",
+   "required_for": "EX-L3-M13-008-01"
+  },
+  {
+   "placeholder_id": "AUD-L3-M13-008-02",
+   "description": "NOTE-04 in Sankarābharanam",
+   "status": "not_available",
+   "required_for": "EX-L3-M13-008-02"
+  },
+  {
+   "placeholder_id": "AUD-L3-M13-009-01",
+   "description": "NOTE-05 in Sankarābharanam",
+   "status": "not_available",
+   "required_for": "EX-L3-M13-009-01"
+  },
+  {
+   "placeholder_id": "AUD-L3-M14-002-01",
+   "description": "Malahari geetham and Bhairavi varnam recordings",
+   "status": "not_available",
+   "required_for": "EX-L3-M14-002-01"
+  },
+  {
+   "placeholder_id": "AUD-L3-M14-003-01",
+   "description": "Bruga varisai 1-2",
+   "status": "not_available",
+   "required_for": "EX-L3-M14-003-01"
+  },
+  {
+   "placeholder_id": "AUD-L3-M15-004-01",
+   "description": "Varnam recording in a book raga",
+   "status": "not_available",
+   "required_for": "EX-L3-M15-004-01"
+  },
+  {
+   "placeholder_id": "AUD-L4-M16-005-01",
+   "description": "Reference recording of chosen kriti",
+   "status": "not_available",
+   "required_for": "EX-L4-M16-005-01"
+  },
+  {
+   "placeholder_id": "AUD-L4-M17-005-01",
+   "description": "Ten clips of book ragas",
+   "status": "not_available",
+   "required_for": "EX-L4-M17-005-01"
+  },
+  {
+   "placeholder_id": "AUD-Q-L4-M17-005-01",
+   "description": "15-30 second vocal or instrumental clip in Malahari, with drone",
+   "status": "not_available",
+   "required_for": "Q-L4-M17-005-01"
+  },
+  {
+   "placeholder_id": "AUD-Q-L4-M17-005-02",
+   "description": "15-30 second vocal or instrumental clip in Mōhana, with drone",
+   "status": "not_available",
+   "required_for": "Q-L4-M17-005-02"
+  },
+  {
+   "placeholder_id": "AUD-Q-L4-M17-005-03",
+   "description": "15-30 second vocal or instrumental clip in Suddha Sāvēri, with drone",
+   "status": "not_available",
+   "required_for": "Q-L4-M17-005-03"
+  },
+  {
+   "placeholder_id": "AUD-Q-L4-M17-005-04",
+   "description": "15-30 second vocal or instrumental clip in Shree, with drone",
+   "status": "not_available",
+   "required_for": "Q-L4-M17-005-04"
+  },
+  {
+   "placeholder_id": "AUD-Q-L4-M17-005-05",
+   "description": "15-30 second vocal or instrumental clip in Kāmās, with drone",
+   "status": "not_available",
+   "required_for": "Q-L4-M17-005-05"
+  }
+ ]
+}

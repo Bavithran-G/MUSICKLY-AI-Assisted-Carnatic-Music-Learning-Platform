@@ -1,0 +1,214 @@
+{
+ "lesson_id": "LSN-L3-M12-012",
+ "title": "Geetham 11: Kamalasulōchana (Ānanda Bhairavi)",
+ "level": 3,
+ "level_key": "intermediate",
+ "level_name": "Intermediate",
+ "module_id": "M12",
+ "module_title": "Geethams",
+ "sequence_number": 68,
+ "sequence_in_module": 12,
+ "learning_objectives": [
+  "Sing Geetham 11 in swaras and sahityam with tala",
+  "Recognise the phrases of Ānanda Bhairavi",
+  "Explain the meaning of the sahityam"
+ ],
+ "prerequisites": [
+  "LSN-L3-M12-011"
+ ],
+ "estimated_duration_minutes": 40,
+ "concepts": [],
+ "concepts_reviewed": [],
+ "theory": [],
+ "practical_exercises": [
+  {
+   "exercise_id": "EX-L3-M12-012-01",
+   "lesson_id": "LSN-L3-M12-012",
+   "title": "Geetham 11 swaras",
+   "exercise_type": "singing_practice",
+   "difficulty": "medium",
+   "instructions": [
+    "Switch on a tambura or shruti app at your chosen Sa.",
+    "Keep the tala with the hand.",
+    "Sing the swaras line by line, two āvartanams at a time.",
+    "Repeat until the whole geetham is fluent."
+   ],
+   "composition_ids": [
+    "COMP-GEETHAM-11"
+   ],
+   "expected_outcome": "Swaras sung correctly.",
+   "answer": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      42,
+      44
+     ],
+     "printed_pages": [
+      34,
+      36
+     ],
+     "locator": "Geetham 11",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "audio_resource_placeholder": {
+    "placeholder_id": "AUD-L3-M12-012-01",
+    "description": "Geetham 11 (Ānanda Bhairavi) sung with swaras and sahityam",
+    "status": "not_available",
+    "required_for": "EX-L3-M12-012-01"
+   },
+   "verification_status": "partially_verified"
+  },
+  {
+   "exercise_id": "EX-L3-M12-012-02",
+   "lesson_id": "LSN-L3-M12-012",
+   "title": "Geetham 11 sahityam",
+   "exercise_type": "singing_practice",
+   "difficulty": "medium",
+   "instructions": [
+    "Sing the same lines with sahityam; hold syllables over '-'."
+   ],
+   "composition_ids": [
+    "COMP-GEETHAM-11"
+   ],
+   "expected_outcome": "Sahityam aligned with swaras and tala.",
+   "answer": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      42,
+      44
+     ],
+     "printed_pages": [
+      34,
+      36
+     ],
+     "locator": "Geetham 11",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "exercise_id": "EX-L3-M12-012-03",
+   "lesson_id": "LSN-L3-M12-012",
+   "title": "Meaning of Geetham 11",
+   "exercise_type": "reading",
+   "difficulty": "easy",
+   "instructions": [
+    "Read the meaning in reference/geetham_meanings.json and summarise it in one sentence."
+   ],
+   "composition_ids": [],
+   "expected_outcome": "One-sentence summary.",
+   "answer": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      64,
+      68
+     ],
+     "printed_pages": [
+      56,
+      60
+     ],
+     "locator": "Meanings of Geethas",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  }
+ ],
+ "composition_ids": [
+  "COMP-GEETHAM-11"
+ ],
+ "common_mistakes": [
+  "Learning sahityam before the swaras are secure.",
+  "Dropping held syllables marked '-' (each still takes its akshara).",
+  "Forgetting to return to the opening line at a bracketed marker."
+ ],
+ "revision_points": [
+  "Kamalasulochana: Ānanda Bhairavi, ārōhanam S G1 R2 G1 M1 P D2 P Ṡ / avarōhanam Ṡ N1 D2 P M1 G1 R2 S (book labels; modern: S G2 R2 G2 M1 P D2 P Ṡ / Ṡ N2 D2 P M1 G2 R2 S).",
+  "Tala: Ādi = 8 aksharas per āvartanam."
+ ],
+ "assessment": {
+  "question_ids": [
+   "Q-L3-M12-012-01",
+   "Q-L3-M12-012-02",
+   "Q-L3-M12-012-03",
+   "Q-L3-M12-012-04",
+   "Q-L3-M12-012-05"
+  ],
+  "pass_mark_percent": 70
+ },
+ "audio_resource_placeholders": [
+  {
+   "placeholder_id": "AUD-L3-M12-012-01",
+   "description": "Geetham 11 (Ānanda Bhairavi) sung with swaras and sahityam",
+   "status": "not_available",
+   "required_for": "EX-L3-M12-012-01"
+  }
+ ],
+ "previous_lesson_id": "LSN-L3-M12-011",
+ "next_lesson_id": "LSN-L3-M12-013",
+ "content_basis": "book",
+ "source_references": [
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    42,
+    44
+   ],
+   "printed_pages": [
+    34,
+    36
+   ],
+   "locator": "Geetham 11",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    64,
+    68
+   ],
+   "printed_pages": [
+    56,
+    60
+   ],
+   "locator": "Meanings of Geethas",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    42,
+    43,
+    44
+   ],
+   "printed_pages": [
+    34,
+    35,
+    36
+   ],
+   "locator": "Kamalasulochana",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  }
+ ],
+ "verification_status": "partially_verified"
+}

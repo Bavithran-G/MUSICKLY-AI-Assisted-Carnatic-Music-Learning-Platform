@@ -1,0 +1,1336 @@
+{
+ "count": 100,
+ "compositions": [
+  {
+   "id": "COMP-SARALI-01",
+   "kind": "sarali_varisai",
+   "title": "Sarali (Swaravali) Varisai 01",
+   "raga_id": "RAGA-MAYAMALAVAGOWLA",
+   "tala_id": "TALA-ADI",
+   "file": "compositions/varisai/COMP-SARALI-01.json",
+   "pdf_pages": [
+    9
+   ],
+   "avartanams": 2,
+   "review_items": 0
+  },
+  {
+   "id": "COMP-SARALI-02",
+   "kind": "sarali_varisai",
+   "title": "Sarali (Swaravali) Varisai 02",
+   "raga_id": "RAGA-MAYAMALAVAGOWLA",
+   "tala_id": "TALA-ADI",
+   "file": "compositions/varisai/COMP-SARALI-02.json",
+   "pdf_pages": [
+    9
+   ],
+   "avartanams": 4,
+   "review_items": 0
+  },
+  {
+   "id": "COMP-SARALI-03",
+   "kind": "sarali_varisai",
+   "title": "Sarali (Swaravali) Varisai 03",
+   "raga_id": "RAGA-MAYAMALAVAGOWLA",
+   "tala_id": "TALA-ADI",
+   "file": "compositions/varisai/COMP-SARALI-03.json",
+   "pdf_pages": [
+    9
+   ],
+   "avartanams": 4,
+   "review_items": 0
+  },
+  {
+   "id": "COMP-SARALI-04",
+   "kind": "sarali_varisai",
+   "title": "Sarali (Swaravali) Varisai 04",
+   "raga_id": "RAGA-MAYAMALAVAGOWLA",
+   "tala_id": "TALA-ADI",
+   "file": "compositions/varisai/COMP-SARALI-04.json",
+   "pdf_pages": [
+    9
+   ],
+   "avartanams": 4,
+   "review_items": 0
+  },
+  {
+   "id": "COMP-SARALI-05",
+   "kind": "sarali_varisai",
+   "title": "Sarali (Swaravali) Varisai 05",
+   "raga_id": "RAGA-MAYAMALAVAGOWLA",
+   "tala_id": "TALA-ADI",
+   "file": "compositions/varisai/COMP-SARALI-05.json",
+   "pdf_pages": [
+    10
+   ],
+   "avartanams": 4,
+   "review_items": 0
+  },
+  {
+   "id": "COMP-SARALI-06",
+   "kind": "sarali_varisai",
+   "title": "Sarali (Swaravali) Varisai 06",
+   "raga_id": "RAGA-MAYAMALAVAGOWLA",
+   "tala_id": "TALA-ADI",
+   "file": "compositions/varisai/COMP-SARALI-06.json",
+   "pdf_pages": [
+    10
+   ],
+   "avartanams": 4,
+   "review_items": 0
+  },
+  {
+   "id": "COMP-SARALI-07",
+   "kind": "sarali_varisai",
+   "title": "Sarali (Swaravali) Varisai 07",
+   "raga_id": "RAGA-MAYAMALAVAGOWLA",
+   "tala_id": "TALA-ADI",
+   "file": "compositions/varisai/COMP-SARALI-07.json",
+   "pdf_pages": [
+    10
+   ],
+   "avartanams": 4,
+   "review_items": 0
+  },
+  {
+   "id": "COMP-SARALI-08",
+   "kind": "sarali_varisai",
+   "title": "Sarali (Swaravali) Varisai 08",
+   "raga_id": "RAGA-MAYAMALAVAGOWLA",
+   "tala_id": "TALA-ADI",
+   "file": "compositions/varisai/COMP-SARALI-08.json",
+   "pdf_pages": [
+    10
+   ],
+   "avartanams": 4,
+   "review_items": 0
+  },
+  {
+   "id": "COMP-SARALI-09",
+   "kind": "sarali_varisai",
+   "title": "Sarali (Swaravali) Varisai 09",
+   "raga_id": "RAGA-MAYAMALAVAGOWLA",
+   "tala_id": "TALA-ADI",
+   "file": "compositions/varisai/COMP-SARALI-09.json",
+   "pdf_pages": [
+    10
+   ],
+   "avartanams": 4,
+   "review_items": 0
+  },
+  {
+   "id": "COMP-SARALI-10",
+   "kind": "sarali_varisai",
+   "title": "Sarali (Swaravali) Varisai 10",
+   "raga_id": "RAGA-MAYAMALAVAGOWLA",
+   "tala_id": "TALA-ADI",
+   "file": "compositions/varisai/COMP-SARALI-10.json",
+   "pdf_pages": [
+    11
+   ],
+   "avartanams": 4,
+   "review_items": 0
+  },
+  {
+   "id": "COMP-SARALI-11",
+   "kind": "sarali_varisai",
+   "title": "Sarali (Swaravali) Varisai 11",
+   "raga_id": "RAGA-MAYAMALAVAGOWLA",
+   "tala_id": "TALA-ADI",
+   "file": "compositions/varisai/COMP-SARALI-11.json",
+   "pdf_pages": [
+    11
+   ],
+   "avartanams": 4,
+   "review_items": 0
+  },
+  {
+   "id": "COMP-SARALI-12",
+   "kind": "sarali_varisai",
+   "title": "Sarali (Swaravali) Varisai 12",
+   "raga_id": "RAGA-MAYAMALAVAGOWLA",
+   "tala_id": "TALA-ADI",
+   "file": "compositions/varisai/COMP-SARALI-12.json",
+   "pdf_pages": [
+    11
+   ],
+   "avartanams": 4,
+   "review_items": 0
+  },
+  {
+   "id": "COMP-SARALI-13",
+   "kind": "sarali_varisai",
+   "title": "Sarali (Swaravali) Varisai 13",
+   "raga_id": "RAGA-MAYAMALAVAGOWLA",
+   "tala_id": "TALA-ADI",
+   "file": "compositions/varisai/COMP-SARALI-13.json",
+   "pdf_pages": [
+    11
+   ],
+   "avartanams": 4,
+   "review_items": 0
+  },
+  {
+   "id": "COMP-SARALI-14",
+   "kind": "sarali_varisai",
+   "title": "Sarali (Swaravali) Varisai 14",
+   "raga_id": "RAGA-MAYAMALAVAGOWLA",
+   "tala_id": "TALA-ADI",
+   "file": "compositions/varisai/COMP-SARALI-14.json",
+   "pdf_pages": [
+    11
+   ],
+   "avartanams": 4,
+   "review_items": 0
+  },
+  {
+   "id": "COMP-JANTAI-01",
+   "kind": "jantai_varisai",
+   "title": "Jantai Varisai 01",
+   "raga_id": "RAGA-MAYAMALAVAGOWLA",
+   "tala_id": "TALA-ADI",
+   "file": "compositions/varisai/COMP-JANTAI-01.json",
+   "pdf_pages": [
+    12
+   ],
+   "avartanams": 2,
+   "review_items": 0
+  },
+  {
+   "id": "COMP-JANTAI-02",
+   "kind": "jantai_varisai",
+   "title": "Jantai Varisai 02",
+   "raga_id": "RAGA-MAYAMALAVAGOWLA",
+   "tala_id": "TALA-ADI",
+   "file": "compositions/varisai/COMP-JANTAI-02.json",
+   "pdf_pages": [
+    12
+   ],
+   "avartanams": 5,
+   "review_items": 0
+  },
+  {
+   "id": "COMP-JANTAI-03",
+   "kind": "jantai_varisai",
+   "title": "Jantai Varisai 03",
+   "raga_id": "RAGA-MAYAMALAVAGOWLA",
+   "tala_id": "TALA-ADI",
+   "file": "compositions/varisai/COMP-JANTAI-03.json",
+   "pdf_pages": [
+    13
+   ],
+   "avartanams": 10,
+   "review_items": 0
+  },
+  {
+   "id": "COMP-JANTAI-04",
+   "kind": "jantai_varisai",
+   "title": "Jantai Varisai 04",
+   "raga_id": "RAGA-MAYAMALAVAGOWLA",
+   "tala_id": "TALA-ADI",
+   "file": "compositions/varisai/COMP-JANTAI-04.json",
+   "pdf_pages": [
+    13
+   ],
+   "avartanams": 10,
+   "review_items": 0
+  },
+  {
+   "id": "COMP-JANTAI-05",
+   "kind": "jantai_varisai",
+   "title": "Jantai Varisai 05",
+   "raga_id": "RAGA-MAYAMALAVAGOWLA",
+   "tala_id": "TALA-ADI",
+   "file": "compositions/varisai/COMP-JANTAI-05.json",
+   "pdf_pages": [
+    14
+   ],
+   "avartanams": 10,
+   "review_items": 0
+  },
+  {
+   "id": "COMP-JANTAI-06",
+   "kind": "jantai_varisai",
+   "title": "Jantai Varisai 06",
+   "raga_id": "RAGA-MAYAMALAVAGOWLA",
+   "tala_id": "TALA-ADI",
+   "file": "compositions/varisai/COMP-JANTAI-06.json",
+   "pdf_pages": [
+    14
+   ],
+   "avartanams": 10,
+   "review_items": 0
+  },
+  {
+   "id": "COMP-JANTAI-07",
+   "kind": "jantai_varisai",
+   "title": "Jantai Varisai 07",
+   "raga_id": "RAGA-MAYAMALAVAGOWLA",
+   "tala_id": "TALA-ADI",
+   "file": "compositions/varisai/COMP-JANTAI-07.json",
+   "pdf_pages": [
+    15
+   ],
+   "avartanams": 10,
+   "review_items": 0
+  },
+  {
+   "id": "COMP-JANTAI-08",
+   "kind": "jantai_varisai",
+   "title": "Jantai Varisai 08",
+   "raga_id": "RAGA-MAYAMALAVAGOWLA",
+   "tala_id": "TALA-ADI",
+   "file": "compositions/varisai/COMP-JANTAI-08.json",
+   "pdf_pages": [
+    15
+   ],
+   "avartanams": 10,
+   "review_items": 0
+  },
+  {
+   "id": "COMP-JANTAI-09",
+   "kind": "jantai_varisai",
+   "title": "Jantai Varisai 09",
+   "raga_id": "RAGA-MAYAMALAVAGOWLA",
+   "tala_id": "TALA-ADI",
+   "file": "compositions/varisai/COMP-JANTAI-09.json",
+   "pdf_pages": [
+    16
+   ],
+   "avartanams": 10,
+   "review_items": 0
+  },
+  {
+   "id": "COMP-DHATTU-01",
+   "kind": "dhattu_varisai",
+   "title": "Dhattu Varisai 01",
+   "raga_id": "RAGA-MAYAMALAVAGOWLA",
+   "tala_id": "TALA-ADI",
+   "file": "compositions/varisai/COMP-DHATTU-01.json",
+   "pdf_pages": [
+    17
+   ],
+   "avartanams": 20,
+   "review_items": 0
+  },
+  {
+   "id": "COMP-DHATTU-02",
+   "kind": "dhattu_varisai",
+   "title": "Dhattu Varisai 02",
+   "raga_id": "RAGA-MAYAMALAVAGOWLA",
+   "tala_id": "TALA-ADI",
+   "file": "compositions/varisai/COMP-DHATTU-02.json",
+   "pdf_pages": [
+    18
+   ],
+   "avartanams": 20,
+   "review_items": 0
+  },
+  {
+   "id": "COMP-MELSTHAYI-01",
+   "kind": "mel_sthayi_varisai",
+   "title": "Mel (Upper) Sthayi Varisai 01",
+   "raga_id": "RAGA-MAYAMALAVAGOWLA",
+   "tala_id": "TALA-ADI",
+   "file": "compositions/varisai/COMP-MELSTHAYI-01.json",
+   "pdf_pages": [
+    19
+   ],
+   "avartanams": 4,
+   "review_items": 0
+  },
+  {
+   "id": "COMP-MELSTHAYI-02",
+   "kind": "mel_sthayi_varisai",
+   "title": "Mel (Upper) Sthayi Varisai 02",
+   "raga_id": "RAGA-MAYAMALAVAGOWLA",
+   "tala_id": "TALA-ADI",
+   "file": "compositions/varisai/COMP-MELSTHAYI-02.json",
+   "pdf_pages": [
+    19
+   ],
+   "avartanams": 6,
+   "review_items": 0
+  },
+  {
+   "id": "COMP-MELSTHAYI-03",
+   "kind": "mel_sthayi_varisai",
+   "title": "Mel (Upper) Sthayi Varisai 03",
+   "raga_id": "RAGA-MAYAMALAVAGOWLA",
+   "tala_id": "TALA-ADI",
+   "file": "compositions/varisai/COMP-MELSTHAYI-03.json",
+   "pdf_pages": [
+    19
+   ],
+   "avartanams": 8,
+   "review_items": 0
+  },
+  {
+   "id": "COMP-MELSTHAYI-04",
+   "kind": "mel_sthayi_varisai",
+   "title": "Mel (Upper) Sthayi Varisai 04",
+   "raga_id": "RAGA-MAYAMALAVAGOWLA",
+   "tala_id": "TALA-ADI",
+   "file": "compositions/varisai/COMP-MELSTHAYI-04.json",
+   "pdf_pages": [
+    20
+   ],
+   "avartanams": 10,
+   "review_items": 0
+  },
+  {
+   "id": "COMP-MELSTHAYI-05",
+   "kind": "mel_sthayi_varisai",
+   "title": "Mel (Upper) Sthayi Varisai 05",
+   "raga_id": "RAGA-MAYAMALAVAGOWLA",
+   "tala_id": "TALA-ADI",
+   "file": "compositions/varisai/COMP-MELSTHAYI-05.json",
+   "pdf_pages": [
+    20
+   ],
+   "avartanams": 12,
+   "review_items": 0
+  },
+  {
+   "id": "COMP-ALANKARA7-01-DHRUVA",
+   "kind": "saptha_tala_alankaram",
+   "title": "Saptha Tala Alankaram DHRUVA",
+   "raga_id": "RAGA-MAYAMALAVAGOWLA",
+   "tala_id": "TALA-DHRUVA-CHATHURASRA",
+   "file": "compositions/alankaras/COMP-ALANKARA7-01-DHRUVA.json",
+   "pdf_pages": [
+    22,
+    23
+   ],
+   "avartanams": 10,
+   "review_items": 0
+  },
+  {
+   "id": "COMP-ALANKARA7-02-MATYA",
+   "kind": "saptha_tala_alankaram",
+   "title": "Saptha Tala Alankaram MATYA",
+   "raga_id": "RAGA-MAYAMALAVAGOWLA",
+   "tala_id": "TALA-MATYA-CHATHURASRA",
+   "file": "compositions/alankaras/COMP-ALANKARA7-02-MATYA.json",
+   "pdf_pages": [
+    23
+   ],
+   "avartanams": 10,
+   "review_items": 0
+  },
+  {
+   "id": "COMP-ALANKARA7-03-RUPAKA",
+   "kind": "saptha_tala_alankaram",
+   "title": "Saptha Tala Alankaram RUPAKA",
+   "raga_id": "RAGA-MAYAMALAVAGOWLA",
+   "tala_id": "TALA-RUPAKA-CHATHURASRA",
+   "file": "compositions/alankaras/COMP-ALANKARA7-03-RUPAKA.json",
+   "pdf_pages": [
+    24
+   ],
+   "avartanams": 10,
+   "review_items": 0
+  },
+  {
+   "id": "COMP-ALANKARA7-04-JHAMPA",
+   "kind": "saptha_tala_alankaram",
+   "title": "Saptha Tala Alankaram JHAMPA",
+   "raga_id": "RAGA-MAYAMALAVAGOWLA",
+   "tala_id": "TALA-JHAMPA-MISRA",
+   "file": "compositions/alankaras/COMP-ALANKARA7-04-JHAMPA.json",
+   "pdf_pages": [
+    24,
+    25
+   ],
+   "avartanams": 10,
+   "review_items": 1
+  },
+  {
+   "id": "COMP-ALANKARA7-05-TRIPUTA",
+   "kind": "saptha_tala_alankaram",
+   "title": "Saptha Tala Alankaram TRIPUTA",
+   "raga_id": "RAGA-MAYAMALAVAGOWLA",
+   "tala_id": "TALA-TRIPUTA-TISRA",
+   "file": "compositions/alankaras/COMP-ALANKARA7-05-TRIPUTA.json",
+   "pdf_pages": [
+    25
+   ],
+   "avartanams": 10,
+   "review_items": 0
+  },
+  {
+   "id": "COMP-ALANKARA7-06-ATA",
+   "kind": "saptha_tala_alankaram",
+   "title": "Saptha Tala Alankaram ATA",
+   "raga_id": "RAGA-MAYAMALAVAGOWLA",
+   "tala_id": "TALA-ATA-KHANDA",
+   "file": "compositions/alankaras/COMP-ALANKARA7-06-ATA.json",
+   "pdf_pages": [
+    26
+   ],
+   "avartanams": 10,
+   "review_items": 1
+  },
+  {
+   "id": "COMP-ALANKARA7-07A-EKA",
+   "kind": "saptha_tala_alankaram",
+   "title": "Saptha Tala Alankaram EKA",
+   "raga_id": "RAGA-MAYAMALAVAGOWLA",
+   "tala_id": "TALA-EKA-CHATHURASRA",
+   "file": "compositions/alankaras/COMP-ALANKARA7-07A-EKA.json",
+   "pdf_pages": [
+    26,
+    27
+   ],
+   "avartanams": 10,
+   "review_items": 1
+  },
+  {
+   "id": "COMP-ALANKARA7-07B-EKA-SANKEERNA",
+   "kind": "saptha_tala_alankaram",
+   "title": "Saptha Tala Alankaram SANKEERNA",
+   "raga_id": "RAGA-MAYAMALAVAGOWLA",
+   "tala_id": "TALA-EKA-SANKEERNA",
+   "file": "compositions/alankaras/COMP-ALANKARA7-07B-EKA-SANKEERNA.json",
+   "pdf_pages": [
+    27
+   ],
+   "avartanams": 6,
+   "review_items": 0
+  },
+  {
+   "id": "COMP-GEETHAM-01",
+   "kind": "geetham",
+   "title": "Sree Gananatha",
+   "raga_id": "RAGA-MALAHARI",
+   "tala_id": "TALA-RUPAKA-CHATHURASRA",
+   "file": "compositions/geethams/COMP-GEETHAM-01.json",
+   "pdf_pages": [
+    32
+   ],
+   "avartanams": 18,
+   "review_items": 0
+  },
+  {
+   "id": "COMP-GEETHAM-02",
+   "kind": "geetham",
+   "title": "Kunda Goura",
+   "raga_id": "RAGA-MALAHARI",
+   "tala_id": "TALA-RUPAKA-CHATHURASRA",
+   "file": "compositions/geethams/COMP-GEETHAM-02.json",
+   "pdf_pages": [
+    33
+   ],
+   "avartanams": 16,
+   "review_items": 0
+  },
+  {
+   "id": "COMP-GEETHAM-03",
+   "kind": "geetham",
+   "title": "Kereya Neeranu",
+   "raga_id": "RAGA-MALAHARI",
+   "tala_id": "TALA-TRIPUTA-TISRA",
+   "file": "compositions/geethams/COMP-GEETHAM-03.json",
+   "pdf_pages": [
+    34
+   ],
+   "avartanams": 20,
+   "review_items": 0
+  },
+  {
+   "id": "COMP-GEETHAM-04",
+   "kind": "geetham",
+   "title": "Padumanabha",
+   "raga_id": "RAGA-MALAHARI",
+   "tala_id": "TALA-TRIPUTA-TISRA",
+   "file": "compositions/geethams/COMP-GEETHAM-04.json",
+   "pdf_pages": [
+    35,
+    36
+   ],
+   "avartanams": 28,
+   "review_items": 0
+  },
+  {
+   "id": "COMP-GEETHAM-05",
+   "kind": "geetham",
+   "title": "Analekara",
+   "raga_id": "RAGA-SUDDHA-SAVERI",
+   "tala_id": "TALA-TRIPUTA-TISRA",
+   "file": "compositions/geethams/COMP-GEETHAM-05.json",
+   "pdf_pages": [
+    36,
+    37
+   ],
+   "avartanams": 21,
+   "review_items": 3
+  },
+  {
+   "id": "COMP-GEETHAM-06",
+   "kind": "geetham",
+   "title": "Varaveena",
+   "raga_id": "RAGA-MOHANA",
+   "tala_id": "TALA-RUPAKA-CHATHURASRA",
+   "file": "compositions/geethams/COMP-GEETHAM-06.json",
+   "pdf_pages": [
+    37,
+    38
+   ],
+   "avartanams": 19,
+   "review_items": 2
+  },
+  {
+   "id": "COMP-GEETHAM-07",
+   "kind": "geetham",
+   "title": "Kamalajadala",
+   "raga_id": "RAGA-KALYANI",
+   "tala_id": "TALA-TRIPUTA-TISRA",
+   "file": "compositions/geethams/COMP-GEETHAM-07.json",
+   "pdf_pages": [
+    38,
+    39
+   ],
+   "avartanams": 14,
+   "review_items": 1
+  },
+  {
+   "id": "COMP-GEETHAM-08",
+   "kind": "geetham",
+   "title": "Janakasutha",
+   "raga_id": "RAGA-SAVERI",
+   "tala_id": "TALA-RUPAKA-CHATHURASRA",
+   "file": "compositions/geethams/COMP-GEETHAM-08.json",
+   "pdf_pages": [
+    39,
+    40
+   ],
+   "avartanams": 18,
+   "review_items": 2
+  },
+  {
+   "id": "COMP-GEETHAM-09",
+   "kind": "geetham",
+   "title": "Mandaradhara",
+   "raga_id": "RAGA-KAMBOJI",
+   "tala_id": "TALA-ADI",
+   "file": "compositions/geethams/COMP-GEETHAM-09.json",
+   "pdf_pages": [
+    40,
+    41
+   ],
+   "avartanams": 13,
+   "review_items": 0
+  },
+  {
+   "id": "COMP-GEETHAM-10",
+   "kind": "geetham",
+   "title": "Rere Sri Ramachandra",
+   "raga_id": "RAGA-ARABHI",
+   "tala_id": "TALA-TRIPUTA-TISRA",
+   "file": "compositions/geethams/COMP-GEETHAM-10.json",
+   "pdf_pages": [
+    41,
+    42
+   ],
+   "avartanams": 21,
+   "review_items": 0
+  },
+  {
+   "id": "COMP-GEETHAM-11",
+   "kind": "geetham",
+   "title": "Kamalasulochana",
+   "raga_id": "RAGA-ANANDA-BHAIRAVI",
+   "tala_id": "TALA-ADI",
+   "file": "compositions/geethams/COMP-GEETHAM-11.json",
+   "pdf_pages": [
+    42,
+    43,
+    44
+   ],
+   "avartanams": 17,
+   "review_items": 0
+  },
+  {
+   "id": "COMP-GEETHAM-12",
+   "kind": "geetham",
+   "title": "Meenakshi Jaya Kamakshi",
+   "raga_id": "RAGA-SHREE",
+   "tala_id": "TALA-DHRUVA-CHATHURASRA",
+   "file": "compositions/geethams/COMP-GEETHAM-12.json",
+   "pdf_pages": [
+    44,
+    45
+   ],
+   "avartanams": 17,
+   "review_items": 2
+  },
+  {
+   "id": "COMP-GEETHAM-13",
+   "kind": "geetham",
+   "title": "Shree Rama Chandra",
+   "raga_id": "RAGA-BHAIRAVI",
+   "tala_id": "TALA-DHRUVA-CHATHURASRA",
+   "file": "compositions/geethams/COMP-GEETHAM-13.json",
+   "pdf_pages": [
+    46
+   ],
+   "avartanams": 7,
+   "review_items": 0
+  },
+  {
+   "id": "COMP-LAKSHANA-GEETHAM-01",
+   "kind": "lakshana_geetham",
+   "title": "Sree Natha Guruche",
+   "raga_id": "RAGA-HARI-KEDARAGOWLA",
+   "tala_id": "TALA-TRIPUTA-TISRA",
+   "file": "compositions/geethams/COMP-LAKSHANA-GEETHAM-01.json",
+   "pdf_pages": [
+    47,
+    48,
+    49
+   ],
+   "avartanams": 51,
+   "review_items": 2
+  },
+  {
+   "id": "COMP-SWARAJATHI-01",
+   "kind": "swarajathi",
+   "title": "Rara Venugopabala",
+   "raga_id": "RAGA-BILAHARI",
+   "tala_id": "TALA-ADI",
+   "file": "compositions/swarajathis/COMP-SWARAJATHI-01.json",
+   "pdf_pages": [
+    49,
+    50,
+    51
+   ],
+   "avartanams": 10,
+   "review_items": 1
+  },
+  {
+   "id": "COMP-SWARAJATHI-02",
+   "kind": "swarajathi",
+   "title": "Sambasivayanave",
+   "raga_id": "RAGA-KAMAS",
+   "tala_id": "TALA-ADI",
+   "file": "compositions/swarajathis/COMP-SWARAJATHI-02.json",
+   "pdf_pages": [
+    51,
+    52,
+    53,
+    54
+   ],
+   "avartanams": 13,
+   "review_items": 2
+  },
+  {
+   "id": "COMP-SWARAJATHI-03",
+   "kind": "swarajathi",
+   "title": "Rave Memaguva",
+   "raga_id": "RAGA-ANANDA-BHAIRAVI",
+   "tala_id": "TALA-ADI",
+   "file": "compositions/swarajathis/COMP-SWARAJATHI-03.json",
+   "pdf_pages": [
+    54,
+    55
+   ],
+   "avartanams": 8,
+   "review_items": 1
+  },
+  {
+   "id": "COMP-NOTE-01",
+   "kind": "nottuswaram",
+   "title": "Shyamale Meenakshi",
+   "raga_id": "RAGA-SANKARABHARANAM",
+   "tala_id": "TALA-ADI",
+   "file": "compositions/nottuswarams/COMP-NOTE-01.json",
+   "pdf_pages": [
+    56
+   ],
+   "avartanams": 4,
+   "review_items": 1
+  },
+  {
+   "id": "COMP-NOTE-02",
+   "kind": "nottuswaram",
+   "title": "Santatam Pahimam",
+   "raga_id": "RAGA-SANKARABHARANAM",
+   "tala_id": "TALA-RUPAKA-CHATHURASRA",
+   "file": "compositions/nottuswarams/COMP-NOTE-02.json",
+   "pdf_pages": [
+    56,
+    57
+   ],
+   "avartanams": 14,
+   "review_items": 1
+  },
+  {
+   "id": "COMP-NOTE-03",
+   "kind": "nottuswaram",
+   "title": "Shakti Sahita Ganapatim",
+   "raga_id": "RAGA-SANKARABHARANAM",
+   "tala_id": "TALA-ADI",
+   "file": "compositions/nottuswarams/COMP-NOTE-03.json",
+   "pdf_pages": [
+    58
+   ],
+   "avartanams": 4,
+   "review_items": 0
+  },
+  {
+   "id": "COMP-NOTE-04",
+   "kind": "nottuswaram",
+   "title": "Vara Shiva Balam",
+   "raga_id": "RAGA-SANKARABHARANAM",
+   "tala_id": "TALA-EKA-CHATHURASRA",
+   "file": "compositions/nottuswarams/COMP-NOTE-04.json",
+   "pdf_pages": [
+    58,
+    59
+   ],
+   "avartanams": 6,
+   "review_items": 1
+  },
+  {
+   "id": "COMP-NOTE-05",
+   "kind": "nottuswaram",
+   "title": "Rama Janardhana",
+   "raga_id": "RAGA-SANKARABHARANAM",
+   "tala_id": "TALA-ADI",
+   "file": "compositions/nottuswarams/COMP-NOTE-05.json",
+   "pdf_pages": [
+    59
+   ],
+   "avartanams": 4,
+   "review_items": 1
+  },
+  {
+   "id": "COMP-BRUGA-01",
+   "kind": "bruga_varisai",
+   "title": "Bruga Sadhaka Varisai 01",
+   "raga_id": "RAGA-MAYAMALAVAGOWLA",
+   "tala_id": "TALA-ADI",
+   "file": "compositions/varisai/COMP-BRUGA-01.json",
+   "pdf_pages": [
+    60
+   ],
+   "avartanams": 3,
+   "review_items": 1
+  },
+  {
+   "id": "COMP-BRUGA-02",
+   "kind": "bruga_varisai",
+   "title": "Bruga Sadhaka Varisai 02",
+   "raga_id": "RAGA-MAYAMALAVAGOWLA",
+   "tala_id": "TALA-ADI",
+   "file": "compositions/varisai/COMP-BRUGA-02.json",
+   "pdf_pages": [
+    60
+   ],
+   "avartanams": 6,
+   "review_items": 0
+  },
+  {
+   "id": "COMP-BRUGA-03",
+   "kind": "bruga_varisai",
+   "title": "Bruga Sadhaka Varisai 03",
+   "raga_id": "RAGA-MAYAMALAVAGOWLA",
+   "tala_id": "TALA-ADI",
+   "file": "compositions/varisai/COMP-BRUGA-03.json",
+   "pdf_pages": [
+    60,
+    61
+   ],
+   "avartanams": 9,
+   "review_items": 0
+  },
+  {
+   "id": "COMP-BRUGA-04",
+   "kind": "bruga_varisai",
+   "title": "Bruga Sadhaka Varisai 04",
+   "raga_id": "RAGA-MAYAMALAVAGOWLA",
+   "tala_id": "TALA-ADI",
+   "file": "compositions/varisai/COMP-BRUGA-04.json",
+   "pdf_pages": [
+    61,
+    62
+   ],
+   "avartanams": 12,
+   "review_items": 0
+  },
+  {
+   "id": "COMP-BRUGA-05",
+   "kind": "bruga_varisai",
+   "title": "Bruga Sadhaka Varisai 05",
+   "raga_id": "RAGA-MAYAMALAVAGOWLA",
+   "tala_id": "TALA-ADI",
+   "file": "compositions/varisai/COMP-BRUGA-05.json",
+   "pdf_pages": [
+    63
+   ],
+   "avartanams": 6,
+   "review_items": 0
+  },
+  {
+   "id": "COMP-ALANKARA35-01-MANI",
+   "kind": "suladi_alankaram",
+   "title": "Mani",
+   "raga_id": "RAGA-MAYAMALAVAGOWLA",
+   "tala_id": "TALA-DHRUVA-TISRA",
+   "file": "compositions/alankaras/COMP-ALANKARA35-01-MANI.json",
+   "pdf_pages": [
+    70
+   ],
+   "avartanams": 8,
+   "review_items": 0
+  },
+  {
+   "id": "COMP-ALANKARA35-02-SAMA",
+   "kind": "suladi_alankaram",
+   "title": "Sama",
+   "raga_id": "RAGA-MAYAMALAVAGOWLA",
+   "tala_id": "TALA-DHRUVA-CHATHURASRA",
+   "file": "compositions/alankaras/COMP-ALANKARA35-02-SAMA.json",
+   "pdf_pages": [
+    70,
+    71
+   ],
+   "avartanams": 10,
+   "review_items": 0
+  },
+  {
+   "id": "COMP-ALANKARA35-03-PRAMANA",
+   "kind": "suladi_alankaram",
+   "title": "Pramana",
+   "raga_id": "RAGA-MAYAMALAVAGOWLA",
+   "tala_id": "TALA-DHRUVA-KHANDA",
+   "file": "compositions/alankaras/COMP-ALANKARA35-03-PRAMANA.json",
+   "pdf_pages": [
+    71
+   ],
+   "avartanams": 8,
+   "review_items": 0
+  },
+  {
+   "id": "COMP-ALANKARA35-04-POORNA",
+   "kind": "suladi_alankaram",
+   "title": "Poorna",
+   "raga_id": "RAGA-MAYAMALAVAGOWLA",
+   "tala_id": "TALA-DHRUVA-MISRA",
+   "file": "compositions/alankaras/COMP-ALANKARA35-04-POORNA.json",
+   "pdf_pages": [
+    71
+   ],
+   "avartanams": 4,
+   "review_items": 1
+  },
+  {
+   "id": "COMP-ALANKARA35-05-BHUVANA",
+   "kind": "suladi_alankaram",
+   "title": "Bhuvana",
+   "raga_id": "RAGA-MAYAMALAVAGOWLA",
+   "tala_id": "TALA-DHRUVA-SANKEERNA",
+   "file": "compositions/alankaras/COMP-ALANKARA35-05-BHUVANA.json",
+   "pdf_pages": [
+    71,
+    72
+   ],
+   "avartanams": 6,
+   "review_items": 0
+  },
+  {
+   "id": "COMP-ALANKARA35-06-SARA",
+   "kind": "suladi_alankaram",
+   "title": "Sara",
+   "raga_id": "RAGA-MAYAMALAVAGOWLA",
+   "tala_id": "TALA-MATYA-TISRA",
+   "file": "compositions/alankaras/COMP-ALANKARA35-06-SARA.json",
+   "pdf_pages": [
+    72
+   ],
+   "avartanams": 8,
+   "review_items": 0
+  },
+  {
+   "id": "COMP-ALANKARA35-07-SAMA",
+   "kind": "suladi_alankaram",
+   "title": "Sama",
+   "raga_id": "RAGA-MAYAMALAVAGOWLA",
+   "tala_id": "TALA-MATYA-CHATHURASRA",
+   "file": "compositions/alankaras/COMP-ALANKARA35-07-SAMA.json",
+   "pdf_pages": [
+    72
+   ],
+   "avartanams": 10,
+   "review_items": 0
+  },
+  {
+   "id": "COMP-ALANKARA35-08-UDAYA",
+   "kind": "suladi_alankaram",
+   "title": "Udaya",
+   "raga_id": "RAGA-MAYAMALAVAGOWLA",
+   "tala_id": "TALA-MATYA-KHANDA",
+   "file": "compositions/alankaras/COMP-ALANKARA35-08-UDAYA.json",
+   "pdf_pages": [
+    72,
+    73
+   ],
+   "avartanams": 8,
+   "review_items": 0
+  },
+  {
+   "id": "COMP-ALANKARA35-09-UDHEENA",
+   "kind": "suladi_alankaram",
+   "title": "Udheena",
+   "raga_id": "RAGA-MAYAMALAVAGOWLA",
+   "tala_id": "TALA-MATYA-MISRA",
+   "file": "compositions/alankaras/COMP-ALANKARA35-09-UDHEENA.json",
+   "pdf_pages": [
+    73
+   ],
+   "avartanams": 4,
+   "review_items": 0
+  },
+  {
+   "id": "COMP-ALANKARA35-10-RAVA",
+   "kind": "suladi_alankaram",
+   "title": "Rava",
+   "raga_id": "RAGA-MAYAMALAVAGOWLA",
+   "tala_id": "TALA-MATYA-SANKEERNA",
+   "file": "compositions/alankaras/COMP-ALANKARA35-10-RAVA.json",
+   "pdf_pages": [
+    73
+   ],
+   "avartanams": 6,
+   "review_items": 0
+  },
+  {
+   "id": "COMP-ALANKARA35-11-CHAKRA",
+   "kind": "suladi_alankaram",
+   "title": "Chakra",
+   "raga_id": "RAGA-MAYAMALAVAGOWLA",
+   "tala_id": "TALA-RUPAKA-TISRA",
+   "file": "compositions/alankaras/COMP-ALANKARA35-11-CHAKRA.json",
+   "pdf_pages": [
+    73
+   ],
+   "avartanams": 8,
+   "review_items": 0
+  },
+  {
+   "id": "COMP-ALANKARA35-12-PATHTHI",
+   "kind": "suladi_alankaram",
+   "title": "Paththi",
+   "raga_id": "RAGA-MAYAMALAVAGOWLA",
+   "tala_id": "TALA-RUPAKA-CHATHURASRA",
+   "file": "compositions/alankaras/COMP-ALANKARA35-12-PATHTHI.json",
+   "pdf_pages": [
+    74
+   ],
+   "avartanams": 10,
+   "review_items": 0
+  },
+  {
+   "id": "COMP-ALANKARA35-13-RAJA",
+   "kind": "suladi_alankaram",
+   "title": "Raja",
+   "raga_id": "RAGA-MAYAMALAVAGOWLA",
+   "tala_id": "TALA-RUPAKA-KHANDA",
+   "file": "compositions/alankaras/COMP-ALANKARA35-13-RAJA.json",
+   "pdf_pages": [
+    74
+   ],
+   "avartanams": 8,
+   "review_items": 0
+  },
+  {
+   "id": "COMP-ALANKARA35-14-KULA",
+   "kind": "suladi_alankaram",
+   "title": "Kula",
+   "raga_id": "RAGA-MAYAMALAVAGOWLA",
+   "tala_id": "TALA-RUPAKA-MISRA",
+   "file": "compositions/alankaras/COMP-ALANKARA35-14-KULA.json",
+   "pdf_pages": [
+    74
+   ],
+   "avartanams": 4,
+   "review_items": 0
+  },
+  {
+   "id": "COMP-ALANKARA35-15-BINDU",
+   "kind": "suladi_alankaram",
+   "title": "Bindu",
+   "raga_id": "RAGA-MAYAMALAVAGOWLA",
+   "tala_id": "TALA-RUPAKA-SANKEERNA",
+   "file": "compositions/alankaras/COMP-ALANKARA35-15-BINDU.json",
+   "pdf_pages": [
+    74
+   ],
+   "avartanams": 6,
+   "review_items": 0
+  },
+  {
+   "id": "COMP-ALANKARA35-16-KADAMBA",
+   "kind": "suladi_alankaram",
+   "title": "Kadamba",
+   "raga_id": "RAGA-MAYAMALAVAGOWLA",
+   "tala_id": "TALA-JHAMPA-TISRA",
+   "file": "compositions/alankaras/COMP-ALANKARA35-16-KADAMBA.json",
+   "pdf_pages": [
+    75
+   ],
+   "avartanams": 8,
+   "review_items": 0
+  },
+  {
+   "id": "COMP-ALANKARA35-17-MAKARA",
+   "kind": "suladi_alankaram",
+   "title": "Makara",
+   "raga_id": "RAGA-MAYAMALAVAGOWLA",
+   "tala_id": "TALA-JHAMPA-CHATHURASRA",
+   "file": "compositions/alankaras/COMP-ALANKARA35-17-MAKARA.json",
+   "pdf_pages": [
+    75
+   ],
+   "avartanams": 10,
+   "review_items": 0
+  },
+  {
+   "id": "COMP-ALANKARA35-18-CHANA",
+   "kind": "suladi_alankaram",
+   "title": "Chana",
+   "raga_id": "RAGA-MAYAMALAVAGOWLA",
+   "tala_id": "TALA-JHAMPA-KHANDA",
+   "file": "compositions/alankaras/COMP-ALANKARA35-18-CHANA.json",
+   "pdf_pages": [
+    75
+   ],
+   "avartanams": 8,
+   "review_items": 1
+  },
+  {
+   "id": "COMP-ALANKARA35-19-SURA",
+   "kind": "suladi_alankaram",
+   "title": "Sura",
+   "raga_id": "RAGA-MAYAMALAVAGOWLA",
+   "tala_id": "TALA-JHAMPA-MISRA",
+   "file": "compositions/alankaras/COMP-ALANKARA35-19-SURA.json",
+   "pdf_pages": [
+    75,
+    76
+   ],
+   "avartanams": 10,
+   "review_items": 0
+  },
+  {
+   "id": "COMP-ALANKARA35-20-KARA",
+   "kind": "suladi_alankaram",
+   "title": "Kara",
+   "raga_id": "RAGA-MAYAMALAVAGOWLA",
+   "tala_id": "TALA-JHAMPA-SANKEERNA",
+   "file": "compositions/alankaras/COMP-ALANKARA35-20-KARA.json",
+   "pdf_pages": [
+    76
+   ],
+   "avartanams": 6,
+   "review_items": 0
+  },
+  {
+   "id": "COMP-ALANKARA35-21-SANKA",
+   "kind": "suladi_alankaram",
+   "title": "Sanka",
+   "raga_id": "RAGA-MAYAMALAVAGOWLA",
+   "tala_id": "TALA-TRIPUTA-TISRA",
+   "file": "compositions/alankaras/COMP-ALANKARA35-21-SANKA.json",
+   "pdf_pages": [
+    76
+   ],
+   "avartanams": 10,
+   "review_items": 0
+  },
+  {
+   "id": "COMP-ALANKARA35-22-ADI",
+   "kind": "suladi_alankaram",
+   "title": "Adi",
+   "raga_id": "RAGA-MAYAMALAVAGOWLA",
+   "tala_id": "TALA-TRIPUTA-CHATHURASRA",
+   "file": "compositions/alankaras/COMP-ALANKARA35-22-ADI.json",
+   "pdf_pages": [
+    76,
+    77
+   ],
+   "avartanams": 10,
+   "review_items": 1
+  },
+  {
+   "id": "COMP-ALANKARA35-23-DUSHKARA",
+   "kind": "suladi_alankaram",
+   "title": "Dushkara",
+   "raga_id": "RAGA-MAYAMALAVAGOWLA",
+   "tala_id": "TALA-TRIPUTA-KHANDA",
+   "file": "compositions/alankaras/COMP-ALANKARA35-23-DUSHKARA.json",
+   "pdf_pages": [
+    77
+   ],
+   "avartanams": 6,
+   "review_items": 0
+  },
+  {
+   "id": "COMP-ALANKARA35-24-LEELA",
+   "kind": "suladi_alankaram",
+   "title": "Leela",
+   "raga_id": "RAGA-MAYAMALAVAGOWLA",
+   "tala_id": "TALA-TRIPUTA-MISRA",
+   "file": "compositions/alankaras/COMP-ALANKARA35-24-LEELA.json",
+   "pdf_pages": [
+    77
+   ],
+   "avartanams": 4,
+   "review_items": 0
+  },
+  {
+   "id": "COMP-ALANKARA35-25-BOGA",
+   "kind": "suladi_alankaram",
+   "title": "Boga",
+   "raga_id": "RAGA-MAYAMALAVAGOWLA",
+   "tala_id": "TALA-TRIPUTA-SANKEERNA",
+   "file": "compositions/alankaras/COMP-ALANKARA35-25-BOGA.json",
+   "pdf_pages": [
+    77
+   ],
+   "avartanams": 4,
+   "review_items": 0
+  },
+  {
+   "id": "COMP-ALANKARA35-26-GUPTHA",
+   "kind": "suladi_alankaram",
+   "title": "Guptha",
+   "raga_id": "RAGA-MAYAMALAVAGOWLA",
+   "tala_id": "TALA-ATA-TISRA",
+   "file": "compositions/alankaras/COMP-ALANKARA35-26-GUPTHA.json",
+   "pdf_pages": [
+    77
+   ],
+   "avartanams": 8,
+   "review_items": 0
+  },
+  {
+   "id": "COMP-ALANKARA35-27-LEKA",
+   "kind": "suladi_alankaram",
+   "title": "Leka",
+   "raga_id": "RAGA-MAYAMALAVAGOWLA",
+   "tala_id": "TALA-ATA-CHATHURASRA",
+   "file": "compositions/alankaras/COMP-ALANKARA35-27-LEKA.json",
+   "pdf_pages": [
+    78
+   ],
+   "avartanams": 8,
+   "review_items": 0
+  },
+  {
+   "id": "COMP-ALANKARA35-28-VITHALA",
+   "kind": "suladi_alankaram",
+   "title": "Vithala",
+   "raga_id": "RAGA-MAYAMALAVAGOWLA",
+   "tala_id": "TALA-ATA-KHANDA",
+   "file": "compositions/alankaras/COMP-ALANKARA35-28-VITHALA.json",
+   "pdf_pages": [
+    78
+   ],
+   "avartanams": 10,
+   "review_items": 1
+  },
+  {
+   "id": "COMP-ALANKARA35-29-LOYA",
+   "kind": "suladi_alankaram",
+   "title": "Loya",
+   "raga_id": "RAGA-MAYAMALAVAGOWLA",
+   "tala_id": "TALA-ATA-MISRA",
+   "file": "compositions/alankaras/COMP-ALANKARA35-29-LOYA.json",
+   "pdf_pages": [
+    78
+   ],
+   "avartanams": 4,
+   "review_items": 1
+  },
+  {
+   "id": "COMP-ALANKARA35-30-DHEERA",
+   "kind": "suladi_alankaram",
+   "title": "Dheera",
+   "raga_id": "RAGA-MAYAMALAVAGOWLA",
+   "tala_id": "TALA-ATA-SANKEERNA",
+   "file": "compositions/alankaras/COMP-ALANKARA35-30-DHEERA.json",
+   "pdf_pages": [
+    78,
+    79
+   ],
+   "avartanams": 4,
+   "review_items": 0
+  },
+  {
+   "id": "COMP-ALANKARA35-31-TISRA",
+   "kind": "suladi_alankaram",
+   "title": "Tisra",
+   "raga_id": "RAGA-MAYAMALAVAGOWLA",
+   "tala_id": "TALA-EKA-TISRA",
+   "file": "compositions/alankaras/COMP-ALANKARA35-31-TISRA.json",
+   "pdf_pages": [
+    79
+   ],
+   "avartanams": 12,
+   "review_items": 0
+  },
+  {
+   "id": "COMP-ALANKARA35-32-MANA",
+   "kind": "suladi_alankaram",
+   "title": "Mana",
+   "raga_id": "RAGA-MAYAMALAVAGOWLA",
+   "tala_id": "TALA-EKA-CHATHURASRA",
+   "file": "compositions/alankaras/COMP-ALANKARA35-32-MANA.json",
+   "pdf_pages": [
+    79
+   ],
+   "avartanams": 10,
+   "review_items": 0
+  },
+  {
+   "id": "COMP-ALANKARA35-33-RATHA",
+   "kind": "suladi_alankaram",
+   "title": "Ratha",
+   "raga_id": "RAGA-MAYAMALAVAGOWLA",
+   "tala_id": "TALA-EKA-KHANDA",
+   "file": "compositions/alankaras/COMP-ALANKARA35-33-RATHA.json",
+   "pdf_pages": [
+    79
+   ],
+   "avartanams": 8,
+   "review_items": 1
+  },
+  {
+   "id": "COMP-ALANKARA35-34-RAGA",
+   "kind": "suladi_alankaram",
+   "title": "Raga",
+   "raga_id": "RAGA-MAYAMALAVAGOWLA",
+   "tala_id": "TALA-EKA-MISRA",
+   "file": "compositions/alankaras/COMP-ALANKARA35-34-RAGA.json",
+   "pdf_pages": [
+    79
+   ],
+   "avartanams": 4,
+   "review_items": 0
+  },
+  {
+   "id": "COMP-ALANKARA35-35-VASU",
+   "kind": "suladi_alankaram",
+   "title": "Vasu",
+   "raga_id": "RAGA-MAYAMALAVAGOWLA",
+   "tala_id": "TALA-EKA-SANKEERNA",
+   "file": "compositions/alankaras/COMP-ALANKARA35-35-VASU.json",
+   "pdf_pages": [
+    79
+   ],
+   "avartanams": 6,
+   "review_items": 0
+  }
+ ]
+}

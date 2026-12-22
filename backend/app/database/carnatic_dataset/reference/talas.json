@@ -1,0 +1,2435 @@
+{
+ "angas": [
+  {
+   "name": "Anudrutam",
+   "symbol": "◡",
+   "aksharas": 1,
+   "kriya": "one beat"
+  },
+  {
+   "name": "Drutam",
+   "symbol": "O",
+   "aksharas": 2,
+   "kriya": "beat and wave"
+  },
+  {
+   "name": "Laghu",
+   "symbol": "|",
+   "aksharas": "3/4/5/7/9 by jathi",
+   "kriya": "beat and finger counts starting from the little finger"
+  },
+  {
+   "name": "Guru",
+   "symbol": "8",
+   "aksharas": 8
+  },
+  {
+   "name": "Plutham",
+   "symbol": "8 with a mark",
+   "aksharas": 12
+  },
+  {
+   "name": "Kāka Pādham",
+   "symbol": "+",
+   "aksharas": 16
+  }
+ ],
+ "angas_source": [
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    21
+   ],
+   "printed_pages": [
+    13
+   ],
+   "locator": "Lesson 5",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  }
+ ],
+ "jathis": [
+  {
+   "name": "Tisra",
+   "key": "TISRA",
+   "laghu_aksharas": 3
+  },
+  {
+   "name": "Chatusra",
+   "key": "CHATHURASRA",
+   "laghu_aksharas": 4
+  },
+  {
+   "name": "Khanda",
+   "key": "KHANDA",
+   "laghu_aksharas": 5
+  },
+  {
+   "name": "Misra",
+   "key": "MISRA",
+   "laghu_aksharas": 7
+  },
+  {
+   "name": "Sankeerna",
+   "key": "SANKEERNA",
+   "laghu_aksharas": 9
+  }
+ ],
+ "sapta_talas": [
+  {
+   "key": "DHRUVA",
+   "name": "Dhruva",
+   "anga_pattern": "1 0 1 1"
+  },
+  {
+   "key": "MATYA",
+   "name": "Matya",
+   "anga_pattern": "1 0 1"
+  },
+  {
+   "key": "RUPAKA",
+   "name": "Rūpaka",
+   "anga_pattern": "0 1"
+  },
+  {
+   "key": "JHAMPA",
+   "name": "Jhampa",
+   "anga_pattern": "1 ◡ 0"
+  },
+  {
+   "key": "TRIPUTA",
+   "name": "Triputa",
+   "anga_pattern": "1 0 0"
+  },
+  {
+   "key": "ATA",
+   "name": "Ata",
+   "anga_pattern": "1 1 0 0"
+  },
+  {
+   "key": "EKA",
+   "name": "Eka",
+   "anga_pattern": "1"
+  }
+ ],
+ "default_jathi_note": "The book uses Chatusra for Dhruva, Matya, Rupaka, Triputa (Adi) and Eka, Misra for Jhampa and Khanda for Ata in its Saptha Tala Alankaras (Lesson 6), matching common practice.",
+ "book_rupaka_note": "The book's Rūpaka is drutam + laghu (0 1) = 6 aksharas. Many modern concert notations count Rūpaka as 3 beats of 2 (or laghu first); this dataset follows the book.",
+ "talas": [
+  {
+   "id": "TALA-ADI",
+   "name": "Ādi",
+   "sapta_tala": "TRIPUTA",
+   "jathi": "CHATHURASRA",
+   "angas": [
+    {
+     "anga": "laghu",
+     "aksharas": 4
+    },
+    {
+     "anga": "drutam",
+     "aksharas": 2
+    },
+    {
+     "anga": "drutam",
+     "aksharas": 2
+    }
+   ],
+   "aksharas": 8,
+   "formula": "1₄ 0₂ 0₂",
+   "same_as": "TALA-TRIPUTA-CHATHURASRA",
+   "kriya": "Beat, count little, ring, middle finger | beat, wave | beat, wave",
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      9
+     ],
+     "printed_pages": [
+      1
+     ],
+     "locator": "Lesson 1 header",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      40,
+      42
+     ],
+     "printed_pages": [
+      32,
+      34
+     ],
+     "locator": "Geetham 9/11: 'Chathurasra Jathi Triputa Thalam or Adi Thalam'",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": "Kriya (hand action) details",
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "id": "TALA-DHRUVA-TISRA",
+   "name": "Tisra jathi Dhruva",
+   "sapta_tala": "DHRUVA",
+   "jathi": "TISRA",
+   "name_35": "Mani",
+   "angas": [
+    {
+     "anga": "laghu",
+     "aksharas": 3
+    },
+    {
+     "anga": "drutam",
+     "aksharas": 2
+    },
+    {
+     "anga": "laghu",
+     "aksharas": 3
+    },
+    {
+     "anga": "laghu",
+     "aksharas": 3
+    }
+   ],
+   "aksharas": 11,
+   "formula": "1₃ + 0₂ + 1₃ + 1₃ = 11",
+   "default_jathi": false,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      21,
+      22
+     ],
+     "printed_pages": [
+      13,
+      14
+     ],
+     "locator": "Saptha talas and jathis",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      70,
+      79
+     ],
+     "printed_pages": [
+      62,
+      71
+     ],
+     "locator": "35 Alankaras: Mani",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "akshara total computed from angas",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "id": "TALA-DHRUVA-CHATHURASRA",
+   "name": "Chatusra jathi Dhruva",
+   "sapta_tala": "DHRUVA",
+   "jathi": "CHATHURASRA",
+   "name_35": "Sama",
+   "angas": [
+    {
+     "anga": "laghu",
+     "aksharas": 4
+    },
+    {
+     "anga": "drutam",
+     "aksharas": 2
+    },
+    {
+     "anga": "laghu",
+     "aksharas": 4
+    },
+    {
+     "anga": "laghu",
+     "aksharas": 4
+    }
+   ],
+   "aksharas": 14,
+   "formula": "1₄ + 0₂ + 1₄ + 1₄ = 14",
+   "default_jathi": true,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      21,
+      22
+     ],
+     "printed_pages": [
+      13,
+      14
+     ],
+     "locator": "Saptha talas and jathis",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      70,
+      79
+     ],
+     "printed_pages": [
+      62,
+      71
+     ],
+     "locator": "35 Alankaras: Sama",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "akshara total computed from angas",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "id": "TALA-DHRUVA-KHANDA",
+   "name": "Khanda jathi Dhruva",
+   "sapta_tala": "DHRUVA",
+   "jathi": "KHANDA",
+   "name_35": "Pramāna",
+   "angas": [
+    {
+     "anga": "laghu",
+     "aksharas": 5
+    },
+    {
+     "anga": "drutam",
+     "aksharas": 2
+    },
+    {
+     "anga": "laghu",
+     "aksharas": 5
+    },
+    {
+     "anga": "laghu",
+     "aksharas": 5
+    }
+   ],
+   "aksharas": 17,
+   "formula": "1₅ + 0₂ + 1₅ + 1₅ = 17",
+   "default_jathi": false,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      21,
+      22
+     ],
+     "printed_pages": [
+      13,
+      14
+     ],
+     "locator": "Saptha talas and jathis",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      70,
+      79
+     ],
+     "printed_pages": [
+      62,
+      71
+     ],
+     "locator": "35 Alankaras: Pramāna",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "akshara total computed from angas",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "id": "TALA-DHRUVA-MISRA",
+   "name": "Misra jathi Dhruva",
+   "sapta_tala": "DHRUVA",
+   "jathi": "MISRA",
+   "name_35": "Poorna",
+   "angas": [
+    {
+     "anga": "laghu",
+     "aksharas": 7
+    },
+    {
+     "anga": "drutam",
+     "aksharas": 2
+    },
+    {
+     "anga": "laghu",
+     "aksharas": 7
+    },
+    {
+     "anga": "laghu",
+     "aksharas": 7
+    }
+   ],
+   "aksharas": 23,
+   "formula": "1₇ + 0₂ + 1₇ + 1₇ = 23",
+   "default_jathi": false,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      21,
+      22
+     ],
+     "printed_pages": [
+      13,
+      14
+     ],
+     "locator": "Saptha talas and jathis",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      70,
+      79
+     ],
+     "printed_pages": [
+      62,
+      71
+     ],
+     "locator": "35 Alankaras: Poorna",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "akshara total computed from angas",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "id": "TALA-DHRUVA-SANKEERNA",
+   "name": "Sankeerna jathi Dhruva",
+   "sapta_tala": "DHRUVA",
+   "jathi": "SANKEERNA",
+   "name_35": "Bhuvana",
+   "angas": [
+    {
+     "anga": "laghu",
+     "aksharas": 9
+    },
+    {
+     "anga": "drutam",
+     "aksharas": 2
+    },
+    {
+     "anga": "laghu",
+     "aksharas": 9
+    },
+    {
+     "anga": "laghu",
+     "aksharas": 9
+    }
+   ],
+   "aksharas": 29,
+   "formula": "1₉ + 0₂ + 1₉ + 1₉ = 29",
+   "default_jathi": false,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      21,
+      22
+     ],
+     "printed_pages": [
+      13,
+      14
+     ],
+     "locator": "Saptha talas and jathis",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      70,
+      79
+     ],
+     "printed_pages": [
+      62,
+      71
+     ],
+     "locator": "35 Alankaras: Bhuvana",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "akshara total computed from angas",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "id": "TALA-MATYA-TISRA",
+   "name": "Tisra jathi Matya",
+   "sapta_tala": "MATYA",
+   "jathi": "TISRA",
+   "name_35": "Sara",
+   "angas": [
+    {
+     "anga": "laghu",
+     "aksharas": 3
+    },
+    {
+     "anga": "drutam",
+     "aksharas": 2
+    },
+    {
+     "anga": "laghu",
+     "aksharas": 3
+    }
+   ],
+   "aksharas": 8,
+   "formula": "1₃ + 0₂ + 1₃ = 8",
+   "default_jathi": false,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      21,
+      22
+     ],
+     "printed_pages": [
+      13,
+      14
+     ],
+     "locator": "Saptha talas and jathis",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      70,
+      79
+     ],
+     "printed_pages": [
+      62,
+      71
+     ],
+     "locator": "35 Alankaras: Sara",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "akshara total computed from angas",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "id": "TALA-MATYA-CHATHURASRA",
+   "name": "Chatusra jathi Matya",
+   "sapta_tala": "MATYA",
+   "jathi": "CHATHURASRA",
+   "name_35": "Sama",
+   "angas": [
+    {
+     "anga": "laghu",
+     "aksharas": 4
+    },
+    {
+     "anga": "drutam",
+     "aksharas": 2
+    },
+    {
+     "anga": "laghu",
+     "aksharas": 4
+    }
+   ],
+   "aksharas": 10,
+   "formula": "1₄ + 0₂ + 1₄ = 10",
+   "default_jathi": true,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      21,
+      22
+     ],
+     "printed_pages": [
+      13,
+      14
+     ],
+     "locator": "Saptha talas and jathis",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      70,
+      79
+     ],
+     "printed_pages": [
+      62,
+      71
+     ],
+     "locator": "35 Alankaras: Sama",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "akshara total computed from angas",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "id": "TALA-MATYA-KHANDA",
+   "name": "Khanda jathi Matya",
+   "sapta_tala": "MATYA",
+   "jathi": "KHANDA",
+   "name_35": "Udaya",
+   "angas": [
+    {
+     "anga": "laghu",
+     "aksharas": 5
+    },
+    {
+     "anga": "drutam",
+     "aksharas": 2
+    },
+    {
+     "anga": "laghu",
+     "aksharas": 5
+    }
+   ],
+   "aksharas": 12,
+   "formula": "1₅ + 0₂ + 1₅ = 12",
+   "default_jathi": false,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      21,
+      22
+     ],
+     "printed_pages": [
+      13,
+      14
+     ],
+     "locator": "Saptha talas and jathis",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      70,
+      79
+     ],
+     "printed_pages": [
+      62,
+      71
+     ],
+     "locator": "35 Alankaras: Udaya",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "akshara total computed from angas",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "id": "TALA-MATYA-MISRA",
+   "name": "Misra jathi Matya",
+   "sapta_tala": "MATYA",
+   "jathi": "MISRA",
+   "name_35": "Udheena",
+   "angas": [
+    {
+     "anga": "laghu",
+     "aksharas": 7
+    },
+    {
+     "anga": "drutam",
+     "aksharas": 2
+    },
+    {
+     "anga": "laghu",
+     "aksharas": 7
+    }
+   ],
+   "aksharas": 16,
+   "formula": "1₇ + 0₂ + 1₇ = 16",
+   "default_jathi": false,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      21,
+      22
+     ],
+     "printed_pages": [
+      13,
+      14
+     ],
+     "locator": "Saptha talas and jathis",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      70,
+      79
+     ],
+     "printed_pages": [
+      62,
+      71
+     ],
+     "locator": "35 Alankaras: Udheena",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "akshara total computed from angas",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "id": "TALA-MATYA-SANKEERNA",
+   "name": "Sankeerna jathi Matya",
+   "sapta_tala": "MATYA",
+   "jathi": "SANKEERNA",
+   "name_35": "Rava",
+   "angas": [
+    {
+     "anga": "laghu",
+     "aksharas": 9
+    },
+    {
+     "anga": "drutam",
+     "aksharas": 2
+    },
+    {
+     "anga": "laghu",
+     "aksharas": 9
+    }
+   ],
+   "aksharas": 20,
+   "formula": "1₉ + 0₂ + 1₉ = 20",
+   "default_jathi": false,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      21,
+      22
+     ],
+     "printed_pages": [
+      13,
+      14
+     ],
+     "locator": "Saptha talas and jathis",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      70,
+      79
+     ],
+     "printed_pages": [
+      62,
+      71
+     ],
+     "locator": "35 Alankaras: Rava",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "akshara total computed from angas",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "id": "TALA-RUPAKA-TISRA",
+   "name": "Tisra jathi Rūpaka",
+   "sapta_tala": "RUPAKA",
+   "jathi": "TISRA",
+   "name_35": "Chakra",
+   "angas": [
+    {
+     "anga": "drutam",
+     "aksharas": 2
+    },
+    {
+     "anga": "laghu",
+     "aksharas": 3
+    }
+   ],
+   "aksharas": 5,
+   "formula": "0₂ + 1₃ = 5",
+   "default_jathi": false,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      21,
+      22
+     ],
+     "printed_pages": [
+      13,
+      14
+     ],
+     "locator": "Saptha talas and jathis",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      70,
+      79
+     ],
+     "printed_pages": [
+      62,
+      71
+     ],
+     "locator": "35 Alankaras: Chakra",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "akshara total computed from angas",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "id": "TALA-RUPAKA-CHATHURASRA",
+   "name": "Chatusra jathi Rūpaka",
+   "sapta_tala": "RUPAKA",
+   "jathi": "CHATHURASRA",
+   "name_35": "Paththi",
+   "angas": [
+    {
+     "anga": "drutam",
+     "aksharas": 2
+    },
+    {
+     "anga": "laghu",
+     "aksharas": 4
+    }
+   ],
+   "aksharas": 6,
+   "formula": "0₂ + 1₄ = 6",
+   "default_jathi": true,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      21,
+      22
+     ],
+     "printed_pages": [
+      13,
+      14
+     ],
+     "locator": "Saptha talas and jathis",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      70,
+      79
+     ],
+     "printed_pages": [
+      62,
+      71
+     ],
+     "locator": "35 Alankaras: Paththi",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "akshara total computed from angas",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "id": "TALA-RUPAKA-KHANDA",
+   "name": "Khanda jathi Rūpaka",
+   "sapta_tala": "RUPAKA",
+   "jathi": "KHANDA",
+   "name_35": "Raja",
+   "angas": [
+    {
+     "anga": "drutam",
+     "aksharas": 2
+    },
+    {
+     "anga": "laghu",
+     "aksharas": 5
+    }
+   ],
+   "aksharas": 7,
+   "formula": "0₂ + 1₅ = 7",
+   "default_jathi": false,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      21,
+      22
+     ],
+     "printed_pages": [
+      13,
+      14
+     ],
+     "locator": "Saptha talas and jathis",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      70,
+      79
+     ],
+     "printed_pages": [
+      62,
+      71
+     ],
+     "locator": "35 Alankaras: Raja",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "akshara total computed from angas",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "id": "TALA-RUPAKA-MISRA",
+   "name": "Misra jathi Rūpaka",
+   "sapta_tala": "RUPAKA",
+   "jathi": "MISRA",
+   "name_35": "Kula",
+   "angas": [
+    {
+     "anga": "drutam",
+     "aksharas": 2
+    },
+    {
+     "anga": "laghu",
+     "aksharas": 7
+    }
+   ],
+   "aksharas": 9,
+   "formula": "0₂ + 1₇ = 9",
+   "default_jathi": false,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      21,
+      22
+     ],
+     "printed_pages": [
+      13,
+      14
+     ],
+     "locator": "Saptha talas and jathis",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      70,
+      79
+     ],
+     "printed_pages": [
+      62,
+      71
+     ],
+     "locator": "35 Alankaras: Kula",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "akshara total computed from angas",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "id": "TALA-RUPAKA-SANKEERNA",
+   "name": "Sankeerna jathi Rūpaka",
+   "sapta_tala": "RUPAKA",
+   "jathi": "SANKEERNA",
+   "name_35": "Bindu",
+   "angas": [
+    {
+     "anga": "drutam",
+     "aksharas": 2
+    },
+    {
+     "anga": "laghu",
+     "aksharas": 9
+    }
+   ],
+   "aksharas": 11,
+   "formula": "0₂ + 1₉ = 11",
+   "default_jathi": false,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      21,
+      22
+     ],
+     "printed_pages": [
+      13,
+      14
+     ],
+     "locator": "Saptha talas and jathis",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      70,
+      79
+     ],
+     "printed_pages": [
+      62,
+      71
+     ],
+     "locator": "35 Alankaras: Bindu",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "akshara total computed from angas",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "id": "TALA-JHAMPA-TISRA",
+   "name": "Tisra jathi Jhampa",
+   "sapta_tala": "JHAMPA",
+   "jathi": "TISRA",
+   "name_35": "Kadamba",
+   "angas": [
+    {
+     "anga": "laghu",
+     "aksharas": 3
+    },
+    {
+     "anga": "anudrutam",
+     "aksharas": 1
+    },
+    {
+     "anga": "drutam",
+     "aksharas": 2
+    }
+   ],
+   "aksharas": 6,
+   "formula": "1₃ + U₁ + 0₂ = 6",
+   "default_jathi": false,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      21,
+      22
+     ],
+     "printed_pages": [
+      13,
+      14
+     ],
+     "locator": "Saptha talas and jathis",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      70,
+      79
+     ],
+     "printed_pages": [
+      62,
+      71
+     ],
+     "locator": "35 Alankaras: Kadamba",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "akshara total computed from angas",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "id": "TALA-JHAMPA-CHATHURASRA",
+   "name": "Chatusra jathi Jhampa",
+   "sapta_tala": "JHAMPA",
+   "jathi": "CHATHURASRA",
+   "name_35": "Makara",
+   "angas": [
+    {
+     "anga": "laghu",
+     "aksharas": 4
+    },
+    {
+     "anga": "anudrutam",
+     "aksharas": 1
+    },
+    {
+     "anga": "drutam",
+     "aksharas": 2
+    }
+   ],
+   "aksharas": 7,
+   "formula": "1₄ + U₁ + 0₂ = 7",
+   "default_jathi": false,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      21,
+      22
+     ],
+     "printed_pages": [
+      13,
+      14
+     ],
+     "locator": "Saptha talas and jathis",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      70,
+      79
+     ],
+     "printed_pages": [
+      62,
+      71
+     ],
+     "locator": "35 Alankaras: Makara",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "akshara total computed from angas",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "id": "TALA-JHAMPA-KHANDA",
+   "name": "Khanda jathi Jhampa",
+   "sapta_tala": "JHAMPA",
+   "jathi": "KHANDA",
+   "name_35": "Chana",
+   "angas": [
+    {
+     "anga": "laghu",
+     "aksharas": 5
+    },
+    {
+     "anga": "anudrutam",
+     "aksharas": 1
+    },
+    {
+     "anga": "drutam",
+     "aksharas": 2
+    }
+   ],
+   "aksharas": 8,
+   "formula": "1₅ + U₁ + 0₂ = 8",
+   "default_jathi": false,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      21,
+      22
+     ],
+     "printed_pages": [
+      13,
+      14
+     ],
+     "locator": "Saptha talas and jathis",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      70,
+      79
+     ],
+     "printed_pages": [
+      62,
+      71
+     ],
+     "locator": "35 Alankaras: Chana",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "akshara total computed from angas",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "id": "TALA-JHAMPA-MISRA",
+   "name": "Misra jathi Jhampa",
+   "sapta_tala": "JHAMPA",
+   "jathi": "MISRA",
+   "name_35": "Sura",
+   "angas": [
+    {
+     "anga": "laghu",
+     "aksharas": 7
+    },
+    {
+     "anga": "anudrutam",
+     "aksharas": 1
+    },
+    {
+     "anga": "drutam",
+     "aksharas": 2
+    }
+   ],
+   "aksharas": 10,
+   "formula": "1₇ + U₁ + 0₂ = 10",
+   "default_jathi": true,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      21,
+      22
+     ],
+     "printed_pages": [
+      13,
+      14
+     ],
+     "locator": "Saptha talas and jathis",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      70,
+      79
+     ],
+     "printed_pages": [
+      62,
+      71
+     ],
+     "locator": "35 Alankaras: Sura",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "akshara total computed from angas",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "id": "TALA-JHAMPA-SANKEERNA",
+   "name": "Sankeerna jathi Jhampa",
+   "sapta_tala": "JHAMPA",
+   "jathi": "SANKEERNA",
+   "name_35": "Kara",
+   "angas": [
+    {
+     "anga": "laghu",
+     "aksharas": 9
+    },
+    {
+     "anga": "anudrutam",
+     "aksharas": 1
+    },
+    {
+     "anga": "drutam",
+     "aksharas": 2
+    }
+   ],
+   "aksharas": 12,
+   "formula": "1₉ + U₁ + 0₂ = 12",
+   "default_jathi": false,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      21,
+      22
+     ],
+     "printed_pages": [
+      13,
+      14
+     ],
+     "locator": "Saptha talas and jathis",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      70,
+      79
+     ],
+     "printed_pages": [
+      62,
+      71
+     ],
+     "locator": "35 Alankaras: Kara",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "akshara total computed from angas",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "id": "TALA-TRIPUTA-TISRA",
+   "name": "Tisra jathi Triputa",
+   "sapta_tala": "TRIPUTA",
+   "jathi": "TISRA",
+   "name_35": "Sanka",
+   "angas": [
+    {
+     "anga": "laghu",
+     "aksharas": 3
+    },
+    {
+     "anga": "drutam",
+     "aksharas": 2
+    },
+    {
+     "anga": "drutam",
+     "aksharas": 2
+    }
+   ],
+   "aksharas": 7,
+   "formula": "1₃ + 0₂ + 0₂ = 7",
+   "default_jathi": false,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      21,
+      22
+     ],
+     "printed_pages": [
+      13,
+      14
+     ],
+     "locator": "Saptha talas and jathis",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      70,
+      79
+     ],
+     "printed_pages": [
+      62,
+      71
+     ],
+     "locator": "35 Alankaras: Sanka",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "akshara total computed from angas",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "id": "TALA-TRIPUTA-CHATHURASRA",
+   "name": "Chatusra jathi Triputa",
+   "sapta_tala": "TRIPUTA",
+   "jathi": "CHATHURASRA",
+   "name_35": "Adi",
+   "angas": [
+    {
+     "anga": "laghu",
+     "aksharas": 4
+    },
+    {
+     "anga": "drutam",
+     "aksharas": 2
+    },
+    {
+     "anga": "drutam",
+     "aksharas": 2
+    }
+   ],
+   "aksharas": 8,
+   "formula": "1₄ + 0₂ + 0₂ = 8",
+   "default_jathi": true,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      21,
+      22
+     ],
+     "printed_pages": [
+      13,
+      14
+     ],
+     "locator": "Saptha talas and jathis",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      70,
+      79
+     ],
+     "printed_pages": [
+      62,
+      71
+     ],
+     "locator": "35 Alankaras: Adi",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "akshara total computed from angas",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "id": "TALA-TRIPUTA-KHANDA",
+   "name": "Khanda jathi Triputa",
+   "sapta_tala": "TRIPUTA",
+   "jathi": "KHANDA",
+   "name_35": "Dushkara",
+   "angas": [
+    {
+     "anga": "laghu",
+     "aksharas": 5
+    },
+    {
+     "anga": "drutam",
+     "aksharas": 2
+    },
+    {
+     "anga": "drutam",
+     "aksharas": 2
+    }
+   ],
+   "aksharas": 9,
+   "formula": "1₅ + 0₂ + 0₂ = 9",
+   "default_jathi": false,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      21,
+      22
+     ],
+     "printed_pages": [
+      13,
+      14
+     ],
+     "locator": "Saptha talas and jathis",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      70,
+      79
+     ],
+     "printed_pages": [
+      62,
+      71
+     ],
+     "locator": "35 Alankaras: Dushkara",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "akshara total computed from angas",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "id": "TALA-TRIPUTA-MISRA",
+   "name": "Misra jathi Triputa",
+   "sapta_tala": "TRIPUTA",
+   "jathi": "MISRA",
+   "name_35": "Leela",
+   "angas": [
+    {
+     "anga": "laghu",
+     "aksharas": 7
+    },
+    {
+     "anga": "drutam",
+     "aksharas": 2
+    },
+    {
+     "anga": "drutam",
+     "aksharas": 2
+    }
+   ],
+   "aksharas": 11,
+   "formula": "1₇ + 0₂ + 0₂ = 11",
+   "default_jathi": false,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      21,
+      22
+     ],
+     "printed_pages": [
+      13,
+      14
+     ],
+     "locator": "Saptha talas and jathis",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      70,
+      79
+     ],
+     "printed_pages": [
+      62,
+      71
+     ],
+     "locator": "35 Alankaras: Leela",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "akshara total computed from angas",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "id": "TALA-TRIPUTA-SANKEERNA",
+   "name": "Sankeerna jathi Triputa",
+   "sapta_tala": "TRIPUTA",
+   "jathi": "SANKEERNA",
+   "name_35": "Boga",
+   "angas": [
+    {
+     "anga": "laghu",
+     "aksharas": 9
+    },
+    {
+     "anga": "drutam",
+     "aksharas": 2
+    },
+    {
+     "anga": "drutam",
+     "aksharas": 2
+    }
+   ],
+   "aksharas": 13,
+   "formula": "1₉ + 0₂ + 0₂ = 13",
+   "default_jathi": false,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      21,
+      22
+     ],
+     "printed_pages": [
+      13,
+      14
+     ],
+     "locator": "Saptha talas and jathis",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      70,
+      79
+     ],
+     "printed_pages": [
+      62,
+      71
+     ],
+     "locator": "35 Alankaras: Boga",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "akshara total computed from angas",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "id": "TALA-ATA-TISRA",
+   "name": "Tisra jathi Ata",
+   "sapta_tala": "ATA",
+   "jathi": "TISRA",
+   "name_35": "Guptha",
+   "angas": [
+    {
+     "anga": "laghu",
+     "aksharas": 3
+    },
+    {
+     "anga": "laghu",
+     "aksharas": 3
+    },
+    {
+     "anga": "drutam",
+     "aksharas": 2
+    },
+    {
+     "anga": "drutam",
+     "aksharas": 2
+    }
+   ],
+   "aksharas": 10,
+   "formula": "1₃ + 1₃ + 0₂ + 0₂ = 10",
+   "default_jathi": false,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      21,
+      22
+     ],
+     "printed_pages": [
+      13,
+      14
+     ],
+     "locator": "Saptha talas and jathis",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      70,
+      79
+     ],
+     "printed_pages": [
+      62,
+      71
+     ],
+     "locator": "35 Alankaras: Guptha",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "akshara total computed from angas",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "id": "TALA-ATA-CHATHURASRA",
+   "name": "Chatusra jathi Ata",
+   "sapta_tala": "ATA",
+   "jathi": "CHATHURASRA",
+   "name_35": "Lēka",
+   "angas": [
+    {
+     "anga": "laghu",
+     "aksharas": 4
+    },
+    {
+     "anga": "laghu",
+     "aksharas": 4
+    },
+    {
+     "anga": "drutam",
+     "aksharas": 2
+    },
+    {
+     "anga": "drutam",
+     "aksharas": 2
+    }
+   ],
+   "aksharas": 12,
+   "formula": "1₄ + 1₄ + 0₂ + 0₂ = 12",
+   "default_jathi": false,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      21,
+      22
+     ],
+     "printed_pages": [
+      13,
+      14
+     ],
+     "locator": "Saptha talas and jathis",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      70,
+      79
+     ],
+     "printed_pages": [
+      62,
+      71
+     ],
+     "locator": "35 Alankaras: Lēka",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "akshara total computed from angas",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "id": "TALA-ATA-KHANDA",
+   "name": "Khanda jathi Ata",
+   "sapta_tala": "ATA",
+   "jathi": "KHANDA",
+   "name_35": "Vithala",
+   "angas": [
+    {
+     "anga": "laghu",
+     "aksharas": 5
+    },
+    {
+     "anga": "laghu",
+     "aksharas": 5
+    },
+    {
+     "anga": "drutam",
+     "aksharas": 2
+    },
+    {
+     "anga": "drutam",
+     "aksharas": 2
+    }
+   ],
+   "aksharas": 14,
+   "formula": "1₅ + 1₅ + 0₂ + 0₂ = 14",
+   "default_jathi": true,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      21,
+      22
+     ],
+     "printed_pages": [
+      13,
+      14
+     ],
+     "locator": "Saptha talas and jathis",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      70,
+      79
+     ],
+     "printed_pages": [
+      62,
+      71
+     ],
+     "locator": "35 Alankaras: Vithala",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "akshara total computed from angas",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "id": "TALA-ATA-MISRA",
+   "name": "Misra jathi Ata",
+   "sapta_tala": "ATA",
+   "jathi": "MISRA",
+   "name_35": "Loya",
+   "angas": [
+    {
+     "anga": "laghu",
+     "aksharas": 7
+    },
+    {
+     "anga": "laghu",
+     "aksharas": 7
+    },
+    {
+     "anga": "drutam",
+     "aksharas": 2
+    },
+    {
+     "anga": "drutam",
+     "aksharas": 2
+    }
+   ],
+   "aksharas": 18,
+   "formula": "1₇ + 1₇ + 0₂ + 0₂ = 18",
+   "default_jathi": false,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      21,
+      22
+     ],
+     "printed_pages": [
+      13,
+      14
+     ],
+     "locator": "Saptha talas and jathis",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      70,
+      79
+     ],
+     "printed_pages": [
+      62,
+      71
+     ],
+     "locator": "35 Alankaras: Loya",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "akshara total computed from angas",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "id": "TALA-ATA-SANKEERNA",
+   "name": "Sankeerna jathi Ata",
+   "sapta_tala": "ATA",
+   "jathi": "SANKEERNA",
+   "name_35": "Dheera",
+   "angas": [
+    {
+     "anga": "laghu",
+     "aksharas": 9
+    },
+    {
+     "anga": "laghu",
+     "aksharas": 9
+    },
+    {
+     "anga": "drutam",
+     "aksharas": 2
+    },
+    {
+     "anga": "drutam",
+     "aksharas": 2
+    }
+   ],
+   "aksharas": 22,
+   "formula": "1₉ + 1₉ + 0₂ + 0₂ = 22",
+   "default_jathi": false,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      21,
+      22
+     ],
+     "printed_pages": [
+      13,
+      14
+     ],
+     "locator": "Saptha talas and jathis",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      70,
+      79
+     ],
+     "printed_pages": [
+      62,
+      71
+     ],
+     "locator": "35 Alankaras: Dheera",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "akshara total computed from angas",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "id": "TALA-EKA-TISRA",
+   "name": "Tisra jathi Eka",
+   "sapta_tala": "EKA",
+   "jathi": "TISRA",
+   "name_35": null,
+   "angas": [
+    {
+     "anga": "laghu",
+     "aksharas": 3
+    }
+   ],
+   "aksharas": 3,
+   "formula": "1₃ = 3",
+   "default_jathi": false,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      21,
+      22
+     ],
+     "printed_pages": [
+      13,
+      14
+     ],
+     "locator": "Saptha talas and jathis",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      70,
+      79
+     ],
+     "printed_pages": [
+      62,
+      71
+     ],
+     "locator": "35 Alankaras: unnamed",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "akshara total computed from angas",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "id": "TALA-EKA-CHATHURASRA",
+   "name": "Chatusra jathi Eka",
+   "sapta_tala": "EKA",
+   "jathi": "CHATHURASRA",
+   "name_35": "Māna",
+   "angas": [
+    {
+     "anga": "laghu",
+     "aksharas": 4
+    }
+   ],
+   "aksharas": 4,
+   "formula": "1₄ = 4",
+   "default_jathi": true,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      21,
+      22
+     ],
+     "printed_pages": [
+      13,
+      14
+     ],
+     "locator": "Saptha talas and jathis",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      70,
+      79
+     ],
+     "printed_pages": [
+      62,
+      71
+     ],
+     "locator": "35 Alankaras: Māna",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "akshara total computed from angas",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "id": "TALA-EKA-KHANDA",
+   "name": "Khanda jathi Eka",
+   "sapta_tala": "EKA",
+   "jathi": "KHANDA",
+   "name_35": "Ratha",
+   "angas": [
+    {
+     "anga": "laghu",
+     "aksharas": 5
+    }
+   ],
+   "aksharas": 5,
+   "formula": "1₅ = 5",
+   "default_jathi": false,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      21,
+      22
+     ],
+     "printed_pages": [
+      13,
+      14
+     ],
+     "locator": "Saptha talas and jathis",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      70,
+      79
+     ],
+     "printed_pages": [
+      62,
+      71
+     ],
+     "locator": "35 Alankaras: Ratha",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "akshara total computed from angas",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "id": "TALA-EKA-MISRA",
+   "name": "Misra jathi Eka",
+   "sapta_tala": "EKA",
+   "jathi": "MISRA",
+   "name_35": "Raga",
+   "angas": [
+    {
+     "anga": "laghu",
+     "aksharas": 7
+    }
+   ],
+   "aksharas": 7,
+   "formula": "1₇ = 7",
+   "default_jathi": false,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      21,
+      22
+     ],
+     "printed_pages": [
+      13,
+      14
+     ],
+     "locator": "Saptha talas and jathis",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      70,
+      79
+     ],
+     "printed_pages": [
+      62,
+      71
+     ],
+     "locator": "35 Alankaras: Raga",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "akshara total computed from angas",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "id": "TALA-EKA-SANKEERNA",
+   "name": "Sankeerna jathi Eka",
+   "sapta_tala": "EKA",
+   "jathi": "SANKEERNA",
+   "name_35": "Vasu",
+   "angas": [
+    {
+     "anga": "laghu",
+     "aksharas": 9
+    }
+   ],
+   "aksharas": 9,
+   "formula": "1₉ = 9",
+   "default_jathi": false,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      21,
+      22
+     ],
+     "printed_pages": [
+      13,
+      14
+     ],
+     "locator": "Saptha talas and jathis",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      70,
+      79
+     ],
+     "printed_pages": [
+      62,
+      71
+     ],
+     "locator": "35 Alankaras: Vasu",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "akshara total computed from angas",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  }
+ ],
+ "source_references": [
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    21,
+    22
+   ],
+   "printed_pages": [
+    13,
+    14
+   ],
+   "locator": "Lesson 5",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    70,
+    79
+   ],
+   "printed_pages": [
+    62,
+    71
+   ],
+   "locator": "35 Alankaras",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  }
+ ],
+ "verification_status": "partially_verified"
+}

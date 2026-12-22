@@ -1,0 +1,124 @@
+{
+ "lesson_id": "LSN-L2-M06-004",
+ "title": "The swaras of Māyāmālavagowla",
+ "level": 2,
+ "level_key": "beginner",
+ "level_name": "Beginner",
+ "module_id": "M06",
+ "module_title": "Swara sthānas",
+ "sequence_number": 22,
+ "sequence_in_module": 4,
+ "learning_objectives": [
+  "Name the exact swaras of Māyāmālavagowla"
+ ],
+ "prerequisites": [
+  "LSN-L2-M06-003"
+ ],
+ "estimated_duration_minutes": 20,
+ "concepts": [],
+ "concepts_reviewed": [
+  "CON-SWARA-STHANA"
+ ],
+ "theory": [
+  {
+   "heading": "Mela 15",
+   "body": "Māyāmālavagowla (mela 15) uses S, Suddha Ri (R1), Antara Ga (book G2 = modern G3), Suddha Ma (M1), P, Suddha Da (D1), Kākali Ni (book N2 = modern N3).",
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      8,
+      9
+     ],
+     "printed_pages": [
+      1
+     ],
+     "locator": "Mela list; Lesson 1 header",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "mela rule",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ]
+  }
+ ],
+ "practical_exercises": [
+  {
+   "exercise_id": "EX-L2-M06-004-01",
+   "lesson_id": "LSN-L2-M06-004",
+   "title": "Explain it back",
+   "exercise_type": "conceptual",
+   "difficulty": "easy",
+   "instructions": [
+    "In 3-4 sentences, explain Swara sthāna to a friend who has never learnt music.",
+    "Give one example from the book or this lesson."
+   ],
+   "composition_ids": [],
+   "expected_outcome": "A correct plain-language explanation with an example.",
+   "answer": null,
+   "source_references": [
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Review exercise",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    }
+   ],
+   "verification_status": "requires_review"
+  }
+ ],
+ "composition_ids": [],
+ "common_mistakes": [],
+ "revision_points": [
+  "Name the exact swaras of Māyāmālavagowla"
+ ],
+ "assessment": {
+  "question_ids": [
+   "Q-L2-M06-004-01",
+   "Q-L2-M06-004-02"
+  ],
+  "pass_mark_percent": 70
+ },
+ "audio_resource_placeholders": [],
+ "previous_lesson_id": "LSN-L2-M06-003",
+ "next_lesson_id": "LSN-L2-M07-001",
+ "content_basis": "book",
+ "source_references": [
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    8,
+    9
+   ],
+   "printed_pages": [
+    1
+   ],
+   "locator": "Mela list; Lesson 1 header",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-DERIVED-001",
+   "source_type": "derived_computation",
+   "locator": "mela rule",
+   "verification_status": "partially_verified",
+   "evidence": "computed"
+  },
+  {
+   "source_id": "SRC-PED-001",
+   "source_type": "pedagogical_design",
+   "locator": "Review exercise",
+   "verification_status": "requires_review",
+   "evidence": "pedagogy"
+  }
+ ],
+ "verification_status": "partially_verified"
+}

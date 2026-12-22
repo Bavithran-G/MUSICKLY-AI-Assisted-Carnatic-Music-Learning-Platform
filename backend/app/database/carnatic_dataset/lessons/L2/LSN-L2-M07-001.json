@@ -1,0 +1,157 @@
+{
+ "lesson_id": "LSN-L2-M07-001",
+ "title": "Varisai: purpose and method",
+ "level": 2,
+ "level_key": "beginner",
+ "level_name": "Beginner",
+ "module_id": "M07",
+ "module_title": "Varisai in Māyāmālavagowla",
+ "sequence_number": 23,
+ "sequence_in_module": 1,
+ "learning_objectives": [
+  "Explain why varisais are sung first"
+ ],
+ "prerequisites": [
+  "LSN-L2-M06-004"
+ ],
+ "estimated_duration_minutes": 15,
+ "concepts": [
+  {
+   "concept_id": "CON-VARISAI",
+   "term": "Varisai",
+   "definition": "Graded swara exercises sung in a fixed raga and tala to train pitch, voice and rhythm."
+  },
+  {
+   "concept_id": "CON-SARALI",
+   "term": "Sarali varisai (Swarāvali)",
+   "definition": "Plain swara exercises in straight sequences, the first lessons of Carnatic music."
+  }
+ ],
+ "concepts_reviewed": [],
+ "theory": [
+  {
+   "heading": "Purpose",
+   "body": "Varisais train pitch, voice and rhythm on simple patterns. The book sets all of them in Māyāmālavagowla and Ādi tala.",
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      9
+     ],
+     "printed_pages": [
+      1
+     ],
+     "locator": "Lesson 1 header",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ]
+  }
+ ],
+ "practical_exercises": [
+  {
+   "exercise_id": "EX-L2-M07-001-01",
+   "lesson_id": "LSN-L2-M07-001",
+   "title": "Explain it back",
+   "exercise_type": "conceptual",
+   "difficulty": "easy",
+   "instructions": [
+    "In 3-4 sentences, explain Varisai, Sarali varisai (Swarāvali) to a friend who has never learnt music.",
+    "Give one example from the book or this lesson."
+   ],
+   "composition_ids": [],
+   "expected_outcome": "A correct plain-language explanation with an example.",
+   "answer": null,
+   "source_references": [
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Review exercise",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    }
+   ],
+   "verification_status": "requires_review"
+  }
+ ],
+ "composition_ids": [],
+ "common_mistakes": [],
+ "revision_points": [
+  "Graded swara exercises sung in a fixed raga and tala to train pitch, voice and rhythm.",
+  "Plain swara exercises in straight sequences, the first lessons of Carnatic music."
+ ],
+ "assessment": {
+  "question_ids": [
+   "Q-L2-M07-001-01",
+   "Q-L2-M07-001-02",
+   "Q-L2-M07-001-03"
+  ],
+  "pass_mark_percent": 70
+ },
+ "audio_resource_placeholders": [],
+ "previous_lesson_id": "LSN-L2-M06-004",
+ "next_lesson_id": "LSN-L2-M07-002",
+ "content_basis": "book",
+ "source_references": [
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    9
+   ],
+   "printed_pages": [
+    1
+   ],
+   "locator": "Lesson 1 header",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-PED-001",
+   "source_type": "pedagogical_design",
+   "locator": "Review exercise",
+   "verification_status": "requires_review",
+   "evidence": "pedagogy"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    9,
+    12,
+    17,
+    19,
+    60
+   ],
+   "printed_pages": [
+    1,
+    4,
+    9,
+    11,
+    52
+   ],
+   "locator": "Lessons 1-4, 11",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    9,
+    10,
+    11
+   ],
+   "printed_pages": [
+    1,
+    2,
+    3
+   ],
+   "locator": "Lesson 1",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  }
+ ],
+ "verification_status": "partially_verified"
+}

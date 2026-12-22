@@ -1,0 +1,86 @@
+{
+ "lesson_id": "LSN-L5-M19-001",
+ "title": "Tānam",
+ "level": 5,
+ "level_key": "advanced",
+ "level_name": "Advanced",
+ "module_id": "M19",
+ "module_title": "Advanced manodharma and concert preparation",
+ "sequence_number": 104,
+ "sequence_in_module": 1,
+ "learning_objectives": [
+  "Describe and attempt tānam"
+ ],
+ "prerequisites": [
+  "LSN-L5-M18-005"
+ ],
+ "estimated_duration_minutes": 30,
+ "concepts": [
+  {
+   "concept_id": "CON-TANAM",
+   "term": "Tānam",
+   "definition": "Rhythmic improvisation of a raga on syllables such as 'ta', 'nam', 'tom', with pulse but without tala."
+  }
+ ],
+ "concepts_reviewed": [],
+ "theory": [],
+ "practical_exercises": [
+  {
+   "exercise_id": "EX-L5-M19-001-01",
+   "lesson_id": "LSN-L5-M19-001",
+   "title": "Explain it back",
+   "exercise_type": "conceptual",
+   "difficulty": "easy",
+   "instructions": [
+    "In 3-4 sentences, explain Tānam to a friend who has never learnt music.",
+    "Give one example from the book or this lesson."
+   ],
+   "composition_ids": [],
+   "expected_outcome": "A correct plain-language explanation with an example.",
+   "answer": null,
+   "source_references": [
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Review exercise",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    }
+   ],
+   "verification_status": "requires_review"
+  }
+ ],
+ "composition_ids": [],
+ "common_mistakes": [],
+ "revision_points": [
+  "Rhythmic improvisation of a raga on syllables such as 'ta', 'nam', 'tom', with pulse but without tala."
+ ],
+ "assessment": {
+  "question_ids": [
+   "Q-L5-M19-001-01",
+   "Q-L5-M19-001-02"
+  ],
+  "pass_mark_percent": 70
+ },
+ "audio_resource_placeholders": [],
+ "previous_lesson_id": "LSN-L5-M18-005",
+ "next_lesson_id": "LSN-L5-M19-002",
+ "content_basis": "external",
+ "source_references": [
+  {
+   "source_id": "SRC-PED-001",
+   "source_type": "pedagogical_design",
+   "locator": "Review exercise",
+   "verification_status": "requires_review",
+   "evidence": "pedagogy"
+  },
+  {
+   "source_id": "SRC-EK-001",
+   "source_type": "established_knowledge",
+   "locator": null,
+   "verification_status": "requires_review",
+   "evidence": "established_knowledge"
+  }
+ ],
+ "verification_status": "requires_review"
+}

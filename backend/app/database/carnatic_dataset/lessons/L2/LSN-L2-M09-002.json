@@ -1,0 +1,99 @@
+{
+ "lesson_id": "LSN-L2-M09-002",
+ "title": "The Saptha talas",
+ "level": 2,
+ "level_key": "beginner",
+ "level_name": "Beginner",
+ "module_id": "M09",
+ "module_title": "The tala system",
+ "sequence_number": 40,
+ "sequence_in_module": 2,
+ "learning_objectives": [
+  "Write the anga pattern of each Saptha tala"
+ ],
+ "prerequisites": [
+  "LSN-L2-M09-001"
+ ],
+ "estimated_duration_minutes": 20,
+ "concepts": [
+  {
+   "concept_id": "CON-SAPTA-TALAS",
+   "term": "Saptha talas",
+   "definition": "The seven basic talas: Dhruva (1 0 1 1), Matya (1 0 1), Rūpaka (0 1), Jhampa (1 ◡ 0), Triputa (1 0 0), Ata (1 1 0 0), Eka (1)."
+  }
+ ],
+ "concepts_reviewed": [],
+ "theory": [],
+ "practical_exercises": [
+  {
+   "exercise_id": "EX-L2-M09-002-01",
+   "lesson_id": "LSN-L2-M09-002",
+   "title": "Explain it back",
+   "exercise_type": "conceptual",
+   "difficulty": "easy",
+   "instructions": [
+    "In 3-4 sentences, explain Saptha talas to a friend who has never learnt music.",
+    "Give one example from the book or this lesson."
+   ],
+   "composition_ids": [],
+   "expected_outcome": "A correct plain-language explanation with an example.",
+   "answer": null,
+   "source_references": [
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Review exercise",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    }
+   ],
+   "verification_status": "requires_review"
+  }
+ ],
+ "composition_ids": [],
+ "common_mistakes": [],
+ "revision_points": [
+  "The seven basic talas: Dhruva (1 0 1 1), Matya (1 0 1), Rūpaka (0 1), Jhampa (1 ◡ 0), Triputa (1 0 0), Ata (1 1 0 0), Eka (1)."
+ ],
+ "assessment": {
+  "question_ids": [
+   "Q-L2-M09-002-01",
+   "Q-L2-M09-002-02",
+   "Q-L2-M09-002-03",
+   "Q-L2-M09-002-04",
+   "Q-L2-M09-002-05",
+   "Q-L2-M09-002-06",
+   "Q-L2-M09-002-07"
+  ],
+  "pass_mark_percent": 70
+ },
+ "audio_resource_placeholders": [],
+ "previous_lesson_id": "LSN-L2-M09-001",
+ "next_lesson_id": "LSN-L2-M09-003",
+ "content_basis": "book",
+ "source_references": [
+  {
+   "source_id": "SRC-PED-001",
+   "source_type": "pedagogical_design",
+   "locator": "Review exercise",
+   "verification_status": "requires_review",
+   "evidence": "pedagogy"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    21,
+    22
+   ],
+   "printed_pages": [
+    13,
+    14
+   ],
+   "locator": "Saptha talas and worked example",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  }
+ ],
+ "verification_status": "partially_verified"
+}

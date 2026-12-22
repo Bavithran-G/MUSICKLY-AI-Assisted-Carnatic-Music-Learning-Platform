@@ -1,0 +1,191 @@
+{
+ "lesson_id": "LSN-L1-M03-002",
+ "title": "Notation symbols: commas and bars",
+ "level": 1,
+ "level_key": "absolute_beginner",
+ "level_name": "Absolute Beginner",
+ "module_id": "M03",
+ "module_title": "Sthāyi and notation",
+ "sequence_number": 10,
+ "sequence_in_module": 2,
+ "learning_objectives": [
+  "Read commas as extra aksharas",
+  "Read single and double bars"
+ ],
+ "prerequisites": [
+  "LSN-L1-M03-001"
+ ],
+ "estimated_duration_minutes": 20,
+ "concepts": [
+  {
+   "concept_id": "CON-NOTATION-SYMBOLS",
+   "term": "Notation symbols",
+   "definition": "Marks used in written Carnatic notation: comma for an extra akshara of duration, single bar for anga divisions, double bar for the end of the tala cycle."
+  },
+  {
+   "concept_id": "CON-AVARTANAM",
+   "term": "Āvartanam",
+   "definition": "One complete cycle of a tala. In notation it ends with a double bar '||'."
+  }
+ ],
+ "concepts_reviewed": [],
+ "theory": [
+  {
+   "heading": "Commas",
+   "body": "Each comma adds one akshara: S = 1, S , = 2, S , , = 3, S , , , = 4.",
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      31
+     ],
+     "printed_pages": [
+      23
+     ],
+     "locator": "NOTE",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ]
+  },
+  {
+   "heading": "Bars",
+   "body": "'|' separates the angas of the tala (laghu, drutam). '||' marks the end of one tala cycle (āvartanam).",
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      31
+     ],
+     "printed_pages": [
+      23
+     ],
+     "locator": "Common symbols",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ]
+  }
+ ],
+ "practical_exercises": [
+  {
+   "exercise_id": "EX-L1-M03-002-01",
+   "lesson_id": "LSN-L1-M03-002",
+   "title": "Count the aksharas",
+   "exercise_type": "notation_reading",
+   "difficulty": "easy",
+   "instructions": [
+    "Count the aksharas in: P , , , | P , | , , ||  (Sarali 10, line 2)."
+   ],
+   "composition_ids": [
+    "COMP-SARALI-10"
+   ],
+   "expected_outcome": "Learner counts 8.",
+   "answer": "8 aksharas: 4 + 2 + 2",
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      11
+     ],
+     "printed_pages": [
+      3
+     ],
+     "locator": "Sarali 10",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  }
+ ],
+ "composition_ids": [],
+ "common_mistakes": [],
+ "revision_points": [
+  "',' = one more akshara.",
+  "'||' = end of āvartanam."
+ ],
+ "assessment": {
+  "question_ids": [
+   "Q-L1-M03-002-01",
+   "Q-L1-M03-002-02",
+   "Q-L1-M03-002-03"
+  ],
+  "pass_mark_percent": 70
+ },
+ "audio_resource_placeholders": [],
+ "previous_lesson_id": "LSN-L1-M03-001",
+ "next_lesson_id": "LSN-L1-M03-003",
+ "content_basis": "book",
+ "source_references": [
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    31
+   ],
+   "printed_pages": [
+    23
+   ],
+   "locator": "NOTE",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    31
+   ],
+   "printed_pages": [
+    23
+   ],
+   "locator": "Common symbols",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    11
+   ],
+   "printed_pages": [
+    3
+   ],
+   "locator": "Sarali 10",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    31
+   ],
+   "printed_pages": [
+    23
+   ],
+   "locator": "The common symbols used in Carnatic music; NOTE on commas",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    31
+   ],
+   "printed_pages": [
+    23
+   ],
+   "locator": "'||' indicates the ending of Thala Avartham",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  }
+ ],
+ "verification_status": "partially_verified"
+}

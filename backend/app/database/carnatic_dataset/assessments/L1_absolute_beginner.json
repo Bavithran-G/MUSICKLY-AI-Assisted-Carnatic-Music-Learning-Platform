@@ -1,0 +1,1649 @@
+{
+ "level": 1,
+ "name": "Absolute Beginner",
+ "question_count": 44,
+ "module_quizzes": [
+  {
+   "quiz_id": "QUIZ-M01",
+   "module_id": "M01",
+   "title": "Orientation to Carnatic music — module quiz",
+   "question_ids": [
+    "Q-L1-M01-001-01",
+    "Q-L1-M01-001-02",
+    "Q-L1-M01-001-03",
+    "Q-L1-M01-002-01",
+    "Q-L1-M01-002-02",
+    "Q-L1-M01-002-03",
+    "Q-L1-M01-003-01",
+    "Q-L1-M01-003-02",
+    "Q-L1-M01-003-03"
+   ],
+   "pass_mark_percent": 70
+  },
+  {
+   "quiz_id": "QUIZ-M02",
+   "module_id": "M02",
+   "title": "Nāda, shruti and swara — module quiz",
+   "question_ids": [
+    "Q-L1-M02-001-01",
+    "Q-L1-M02-001-02",
+    "Q-L1-M02-001-03",
+    "Q-L1-M02-002-01",
+    "Q-L1-M02-002-02",
+    "Q-L1-M02-002-03",
+    "Q-L1-M02-003-01",
+    "Q-L1-M02-003-02",
+    "Q-L1-M02-003-03",
+    "Q-L1-M02-004-01",
+    "Q-L1-M02-004-02",
+    "Q-L1-M02-004-03",
+    "Q-L1-M02-005-01"
+   ],
+   "pass_mark_percent": 70
+  },
+  {
+   "quiz_id": "QUIZ-M03",
+   "module_id": "M03",
+   "title": "Sthāyi and notation — module quiz",
+   "question_ids": [
+    "Q-L1-M03-001-01",
+    "Q-L1-M03-001-02",
+    "Q-L1-M03-001-03",
+    "Q-L1-M03-002-01",
+    "Q-L1-M03-002-02",
+    "Q-L1-M03-002-03",
+    "Q-L1-M03-003-01",
+    "Q-L1-M03-003-02"
+   ],
+   "pass_mark_percent": 70
+  },
+  {
+   "quiz_id": "QUIZ-M04",
+   "module_id": "M04",
+   "title": "Beat and tala basics — module quiz",
+   "question_ids": [
+    "Q-L1-M04-001-01",
+    "Q-L1-M04-001-02",
+    "Q-L1-M04-001-03",
+    "Q-L1-M04-002-01",
+    "Q-L1-M04-002-02",
+    "Q-L1-M04-002-03",
+    "Q-L1-M04-003-01",
+    "Q-L1-M04-003-02",
+    "Q-L1-M04-003-03",
+    "Q-L1-M04-004-01"
+   ],
+   "pass_mark_percent": 70
+  },
+  {
+   "quiz_id": "QUIZ-M05",
+   "module_id": "M05",
+   "title": "Voice and listening — module quiz",
+   "question_ids": [
+    "Q-L1-M05-001-01",
+    "Q-L1-M05-001-02",
+    "Q-L1-M05-002-01",
+    "Q-L1-M05-003-01"
+   ],
+   "pass_mark_percent": 70
+  }
+ ],
+ "questions": [
+  {
+   "question_id": "Q-L1-M01-001-01",
+   "lesson_id": "LSN-L1-M01-001",
+   "module_id": "M01",
+   "level": 1,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "Which region is Carnatic music associated with?",
+   "options": [
+    "North India",
+    "South India",
+    "Western Europe",
+    "Central Asia"
+   ],
+   "match_pairs": null,
+   "answer": "South India",
+   "explanation": "Carnatic music is the classical tradition of South India; Hindustani is the northern tradition.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": null,
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "requires_review"
+  },
+  {
+   "question_id": "Q-L1-M01-001-02",
+   "lesson_id": "LSN-L1-M01-001",
+   "module_id": "M01",
+   "level": 1,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "Which pair names the two building blocks of Carnatic music?",
+   "options": [
+    "Raga and tala",
+    "Sruti and laya",
+    "Veena and violin",
+    "Geetham and varnam"
+   ],
+   "match_pairs": null,
+   "answer": "Raga and tala",
+   "explanation": "Raga organises melody and tala organises rhythm.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": null,
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "requires_review"
+  },
+  {
+   "question_id": "Q-L1-M01-001-03",
+   "lesson_id": "LSN-L1-M01-001",
+   "module_id": "M01",
+   "level": 1,
+   "question_type": "true_false",
+   "difficulty": "easy",
+   "prompt": "Abhyāsa gānam means the practice repertoire learnt before concert pieces.",
+   "options": [
+    "true",
+    "false"
+   ],
+   "match_pairs": null,
+   "answer": "true",
+   "explanation": "The book describes its contents as Abhyāsa gāna up to the stage of varnams.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      4
+     ],
+     "printed_pages": [],
+     "locator": "Sambamoorthy appreciation",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L1-M01-002-01",
+   "lesson_id": "LSN-L1-M01-002",
+   "module_id": "M01",
+   "level": 1,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "What does written Carnatic notation usually NOT show?",
+   "options": [
+    "Which swaras are sung",
+    "Where the tala cycle ends",
+    "The exact gamakas (ornaments)",
+    "The lyrics"
+   ],
+   "match_pairs": null,
+   "answer": "The exact gamakas (ornaments)",
+   "explanation": "Notation records swaras, rhythm and lyrics; gamakas and intonation are learnt by listening.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": null,
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "requires_review"
+  },
+  {
+   "question_id": "Q-L1-M01-002-02",
+   "lesson_id": "LSN-L1-M01-002",
+   "module_id": "M01",
+   "level": 1,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "According to the book's commendations, what is one benefit of printed notation for a class?",
+   "options": [
+    "It replaces the teacher",
+    "It saves the time teachers spend writing on the blackboard and avoids copying errors",
+    "It shows every gamaka",
+    "It removes the need for tala"
+   ],
+   "match_pairs": null,
+   "answer": "It saves the time teachers spend writing on the blackboard and avoids copying errors",
+   "explanation": "P. Sambamoorthy's appreciation (PDF p.4).",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      4
+     ],
+     "printed_pages": [],
+     "locator": "Appreciation",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L1-M01-002-03",
+   "lesson_id": "LSN-L1-M01-002",
+   "module_id": "M01",
+   "level": 1,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "Which statement best describes 'Oral tradition and notation'?",
+   "options": [
+    "A two-akshara anga: a beat and a wave of the hand. Symbol O (written 0₂).",
+    "Carnatic music is taught mainly by listening and imitating a teacher; written notation supports memory but does not capture everything.",
+    "One complete cycle of a tala. In notation it ends with a double bar '||'.",
+    "The most common Carnatic tala: chatusra-jathi triputa tala, 8 aksharas = laghu (4) + drutam (2) + drutam (2)."
+   ],
+   "match_pairs": null,
+   "answer": "Carnatic music is taught mainly by listening and imitating a teacher; written notation supports memory but does not capture everything.",
+   "explanation": "The book's own commendations note that music was traditionally taught orally, and that printed notation saves class time and prevents copying errors. Notation shows swaras and rhythm but not the exact gamakas (ornaments) and intonation, which are learnt by ear. Use the notation in this dataset together with a teacher or reference recordings.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      6
+     ],
+     "printed_pages": [],
+     "locator": "Alathur V. Venkatesa Iyer: music education traditionally oral",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      4
+     ],
+     "printed_pages": [],
+     "locator": "P. Sambamoorthy: books save blackboard time and avoid copying errors",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L1-M01-003-01",
+   "lesson_id": "LSN-L1-M01-003",
+   "module_id": "M01",
+   "level": 1,
+   "question_type": "match",
+   "difficulty": "easy",
+   "prompt": "Match each instrument to its main role.",
+   "options": null,
+   "match_pairs": [
+    [
+     "Thambura",
+     "drone"
+    ],
+    [
+     "Mridangam",
+     "percussion"
+    ],
+    [
+     "Violin",
+     "melody"
+    ]
+   ],
+   "answer": {
+    "Thambura": "drone",
+    "Mridangam": "percussion",
+    "Violin": "melody"
+   },
+   "explanation": "Thambura sounds the reference pitch; mridangam keeps rhythm; violin plays melody.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      80
+     ],
+     "printed_pages": [],
+     "locator": "Instruments",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": null,
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L1-M01-003-02",
+   "lesson_id": "LSN-L1-M01-003",
+   "module_id": "M01",
+   "level": 1,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "Which of these instruments is pictured in the book as a drum?",
+   "options": [
+    "Veena",
+    "Mridangam",
+    "Flute",
+    "Violin"
+   ],
+   "match_pairs": null,
+   "answer": "Mridangam",
+   "explanation": "PDF p.80 shows Mridangam and Tavil as drums.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      80
+     ],
+     "printed_pages": [],
+     "locator": "Instruments",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L1-M01-003-03",
+   "lesson_id": "LSN-L1-M01-003",
+   "module_id": "M01",
+   "level": 1,
+   "question_type": "true_false",
+   "difficulty": "easy",
+   "prompt": "The Nāgaswaram is a wind instrument.",
+   "options": [
+    "true",
+    "false"
+   ],
+   "match_pairs": null,
+   "answer": "true",
+   "explanation": "It is a double-reed wind instrument.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": null,
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "requires_review"
+  },
+  {
+   "question_id": "Q-L1-M02-001-01",
+   "lesson_id": "LSN-L1-M02-001",
+   "module_id": "M02",
+   "level": 1,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "In everyday practice, what does 'What is your shruti?' ask?",
+   "options": [
+    "How many swaras you know",
+    "Which pitch you take as Sa",
+    "Which tala you use",
+    "How fast you sing"
+   ],
+   "match_pairs": null,
+   "answer": "Which pitch you take as Sa",
+   "explanation": "Shruti in practice means the base pitch on which the drone is tuned.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": null,
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "requires_review"
+  },
+  {
+   "question_id": "Q-L1-M02-001-02",
+   "lesson_id": "LSN-L1-M02-001",
+   "module_id": "M02",
+   "level": 1,
+   "question_type": "true_false",
+   "difficulty": "easy",
+   "prompt": "In Carnatic music Sa is always the note C.",
+   "options": [
+    "true",
+    "false"
+   ],
+   "match_pairs": null,
+   "answer": "false",
+   "explanation": "Sa is chosen by each performer; the book's table assumes Sa = C only for comparison.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      29
+     ],
+     "printed_pages": [
+      21
+     ],
+     "locator": "Equivalents table",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": null,
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L1-M02-001-03",
+   "lesson_id": "LSN-L1-M02-001",
+   "module_id": "M02",
+   "level": 1,
+   "question_type": "mcq",
+   "difficulty": "medium",
+   "prompt": "If your Sa is the pitch G, which pitch is your Pa?",
+   "options": [
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "match_pairs": null,
+   "answer": "D",
+   "explanation": "Pa is a perfect fifth above Sa; a fifth above G is D.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": null,
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "requires_review"
+  },
+  {
+   "question_id": "Q-L1-M02-002-01",
+   "lesson_id": "LSN-L1-M02-002",
+   "module_id": "M02",
+   "level": 1,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "Which swaras does a tambura usually sound?",
+   "options": [
+    "Sa and Pa",
+    "Ri and Ga",
+    "All seven swaras",
+    "Only Ni"
+   ],
+   "match_pairs": null,
+   "answer": "Sa and Pa",
+   "explanation": "The standard drone is Sa and Pa (Ma or Ni in some ragas).",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": null,
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "requires_review"
+  },
+  {
+   "question_id": "Q-L1-M02-002-02",
+   "lesson_id": "LSN-L1-M02-002",
+   "module_id": "M02",
+   "level": 1,
+   "question_type": "conceptual",
+   "difficulty": "easy",
+   "prompt": "Why should you tune to the drone before every practice session?",
+   "options": null,
+   "match_pairs": null,
+   "answer": "So that every swara is sung relative to a fixed, steady Sa and Pa",
+   "explanation": "The drone gives the reference pitch for the whole session.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": null,
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "requires_review"
+  },
+  {
+   "question_id": "Q-L1-M02-002-03",
+   "lesson_id": "LSN-L1-M02-002",
+   "module_id": "M02",
+   "level": 1,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "Which statement best describes 'Tambura (drone)'?",
+   "options": [
+    "(1) The reference pitch (the singer's Sa) to which everything is tuned; (2) in theory, a fine pitch interval.",
+    "A long-necked plucked instrument that sounds a continuous drone of Sa and Pa (or Ma, or Ni) to give the singer a fixed reference.",
+    "Sa is not a fixed frequency. Each performer chooses a comfortable base pitch and all other swaras are sung relative to it.",
+    "The classical art music tradition of South India, built on raga (melody) and tala (rhythm cycle), and centred on composed songs and improvisation."
+   ],
+   "match_pairs": null,
+   "answer": "A long-necked plucked instrument that sounds a continuous drone of Sa and Pa (or Ma, or Ni) to give the singer a fixed reference.",
+   "explanation": "The book pictures the tambura among Carnatic instruments (PDF p.80). Today many learners use an electronic tambura or app. Practise every exercise with the drone on so that your Sa and Pa stay true.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      80
+     ],
+     "printed_pages": [],
+     "locator": "Instrument illustration 'Thambura'",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": "Function of the drone",
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L1-M02-003-01",
+   "lesson_id": "LSN-L1-M02-003",
+   "module_id": "M02",
+   "level": 1,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Panchamam is written with the letter ___.",
+   "options": null,
+   "match_pairs": null,
+   "answer": "P",
+   "explanation": "Book PDF p.28: Panchamam, solfa letter P, pronounced Pa.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      28
+     ],
+     "printed_pages": [
+      20
+     ],
+     "locator": "Lesson 7 table",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L1-M02-003-02",
+   "lesson_id": "LSN-L1-M02-003",
+   "module_id": "M02",
+   "level": 1,
+   "question_type": "match",
+   "difficulty": "easy",
+   "prompt": "Match the full name to the syllable.",
+   "options": null,
+   "match_pairs": [
+    [
+     "Shadjam",
+     "Sa"
+    ],
+    [
+     "Gāndhāram",
+     "Ga"
+    ],
+    [
+     "Nishādam",
+     "Ni"
+    ],
+    [
+     "Dhaivatam",
+     "Da"
+    ]
+   ],
+   "answer": {
+    "Shadjam": "Sa",
+    "Gāndhāram": "Ga",
+    "Nishādam": "Ni",
+    "Dhaivatam": "Da"
+   },
+   "explanation": "From the book's Lesson 7 table.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      28
+     ],
+     "printed_pages": [
+      20
+     ],
+     "locator": "Lesson 7 table",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L1-M02-003-03",
+   "lesson_id": "LSN-L1-M02-003",
+   "module_id": "M02",
+   "level": 1,
+   "question_type": "mcq",
+   "difficulty": "medium",
+   "prompt": "According to the book, which ancient Tamil name corresponds to Sa?",
+   "options": [
+    "Ili",
+    "Kural",
+    "Vilari",
+    "Thāram"
+   ],
+   "match_pairs": null,
+   "answer": "Kural",
+   "explanation": "The book lists Sa - Kural, Pa - Ili, Ni - Thāram (PDF p.28).",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      28
+     ],
+     "printed_pages": [
+      20
+     ],
+     "locator": "Tamil names",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L1-M02-004-01",
+   "lesson_id": "LSN-L1-M02-004",
+   "module_id": "M02",
+   "level": 1,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "Which two swaras are prakriti (fixed)?",
+   "options": [
+    "Sa and Pa",
+    "Ri and Ga",
+    "Ma and Ni",
+    "Sa and Ma"
+   ],
+   "match_pairs": null,
+   "answer": "Sa and Pa",
+   "explanation": "Book PDF p.28: the first and fifth swaras are fixed notes.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      28
+     ],
+     "printed_pages": [
+      20
+     ],
+     "locator": "Prakrithi swaras",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L1-M02-004-02",
+   "lesson_id": "LSN-L1-M02-004",
+   "module_id": "M02",
+   "level": 1,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Vikriti swaras (10) + prakriti swaras (2) = ___ notes.",
+   "options": null,
+   "match_pairs": null,
+   "answer": "12",
+   "explanation": "Book PDF p.28.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      28
+     ],
+     "printed_pages": [
+      20
+     ],
+     "locator": "10 + 2 = 12",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L1-M02-004-03",
+   "lesson_id": "LSN-L1-M02-004",
+   "module_id": "M02",
+   "level": 1,
+   "question_type": "mcq",
+   "difficulty": "medium",
+   "prompt": "How many of the seven swaras are vikriti (variable)?",
+   "options": [
+    "2",
+    "5",
+    "7",
+    "12"
+   ],
+   "match_pairs": null,
+   "answer": "5",
+   "explanation": "Ri, Ga, Ma, Da, Ni (book PDF p.28).",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      28
+     ],
+     "printed_pages": [
+      20
+     ],
+     "locator": "Vikrithi swaras",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L1-M02-005-01",
+   "lesson_id": "LSN-L1-M02-005",
+   "module_id": "M02",
+   "level": 1,
+   "question_type": "singing",
+   "difficulty": "easy",
+   "prompt": "Sing S R G M P D N Ṡ and back in Māyāmālavagowla, holding each swara 4 counts.",
+   "options": null,
+   "match_pairs": null,
+   "answer": "Pass if every swara is steady and matches the drone; Sa, Pa and Ṡ exactly in tune.",
+   "explanation": "Performance check.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Performance rubric",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    }
+   ],
+   "verification_status": "requires_review"
+  },
+  {
+   "question_id": "Q-L1-M03-001-01",
+   "lesson_id": "LSN-L1-M03-001",
+   "module_id": "M03",
+   "level": 1,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "A swara with ONE dot above it is in which sthāyi?",
+   "options": [
+    "Mandra sthāyi",
+    "Madhya sthāyi",
+    "Tāra sthāyi",
+    "Anumandra sthāyi"
+   ],
+   "match_pairs": null,
+   "answer": "Tāra sthāyi",
+   "explanation": "Book PDF p.31.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      31
+     ],
+     "printed_pages": [
+      23
+     ],
+     "locator": "Sthāyis",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L1-M03-001-02",
+   "lesson_id": "LSN-L1-M03-001",
+   "module_id": "M03",
+   "level": 1,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "How is madhya sthāyi written?",
+   "options": [
+    "With no dot",
+    "One dot below",
+    "Two dots above",
+    "With a comma"
+   ],
+   "match_pairs": null,
+   "answer": "With no dot",
+   "explanation": "Book PDF p.31: swara without dots.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      31
+     ],
+     "printed_pages": [
+      23
+     ],
+     "locator": "Sthāyis",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L1-M03-001-03",
+   "lesson_id": "LSN-L1-M03-001",
+   "module_id": "M03",
+   "level": 1,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "What does Ṇ (N with a dot below) mean?",
+   "options": [
+    "Ni in the upper sthāyi",
+    "Ni in the lower (mandra) sthāyi",
+    "Ni held for two aksharas",
+    "Ni sung softly"
+   ],
+   "match_pairs": null,
+   "answer": "Ni in the lower (mandra) sthāyi",
+   "explanation": "One dot below = mandra sthāyi (PDF p.31).",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      31
+     ],
+     "printed_pages": [
+      23
+     ],
+     "locator": "Sthāyis",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L1-M03-002-01",
+   "lesson_id": "LSN-L1-M03-002",
+   "module_id": "M03",
+   "level": 1,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "'S , , ,' lasts ___ aksharas.",
+   "options": null,
+   "match_pairs": null,
+   "answer": "4",
+   "explanation": "Book PDF p.31: S , , , = four akshara kālas.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      31
+     ],
+     "printed_pages": [
+      23
+     ],
+     "locator": "NOTE",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L1-M03-002-02",
+   "lesson_id": "LSN-L1-M03-002",
+   "module_id": "M03",
+   "level": 1,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "What does '||' indicate?",
+   "options": [
+    "A breath",
+    "The end of the tala cycle (āvartanam)",
+    "Upper octave",
+    "Repeat twice"
+   ],
+   "match_pairs": null,
+   "answer": "The end of the tala cycle (āvartanam)",
+   "explanation": "Book PDF p.31.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      31
+     ],
+     "printed_pages": [
+      23
+     ],
+     "locator": "Common symbols",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L1-M03-002-03",
+   "lesson_id": "LSN-L1-M03-002",
+   "module_id": "M03",
+   "level": 1,
+   "question_type": "mcq",
+   "difficulty": "medium",
+   "prompt": "Under sahityam, what does a hyphen '-' mean in the book?",
+   "options": [
+    "A rest",
+    "The syllable continues",
+    "Upper octave",
+    "End of the cycle"
+   ],
+   "match_pairs": null,
+   "answer": "The syllable continues",
+   "explanation": "PDF p.31: with sahithyas it indicates continuation.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      31
+     ],
+     "printed_pages": [
+      23
+     ],
+     "locator": "Symbols",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L1-M03-003-01",
+   "lesson_id": "LSN-L1-M03-003",
+   "module_id": "M03",
+   "level": 1,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "In S R G M | P D | N Ṡ ||, the bar after M separates the laghu from the first ___.",
+   "options": null,
+   "match_pairs": null,
+   "answer": "drutam",
+   "explanation": "'|' indicates the splitting of the laghu and drutam (PDF p.31).",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      31
+     ],
+     "printed_pages": [
+      23
+     ],
+     "locator": "Symbols",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L1-M03-003-02",
+   "lesson_id": "LSN-L1-M03-003",
+   "module_id": "M03",
+   "level": 1,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "Which swara in S R G M | P D | N Ṡ || is in the upper octave?",
+   "options": [
+    "S",
+    "P",
+    "N",
+    "Ṡ"
+   ],
+   "match_pairs": null,
+   "answer": "Ṡ",
+   "explanation": "Only Ṡ carries a dot above.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      9
+     ],
+     "printed_pages": [
+      1
+     ],
+     "locator": "Sarali 1",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L1-M04-001-01",
+   "lesson_id": "LSN-L1-M04-001",
+   "module_id": "M04",
+   "level": 1,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "One full cycle of a tala is called an ___.",
+   "options": null,
+   "match_pairs": null,
+   "answer": "āvartanam",
+   "explanation": "The book's '||' marks the end of the tala āvartanam (PDF p.31).",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      31
+     ],
+     "printed_pages": [
+      23
+     ],
+     "locator": "Symbols",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L1-M04-001-02",
+   "lesson_id": "LSN-L1-M04-001",
+   "module_id": "M04",
+   "level": 1,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "Which statement best describes 'Akshara (beat unit)'?",
+   "options": [
+    "Graded swara exercises sung in a fixed raga and tala to train pitch, voice and rhythm.",
+    "The basic counting unit of a tala; each count of the hand is one akshara.",
+    "The seven basic talas: Dhruva (1 0 1 1), Matya (1 0 1), Rūpaka (0 1), Jhampa (1 ◡ 0), Triputa (1 0 0), Ata (1 1 0 0), Eka (1).",
+    "The variable anga: a beat followed by finger counts. Its length depends on the jathi (3, 4, 5, 7 or 9 aksharas)."
+   ],
+   "match_pairs": null,
+   "answer": "The basic counting unit of a tala; each count of the hand is one akshara.",
+   "explanation": "The book measures every anga in aksharas: anudrutam 1, drutam 2, chatusra laghu 4 (PDF p.21). In first-speed exercises one swara lasts one akshara.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      21
+     ],
+     "printed_pages": [
+      13
+     ],
+     "locator": "Lesson 5 anga definitions",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L1-M04-001-03",
+   "lesson_id": "LSN-L1-M04-001",
+   "module_id": "M04",
+   "level": 1,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "Which statement best describes 'Tala'?",
+   "options": [
+    "A repeating rhythmic cycle, shown with hand beats, finger counts and waves, within which music is sung.",
+    "Komal = the lower variety of a vikriti swara; teevra = the higher variety (terms the book borrows from Hindustani usage).",
+    "Musical sound: sound that is pleasant and steady enough to be used as music.",
+    "Plain swara exercises in straight sequences, the first lessons of Carnatic music."
+   ],
+   "match_pairs": null,
+   "answer": "A repeating rhythmic cycle, shown with hand beats, finger counts and waves, within which music is sung.",
+   "explanation": "A tala is built from parts called angas. Each complete cycle is one āvartanam. The book teaches the seven Saptha talas and five jathis, which together give 35 talas.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      21,
+      22
+     ],
+     "printed_pages": [
+      13,
+      14
+     ],
+     "locator": "Lesson 5",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L1-M04-002-01",
+   "lesson_id": "LSN-L1-M04-002",
+   "module_id": "M04",
+   "level": 1,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "How many aksharas does a drutam have?",
+   "options": [
+    "1",
+    "2",
+    "4",
+    "8"
+   ],
+   "match_pairs": null,
+   "answer": "2",
+   "explanation": "Book PDF p.21: a beat and a wave, two akshara kālas.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      21
+     ],
+     "printed_pages": [
+      13
+     ],
+     "locator": "Dhrutham",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L1-M04-002-02",
+   "lesson_id": "LSN-L1-M04-002",
+   "module_id": "M04",
+   "level": 1,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "Which statement best describes 'Laghu'?",
+   "options": [
+    "A composition sung entirely in swaras (no lyrics), with pallavi and charanams; widely used in Bharatanatyam.",
+    "The classical art music tradition of South India, built on raga (melody) and tala (rhythm cycle), and centred on composed songs and improvisation.",
+    "The exact position (pitch slot) of a swara within the octave. There are 12 sthānas.",
+    "The variable anga: a beat followed by finger counts. Its length depends on the jathi (3, 4, 5, 7 or 9 aksharas)."
+   ],
+   "match_pairs": null,
+   "answer": "The variable anga: a beat followed by finger counts. Its length depends on the jathi (3, 4, 5, 7 or 9 aksharas).",
+   "explanation": "The book describes a beat and three finger counts starting from the little finger for the 4-akshara laghu. Symbol: | (written 1 in tala formulae, with the jathi count as subscript, e.g. 1₄).",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      21,
+      22
+     ],
+     "printed_pages": [
+      13,
+      14
+     ],
+     "locator": "Laghu definition and jathis",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L1-M04-002-03",
+   "lesson_id": "LSN-L1-M04-002",
+   "module_id": "M04",
+   "level": 1,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "Which statement best describes 'Drutam'?",
+   "options": [
+    "A one-akshara anga: a single beat. Symbol ◡ (written U₁ in the 35-tala headings).",
+    "A two-akshara anga: a beat and a wave of the hand. Symbol O (written 0₂).",
+    "Graded swara exercises sung in a fixed raga and tala to train pitch, voice and rhythm.",
+    "Twelve sthānas carry 16 names because four positions have two names each."
+   ],
+   "match_pairs": null,
+   "answer": "A two-akshara anga: a beat and a wave of the hand. Symbol O (written 0₂).",
+   "explanation": "A two-akshara anga: a beat and a wave of the hand. Symbol O (written 0₂).",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      21
+     ],
+     "printed_pages": [
+      13
+     ],
+     "locator": "Drutam definition",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L1-M04-003-01",
+   "lesson_id": "LSN-L1-M04-003",
+   "module_id": "M04",
+   "level": 1,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Ādi tala has ___ aksharas.",
+   "options": null,
+   "match_pairs": null,
+   "answer": "8",
+   "explanation": "4 + 2 + 2 = 8.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      21
+     ],
+     "printed_pages": [
+      13
+     ],
+     "locator": "Triputa = 1 0 0",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "computed",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L1-M04-003-02",
+   "lesson_id": "LSN-L1-M04-003",
+   "module_id": "M04",
+   "level": 1,
+   "question_type": "arrange",
+   "difficulty": "easy",
+   "prompt": "Arrange Ādi tala's angas in order.",
+   "options": null,
+   "match_pairs": null,
+   "answer": [
+    "laghu (4)",
+    "drutam (2)",
+    "drutam (2)"
+   ],
+   "explanation": "Triputa = 1 0 0 with chatusra laghu.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      21
+     ],
+     "printed_pages": [
+      13
+     ],
+     "locator": "Triputa",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L1-M04-003-03",
+   "lesson_id": "LSN-L1-M04-003",
+   "module_id": "M04",
+   "level": 1,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "Which statement best describes 'Ādi tala'?",
+   "options": [
+    "A long-necked plucked instrument that sounds a continuous drone of Sa and Pa (or Ma, or Ni) to give the singer a fixed reference.",
+    "A register or octave. The book names five: anumandra, mandra, madhya, tāra and ati-tāra.",
+    "Plain swara exercises in straight sequences, the first lessons of Carnatic music.",
+    "The most common Carnatic tala: chatusra-jathi triputa tala, 8 aksharas = laghu (4) + drutam (2) + drutam (2)."
+   ],
+   "match_pairs": null,
+   "answer": "The most common Carnatic tala: chatusra-jathi triputa tala, 8 aksharas = laghu (4) + drutam (2) + drutam (2).",
+   "explanation": "Count: beat + little, ring and middle finger counts (laghu, 4); beat + wave (drutam, 2); beat + wave (drutam, 2). The book uses Ādi tala for all of Lessons 1–4. Geethams 9 and 11 give 'Chathurasra Jathi Triputa Thalam or Adi Thalam', showing these are the same.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      9
+     ],
+     "printed_pages": [
+      1
+     ],
+     "locator": "Lesson 1 header 'Mēlam 15 Ādhi Tālam'",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      40,
+      42
+     ],
+     "printed_pages": [
+      32,
+      34
+     ],
+     "locator": "Geetham 9, 11 headers",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      21
+     ],
+     "printed_pages": [
+      13
+     ],
+     "locator": "Triputa = 1 0 0",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L1-M04-004-01",
+   "lesson_id": "LSN-L1-M04-004",
+   "module_id": "M04",
+   "level": 1,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "In Sarali 1 sung in first kāla with Ādi tala, on which hand action does P fall?",
+   "options": [
+    "The little finger",
+    "The beat of the first drutam",
+    "The final wave",
+    "The middle finger"
+   ],
+   "match_pairs": null,
+   "answer": "The beat of the first drutam",
+   "explanation": "S R G M fall on the laghu (beat + 3 fingers); P on the next beat; D on the wave.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      9
+     ],
+     "printed_pages": [
+      1
+     ],
+     "locator": "Sarali 1",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "akshara position",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L1-M05-001-01",
+   "lesson_id": "LSN-L1-M05-001",
+   "module_id": "M05",
+   "level": 1,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "In which vowel does the book ask you to practise bruga varisais?",
+   "options": [
+    "'i'",
+    "'u'",
+    "'a' (akāram)",
+    "'m' (humming)"
+   ],
+   "match_pairs": null,
+   "answer": "'a' (akāram)",
+   "explanation": "PDF p.63: 'in Akara'.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      63
+     ],
+     "printed_pages": [
+      55
+     ],
+     "locator": "Bruga instruction",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L1-M05-001-02",
+   "lesson_id": "LSN-L1-M05-001",
+   "module_id": "M05",
+   "level": 1,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "Which statement best describes 'Akāram'?",
+   "options": [
+    "Singing on the open vowel 'a' instead of swara names or words.",
+    "The class of laghu that fixes its count: Tisra 3, Chatusra 4, Khanda 5, Misra 7, Sankeerna 9.",
+    "The subdivision of each beat: tisra (3), chatusra (4), khanda (5), misra (7) or sankeerna (9) units per beat.",
+    "The words (lyrics) of a composition, sung to the notated swaras."
+   ],
+   "match_pairs": null,
+   "answer": "Singing on the open vowel 'a' instead of swara names or words.",
+   "explanation": "Akāram builds an even, open tone and is how the book asks students to practise bruga varisais.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      63
+     ],
+     "printed_pages": [
+      55
+     ],
+     "locator": "'sung ... in Akara'",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L1-M05-002-01",
+   "lesson_id": "LSN-L1-M05-002",
+   "module_id": "M05",
+   "level": 1,
+   "question_type": "listening",
+   "difficulty": "easy",
+   "prompt": "Listen to a single swara played against the drone and name it.",
+   "options": null,
+   "match_pairs": null,
+   "answer": "The swara played",
+   "explanation": "Pitch-matching check.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Listening item",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    }
+   ],
+   "verification_status": "requires_review"
+  },
+  {
+   "question_id": "Q-L1-M05-003-01",
+   "lesson_id": "LSN-L1-M05-003",
+   "module_id": "M05",
+   "level": 1,
+   "question_type": "conceptual",
+   "difficulty": "easy",
+   "prompt": "Name two things to note in your listening log for each concert piece.",
+   "options": null,
+   "match_pairs": null,
+   "answer": "The raga and one musical observation (e.g. tala, instrument, mood)",
+   "explanation": "The log trains attention and raga memory.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Teaching method",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    }
+   ],
+   "verification_status": "requires_review"
+  }
+ ]
+}

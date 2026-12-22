@@ -1,0 +1,71 @@
+{
+ "lesson_id": "LSN-L5-M19-006",
+ "title": "Independent exploration",
+ "level": 5,
+ "level_key": "advanced",
+ "level_name": "Advanced",
+ "module_id": "M19",
+ "module_title": "Advanced manodharma and concert preparation",
+ "sequence_number": 109,
+ "sequence_in_module": 6,
+ "learning_objectives": [
+  "Set a personal learning plan beyond this course"
+ ],
+ "prerequisites": [
+  "LSN-L5-M19-005"
+ ],
+ "estimated_duration_minutes": 25,
+ "concepts": [],
+ "concepts_reviewed": [],
+ "theory": [],
+ "practical_exercises": [
+  {
+   "exercise_id": "EX-L5-M19-006-01",
+   "lesson_id": "LSN-L5-M19-006",
+   "title": "Next six months",
+   "exercise_type": "planning",
+   "difficulty": "medium",
+   "instructions": [
+    "List 3 ragas to learn, 2 varnams, 3 kritis and one tala goal (e.g. sing all 35 talas in two speeds)."
+   ],
+   "composition_ids": [],
+   "expected_outcome": "A written six-month plan.",
+   "answer": null,
+   "source_references": [
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Teaching method",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    }
+   ],
+   "verification_status": "requires_review"
+  }
+ ],
+ "composition_ids": [],
+ "common_mistakes": [],
+ "revision_points": [
+  "Set a personal learning plan beyond this course"
+ ],
+ "assessment": {
+  "question_ids": [
+   "Q-L5-M19-006-01"
+  ],
+  "pass_mark_percent": 70
+ },
+ "audio_resource_placeholders": [],
+ "previous_lesson_id": "LSN-L5-M19-005",
+ "next_lesson_id": null,
+ "content_basis": "pedagogy",
+ "source_references": [
+  {
+   "source_id": "SRC-PED-001",
+   "source_type": "pedagogical_design",
+   "locator": "Teaching method",
+   "verification_status": "requires_review",
+   "evidence": "pedagogy"
+  }
+ ],
+ "verification_status": "requires_review"
+}

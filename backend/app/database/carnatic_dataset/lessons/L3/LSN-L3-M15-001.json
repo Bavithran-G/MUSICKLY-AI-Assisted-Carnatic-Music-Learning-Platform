@@ -1,0 +1,87 @@
+{
+ "lesson_id": "LSN-L3-M15-001",
+ "title": "Varnam form",
+ "level": 3,
+ "level_key": "intermediate",
+ "level_name": "Intermediate",
+ "module_id": "M15",
+ "module_title": "Varnam",
+ "sequence_number": 85,
+ "sequence_in_module": 1,
+ "learning_objectives": [
+  "Name the sections of a tāna varnam"
+ ],
+ "prerequisites": [
+  "LSN-L3-M14-004"
+ ],
+ "estimated_duration_minutes": 25,
+ "concepts": [
+  {
+   "concept_id": "CON-VARNAM",
+   "term": "Varnam",
+   "definition": "A composition bridging exercises and concert music, with pūrvāngam (pallavi, anupallavi, muktāyi swaram) and uttarāngam (charanam and chittaswarams)."
+  }
+ ],
+ "concepts_reviewed": [],
+ "theory": [],
+ "practical_exercises": [
+  {
+   "exercise_id": "EX-L3-M15-001-01",
+   "lesson_id": "LSN-L3-M15-001",
+   "title": "Explain it back",
+   "exercise_type": "conceptual",
+   "difficulty": "easy",
+   "instructions": [
+    "In 3-4 sentences, explain Varnam to a friend who has never learnt music.",
+    "Give one example from the book or this lesson."
+   ],
+   "composition_ids": [],
+   "expected_outcome": "A correct plain-language explanation with an example.",
+   "answer": null,
+   "source_references": [
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Review exercise",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    }
+   ],
+   "verification_status": "requires_review"
+  }
+ ],
+ "composition_ids": [],
+ "common_mistakes": [],
+ "revision_points": [
+  "A composition bridging exercises and concert music, with pūrvāngam (pallavi, anupallavi, muktāyi swaram) and uttarāngam (charanam and chittaswarams)."
+ ],
+ "assessment": {
+  "question_ids": [
+   "Q-L3-M15-001-01",
+   "Q-L3-M15-001-02",
+   "Q-L3-M15-001-03"
+  ],
+  "pass_mark_percent": 70
+ },
+ "audio_resource_placeholders": [],
+ "previous_lesson_id": "LSN-L3-M14-004",
+ "next_lesson_id": "LSN-L3-M15-002",
+ "content_basis": "external",
+ "source_references": [
+  {
+   "source_id": "SRC-PED-001",
+   "source_type": "pedagogical_design",
+   "locator": "Review exercise",
+   "verification_status": "requires_review",
+   "evidence": "pedagogy"
+  },
+  {
+   "source_id": "SRC-EK-001",
+   "source_type": "established_knowledge",
+   "locator": "Not in the book.",
+   "verification_status": "requires_review",
+   "evidence": "established_knowledge"
+  }
+ ],
+ "verification_status": "requires_review"
+}

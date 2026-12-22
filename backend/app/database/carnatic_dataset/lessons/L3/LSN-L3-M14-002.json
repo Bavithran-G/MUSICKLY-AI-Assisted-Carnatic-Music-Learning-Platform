@@ -1,0 +1,106 @@
+{
+ "lesson_id": "LSN-L3-M14-002",
+ "title": "Common gamakas",
+ "level": 3,
+ "level_key": "intermediate",
+ "level_name": "Intermediate",
+ "module_id": "M14",
+ "module_title": "Gamaka foundations",
+ "sequence_number": 82,
+ "sequence_in_module": 2,
+ "learning_objectives": [
+  "Recognise kampita, jāru and sphurita by ear"
+ ],
+ "prerequisites": [
+  "LSN-L3-M14-001"
+ ],
+ "estimated_duration_minutes": 30,
+ "concepts": [],
+ "concepts_reviewed": [],
+ "theory": [
+  {
+   "heading": "Three to start with",
+   "body": "Kampita: oscillation on a swara. Jāru: slide between swaras (ēttra jāru up, irakka jāru down). Sphurita: a quick stress on a repeated swara, as in jantai. Names and the full ten-fold list vary between texts.",
+   "source_references": [
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": null,
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ]
+  }
+ ],
+ "practical_exercises": [
+  {
+   "exercise_id": "EX-L3-M14-002-01",
+   "lesson_id": "LSN-L3-M14-002",
+   "title": "Gamaka listening",
+   "exercise_type": "listening",
+   "difficulty": "medium",
+   "instructions": [
+    "Listen to a recording of a Malahari geetham and of a Bhairavi varnam.",
+    "Mark where the voice oscillates or slides."
+   ],
+   "composition_ids": [],
+   "expected_outcome": "Learner marks oscillations and slides.",
+   "answer": null,
+   "source_references": [
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Teaching method",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    }
+   ],
+   "audio_resource_placeholder": {
+    "placeholder_id": "AUD-L3-M14-002-01",
+    "description": "Malahari geetham and Bhairavi varnam recordings",
+    "status": "not_available",
+    "required_for": "EX-L3-M14-002-01"
+   },
+   "verification_status": "requires_review"
+  }
+ ],
+ "composition_ids": [],
+ "common_mistakes": [],
+ "revision_points": [
+  "Recognise kampita, jāru and sphurita by ear"
+ ],
+ "assessment": {
+  "question_ids": [
+   "Q-L3-M14-002-01"
+  ],
+  "pass_mark_percent": 70
+ },
+ "audio_resource_placeholders": [
+  {
+   "placeholder_id": "AUD-L3-M14-002-01",
+   "description": "Malahari geetham and Bhairavi varnam recordings",
+   "status": "not_available",
+   "required_for": "EX-L3-M14-002-01"
+  }
+ ],
+ "previous_lesson_id": "LSN-L3-M14-001",
+ "next_lesson_id": "LSN-L3-M14-003",
+ "content_basis": "external",
+ "source_references": [
+  {
+   "source_id": "SRC-EK-001",
+   "source_type": "established_knowledge",
+   "locator": null,
+   "verification_status": "requires_review",
+   "evidence": "established_knowledge"
+  },
+  {
+   "source_id": "SRC-PED-001",
+   "source_type": "pedagogical_design",
+   "locator": "Teaching method",
+   "verification_status": "requires_review",
+   "evidence": "pedagogy"
+  }
+ ],
+ "verification_status": "requires_review"
+}

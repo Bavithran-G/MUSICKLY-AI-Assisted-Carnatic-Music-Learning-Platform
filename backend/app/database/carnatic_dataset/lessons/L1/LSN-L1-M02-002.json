@@ -1,0 +1,161 @@
+{
+ "lesson_id": "LSN-L1-M02-002",
+ "title": "The tambura and singing with a drone",
+ "level": 1,
+ "level_key": "absolute_beginner",
+ "level_name": "Absolute Beginner",
+ "module_id": "M02",
+ "module_title": "Nāda, shruti and swara",
+ "sequence_number": 5,
+ "sequence_in_module": 2,
+ "learning_objectives": [
+  "Explain what the drone does",
+  "Sing Sa and Pa in tune with the drone"
+ ],
+ "prerequisites": [
+  "LSN-L1-M02-001"
+ ],
+ "estimated_duration_minutes": 20,
+ "concepts": [
+  {
+   "concept_id": "CON-TAMBURA",
+   "term": "Tambura (drone)",
+   "definition": "A long-necked plucked instrument that sounds a continuous drone of Sa and Pa (or Ma, or Ni) to give the singer a fixed reference."
+  }
+ ],
+ "concepts_reviewed": [
+  "CON-SHRUTI"
+ ],
+ "theory": [
+  {
+   "heading": "Why a drone",
+   "body": "The tambura sounds Sa and Pa continuously. Matching it trains the ear to hold pitch steady.",
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      80
+     ],
+     "printed_pages": [],
+     "locator": "Thambura drawing",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": null,
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ]
+  }
+ ],
+ "practical_exercises": [
+  {
+   "exercise_id": "EX-L1-M02-002-01",
+   "lesson_id": "LSN-L1-M02-002",
+   "title": "Sa-Pa-Sa with drone",
+   "exercise_type": "voice_practice",
+   "difficulty": "easy",
+   "instructions": [
+    "Switch on a tambura or shruti app at your chosen Sa.",
+    "Sing 'Sa' for 8 slow counts, then 'Pa' for 8, then upper 'Sa' for 8.",
+    "Repeat 5 times. Listen for any wavering against the drone."
+   ],
+   "composition_ids": [],
+   "expected_outcome": "Steady Sa, Pa and Ṡ matching the drone.",
+   "answer": null,
+   "source_references": [
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Teaching method",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    }
+   ],
+   "audio_resource_placeholder": {
+    "placeholder_id": "AUD-L1-M02-002-01",
+    "description": "Drone at C# with model Sa-Pa-Ṡ singing",
+    "status": "not_available",
+    "required_for": "EX-L1-M02-002-01"
+   },
+   "verification_status": "requires_review"
+  }
+ ],
+ "composition_ids": [],
+ "common_mistakes": [
+  "Singing louder instead of listening.",
+  "Letting pitch drop at the end of a held note."
+ ],
+ "revision_points": [
+  "Tune to the drone before every practice."
+ ],
+ "assessment": {
+  "question_ids": [
+   "Q-L1-M02-002-01",
+   "Q-L1-M02-002-02",
+   "Q-L1-M02-002-03"
+  ],
+  "pass_mark_percent": 70
+ },
+ "audio_resource_placeholders": [
+  {
+   "placeholder_id": "AUD-L1-M02-002-01",
+   "description": "Drone at C# with model Sa-Pa-Ṡ singing",
+   "status": "not_available",
+   "required_for": "EX-L1-M02-002-01"
+  }
+ ],
+ "previous_lesson_id": "LSN-L1-M02-001",
+ "next_lesson_id": "LSN-L1-M02-003",
+ "content_basis": "external",
+ "source_references": [
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    80
+   ],
+   "printed_pages": [],
+   "locator": "Thambura drawing",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-EK-001",
+   "source_type": "established_knowledge",
+   "locator": null,
+   "verification_status": "requires_review",
+   "evidence": "established_knowledge"
+  },
+  {
+   "source_id": "SRC-PED-001",
+   "source_type": "pedagogical_design",
+   "locator": "Teaching method",
+   "verification_status": "requires_review",
+   "evidence": "pedagogy"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    80
+   ],
+   "printed_pages": [],
+   "locator": "Instrument illustration 'Thambura'",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-EK-001",
+   "source_type": "established_knowledge",
+   "locator": "Function of the drone",
+   "verification_status": "requires_review",
+   "evidence": "established_knowledge"
+  }
+ ],
+ "verification_status": "requires_review"
+}

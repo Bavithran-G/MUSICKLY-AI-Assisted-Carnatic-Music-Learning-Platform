@@ -1,0 +1,52 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://musickly.example/schema/tala.schema.json",
+ "title": "Tala",
+ "type": "object",
+ "required": [
+  "id",
+  "name",
+  "angas",
+  "aksharas",
+  "source_references",
+  "verification_status"
+ ],
+ "properties": {
+  "id": {
+   "type": "string",
+   "pattern": "^TALA-"
+  },
+  "angas": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "type": "object",
+    "required": [
+     "anga",
+     "aksharas"
+    ]
+   }
+  },
+  "aksharas": {
+   "type": "integer",
+   "minimum": 1
+  },
+  "source_references": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "$ref": "source_reference.schema.json"
+   }
+  },
+  "verification_status": {
+   "enum": [
+    "verified_primary",
+    "verified_secondary",
+    "cross_verified",
+    "partially_verified",
+    "requires_review",
+    "unverified"
+   ]
+  }
+ }
+}

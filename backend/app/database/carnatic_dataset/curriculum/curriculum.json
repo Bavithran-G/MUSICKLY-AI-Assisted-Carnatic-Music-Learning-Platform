@@ -1,0 +1,982 @@
+{
+ "title": "MUSICKLY Carnatic Music Course",
+ "levels": [
+  {
+   "level": 1,
+   "level_key": "absolute_beginner",
+   "name": "Absolute Beginner",
+   "module_ids": [
+    "M01",
+    "M02",
+    "M03",
+    "M04",
+    "M05"
+   ],
+   "lesson_count": 18,
+   "estimated_hours": 5.9,
+   "assessment_file": "assessments/L1_absolute_beginner.json"
+  },
+  {
+   "level": 2,
+   "level_key": "beginner",
+   "name": "Beginner",
+   "module_ids": [
+    "M06",
+    "M07",
+    "M08",
+    "M09",
+    "M10"
+   ],
+   "lesson_count": 31,
+   "estimated_hours": 13.2,
+   "assessment_file": "assessments/L2_beginner.json"
+  },
+  {
+   "level": 3,
+   "level_key": "intermediate",
+   "name": "Intermediate",
+   "module_ids": [
+    "M11",
+    "M12",
+    "M13",
+    "M14",
+    "M15"
+   ],
+   "lesson_count": 39,
+   "estimated_hours": 21.0,
+   "assessment_file": "assessments/L3_intermediate.json"
+  },
+  {
+   "level": 4,
+   "level_key": "upper_intermediate",
+   "name": "Upper Intermediate",
+   "module_ids": [
+    "M16",
+    "M17"
+   ],
+   "lesson_count": 10,
+   "estimated_hours": 4.3,
+   "assessment_file": "assessments/L4_upper_intermediate.json"
+  },
+  {
+   "level": 5,
+   "level_key": "advanced",
+   "name": "Advanced",
+   "module_ids": [
+    "M18",
+    "M19"
+   ],
+   "lesson_count": 11,
+   "estimated_hours": 6.7,
+   "assessment_file": "assessments/L5_advanced.json"
+  }
+ ],
+ "modules": [
+  {
+   "module_id": "M01",
+   "level": 1,
+   "title": "Orientation to Carnatic music",
+   "goal": "Know what Carnatic music is, how it is learnt, and its instruments.",
+   "lesson_ids": [
+    "LSN-L1-M01-001",
+    "LSN-L1-M01-002",
+    "LSN-L1-M01-003"
+   ],
+   "estimated_duration_minutes": 50,
+   "content_basis": [
+    "mixed"
+   ]
+  },
+  {
+   "module_id": "M02",
+   "level": 1,
+   "title": "Nāda, shruti and swara",
+   "goal": "Find your Sa, sing the seven swaras and understand fixed and variable swaras.",
+   "lesson_ids": [
+    "LSN-L1-M02-001",
+    "LSN-L1-M02-002",
+    "LSN-L1-M02-003",
+    "LSN-L1-M02-004",
+    "LSN-L1-M02-005"
+   ],
+   "estimated_duration_minutes": 110,
+   "content_basis": [
+    "book",
+    "external",
+    "mixed",
+    "pedagogy"
+   ]
+  },
+  {
+   "module_id": "M03",
+   "level": 1,
+   "title": "Sthāyi and notation",
+   "goal": "Read octave dots, commas and bar lines in Carnatic notation.",
+   "lesson_ids": [
+    "LSN-L1-M03-001",
+    "LSN-L1-M03-002",
+    "LSN-L1-M03-003"
+   ],
+   "estimated_duration_minutes": 60,
+   "content_basis": [
+    "book"
+   ]
+  },
+  {
+   "module_id": "M04",
+   "level": 1,
+   "title": "Beat and tala basics",
+   "goal": "Keep Ādi tala with the hand while singing.",
+   "lesson_ids": [
+    "LSN-L1-M04-001",
+    "LSN-L1-M04-002",
+    "LSN-L1-M04-003",
+    "LSN-L1-M04-004"
+   ],
+   "estimated_duration_minutes": 80,
+   "content_basis": [
+    "book"
+   ]
+  },
+  {
+   "module_id": "M05",
+   "level": 1,
+   "title": "Voice and listening",
+   "goal": "Build healthy voice habits and listening routines.",
+   "lesson_ids": [
+    "LSN-L1-M05-001",
+    "LSN-L1-M05-002",
+    "LSN-L1-M05-003"
+   ],
+   "estimated_duration_minutes": 55,
+   "content_basis": [
+    "mixed",
+    "pedagogy"
+   ]
+  },
+  {
+   "module_id": "M06",
+   "level": 2,
+   "title": "Swara sthānas",
+   "goal": "Name the 12 sthānas and 16 swara names; convert book labels to modern labels.",
+   "lesson_ids": [
+    "LSN-L2-M06-001",
+    "LSN-L2-M06-002",
+    "LSN-L2-M06-003",
+    "LSN-L2-M06-004"
+   ],
+   "estimated_duration_minutes": 90,
+   "content_basis": [
+    "book"
+   ]
+  },
+  {
+   "module_id": "M07",
+   "level": 2,
+   "title": "Varisai in Māyāmālavagowla",
+   "goal": "Sing all Sarali, Jantai, Dhāttu and Mel Sthāyi varisais from the book accurately with tala.",
+   "lesson_ids": [
+    "LSN-L2-M07-001",
+    "LSN-L2-M07-002",
+    "LSN-L2-M07-003",
+    "LSN-L2-M07-004",
+    "LSN-L2-M07-005",
+    "LSN-L2-M07-006",
+    "LSN-L2-M07-007",
+    "LSN-L2-M07-008",
+    "LSN-L2-M07-009",
+    "LSN-L2-M07-010",
+    "LSN-L2-M07-011",
+    "LSN-L2-M07-012",
+    "LSN-L2-M07-013",
+    "LSN-L2-M07-014"
+   ],
+   "estimated_duration_minutes": 360,
+   "content_basis": [
+    "book",
+    "external"
+   ]
+  },
+  {
+   "module_id": "M08",
+   "level": 2,
+   "title": "Kāla (speed)",
+   "goal": "Sing exercises in three speeds with a steady tala.",
+   "lesson_ids": [
+    "LSN-L2-M08-001",
+    "LSN-L2-M08-002"
+   ],
+   "estimated_duration_minutes": 45,
+   "content_basis": [
+    "book"
+   ]
+  },
+  {
+   "module_id": "M09",
+   "level": 2,
+   "title": "The tala system",
+   "goal": "Use the six angas, Saptha talas and five jathis; compute akshara counts.",
+   "lesson_ids": [
+    "LSN-L2-M09-001",
+    "LSN-L2-M09-002",
+    "LSN-L2-M09-003",
+    "LSN-L2-M09-004"
+   ],
+   "estimated_duration_minutes": 85,
+   "content_basis": [
+    "book"
+   ]
+  },
+  {
+   "module_id": "M10",
+   "level": 2,
+   "title": "Saptha tala alankāras",
+   "goal": "Sing the seven alankāras of the book in three speeds.",
+   "lesson_ids": [
+    "LSN-L2-M10-001",
+    "LSN-L2-M10-002",
+    "LSN-L2-M10-003",
+    "LSN-L2-M10-004",
+    "LSN-L2-M10-005",
+    "LSN-L2-M10-006",
+    "LSN-L2-M10-007"
+   ],
+   "estimated_duration_minutes": 210,
+   "content_basis": [
+    "book"
+   ]
+  },
+  {
+   "module_id": "M11",
+   "level": 3,
+   "title": "Ragas and the melakarta system",
+   "goal": "Explain ragas, ārōhanam/avarōhanam, janaka/janya and the 72 melakartas.",
+   "lesson_ids": [
+    "LSN-L3-M11-001",
+    "LSN-L3-M11-002",
+    "LSN-L3-M11-003",
+    "LSN-L3-M11-004",
+    "LSN-L3-M11-005",
+    "LSN-L3-M11-006",
+    "LSN-L3-M11-007"
+   ],
+   "estimated_duration_minutes": 175,
+   "content_basis": [
+    "book",
+    "external",
+    "mixed"
+   ]
+  },
+  {
+   "module_id": "M12",
+   "level": 3,
+   "title": "Geethams",
+   "goal": "Sing the 13 geethams and the lakshana geetham of the book with correct raga and tala.",
+   "lesson_ids": [
+    "LSN-L3-M12-001",
+    "LSN-L3-M12-002",
+    "LSN-L3-M12-003",
+    "LSN-L3-M12-004",
+    "LSN-L3-M12-005",
+    "LSN-L3-M12-006",
+    "LSN-L3-M12-007",
+    "LSN-L3-M12-008",
+    "LSN-L3-M12-009",
+    "LSN-L3-M12-010",
+    "LSN-L3-M12-011",
+    "LSN-L3-M12-012",
+    "LSN-L3-M12-013",
+    "LSN-L3-M12-014",
+    "LSN-L3-M12-015"
+   ],
+   "estimated_duration_minutes": 565,
+   "content_basis": [
+    "book"
+   ]
+  },
+  {
+   "module_id": "M13",
+   "level": 3,
+   "title": "Swarajathis, jathiswaram and notes",
+   "goal": "Sing the book's three swarajathis and five notes; understand compositional form.",
+   "lesson_ids": [
+    "LSN-L3-M13-001",
+    "LSN-L3-M13-002",
+    "LSN-L3-M13-003",
+    "LSN-L3-M13-004",
+    "LSN-L3-M13-005",
+    "LSN-L3-M13-006",
+    "LSN-L3-M13-007",
+    "LSN-L3-M13-008",
+    "LSN-L3-M13-009"
+   ],
+   "estimated_duration_minutes": 305,
+   "content_basis": [
+    "book",
+    "external",
+    "mixed"
+   ]
+  },
+  {
+   "module_id": "M14",
+   "level": 3,
+   "title": "Gamaka foundations",
+   "goal": "Understand gamakas and train agility with the bruga varisais.",
+   "lesson_ids": [
+    "LSN-L3-M14-001",
+    "LSN-L3-M14-002",
+    "LSN-L3-M14-003",
+    "LSN-L3-M14-004"
+   ],
+   "estimated_duration_minutes": 130,
+   "content_basis": [
+    "book",
+    "external"
+   ]
+  },
+  {
+   "module_id": "M15",
+   "level": 3,
+   "title": "Varnam",
+   "goal": "Understand varnam form and how to learn one (notation from an external source).",
+   "lesson_ids": [
+    "LSN-L3-M15-001",
+    "LSN-L3-M15-002",
+    "LSN-L3-M15-003",
+    "LSN-L3-M15-004"
+   ],
+   "estimated_duration_minutes": 85,
+   "content_basis": [
+    "external",
+    "pedagogy"
+   ]
+  },
+  {
+   "module_id": "M16",
+   "level": 4,
+   "title": "Kriti",
+   "goal": "Understand kriti structure, sangatis and interpretation.",
+   "lesson_ids": [
+    "LSN-L4-M16-001",
+    "LSN-L4-M16-002",
+    "LSN-L4-M16-003",
+    "LSN-L4-M16-004",
+    "LSN-L4-M16-005"
+   ],
+   "estimated_duration_minutes": 125,
+   "content_basis": [
+    "external",
+    "pedagogy"
+   ]
+  },
+  {
+   "module_id": "M17",
+   "level": 4,
+   "title": "Manodharma foundations",
+   "goal": "Begin ālāpana, kalpanaswaram and niraval; identify ragas by ear.",
+   "lesson_ids": [
+    "LSN-L4-M17-001",
+    "LSN-L4-M17-002",
+    "LSN-L4-M17-003",
+    "LSN-L4-M17-004",
+    "LSN-L4-M17-005"
+   ],
+   "estimated_duration_minutes": 135,
+   "content_basis": [
+    "external",
+    "mixed"
+   ]
+  },
+  {
+   "module_id": "M18",
+   "level": 5,
+   "title": "Advanced tala and laya",
+   "goal": "Sing in all 35 talas and work with gati and eduppu.",
+   "lesson_ids": [
+    "LSN-L5-M18-001",
+    "LSN-L5-M18-002",
+    "LSN-L5-M18-003",
+    "LSN-L5-M18-004",
+    "LSN-L5-M18-005"
+   ],
+   "estimated_duration_minutes": 215,
+   "content_basis": [
+    "book",
+    "mixed"
+   ]
+  },
+  {
+   "module_id": "M19",
+   "level": 5,
+   "title": "Advanced manodharma and concert preparation",
+   "goal": "Tānam, ragam-tānam-pallavi, allied ragas and concert planning.",
+   "lesson_ids": [
+    "LSN-L5-M19-001",
+    "LSN-L5-M19-002",
+    "LSN-L5-M19-003",
+    "LSN-L5-M19-004",
+    "LSN-L5-M19-005",
+    "LSN-L5-M19-006"
+   ],
+   "estimated_duration_minutes": 185,
+   "content_basis": [
+    "external",
+    "mixed",
+    "pedagogy"
+   ]
+  }
+ ],
+ "sequence": [
+  "LSN-L1-M01-001",
+  "LSN-L1-M01-002",
+  "LSN-L1-M01-003",
+  "LSN-L1-M02-001",
+  "LSN-L1-M02-002",
+  "LSN-L1-M02-003",
+  "LSN-L1-M02-004",
+  "LSN-L1-M02-005",
+  "LSN-L1-M03-001",
+  "LSN-L1-M03-002",
+  "LSN-L1-M03-003",
+  "LSN-L1-M04-001",
+  "LSN-L1-M04-002",
+  "LSN-L1-M04-003",
+  "LSN-L1-M04-004",
+  "LSN-L1-M05-001",
+  "LSN-L1-M05-002",
+  "LSN-L1-M05-003",
+  "LSN-L2-M06-001",
+  "LSN-L2-M06-002",
+  "LSN-L2-M06-003",
+  "LSN-L2-M06-004",
+  "LSN-L2-M07-001",
+  "LSN-L2-M07-002",
+  "LSN-L2-M07-003",
+  "LSN-L2-M07-004",
+  "LSN-L2-M07-005",
+  "LSN-L2-M07-006",
+  "LSN-L2-M07-007",
+  "LSN-L2-M07-008",
+  "LSN-L2-M07-009",
+  "LSN-L2-M07-010",
+  "LSN-L2-M07-011",
+  "LSN-L2-M07-012",
+  "LSN-L2-M07-013",
+  "LSN-L2-M07-014",
+  "LSN-L2-M08-001",
+  "LSN-L2-M08-002",
+  "LSN-L2-M09-001",
+  "LSN-L2-M09-002",
+  "LSN-L2-M09-003",
+  "LSN-L2-M09-004",
+  "LSN-L2-M10-001",
+  "LSN-L2-M10-002",
+  "LSN-L2-M10-003",
+  "LSN-L2-M10-004",
+  "LSN-L2-M10-005",
+  "LSN-L2-M10-006",
+  "LSN-L2-M10-007",
+  "LSN-L3-M11-001",
+  "LSN-L3-M11-002",
+  "LSN-L3-M11-003",
+  "LSN-L3-M11-004",
+  "LSN-L3-M11-005",
+  "LSN-L3-M11-006",
+  "LSN-L3-M11-007",
+  "LSN-L3-M12-001",
+  "LSN-L3-M12-002",
+  "LSN-L3-M12-003",
+  "LSN-L3-M12-004",
+  "LSN-L3-M12-005",
+  "LSN-L3-M12-006",
+  "LSN-L3-M12-007",
+  "LSN-L3-M12-008",
+  "LSN-L3-M12-009",
+  "LSN-L3-M12-010",
+  "LSN-L3-M12-011",
+  "LSN-L3-M12-012",
+  "LSN-L3-M12-013",
+  "LSN-L3-M12-014",
+  "LSN-L3-M12-015",
+  "LSN-L3-M13-001",
+  "LSN-L3-M13-002",
+  "LSN-L3-M13-003",
+  "LSN-L3-M13-004",
+  "LSN-L3-M13-005",
+  "LSN-L3-M13-006",
+  "LSN-L3-M13-007",
+  "LSN-L3-M13-008",
+  "LSN-L3-M13-009",
+  "LSN-L3-M14-001",
+  "LSN-L3-M14-002",
+  "LSN-L3-M14-003",
+  "LSN-L3-M14-004",
+  "LSN-L3-M15-001",
+  "LSN-L3-M15-002",
+  "LSN-L3-M15-003",
+  "LSN-L3-M15-004",
+  "LSN-L4-M16-001",
+  "LSN-L4-M16-002",
+  "LSN-L4-M16-003",
+  "LSN-L4-M16-004",
+  "LSN-L4-M16-005",
+  "LSN-L4-M17-001",
+  "LSN-L4-M17-002",
+  "LSN-L4-M17-003",
+  "LSN-L4-M17-004",
+  "LSN-L4-M17-005",
+  "LSN-L5-M18-001",
+  "LSN-L5-M18-002",
+  "LSN-L5-M18-003",
+  "LSN-L5-M18-004",
+  "LSN-L5-M18-005",
+  "LSN-L5-M19-001",
+  "LSN-L5-M19-002",
+  "LSN-L5-M19-003",
+  "LSN-L5-M19-004",
+  "LSN-L5-M19-005",
+  "LSN-L5-M19-006"
+ ],
+ "prerequisite_edges": [
+  [
+   "LSN-L1-M01-001",
+   "LSN-L1-M01-002"
+  ],
+  [
+   "LSN-L1-M01-002",
+   "LSN-L1-M01-003"
+  ],
+  [
+   "LSN-L1-M01-003",
+   "LSN-L1-M02-001"
+  ],
+  [
+   "LSN-L1-M02-001",
+   "LSN-L1-M02-002"
+  ],
+  [
+   "LSN-L1-M02-002",
+   "LSN-L1-M02-003"
+  ],
+  [
+   "LSN-L1-M02-003",
+   "LSN-L1-M02-004"
+  ],
+  [
+   "LSN-L1-M02-004",
+   "LSN-L1-M02-005"
+  ],
+  [
+   "LSN-L1-M02-005",
+   "LSN-L1-M03-001"
+  ],
+  [
+   "LSN-L1-M03-001",
+   "LSN-L1-M03-002"
+  ],
+  [
+   "LSN-L1-M03-002",
+   "LSN-L1-M03-003"
+  ],
+  [
+   "LSN-L1-M03-003",
+   "LSN-L1-M04-001"
+  ],
+  [
+   "LSN-L1-M04-001",
+   "LSN-L1-M04-002"
+  ],
+  [
+   "LSN-L1-M04-002",
+   "LSN-L1-M04-003"
+  ],
+  [
+   "LSN-L1-M04-003",
+   "LSN-L1-M04-004"
+  ],
+  [
+   "LSN-L1-M04-004",
+   "LSN-L1-M05-001"
+  ],
+  [
+   "LSN-L1-M05-001",
+   "LSN-L1-M05-002"
+  ],
+  [
+   "LSN-L1-M05-002",
+   "LSN-L1-M05-003"
+  ],
+  [
+   "LSN-L1-M05-003",
+   "LSN-L2-M06-001"
+  ],
+  [
+   "LSN-L2-M06-001",
+   "LSN-L2-M06-002"
+  ],
+  [
+   "LSN-L2-M06-002",
+   "LSN-L2-M06-003"
+  ],
+  [
+   "LSN-L2-M06-003",
+   "LSN-L2-M06-004"
+  ],
+  [
+   "LSN-L2-M06-004",
+   "LSN-L2-M07-001"
+  ],
+  [
+   "LSN-L2-M07-001",
+   "LSN-L2-M07-002"
+  ],
+  [
+   "LSN-L2-M07-002",
+   "LSN-L2-M07-003"
+  ],
+  [
+   "LSN-L2-M07-003",
+   "LSN-L2-M07-004"
+  ],
+  [
+   "LSN-L2-M07-004",
+   "LSN-L2-M07-005"
+  ],
+  [
+   "LSN-L2-M07-005",
+   "LSN-L2-M07-006"
+  ],
+  [
+   "LSN-L2-M07-006",
+   "LSN-L2-M07-007"
+  ],
+  [
+   "LSN-L2-M07-007",
+   "LSN-L2-M07-008"
+  ],
+  [
+   "LSN-L2-M07-008",
+   "LSN-L2-M07-009"
+  ],
+  [
+   "LSN-L2-M07-009",
+   "LSN-L2-M07-010"
+  ],
+  [
+   "LSN-L2-M07-010",
+   "LSN-L2-M07-011"
+  ],
+  [
+   "LSN-L2-M07-011",
+   "LSN-L2-M07-012"
+  ],
+  [
+   "LSN-L2-M07-012",
+   "LSN-L2-M07-013"
+  ],
+  [
+   "LSN-L2-M07-013",
+   "LSN-L2-M07-014"
+  ],
+  [
+   "LSN-L2-M07-014",
+   "LSN-L2-M08-001"
+  ],
+  [
+   "LSN-L2-M08-001",
+   "LSN-L2-M08-002"
+  ],
+  [
+   "LSN-L2-M08-002",
+   "LSN-L2-M09-001"
+  ],
+  [
+   "LSN-L2-M09-001",
+   "LSN-L2-M09-002"
+  ],
+  [
+   "LSN-L2-M09-002",
+   "LSN-L2-M09-003"
+  ],
+  [
+   "LSN-L2-M09-003",
+   "LSN-L2-M09-004"
+  ],
+  [
+   "LSN-L2-M09-004",
+   "LSN-L2-M10-001"
+  ],
+  [
+   "LSN-L2-M10-001",
+   "LSN-L2-M10-002"
+  ],
+  [
+   "LSN-L2-M10-002",
+   "LSN-L2-M10-003"
+  ],
+  [
+   "LSN-L2-M10-003",
+   "LSN-L2-M10-004"
+  ],
+  [
+   "LSN-L2-M10-004",
+   "LSN-L2-M10-005"
+  ],
+  [
+   "LSN-L2-M10-005",
+   "LSN-L2-M10-006"
+  ],
+  [
+   "LSN-L2-M10-006",
+   "LSN-L2-M10-007"
+  ],
+  [
+   "LSN-L2-M10-007",
+   "LSN-L3-M11-001"
+  ],
+  [
+   "LSN-L3-M11-001",
+   "LSN-L3-M11-002"
+  ],
+  [
+   "LSN-L3-M11-002",
+   "LSN-L3-M11-003"
+  ],
+  [
+   "LSN-L3-M11-003",
+   "LSN-L3-M11-004"
+  ],
+  [
+   "LSN-L3-M11-004",
+   "LSN-L3-M11-005"
+  ],
+  [
+   "LSN-L3-M11-005",
+   "LSN-L3-M11-006"
+  ],
+  [
+   "LSN-L3-M11-006",
+   "LSN-L3-M11-007"
+  ],
+  [
+   "LSN-L3-M11-007",
+   "LSN-L3-M12-001"
+  ],
+  [
+   "LSN-L3-M12-001",
+   "LSN-L3-M12-002"
+  ],
+  [
+   "LSN-L3-M12-002",
+   "LSN-L3-M12-003"
+  ],
+  [
+   "LSN-L3-M12-003",
+   "LSN-L3-M12-004"
+  ],
+  [
+   "LSN-L3-M12-004",
+   "LSN-L3-M12-005"
+  ],
+  [
+   "LSN-L3-M12-005",
+   "LSN-L3-M12-006"
+  ],
+  [
+   "LSN-L3-M12-006",
+   "LSN-L3-M12-007"
+  ],
+  [
+   "LSN-L3-M12-007",
+   "LSN-L3-M12-008"
+  ],
+  [
+   "LSN-L3-M12-008",
+   "LSN-L3-M12-009"
+  ],
+  [
+   "LSN-L3-M12-009",
+   "LSN-L3-M12-010"
+  ],
+  [
+   "LSN-L3-M12-010",
+   "LSN-L3-M12-011"
+  ],
+  [
+   "LSN-L3-M12-011",
+   "LSN-L3-M12-012"
+  ],
+  [
+   "LSN-L3-M12-012",
+   "LSN-L3-M12-013"
+  ],
+  [
+   "LSN-L3-M12-013",
+   "LSN-L3-M12-014"
+  ],
+  [
+   "LSN-L3-M12-014",
+   "LSN-L3-M12-015"
+  ],
+  [
+   "LSN-L3-M12-015",
+   "LSN-L3-M13-001"
+  ],
+  [
+   "LSN-L3-M13-001",
+   "LSN-L3-M13-002"
+  ],
+  [
+   "LSN-L3-M13-002",
+   "LSN-L3-M13-003"
+  ],
+  [
+   "LSN-L3-M13-003",
+   "LSN-L3-M13-004"
+  ],
+  [
+   "LSN-L3-M13-004",
+   "LSN-L3-M13-005"
+  ],
+  [
+   "LSN-L3-M13-005",
+   "LSN-L3-M13-006"
+  ],
+  [
+   "LSN-L3-M13-006",
+   "LSN-L3-M13-007"
+  ],
+  [
+   "LSN-L3-M13-007",
+   "LSN-L3-M13-008"
+  ],
+  [
+   "LSN-L3-M13-008",
+   "LSN-L3-M13-009"
+  ],
+  [
+   "LSN-L3-M13-009",
+   "LSN-L3-M14-001"
+  ],
+  [
+   "LSN-L3-M14-001",
+   "LSN-L3-M14-002"
+  ],
+  [
+   "LSN-L3-M14-002",
+   "LSN-L3-M14-003"
+  ],
+  [
+   "LSN-L3-M14-003",
+   "LSN-L3-M14-004"
+  ],
+  [
+   "LSN-L3-M14-004",
+   "LSN-L3-M15-001"
+  ],
+  [
+   "LSN-L3-M15-001",
+   "LSN-L3-M15-002"
+  ],
+  [
+   "LSN-L3-M15-002",
+   "LSN-L3-M15-003"
+  ],
+  [
+   "LSN-L3-M15-003",
+   "LSN-L3-M15-004"
+  ],
+  [
+   "LSN-L3-M15-004",
+   "LSN-L4-M16-001"
+  ],
+  [
+   "LSN-L4-M16-001",
+   "LSN-L4-M16-002"
+  ],
+  [
+   "LSN-L4-M16-002",
+   "LSN-L4-M16-003"
+  ],
+  [
+   "LSN-L4-M16-003",
+   "LSN-L4-M16-004"
+  ],
+  [
+   "LSN-L4-M16-004",
+   "LSN-L4-M16-005"
+  ],
+  [
+   "LSN-L4-M16-005",
+   "LSN-L4-M17-001"
+  ],
+  [
+   "LSN-L4-M17-001",
+   "LSN-L4-M17-002"
+  ],
+  [
+   "LSN-L4-M17-002",
+   "LSN-L4-M17-003"
+  ],
+  [
+   "LSN-L4-M17-003",
+   "LSN-L4-M17-004"
+  ],
+  [
+   "LSN-L4-M17-004",
+   "LSN-L4-M17-005"
+  ],
+  [
+   "LSN-L4-M17-005",
+   "LSN-L5-M18-001"
+  ],
+  [
+   "LSN-L5-M18-001",
+   "LSN-L5-M18-002"
+  ],
+  [
+   "LSN-L5-M18-002",
+   "LSN-L5-M18-003"
+  ],
+  [
+   "LSN-L5-M18-003",
+   "LSN-L5-M18-004"
+  ],
+  [
+   "LSN-L5-M18-004",
+   "LSN-L5-M18-005"
+  ],
+  [
+   "LSN-L5-M18-005",
+   "LSN-L5-M19-001"
+  ],
+  [
+   "LSN-L5-M19-001",
+   "LSN-L5-M19-002"
+  ],
+  [
+   "LSN-L5-M19-002",
+   "LSN-L5-M19-003"
+  ],
+  [
+   "LSN-L5-M19-003",
+   "LSN-L5-M19-004"
+  ],
+  [
+   "LSN-L5-M19-004",
+   "LSN-L5-M19-005"
+  ],
+  [
+   "LSN-L5-M19-005",
+   "LSN-L5-M19-006"
+  ]
+ ],
+ "total_lessons": 109,
+ "total_estimated_hours": 51.1,
+ "design_notes": [
+  "Levels 1-3 follow the book's Abhyāsa Gānam order (Lessons 1-11).",
+  "Raga theory sits in Level 3, after Māyāmālavagowla varisais are sung (Level 2).",
+  "The book's 35 alankaras are used in Level 5 as laya training.",
+  "Levels 4-5 rely on established knowledge and are marked requires_review."
+ ]
+}

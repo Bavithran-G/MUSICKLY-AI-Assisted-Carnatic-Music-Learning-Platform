@@ -1,0 +1,1357 @@
+{
+ "id": "COMP-NOTE-02",
+ "piece_code": "NOTE-02",
+ "kind": "nottuswaram",
+ "kind_label": "Nottuswaram (Note)",
+ "title": "Santatam Pahimam",
+ "raga_id": "RAGA-SANKARABHARANAM",
+ "tala_id": "TALA-RUPAKA-CHATHURASRA",
+ "tala_alternative_id": null,
+ "aksharas_per_avartanam": 6,
+ "aksharas_per_token": 2,
+ "slots_per_akshara": 4,
+ "book_lesson": 10,
+ "language_of_sahitya": "requires_review",
+ "sections": [
+  {
+   "section_index": 1,
+   "name": null,
+   "avartanams": [
+    {
+     "avartanam_index": 1,
+     "notation_line": "S,,, S,,, R,,, ||",
+     "display": "S,,, S,,, R,,, ||",
+     "sahitya_line": "San - - - tha - - - tham - - - ||",
+     "aksharas_total": 6,
+     "segments": [
+      {
+       "aksharas": [
+        {
+         "notation": "S,,,",
+         "display": "S,,,",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "S",
+           "octave": 0,
+           "sthana": 0,
+           "modern": "S",
+           "book": "S",
+           "in_raga": true,
+           "syllable": "San"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          }
+         ],
+         "sahitya": "San - - -"
+        },
+        {
+         "notation": "S,,,",
+         "display": "S,,,",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "S",
+           "octave": 0,
+           "sthana": 0,
+           "modern": "S",
+           "book": "S",
+           "in_raga": true,
+           "syllable": "tha"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          }
+         ],
+         "sahitya": "tha - - -"
+        },
+        {
+         "notation": "R,,,",
+         "display": "R,,,",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "R",
+           "octave": 0,
+           "sthana": 2,
+           "modern": "R2",
+           "book": "R2",
+           "in_raga": true,
+           "syllable": "tham"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          }
+         ],
+         "sahitya": "tham - - -"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "avartanam_index": 2,
+     "notation_line": "N.,,, ,,S, R,,, ||",
+     "display": "Ṇ,,, ,,S, R,,, ||",
+     "sahitya_line": "Pā - - - - - hi - mām - - - ||",
+     "aksharas_total": 6,
+     "segments": [
+      {
+       "aksharas": [
+        {
+         "notation": "N.,,,",
+         "display": "Ṇ,,,",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "N",
+           "octave": -1,
+           "sthana": 11,
+           "modern": "N3",
+           "book": "N2",
+           "in_raga": true,
+           "syllable": "Pā"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          }
+         ],
+         "sahitya": "Pā - - -"
+        },
+        {
+         "notation": ",,S,",
+         "display": ",,S,",
+         "slots": [
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "swara",
+           "swara": "S",
+           "octave": 0,
+           "sthana": 0,
+           "modern": "S",
+           "book": "S",
+           "in_raga": true,
+           "syllable": "hi"
+          },
+          {
+           "type": "karvai"
+          }
+         ],
+         "sahitya": "- - hi -"
+        },
+        {
+         "notation": "R,,,",
+         "display": "R,,,",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "R",
+           "octave": 0,
+           "sthana": 2,
+           "modern": "R2",
+           "book": "R2",
+           "in_raga": true,
+           "syllable": "mām"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          }
+         ],
+         "sahitya": "mām - - -"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "avartanam_index": 3,
+     "notation_line": "G,,, G,,, M,,, ||",
+     "display": "G,,, G,,, M,,, ||",
+     "sahitya_line": "San - - - gee - - - tha - - - ||",
+     "aksharas_total": 6,
+     "segments": [
+      {
+       "aksharas": [
+        {
+         "notation": "G,,,",
+         "display": "G,,,",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "G",
+           "octave": 0,
+           "sthana": 4,
+           "modern": "G3",
+           "book": "G2",
+           "in_raga": true,
+           "syllable": "San"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          }
+         ],
+         "sahitya": "San - - -"
+        },
+        {
+         "notation": "G,,,",
+         "display": "G,,,",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "G",
+           "octave": 0,
+           "sthana": 4,
+           "modern": "G3",
+           "book": "G2",
+           "in_raga": true,
+           "syllable": "gee"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          }
+         ],
+         "sahitya": "gee - - -"
+        },
+        {
+         "notation": "M,,,",
+         "display": "M,,,",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "M",
+           "octave": 0,
+           "sthana": 5,
+           "modern": "M1",
+           "book": "M1",
+           "in_raga": true,
+           "syllable": "tha"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          }
+         ],
+         "sahitya": "tha - - -"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "avartanam_index": 4,
+     "notation_line": "G,,, ,,R, S,,, ||",
+     "display": "G,,, ,,R, S,,, ||",
+     "sahitya_line": "Śyā - - - - - ma - lē - - - ||",
+     "aksharas_total": 6,
+     "segments": [
+      {
+       "aksharas": [
+        {
+         "notation": "G,,,",
+         "display": "G,,,",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "G",
+           "octave": 0,
+           "sthana": 4,
+           "modern": "G3",
+           "book": "G2",
+           "in_raga": true,
+           "syllable": "Śyā"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          }
+         ],
+         "sahitya": "Śyā - - -"
+        },
+        {
+         "notation": ",,R,",
+         "display": ",,R,",
+         "slots": [
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "swara",
+           "swara": "R",
+           "octave": 0,
+           "sthana": 2,
+           "modern": "R2",
+           "book": "R2",
+           "in_raga": true,
+           "syllable": "ma"
+          },
+          {
+           "type": "karvai"
+          }
+         ],
+         "sahitya": "- - ma -"
+        },
+        {
+         "notation": "S,,,",
+         "display": "S,,,",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "S",
+           "octave": 0,
+           "sthana": 0,
+           "modern": "S",
+           "book": "S",
+           "in_raga": true,
+           "syllable": "lē"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          }
+         ],
+         "sahitya": "lē - - -"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "avartanam_index": 5,
+     "notation_line": "R,,, S,,, N.,,, ||",
+     "display": "R,,, S,,, Ṇ,,, ||",
+     "sahitya_line": "Sar - - - vā - - - dā - - - ||",
+     "aksharas_total": 6,
+     "segments": [
+      {
+       "aksharas": [
+        {
+         "notation": "R,,,",
+         "display": "R,,,",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "R",
+           "octave": 0,
+           "sthana": 2,
+           "modern": "R2",
+           "book": "R2",
+           "in_raga": true,
+           "syllable": "Sar"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          }
+         ],
+         "sahitya": "Sar - - -"
+        },
+        {
+         "notation": "S,,,",
+         "display": "S,,,",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "S",
+           "octave": 0,
+           "sthana": 0,
+           "modern": "S",
+           "book": "S",
+           "in_raga": true,
+           "syllable": "vā"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          }
+         ],
+         "sahitya": "vā - - -"
+        },
+        {
+         "notation": "N.,,,",
+         "display": "Ṇ,,,",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "N",
+           "octave": -1,
+           "sthana": 11,
+           "modern": "N3",
+           "book": "N2",
+           "in_raga": true,
+           "syllable": "dā"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          }
+         ],
+         "sahitya": "dā - - -"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "avartanam_index": 6,
+     "notation_line": "S,,, ,,P., D.,N., ||",
+     "display": "S,,, ,,P̣, Ḍ,Ṇ, ||",
+     "sahitya_line": "rē - - - - - ja - na - ni - ||",
+     "aksharas_total": 6,
+     "segments": [
+      {
+       "aksharas": [
+        {
+         "notation": "S,,,",
+         "display": "S,,,",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "S",
+           "octave": 0,
+           "sthana": 0,
+           "modern": "S",
+           "book": "S",
+           "in_raga": true,
+           "syllable": "rē"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          }
+         ],
+         "sahitya": "rē - - -"
+        },
+        {
+         "notation": ",,P.,",
+         "display": ",,P̣,",
+         "slots": [
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "swara",
+           "swara": "P",
+           "octave": -1,
+           "sthana": 7,
+           "modern": "P",
+           "book": "P",
+           "in_raga": true,
+           "syllable": "ja"
+          },
+          {
+           "type": "karvai"
+          }
+         ],
+         "sahitya": "- - ja -"
+        },
+        {
+         "notation": "D.,N.,",
+         "display": "Ḍ,Ṇ,",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "D",
+           "octave": -1,
+           "sthana": 9,
+           "modern": "D2",
+           "book": "D2",
+           "in_raga": true,
+           "syllable": "na"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "swara",
+           "swara": "N",
+           "octave": -1,
+           "sthana": 11,
+           "modern": "N3",
+           "book": "N2",
+           "in_raga": true,
+           "syllable": "ni"
+          },
+          {
+           "type": "karvai"
+          }
+         ],
+         "sahitya": "na - ni -"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "avartanam_index": 7,
+     "notation_line": "P,,, P,,, P,,, ||",
+     "display": "P,,, P,,, P,,, ||",
+     "sahitya_line": "Chin - - - thi - - - thā - - - ||",
+     "aksharas_total": 6,
+     "segments": [
+      {
+       "aksharas": [
+        {
+         "notation": "P,,,",
+         "display": "P,,,",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "P",
+           "octave": 0,
+           "sthana": 7,
+           "modern": "P",
+           "book": "P",
+           "in_raga": true,
+           "syllable": "Chin"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          }
+         ],
+         "sahitya": "Chin - - -"
+        },
+        {
+         "notation": "P,,,",
+         "display": "P,,,",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "P",
+           "octave": 0,
+           "sthana": 7,
+           "modern": "P",
+           "book": "P",
+           "in_raga": true,
+           "syllable": "thi"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          }
+         ],
+         "sahitya": "thi - - -"
+        },
+        {
+         "notation": "P,,,",
+         "display": "P,,,",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "P",
+           "octave": 0,
+           "sthana": 7,
+           "modern": "P",
+           "book": "P",
+           "in_raga": true,
+           "syllable": "thā"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          }
+         ],
+         "sahitya": "thā - - -"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "avartanam_index": 8,
+     "notation_line": "P,,, ,,M, G,,, ||",
+     "display": "P,,, ,,M, G,,, ||",
+     "sahitya_line": "rtha - - - - - pra - dē - - - ||",
+     "aksharas_total": 6,
+     "segments": [
+      {
+       "aksharas": [
+        {
+         "notation": "P,,,",
+         "display": "P,,,",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "P",
+           "octave": 0,
+           "sthana": 7,
+           "modern": "P",
+           "book": "P",
+           "in_raga": true,
+           "syllable": "rtha"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          }
+         ],
+         "sahitya": "rtha - - -"
+        },
+        {
+         "notation": ",,M,",
+         "display": ",,M,",
+         "slots": [
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "swara",
+           "swara": "M",
+           "octave": 0,
+           "sthana": 5,
+           "modern": "M1",
+           "book": "M1",
+           "in_raga": true,
+           "syllable": "pra"
+          },
+          {
+           "type": "karvai"
+          }
+         ],
+         "sahitya": "- - pra -"
+        },
+        {
+         "notation": "G,,,",
+         "display": "G,,,",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "G",
+           "octave": 0,
+           "sthana": 4,
+           "modern": "G3",
+           "book": "G2",
+           "in_raga": true,
+           "syllable": "dē"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          }
+         ],
+         "sahitya": "dē - - -"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "avartanam_index": 9,
+     "notation_line": "M,,, M,,, M,,, ||",
+     "display": "M,,, M,,, M,,, ||",
+     "sahitya_line": "Chith - - - rū - - - pi - - - ||",
+     "aksharas_total": 6,
+     "segments": [
+      {
+       "aksharas": [
+        {
+         "notation": "M,,,",
+         "display": "M,,,",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "M",
+           "octave": 0,
+           "sthana": 5,
+           "modern": "M1",
+           "book": "M1",
+           "in_raga": true,
+           "syllable": "Chith"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          }
+         ],
+         "sahitya": "Chith - - -"
+        },
+        {
+         "notation": "M,,,",
+         "display": "M,,,",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "M",
+           "octave": 0,
+           "sthana": 5,
+           "modern": "M1",
+           "book": "M1",
+           "in_raga": true,
+           "syllable": "rū"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          }
+         ],
+         "sahitya": "rū - - -"
+        },
+        {
+         "notation": "M,,,",
+         "display": "M,,,",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "M",
+           "octave": 0,
+           "sthana": 5,
+           "modern": "M1",
+           "book": "M1",
+           "in_raga": true,
+           "syllable": "pi"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          }
+         ],
+         "sahitya": "pi - - -"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "avartanam_index": 10,
+     "notation_line": "M,,, ,,G, R,,, ||",
+     "display": "M,,, ,,G, R,,, ||",
+     "sahitya_line": "ni - - - - - si - vē - - - ||",
+     "aksharas_total": 6,
+     "segments": [
+      {
+       "aksharas": [
+        {
+         "notation": "M,,,",
+         "display": "M,,,",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "M",
+           "octave": 0,
+           "sthana": 5,
+           "modern": "M1",
+           "book": "M1",
+           "in_raga": true,
+           "syllable": "ni"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          }
+         ],
+         "sahitya": "ni - - -"
+        },
+        {
+         "notation": ",,G,",
+         "display": ",,G,",
+         "slots": [
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "swara",
+           "swara": "G",
+           "octave": 0,
+           "sthana": 4,
+           "modern": "G3",
+           "book": "G2",
+           "in_raga": true,
+           "syllable": "si"
+          },
+          {
+           "type": "karvai"
+          }
+         ],
+         "sahitya": "- - si -"
+        },
+        {
+         "notation": "R,,,",
+         "display": "R,,,",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "R",
+           "octave": 0,
+           "sthana": 2,
+           "modern": "R2",
+           "book": "R2",
+           "in_raga": true,
+           "syllable": "vē"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          }
+         ],
+         "sahitya": "vē - - -"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "avartanam_index": 11,
+     "notation_line": "G,,, M,G, R,S, ||",
+     "display": "G,,, M,G, R,S, ||",
+     "sahitya_line": "Śree - - - gu - ru - gu - ha - ||",
+     "aksharas_total": 6,
+     "segments": [
+      {
+       "aksharas": [
+        {
+         "notation": "G,,,",
+         "display": "G,,,",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "G",
+           "octave": 0,
+           "sthana": 4,
+           "modern": "G3",
+           "book": "G2",
+           "in_raga": true,
+           "syllable": "Śree"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          }
+         ],
+         "sahitya": "Śree - - -"
+        },
+        {
+         "notation": "M,G,",
+         "display": "M,G,",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "M",
+           "octave": 0,
+           "sthana": 5,
+           "modern": "M1",
+           "book": "M1",
+           "in_raga": true,
+           "syllable": "gu"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "swara",
+           "swara": "G",
+           "octave": 0,
+           "sthana": 4,
+           "modern": "G3",
+           "book": "G2",
+           "in_raga": true,
+           "syllable": "ru"
+          },
+          {
+           "type": "karvai"
+          }
+         ],
+         "sahitya": "gu - ru -"
+        },
+        {
+         "notation": "R,S,",
+         "display": "R,S,",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "R",
+           "octave": 0,
+           "sthana": 2,
+           "modern": "R2",
+           "book": "R2",
+           "in_raga": true,
+           "syllable": "gu"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "swara",
+           "swara": "S",
+           "octave": 0,
+           "sthana": 0,
+           "modern": "S",
+           "book": "S",
+           "in_raga": true,
+           "syllable": "ha"
+          },
+          {
+           "type": "karvai"
+          }
+         ],
+         "sahitya": "gu - ha -"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "avartanam_index": 12,
+     "notation_line": "G,,, ,,M, P,,, ||",
+     "display": "G,,, ,,M, P,,, ||",
+     "sahitya_line": "sē - - - - - vi - thē - - - ||",
+     "aksharas_total": 6,
+     "segments": [
+      {
+       "aksharas": [
+        {
+         "notation": "G,,,",
+         "display": "G,,,",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "G",
+           "octave": 0,
+           "sthana": 4,
+           "modern": "G3",
+           "book": "G2",
+           "in_raga": true,
+           "syllable": "sē"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          }
+         ],
+         "sahitya": "sē - - -"
+        },
+        {
+         "notation": ",,M,",
+         "display": ",,M,",
+         "slots": [
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "swara",
+           "swara": "M",
+           "octave": 0,
+           "sthana": 5,
+           "modern": "M1",
+           "book": "M1",
+           "in_raga": true,
+           "syllable": "vi"
+          },
+          {
+           "type": "karvai"
+          }
+         ],
+         "sahitya": "- - vi -"
+        },
+        {
+         "notation": "P,,,",
+         "display": "P,,,",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "P",
+           "octave": 0,
+           "sthana": 7,
+           "modern": "P",
+           "book": "P",
+           "in_raga": true,
+           "syllable": "thē"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          }
+         ],
+         "sahitya": "thē - - -"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "avartanam_index": 13,
+     "notation_line": "D,P, M,,, G,,, ||",
+     "display": "D,P, M,,, G,,, ||",
+     "sahitya_line": "Śi - va - mō - - - hā - - - ||",
+     "aksharas_total": 6,
+     "segments": [
+      {
+       "aksharas": [
+        {
+         "notation": "D,P,",
+         "display": "D,P,",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "D",
+           "octave": 0,
+           "sthana": 9,
+           "modern": "D2",
+           "book": "D2",
+           "in_raga": true,
+           "syllable": "Śi"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "swara",
+           "swara": "P",
+           "octave": 0,
+           "sthana": 7,
+           "modern": "P",
+           "book": "P",
+           "in_raga": true,
+           "syllable": "va"
+          },
+          {
+           "type": "karvai"
+          }
+         ],
+         "sahitya": "Śi - va -"
+        },
+        {
+         "notation": "M,,,",
+         "display": "M,,,",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "M",
+           "octave": 0,
+           "sthana": 5,
+           "modern": "M1",
+           "book": "M1",
+           "in_raga": true,
+           "syllable": "mō"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          }
+         ],
+         "sahitya": "mō - - -"
+        },
+        {
+         "notation": "G,,,",
+         "display": "G,,,",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "G",
+           "octave": 0,
+           "sthana": 4,
+           "modern": "G3",
+           "book": "G2",
+           "in_raga": true,
+           "syllable": "hā"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          }
+         ],
+         "sahitya": "hā - - -"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "avartanam_index": 14,
+     "notation_line": "R,,, S,,, ,,,, ||",
+     "display": "R,,, S,,, ,,,, ||",
+     "sahitya_line": "kā - - - rē - - - - - - - ||",
+     "aksharas_total": 6,
+     "segments": [
+      {
+       "aksharas": [
+        {
+         "notation": "R,,,",
+         "display": "R,,,",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "R",
+           "octave": 0,
+           "sthana": 2,
+           "modern": "R2",
+           "book": "R2",
+           "in_raga": true,
+           "syllable": "kā"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          }
+         ],
+         "sahitya": "kā - - -"
+        },
+        {
+         "notation": "S,,,",
+         "display": "S,,,",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "S",
+           "octave": 0,
+           "sthana": 0,
+           "modern": "S",
+           "book": "S",
+           "in_raga": true,
+           "syllable": "rē"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          }
+         ],
+         "sahitya": "rē - - -"
+        },
+        {
+         "notation": ",,,,",
+         "display": ",,,,",
+         "slots": [
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          }
+         ],
+         "sahitya": "- - - -"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "end_instruction_printed": null,
+ "notation_conventions": "Token = one akshara as printed. Display uses combining dot above (U+0307) for tara sthayi and dot below (U+0323) for mandra sthayi; ',' = karvai (one slot); '-' = the book's split mark (not a slot). Each swara slot carries the book label (1/2 scheme) and the modern 16-name label resolved from the raga.",
+ "transcription": {
+  "method": "manual transcription from page images of the scanned book (100-130 dpi), one reading pass; Adobe OCR not used for notation",
+  "human_proofread": false
+ },
+ "source_references": [
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    56,
+    57
+   ],
+   "printed_pages": [
+    48,
+    49
+   ],
+   "locator": "Lesson 10",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  }
+ ],
+ "verification_status": "partially_verified",
+ "review_items": [
+  {
+   "location": "tala notation",
+   "printed": "3 groups per avartanam, no internal bar",
+   "note": "Rupaka printed as 3 four-slot groups; interpreted as 2 aksharas per group (6 aksharas)",
+   "proposed_reading": "confirm counting convention",
+   "status": "requires_review"
+  }
+ ],
+ "composer": {
+  "composer_id": "COMPOSER-MUTHUSWAMI-DIKSHITAR",
+  "evidence": "book_sahitya_mudra",
+  "note": "Sahityam contains the 'Guruguha' mudra used by Muthuswami Dikshitar (PDF pp.56-59).",
+  "verification_status": "partially_verified"
+ }
+}

@@ -1,0 +1,141 @@
+{
+ "lesson_id": "LSN-L1-M03-001",
+ "title": "Sthāyis: octave registers and dots",
+ "level": 1,
+ "level_key": "absolute_beginner",
+ "level_name": "Absolute Beginner",
+ "module_id": "M03",
+ "module_title": "Sthāyi and notation",
+ "sequence_number": 9,
+ "sequence_in_module": 1,
+ "learning_objectives": [
+  "Name the five sthāyis",
+  "Read dots above and below swaras"
+ ],
+ "prerequisites": [
+  "LSN-L1-M02-005"
+ ],
+ "estimated_duration_minutes": 20,
+ "concepts": [
+  {
+   "concept_id": "CON-STHAYI",
+   "term": "Sthāyi (octave register)",
+   "definition": "A register or octave. The book names five: anumandra, mandra, madhya, tāra and ati-tāra."
+  }
+ ],
+ "concepts_reviewed": [],
+ "theory": [
+  {
+   "heading": "Five registers",
+   "body": "Anumandra (two dots below), mandra (one dot below), madhya (no dot), tāra (one dot above), ati-tāra (two dots above).",
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      31
+     ],
+     "printed_pages": [
+      23
+     ],
+     "locator": "Sthāyis",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ]
+  }
+ ],
+ "practical_exercises": [
+  {
+   "exercise_id": "EX-L1-M03-001-01",
+   "lesson_id": "LSN-L1-M03-001",
+   "title": "Read the dots",
+   "exercise_type": "notation_reading",
+   "difficulty": "easy",
+   "instructions": [
+    "Look at Sarali varisai 1: S R G M | P D | N Ṡ ||.",
+    "Point to the only swara in tāra sthāyi."
+   ],
+   "composition_ids": [
+    "COMP-SARALI-01"
+   ],
+   "expected_outcome": "Learner identifies Ṡ as tāra Sa.",
+   "answer": "Ṡ (the last swara of line 1 and first of line 2)",
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      9
+     ],
+     "printed_pages": [
+      1
+     ],
+     "locator": "Sarali 1",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  }
+ ],
+ "composition_ids": [],
+ "common_mistakes": [],
+ "revision_points": [
+  "Dot above = higher octave; dot below = lower octave."
+ ],
+ "assessment": {
+  "question_ids": [
+   "Q-L1-M03-001-01",
+   "Q-L1-M03-001-02",
+   "Q-L1-M03-001-03"
+  ],
+  "pass_mark_percent": 70
+ },
+ "audio_resource_placeholders": [],
+ "previous_lesson_id": "LSN-L1-M02-005",
+ "next_lesson_id": "LSN-L1-M03-002",
+ "content_basis": "book",
+ "source_references": [
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    31
+   ],
+   "printed_pages": [
+    23
+   ],
+   "locator": "Sthāyis",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    9
+   ],
+   "printed_pages": [
+    1
+   ],
+   "locator": "Sarali 1",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    31
+   ],
+   "printed_pages": [
+    23
+   ],
+   "locator": "Sthāyis and dot notation",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  }
+ ],
+ "verification_status": "partially_verified"
+}

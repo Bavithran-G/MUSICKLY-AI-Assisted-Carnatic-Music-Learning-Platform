@@ -1,0 +1,183 @@
+{
+ "lesson_id": "LSN-L3-M12-001",
+ "title": "What is a geetham?",
+ "level": 3,
+ "level_key": "intermediate",
+ "level_name": "Intermediate",
+ "module_id": "M12",
+ "module_title": "Geethams",
+ "sequence_number": 57,
+ "sequence_in_module": 1,
+ "learning_objectives": [
+  "Describe the geetham form and how to learn one"
+ ],
+ "prerequisites": [
+  "LSN-L3-M11-007"
+ ],
+ "estimated_duration_minutes": 20,
+ "concepts": [
+  {
+   "concept_id": "CON-GEETHAM",
+   "term": "Geetham",
+   "definition": "A short, simple song in a raga and tala, usually sung straight through with one syllable per swara and few ornaments."
+  },
+  {
+   "concept_id": "CON-SAHITYAM",
+   "term": "Sahityam",
+   "definition": "The words (lyrics) of a composition, sung to the notated swaras."
+  },
+  {
+   "concept_id": "CON-MUDRA",
+   "term": "Mudra (composer's signature)",
+   "definition": "A word or phrase in the lyrics that identifies the composer."
+  }
+ ],
+ "concepts_reviewed": [],
+ "theory": [
+  {
+   "heading": "Learning order",
+   "body": "Learn the swaras first, then the sahityam, then sing them together with tala. Markers like '(Lam)' tell you which line to return to; 'To stop with Padumanābhā' tells you where the song ends.",
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      32,
+      36
+     ],
+     "printed_pages": [
+      24,
+      28
+     ],
+     "locator": "Return markers and stop instructions",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ]
+  }
+ ],
+ "practical_exercises": [
+  {
+   "exercise_id": "EX-L3-M12-001-01",
+   "lesson_id": "LSN-L3-M12-001",
+   "title": "Explain it back",
+   "exercise_type": "conceptual",
+   "difficulty": "easy",
+   "instructions": [
+    "In 3-4 sentences, explain Geetham, Sahityam, Mudra (composer's signature) to a friend who has never learnt music.",
+    "Give one example from the book or this lesson."
+   ],
+   "composition_ids": [],
+   "expected_outcome": "A correct plain-language explanation with an example.",
+   "answer": null,
+   "source_references": [
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Review exercise",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    }
+   ],
+   "verification_status": "requires_review"
+  }
+ ],
+ "composition_ids": [],
+ "common_mistakes": [],
+ "revision_points": [
+  "A short, simple song in a raga and tala, usually sung straight through with one syllable per swara and few ornaments.",
+  "The words (lyrics) of a composition, sung to the notated swaras.",
+  "A word or phrase in the lyrics that identifies the composer."
+ ],
+ "assessment": {
+  "question_ids": [
+   "Q-L3-M12-001-01",
+   "Q-L3-M12-001-02",
+   "Q-L3-M12-001-03"
+  ],
+  "pass_mark_percent": 70
+ },
+ "audio_resource_placeholders": [],
+ "previous_lesson_id": "LSN-L3-M11-007",
+ "next_lesson_id": "LSN-L3-M12-002",
+ "content_basis": "book",
+ "source_references": [
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    32,
+    36
+   ],
+   "printed_pages": [
+    24,
+    28
+   ],
+   "locator": "Return markers and stop instructions",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-PED-001",
+   "source_type": "pedagogical_design",
+   "locator": "Review exercise",
+   "verification_status": "requires_review",
+   "evidence": "pedagogy"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    32,
+    49
+   ],
+   "printed_pages": [
+    24,
+    41
+   ],
+   "locator": "Lesson 8",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    31
+   ],
+   "printed_pages": [
+    23
+   ],
+   "locator": "Hyphen with sahithyas indicates continuation",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    34,
+    36,
+    54,
+    56
+   ],
+   "printed_pages": [
+    26,
+    28,
+    46,
+    48
+   ],
+   "locator": "Sahitya text",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-EK-001",
+   "source_type": "established_knowledge",
+   "locator": "Mudra-composer associations",
+   "verification_status": "requires_review",
+   "evidence": "established_knowledge"
+  }
+ ],
+ "verification_status": "partially_verified"
+}

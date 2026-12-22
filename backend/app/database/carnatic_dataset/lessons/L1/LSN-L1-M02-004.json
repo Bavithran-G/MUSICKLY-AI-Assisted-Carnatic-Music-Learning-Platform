@@ -1,0 +1,143 @@
+{
+ "lesson_id": "LSN-L1-M02-004",
+ "title": "Prakriti and vikriti swaras",
+ "level": 1,
+ "level_key": "absolute_beginner",
+ "level_name": "Absolute Beginner",
+ "module_id": "M02",
+ "module_title": "Nāda, shruti and swara",
+ "sequence_number": 7,
+ "sequence_in_module": 4,
+ "learning_objectives": [
+  "State which swaras are fixed",
+  "Explain why there are 12 notes"
+ ],
+ "prerequisites": [
+  "LSN-L1-M02-003"
+ ],
+ "estimated_duration_minutes": 20,
+ "concepts": [
+  {
+   "concept_id": "CON-PRAKRITI-VIKRITI",
+   "term": "Prakriti and vikriti swaras",
+   "definition": "Prakriti swaras (Sa and Pa) have one fixed position each. Vikriti swaras (Ri, Ga, Ma, Da, Ni) occur in more than one position."
+  }
+ ],
+ "concepts_reviewed": [],
+ "theory": [
+  {
+   "heading": "Fixed and variable",
+   "body": "Sa and Pa are fixed (prakriti). Ri, Ga, Ma, Da and Ni each have a lower and a higher form (vikriti). Ten variable forms plus two fixed swaras make 12 notes.",
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      28
+     ],
+     "printed_pages": [
+      20
+     ],
+     "locator": "Lesson 7",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ]
+  }
+ ],
+ "practical_exercises": [
+  {
+   "exercise_id": "EX-L1-M02-004-01",
+   "lesson_id": "LSN-L1-M02-004",
+   "title": "Hear the difference",
+   "exercise_type": "listening",
+   "difficulty": "medium",
+   "instructions": [
+    "Switch on a tambura or shruti app at your chosen Sa.",
+    "Sing S R1 G3 M1 P (Māyāmālavagowla) and S R2 G3 M1 P (Sankarābharanam) one after the other, with help from a keyboard or teacher.",
+    "Notice that only Ri changed."
+   ],
+   "composition_ids": [],
+   "expected_outcome": "Learner hears that the same letter can be two different pitches.",
+   "answer": null,
+   "source_references": [
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Teaching method",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    }
+   ],
+   "audio_resource_placeholder": {
+    "placeholder_id": "AUD-L1-M02-004-01",
+    "description": "Comparison of R1 and R2 against drone",
+    "status": "not_available",
+    "required_for": "EX-L1-M02-004-01"
+   },
+   "verification_status": "requires_review"
+  }
+ ],
+ "composition_ids": [],
+ "common_mistakes": [],
+ "revision_points": [
+  "Prakriti: Sa, Pa.",
+  "Vikriti: Ri, Ga, Ma, Da, Ni.",
+  "10 + 2 = 12 notes."
+ ],
+ "assessment": {
+  "question_ids": [
+   "Q-L1-M02-004-01",
+   "Q-L1-M02-004-02",
+   "Q-L1-M02-004-03"
+  ],
+  "pass_mark_percent": 70
+ },
+ "audio_resource_placeholders": [
+  {
+   "placeholder_id": "AUD-L1-M02-004-01",
+   "description": "Comparison of R1 and R2 against drone",
+   "status": "not_available",
+   "required_for": "EX-L1-M02-004-01"
+  }
+ ],
+ "previous_lesson_id": "LSN-L1-M02-003",
+ "next_lesson_id": "LSN-L1-M02-005",
+ "content_basis": "book",
+ "source_references": [
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    28
+   ],
+   "printed_pages": [
+    20
+   ],
+   "locator": "Lesson 7",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-PED-001",
+   "source_type": "pedagogical_design",
+   "locator": "Teaching method",
+   "verification_status": "requires_review",
+   "evidence": "pedagogy"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    28
+   ],
+   "printed_pages": [
+    20
+   ],
+   "locator": "Lesson 7: Prakrithi and Vikrithi swaras",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  }
+ ],
+ "verification_status": "partially_verified"
+}

@@ -1,0 +1,207 @@
+{
+ "lesson_id": "LSN-L5-M18-001",
+ "title": "35 talas: Dhruva family",
+ "level": 5,
+ "level_key": "advanced",
+ "level_name": "Advanced",
+ "module_id": "M18",
+ "module_title": "Advanced tala and laya",
+ "sequence_number": 99,
+ "sequence_in_module": 1,
+ "learning_objectives": [
+  "Keep each tala of the family with the hand",
+  "Sing its alankāram"
+ ],
+ "prerequisites": [
+  "LSN-L4-M17-005"
+ ],
+ "estimated_duration_minutes": 45,
+ "concepts": [
+  {
+   "concept_id": "CON-35-TALAS",
+   "term": "35 talas",
+   "definition": "The 7 Saptha talas × 5 jathis. Each has a traditional name (e.g. Dhruva: Mani, Sama, Pramāna, Poorna, Bhuvana)."
+  }
+ ],
+ "concepts_reviewed": [],
+ "theory": [],
+ "practical_exercises": [
+  {
+   "exercise_id": "EX-L5-M18-001-01",
+   "lesson_id": "LSN-L5-M18-001",
+   "title": "35 talas: Dhruva family",
+   "exercise_type": "tala_practice",
+   "difficulty": "hard",
+   "instructions": [
+    "For each tala: clap the angas alone, then sing the alankāram in first kāla, then second."
+   ],
+   "composition_ids": [
+    "COMP-ALANKARA35-01-MANI",
+    "COMP-ALANKARA35-02-SAMA",
+    "COMP-ALANKARA35-03-PRAMANA",
+    "COMP-ALANKARA35-04-POORNA",
+    "COMP-ALANKARA35-05-BHUVANA"
+   ],
+   "expected_outcome": "All talas of the family sung with correct counts.",
+   "answer": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      70,
+      72
+     ],
+     "printed_pages": [
+      62,
+      64
+     ],
+     "locator": "35 Alankaras",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  }
+ ],
+ "composition_ids": [
+  "COMP-ALANKARA35-01-MANI",
+  "COMP-ALANKARA35-02-SAMA",
+  "COMP-ALANKARA35-03-PRAMANA",
+  "COMP-ALANKARA35-04-POORNA",
+  "COMP-ALANKARA35-05-BHUVANA"
+ ],
+ "common_mistakes": [
+  "Counting the wrong number of fingers for the laghu of this jathi.",
+  "Speeding up in second and third kāla."
+ ],
+ "revision_points": [
+  "Mani: Māyāmālavagowla, ārōhanam S R1 G2 M1 P D1 N2 Ṡ / avarōhanam Ṡ N2 D1 P M1 G2 R1 S (book labels; modern: S R1 G3 M1 P D1 N3 Ṡ / Ṡ N3 D1 P M1 G3 R1 S).",
+  "Tala: Tisra jathi Dhruva = 11 aksharas per āvartanam.",
+  "Sama: Māyāmālavagowla, ārōhanam S R1 G2 M1 P D1 N2 Ṡ / avarōhanam Ṡ N2 D1 P M1 G2 R1 S (book labels; modern: S R1 G3 M1 P D1 N3 Ṡ / Ṡ N3 D1 P M1 G3 R1 S).",
+  "Tala: Chatusra jathi Dhruva = 14 aksharas per āvartanam.",
+  "Pramana: Māyāmālavagowla, ārōhanam S R1 G2 M1 P D1 N2 Ṡ / avarōhanam Ṡ N2 D1 P M1 G2 R1 S (book labels; modern: S R1 G3 M1 P D1 N3 Ṡ / Ṡ N3 D1 P M1 G3 R1 S).",
+  "Tala: Khanda jathi Dhruva = 17 aksharas per āvartanam."
+ ],
+ "assessment": {
+  "question_ids": [
+   "Q-L5-M18-001-01",
+   "Q-L5-M18-001-02",
+   "Q-L5-M18-001-03",
+   "Q-L5-M18-001-04",
+   "Q-L5-M18-001-05",
+   "Q-L5-M18-001-06",
+   "Q-L5-M18-001-07",
+   "Q-L5-M18-001-08",
+   "Q-L5-M18-001-09",
+   "Q-L5-M18-001-10"
+  ],
+  "pass_mark_percent": 70
+ },
+ "audio_resource_placeholders": [],
+ "previous_lesson_id": "LSN-L4-M17-005",
+ "next_lesson_id": "LSN-L5-M18-002",
+ "content_basis": "book",
+ "source_references": [
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    70,
+    72
+   ],
+   "printed_pages": [
+    62,
+    64
+   ],
+   "locator": "35 Alankaras",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    70,
+    79
+   ],
+   "printed_pages": [
+    62,
+    71
+   ],
+   "locator": "35 Alankaras",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    70
+   ],
+   "printed_pages": [
+    62
+   ],
+   "locator": "Mani",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    70,
+    71
+   ],
+   "printed_pages": [
+    62,
+    63
+   ],
+   "locator": "Sama",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    71
+   ],
+   "printed_pages": [
+    63
+   ],
+   "locator": "Pramana",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    71
+   ],
+   "printed_pages": [
+    63
+   ],
+   "locator": "Poorna",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    71,
+    72
+   ],
+   "printed_pages": [
+    63,
+    64
+   ],
+   "locator": "Bhuvana",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  }
+ ],
+ "verification_status": "partially_verified"
+}

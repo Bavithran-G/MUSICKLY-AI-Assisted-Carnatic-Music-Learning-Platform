@@ -1,0 +1,352 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://musickly.example/schema/lesson.schema.json",
+ "title": "Lesson",
+ "type": "object",
+ "$defs": {
+  "exercise": {
+   "type": "object",
+   "required": [
+    "exercise_id",
+    "lesson_id",
+    "title",
+    "exercise_type",
+    "difficulty",
+    "instructions",
+    "expected_outcome",
+    "source_references",
+    "verification_status"
+   ],
+   "properties": {
+    "exercise_id": {
+     "type": "string",
+     "pattern": "^EX-L[1-5]-M[0-9]{2}-[0-9]{3}-[0-9]{2}$"
+    },
+    "lesson_id": {
+     "type": "string"
+    },
+    "title": {
+     "type": "string"
+    },
+    "exercise_type": {
+     "enum": [
+      "singing_practice",
+      "voice_practice",
+      "tala_practice",
+      "listening",
+      "notation_reading",
+      "writing",
+      "reading",
+      "planning",
+      "self_assessment",
+      "improvisation",
+      "analysis",
+      "conceptual"
+     ]
+    },
+    "difficulty": {
+     "enum": [
+      "easy",
+      "medium",
+      "hard"
+     ]
+    },
+    "instructions": {
+     "type": "array",
+     "minItems": 1,
+     "items": {
+      "type": "string"
+     }
+    },
+    "composition_ids": {
+     "type": "array",
+     "items": {
+      "type": "string",
+      "pattern": "^COMP-"
+     }
+    },
+    "expected_outcome": {
+     "type": "string"
+    },
+    "answer": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "audio_resource_placeholder": {
+     "$ref": "#/$defs/audio"
+    },
+    "source_references": {
+     "type": "array",
+     "minItems": 1,
+     "items": {
+      "$ref": "source_reference.schema.json"
+     }
+    },
+    "verification_status": {
+     "enum": [
+      "verified_primary",
+      "verified_secondary",
+      "cross_verified",
+      "partially_verified",
+      "requires_review",
+      "unverified"
+     ]
+    }
+   },
+   "additionalProperties": false
+  },
+  "audio": {
+   "type": "object",
+   "required": [
+    "placeholder_id",
+    "description",
+    "status"
+   ],
+   "properties": {
+    "placeholder_id": {
+     "type": "string"
+    },
+    "description": {
+     "type": "string"
+    },
+    "status": {
+     "const": "not_available"
+    },
+    "required_for": {
+     "type": "string"
+    }
+   },
+   "additionalProperties": false
+  }
+ },
+ "required": [
+  "lesson_id",
+  "title",
+  "level",
+  "module_id",
+  "sequence_number",
+  "learning_objectives",
+  "prerequisites",
+  "estimated_duration_minutes",
+  "concepts",
+  "theory",
+  "practical_exercises",
+  "common_mistakes",
+  "revision_points",
+  "assessment",
+  "next_lesson_id",
+  "content_basis",
+  "source_references",
+  "verification_status"
+ ],
+ "properties": {
+  "lesson_id": {
+   "type": "string",
+   "pattern": "^LSN-L[1-5]-M[0-9]{2}-[0-9]{3}$"
+  },
+  "title": {
+   "type": "string"
+  },
+  "level": {
+   "type": "integer",
+   "minimum": 1,
+   "maximum": 5
+  },
+  "level_key": {
+   "enum": [
+    "absolute_beginner",
+    "beginner",
+    "intermediate",
+    "upper_intermediate",
+    "advanced"
+   ]
+  },
+  "level_name": {
+   "type": "string"
+  },
+  "module_id": {
+   "type": "string",
+   "pattern": "^M[0-9]{2}$"
+  },
+  "module_title": {
+   "type": "string"
+  },
+  "sequence_number": {
+   "type": "integer",
+   "minimum": 1
+  },
+  "sequence_in_module": {
+   "type": "integer",
+   "minimum": 1
+  },
+  "learning_objectives": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "type": "string"
+   }
+  },
+  "prerequisites": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "pattern": "^LSN-"
+   }
+  },
+  "estimated_duration_minutes": {
+   "type": "integer",
+   "minimum": 5,
+   "maximum": 180
+  },
+  "concepts": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "concept_id",
+     "term",
+     "definition"
+    ],
+    "properties": {
+     "concept_id": {
+      "type": "string"
+     },
+     "term": {
+      "type": "string"
+     },
+     "definition": {
+      "type": "string"
+     }
+    },
+    "additionalProperties": false
+   }
+  },
+  "concepts_reviewed": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "pattern": "^CON-"
+   }
+  },
+  "theory": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "heading",
+     "body",
+     "source_references"
+    ],
+    "properties": {
+     "heading": {
+      "type": "string"
+     },
+     "body": {
+      "type": "string"
+     },
+     "source_references": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+       "$ref": "source_reference.schema.json"
+      }
+     }
+    },
+    "additionalProperties": false
+   }
+  },
+  "practical_exercises": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "$ref": "#/$defs/exercise"
+   }
+  },
+  "composition_ids": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "pattern": "^COMP-"
+   }
+  },
+  "common_mistakes": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "revision_points": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "type": "string"
+   }
+  },
+  "assessment": {
+   "type": "object",
+   "required": [
+    "question_ids"
+   ],
+   "properties": {
+    "question_ids": {
+     "type": "array",
+     "minItems": 1,
+     "items": {
+      "type": "string",
+      "pattern": "^Q-"
+     }
+    },
+    "pass_mark_percent": {
+     "type": "integer"
+    }
+   },
+   "additionalProperties": false
+  },
+  "audio_resource_placeholders": {
+   "type": "array",
+   "items": {
+    "$ref": "#/$defs/audio"
+   }
+  },
+  "previous_lesson_id": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "next_lesson_id": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "content_basis": {
+   "enum": [
+    "book",
+    "mixed",
+    "external",
+    "pedagogy"
+   ]
+  },
+  "source_references": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "$ref": "source_reference.schema.json"
+   }
+  },
+  "verification_status": {
+   "enum": [
+    "verified_primary",
+    "verified_secondary",
+    "cross_verified",
+    "partially_verified",
+    "requires_review",
+    "unverified"
+   ]
+  }
+ },
+ "additionalProperties": false
+}

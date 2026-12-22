@@ -1,0 +1,5472 @@
+{
+ "level": 2,
+ "name": "Beginner",
+ "question_count": 156,
+ "module_quizzes": [
+  {
+   "quiz_id": "QUIZ-M06",
+   "module_id": "M06",
+   "title": "Swara sthānas — module quiz",
+   "question_ids": [
+    "Q-L2-M06-001-01",
+    "Q-L2-M06-001-02",
+    "Q-L2-M06-001-03",
+    "Q-L2-M06-002-01",
+    "Q-L2-M06-002-02",
+    "Q-L2-M06-002-03",
+    "Q-L2-M06-003-01",
+    "Q-L2-M06-003-02",
+    "Q-L2-M06-003-03",
+    "Q-L2-M06-004-01",
+    "Q-L2-M06-004-02"
+   ],
+   "pass_mark_percent": 70
+  },
+  {
+   "quiz_id": "QUIZ-M07",
+   "module_id": "M07",
+   "title": "Varisai in Māyāmālavagowla — module quiz",
+   "question_ids": [
+    "Q-L2-M07-001-01",
+    "Q-L2-M07-001-02",
+    "Q-L2-M07-001-03",
+    "Q-L2-M07-002-01",
+    "Q-L2-M07-002-02",
+    "Q-L2-M07-002-03",
+    "Q-L2-M07-002-04",
+    "Q-L2-M07-002-05",
+    "Q-L2-M07-002-06",
+    "Q-L2-M07-002-07",
+    "Q-L2-M07-002-08",
+    "Q-L2-M07-002-09",
+    "Q-L2-M07-002-10",
+    "Q-L2-M07-003-01",
+    "Q-L2-M07-003-02",
+    "Q-L2-M07-003-03",
+    "Q-L2-M07-003-04",
+    "Q-L2-M07-003-05",
+    "Q-L2-M07-003-06",
+    "Q-L2-M07-003-07",
+    "Q-L2-M07-003-08",
+    "Q-L2-M07-003-09",
+    "Q-L2-M07-003-10",
+    "Q-L2-M07-003-11",
+    "Q-L2-M07-003-12",
+    "Q-L2-M07-004-01",
+    "Q-L2-M07-004-02",
+    "Q-L2-M07-004-03",
+    "Q-L2-M07-004-04",
+    "Q-L2-M07-004-05",
+    "Q-L2-M07-004-06",
+    "Q-L2-M07-004-07",
+    "Q-L2-M07-004-08",
+    "Q-L2-M07-004-09",
+    "Q-L2-M07-004-10",
+    "Q-L2-M07-004-11",
+    "Q-L2-M07-004-12",
+    "Q-L2-M07-005-01",
+    "Q-L2-M07-005-02",
+    "Q-L2-M07-006-01",
+    "Q-L2-M07-006-02",
+    "Q-L2-M07-006-03",
+    "Q-L2-M07-006-04",
+    "Q-L2-M07-006-05",
+    "Q-L2-M07-006-06",
+    "Q-L2-M07-006-07",
+    "Q-L2-M07-006-08",
+    "Q-L2-M07-007-01",
+    "Q-L2-M07-007-02",
+    "Q-L2-M07-007-03",
+    "Q-L2-M07-007-04",
+    "Q-L2-M07-007-05",
+    "Q-L2-M07-007-06",
+    "Q-L2-M07-007-07",
+    "Q-L2-M07-007-08",
+    "Q-L2-M07-008-01",
+    "Q-L2-M07-008-02",
+    "Q-L2-M07-008-03",
+    "Q-L2-M07-008-04",
+    "Q-L2-M07-008-05",
+    "Q-L2-M07-008-06",
+    "Q-L2-M07-008-07",
+    "Q-L2-M07-008-08",
+    "Q-L2-M07-009-01",
+    "Q-L2-M07-009-02",
+    "Q-L2-M07-010-01",
+    "Q-L2-M07-010-02",
+    "Q-L2-M07-010-03",
+    "Q-L2-M07-010-04",
+    "Q-L2-M07-010-05",
+    "Q-L2-M07-010-06",
+    "Q-L2-M07-011-01",
+    "Q-L2-M07-011-02",
+    "Q-L2-M07-012-01",
+    "Q-L2-M07-012-02",
+    "Q-L2-M07-012-03",
+    "Q-L2-M07-012-04",
+    "Q-L2-M07-012-05",
+    "Q-L2-M07-012-06",
+    "Q-L2-M07-012-07",
+    "Q-L2-M07-012-08",
+    "Q-L2-M07-013-01",
+    "Q-L2-M07-013-02",
+    "Q-L2-M07-013-03",
+    "Q-L2-M07-013-04",
+    "Q-L2-M07-013-05",
+    "Q-L2-M07-013-06",
+    "Q-L2-M07-014-01",
+    "Q-L2-M07-014-02"
+   ],
+   "pass_mark_percent": 70
+  },
+  {
+   "quiz_id": "QUIZ-M08",
+   "module_id": "M08",
+   "title": "Kāla (speed) — module quiz",
+   "question_ids": [
+    "Q-L2-M08-001-01",
+    "Q-L2-M08-001-02",
+    "Q-L2-M08-001-03",
+    "Q-L2-M08-002-01"
+   ],
+   "pass_mark_percent": 70
+  },
+  {
+   "quiz_id": "QUIZ-M09",
+   "module_id": "M09",
+   "title": "The tala system — module quiz",
+   "question_ids": [
+    "Q-L2-M09-001-01",
+    "Q-L2-M09-001-02",
+    "Q-L2-M09-001-03",
+    "Q-L2-M09-002-01",
+    "Q-L2-M09-002-02",
+    "Q-L2-M09-002-03",
+    "Q-L2-M09-002-04",
+    "Q-L2-M09-002-05",
+    "Q-L2-M09-002-06",
+    "Q-L2-M09-002-07",
+    "Q-L2-M09-003-01",
+    "Q-L2-M09-003-02",
+    "Q-L2-M09-003-03",
+    "Q-L2-M09-003-04",
+    "Q-L2-M09-003-05",
+    "Q-L2-M09-003-06",
+    "Q-L2-M09-004-01",
+    "Q-L2-M09-004-02",
+    "Q-L2-M09-004-03",
+    "Q-L2-M09-004-04",
+    "Q-L2-M09-004-05",
+    "Q-L2-M09-004-06"
+   ],
+   "pass_mark_percent": 70
+  },
+  {
+   "quiz_id": "QUIZ-M10",
+   "module_id": "M10",
+   "title": "Saptha tala alankāras — module quiz",
+   "question_ids": [
+    "Q-L2-M10-001-01",
+    "Q-L2-M10-001-02",
+    "Q-L2-M10-001-03",
+    "Q-L2-M10-001-04",
+    "Q-L2-M10-002-01",
+    "Q-L2-M10-002-02",
+    "Q-L2-M10-002-03",
+    "Q-L2-M10-002-04",
+    "Q-L2-M10-003-01",
+    "Q-L2-M10-003-02",
+    "Q-L2-M10-003-03",
+    "Q-L2-M10-003-04",
+    "Q-L2-M10-004-01",
+    "Q-L2-M10-004-02",
+    "Q-L2-M10-004-03",
+    "Q-L2-M10-004-04",
+    "Q-L2-M10-005-01",
+    "Q-L2-M10-005-02",
+    "Q-L2-M10-005-03",
+    "Q-L2-M10-005-04",
+    "Q-L2-M10-006-01",
+    "Q-L2-M10-006-02",
+    "Q-L2-M10-006-03",
+    "Q-L2-M10-006-04",
+    "Q-L2-M10-007-01",
+    "Q-L2-M10-007-02",
+    "Q-L2-M10-007-03",
+    "Q-L2-M10-007-04",
+    "Q-L2-M10-007-05",
+    "Q-L2-M10-007-06"
+   ],
+   "pass_mark_percent": 70
+  }
+ ],
+ "questions": [
+  {
+   "question_id": "Q-L2-M06-001-01",
+   "lesson_id": "LSN-L2-M06-001",
+   "module_id": "M06",
+   "level": 2,
+   "question_type": "arrange",
+   "difficulty": "medium",
+   "prompt": "Arrange from lowest to highest: Antara Gāndhāram, Suddha Rishabham, Suddha Madhyamam, Chatusruti Rishabham.",
+   "options": null,
+   "match_pairs": null,
+   "answer": [
+    "Suddha Rishabham",
+    "Chatusruti Rishabham",
+    "Antara Gāndhāram",
+    "Suddha Madhyamam"
+   ],
+   "explanation": "Positions 1, 2, 4, 5 in the book's table.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      29
+     ],
+     "printed_pages": [
+      21
+     ],
+     "locator": "Swara table",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M06-001-02",
+   "lesson_id": "LSN-L2-M06-001",
+   "module_id": "M06",
+   "level": 2,
+   "question_type": "mcq",
+   "difficulty": "medium",
+   "prompt": "Which sthāna is Prati Madhyamam?",
+   "options": [
+    "The 4th listed",
+    "The 6th listed",
+    "The 7th listed (6 semitones above Sa)",
+    "The 9th listed"
+   ],
+   "match_pairs": null,
+   "answer": "The 7th listed (6 semitones above Sa)",
+   "explanation": "Book table row 7: Prathi Madhyamam, M2, F-sharp if Sa = C.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      29
+     ],
+     "printed_pages": [
+      21
+     ],
+     "locator": "Row 7",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M06-001-03",
+   "lesson_id": "LSN-L2-M06-001",
+   "module_id": "M06",
+   "level": 2,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "Which statement best describes 'Swara sthāna'?",
+   "options": [
+    "A composition sung entirely in swaras (no lyrics), with pallavi and charanams; widely used in Bharatanatyam.",
+    "Prakriti swaras (Sa and Pa) have one fixed position each. Vikriti swaras (Ri, Ga, Ma, Da, Ni) occur in more than one position.",
+    "The exact position (pitch slot) of a swara within the octave. There are 12 sthānas.",
+    "Twelve sthānas carry 16 names because four positions have two names each."
+   ],
+   "match_pairs": null,
+   "answer": "The exact position (pitch slot) of a swara within the octave. There are 12 sthānas.",
+   "explanation": "Sa (0) and Pa (7) are fixed. Ri, Ga, Ma, Da and Ni each take one of two or three positions. The book's table (PDF p.29) lists the 12 sthānas with their names and European equivalents.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      29
+     ],
+     "printed_pages": [
+      21
+     ],
+     "locator": "12-sthana table",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M06-002-01",
+   "lesson_id": "LSN-L2-M06-002",
+   "module_id": "M06",
+   "level": 2,
+   "question_type": "mcq",
+   "difficulty": "medium",
+   "prompt": "Which swara shares its position with Chatusruti Rishabham?",
+   "options": [
+    "Sādhārana Gāndhāram",
+    "Suddha Gāndhāram",
+    "Antara Gāndhāram",
+    "Suddha Madhyamam"
+   ],
+   "match_pairs": null,
+   "answer": "Suddha Gāndhāram",
+   "explanation": "Book PDF p.29.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      29
+     ],
+     "printed_pages": [
+      21
+     ],
+     "locator": "Same Note",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M06-002-02",
+   "lesson_id": "LSN-L2-M06-002",
+   "module_id": "M06",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "12 sthānas + 4 alternate names = ___ swara names.",
+   "options": null,
+   "match_pairs": null,
+   "answer": "16",
+   "explanation": "Book PDF p.30.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      30
+     ],
+     "printed_pages": [
+      22
+     ],
+     "locator": "total number of Swaras amounts to 16",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M06-002-03",
+   "lesson_id": "LSN-L2-M06-002",
+   "module_id": "M06",
+   "level": 2,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "Which statement best describes 'Sixteen swara names'?",
+   "options": [
+    "A composition bridging exercises and concert music, with pūrvāngam (pallavi, anupallavi, muktāyi swaram) and uttarāngam (charanam and chittaswarams).",
+    "Komal = the lower variety of a vikriti swara; teevra = the higher variety (terms the book borrows from Hindustani usage).",
+    "Plain swara exercises in straight sequences, the first lessons of Carnatic music.",
+    "Twelve sthānas carry 16 names because four positions have two names each."
+   ],
+   "match_pairs": null,
+   "answer": "Twelve sthānas carry 16 names because four positions have two names each.",
+   "explanation": "The shared positions are: Chatusruti Rishabham = Suddha Gāndhāram; Sādhārana Gāndhāram = Shatsruti Rishabham; Chatusruti Dhaivatam = Suddha Nishādam; Kaisiki Nishādam = Shatsruti Dhaivatam. The book states that the two names of one position never occur together in the same raga (PDF p.30).",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      29,
+      30
+     ],
+     "printed_pages": [
+      21,
+      22
+     ],
+     "locator": "Same-note pairs; '16 swaras'",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M06-003-01",
+   "lesson_id": "LSN-L2-M06-003",
+   "module_id": "M06",
+   "level": 2,
+   "question_type": "mcq",
+   "difficulty": "medium",
+   "prompt": "Book label G2 (Antara Gāndhāram) is which modern label?",
+   "options": [
+    "G1",
+    "G2",
+    "G3",
+    "R3"
+   ],
+   "match_pairs": null,
+   "answer": "G3",
+   "explanation": "Antara Gāndhāram is G3 in the 16-name system.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      29
+     ],
+     "printed_pages": [
+      21
+     ],
+     "locator": "Row 5",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "mapping",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M06-003-02",
+   "lesson_id": "LSN-L2-M06-003",
+   "module_id": "M06",
+   "level": 2,
+   "question_type": "mcq",
+   "difficulty": "medium",
+   "prompt": "Book label N1 (Kaisiki Nishādam) is which modern label?",
+   "options": [
+    "N1",
+    "N2",
+    "N3",
+    "D2"
+   ],
+   "match_pairs": null,
+   "answer": "N2",
+   "explanation": "Kaisiki Nishādam is N2 in the 16-name system.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      29
+     ],
+     "printed_pages": [
+      21
+     ],
+     "locator": "Row 11",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "mapping",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M06-003-03",
+   "lesson_id": "LSN-L2-M06-003",
+   "module_id": "M06",
+   "level": 2,
+   "question_type": "mcq",
+   "difficulty": "medium",
+   "prompt": "Book label G1 (Sādhārana Gāndhāram) is which modern label?",
+   "options": [
+    "G1",
+    "G2",
+    "G3",
+    "R2"
+   ],
+   "match_pairs": null,
+   "answer": "G2",
+   "explanation": "Sādhārana Gāndhāram = G2.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      29
+     ],
+     "printed_pages": [
+      21
+     ],
+     "locator": "Row 4",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "mapping",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M06-004-01",
+   "lesson_id": "LSN-L2-M06-004",
+   "module_id": "M06",
+   "level": 2,
+   "question_type": "mcq",
+   "difficulty": "medium",
+   "prompt": "Which Rishabham does Māyāmālavagowla use?",
+   "options": [
+    "Suddha Rishabham (R1)",
+    "Chatusruti Rishabham (R2)",
+    "Shatsruti Rishabham (R3)",
+    "It omits Ri"
+   ],
+   "match_pairs": null,
+   "answer": "Suddha Rishabham (R1)",
+   "explanation": "Mela 15 uses R1 and G3.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "mela rule",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M06-004-02",
+   "lesson_id": "LSN-L2-M06-004",
+   "module_id": "M06",
+   "level": 2,
+   "question_type": "mcq",
+   "difficulty": "medium",
+   "prompt": "Which Nishādam does Māyāmālavagowla use?",
+   "options": [
+    "Kaisiki Nishādam (modern N2)",
+    "Kākali Nishādam (modern N3; book N2)",
+    "Suddha Nishādam (modern N1)",
+    "It omits Ni"
+   ],
+   "match_pairs": null,
+   "answer": "Kākali Nishādam (modern N3; book N2)",
+   "explanation": "Mela 15 uses N3.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "mela rule",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      8
+     ],
+     "printed_pages": [],
+     "locator": "Mela 15",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-001-01",
+   "lesson_id": "LSN-L2-M07-001",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "In which raga does the book set all varisais?",
+   "options": [
+    "Kalyāni",
+    "Māyāmālavagowla",
+    "Mōhana",
+    "Sankarābharanam"
+   ],
+   "match_pairs": null,
+   "answer": "Māyāmālavagowla",
+   "explanation": "PDF p.9.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      9
+     ],
+     "printed_pages": [
+      1
+     ],
+     "locator": "Lesson 1",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-001-02",
+   "lesson_id": "LSN-L2-M07-001",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "Which statement best describes 'Varisai'?",
+   "options": [
+    "(1) The reference pitch (the singer's Sa) to which everything is tuned; (2) in theory, a fine pitch interval.",
+    "A musical note. Carnatic music has seven basic swaras: Sa, Ri, Ga, Ma, Pa, Da, Ni.",
+    "Graded swara exercises sung in a fixed raga and tala to train pitch, voice and rhythm.",
+    "Short pieces by Muthuswami Dikshitar set to Western-style tunes, in Sankarābharanam with Sanskrit lyrics."
+   ],
+   "match_pairs": null,
+   "answer": "Graded swara exercises sung in a fixed raga and tala to train pitch, voice and rhythm.",
+   "explanation": "The book's sequence is Sarali (Swarāvali), Jantai, Dhāttu and Upper Sthāyi varisai, all in Māyāmālavagowla and Ādi tala, followed later by Bruga Sādhaka varisai for fast phrases.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      9,
+      12,
+      17,
+      19,
+      60
+     ],
+     "printed_pages": [
+      1,
+      4,
+      9,
+      11,
+      52
+     ],
+     "locator": "Lessons 1-4, 11",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-001-03",
+   "lesson_id": "LSN-L2-M07-001",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "Which statement best describes 'Sarali varisai (Swarāvali)'?",
+   "options": [
+    "Janaka = parent (melakarta) raga; janya = raga derived from a parent, usually by omitting or reordering swaras.",
+    "Plain swara exercises in straight sequences, the first lessons of Carnatic music.",
+    "The basic counting unit of a tala; each count of the hand is one akshara.",
+    "The opening section of a composition, which returns after each later section."
+   ],
+   "match_pairs": null,
+   "answer": "Plain swara exercises in straight sequences, the first lessons of Carnatic music.",
+   "explanation": "The book gives 14 Sarali varisais (PDF pp.9-11). Each is four āvartanams of Ādi tala, rising to tāra Sa and returning.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      9,
+      10,
+      11
+     ],
+     "printed_pages": [
+      1,
+      2,
+      3
+     ],
+     "locator": "Lesson 1",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-002-01",
+   "lesson_id": "LSN-L2-M07-002",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Sarali (Swaravali) Varisai 01: S R G M | ___ D | N Ṡ ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "P",
+   "explanation": "As printed in the book: S R G M | P D | N Ṡ ||",
+   "composition_id": "COMP-SARALI-01",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      9
+     ],
+     "printed_pages": [
+      1
+     ],
+     "locator": "Sarali (Swaravali) Varisai 01, āvartanam 1",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-002-02",
+   "lesson_id": "LSN-L2-M07-002",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Sarali (Swaravali) Varisai 01: Ṡ N ___ P | M G | R S ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "D",
+   "explanation": "As printed in the book: Ṡ N D P | M G | R S ||",
+   "composition_id": "COMP-SARALI-01",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      9
+     ],
+     "printed_pages": [
+      1
+     ],
+     "locator": "Sarali (Swaravali) Varisai 01, āvartanam 2",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-002-03",
+   "lesson_id": "LSN-L2-M07-002",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "How many aksharas are in one āvartanam of Sarali (Swaravali) Varisai 01?",
+   "options": [
+    "6",
+    "8",
+    "10",
+    "16"
+   ],
+   "match_pairs": null,
+   "answer": "8",
+   "explanation": "It is in Ādi tala (1₄ 0₂ 0₂).",
+   "composition_id": "COMP-SARALI-01",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "tala akshara total",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-002-04",
+   "lesson_id": "LSN-L2-M07-002",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Sarali (Swaravali) Varisai 02: S R S R | S ___ | G M ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "R",
+   "explanation": "As printed in the book: S R S R | S R | G M ||",
+   "composition_id": "COMP-SARALI-02",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      9
+     ],
+     "printed_pages": [
+      1
+     ],
+     "locator": "Sarali (Swaravali) Varisai 02, āvartanam 1",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-002-05",
+   "lesson_id": "LSN-L2-M07-002",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Sarali (Swaravali) Varisai 02: Ṡ N Ṡ N | Ṡ N | D ___ ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "P",
+   "explanation": "As printed in the book: Ṡ N Ṡ N | Ṡ N | D P ||",
+   "composition_id": "COMP-SARALI-02",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      9
+     ],
+     "printed_pages": [
+      1
+     ],
+     "locator": "Sarali (Swaravali) Varisai 02, āvartanam 3",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-002-06",
+   "lesson_id": "LSN-L2-M07-002",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Sarali (Swaravali) Varisai 03: S R G S | R G | ___ R ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "S",
+   "explanation": "As printed in the book: S R G S | R G | S R ||",
+   "composition_id": "COMP-SARALI-03",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      9
+     ],
+     "printed_pages": [
+      1
+     ],
+     "locator": "Sarali (Swaravali) Varisai 03, āvartanam 1",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-002-07",
+   "lesson_id": "LSN-L2-M07-002",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Sarali (Swaravali) Varisai 03: Ṡ N D ___ | N D | Ṡ N ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "Ṡ",
+   "explanation": "As printed in the book: Ṡ N D Ṡ | N D | Ṡ N ||",
+   "composition_id": "COMP-SARALI-03",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      9
+     ],
+     "printed_pages": [
+      1
+     ],
+     "locator": "Sarali (Swaravali) Varisai 03, āvartanam 3",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-002-08",
+   "lesson_id": "LSN-L2-M07-002",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Sarali (Swaravali) Varisai 04: S R G M | S R | ___ M ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "G",
+   "explanation": "As printed in the book: S R G M | S R | G M ||",
+   "composition_id": "COMP-SARALI-04",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      9
+     ],
+     "printed_pages": [
+      1
+     ],
+     "locator": "Sarali (Swaravali) Varisai 04, āvartanam 1",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-002-09",
+   "lesson_id": "LSN-L2-M07-002",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Sarali (Swaravali) Varisai 04: Ṡ N D P | ___ N | D P ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "Ṡ",
+   "explanation": "As printed in the book: Ṡ N D P | Ṡ N | D P ||",
+   "composition_id": "COMP-SARALI-04",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      9
+     ],
+     "printed_pages": [
+      1
+     ],
+     "locator": "Sarali (Swaravali) Varisai 04, āvartanam 3",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-002-10",
+   "lesson_id": "LSN-L2-M07-002",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "singing",
+   "difficulty": "easy",
+   "prompt": "Performance check: sing Sarali 01 for a teacher or record yourself.",
+   "options": null,
+   "match_pairs": null,
+   "answer": "Pass if (1) swaras match the notation, (2) pitch matches the drone, (3) tala is kept with the hand without drifting, (4) sahityam (if any) is aligned.",
+   "explanation": "Rubric for practical assessment; a human assessor or a pitch-tracking tool judges the recording.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Performance rubric",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      9
+     ],
+     "printed_pages": [
+      1
+     ],
+     "locator": "Sarali 01",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-003-01",
+   "lesson_id": "LSN-L2-M07-003",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Sarali (Swaravali) Varisai 05: S R G M | P , | S ___ ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "R",
+   "explanation": "As printed in the book: S R G M | P , | S R ||",
+   "composition_id": "COMP-SARALI-05",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      10
+     ],
+     "printed_pages": [
+      2
+     ],
+     "locator": "Sarali (Swaravali) Varisai 05, āvartanam 1",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-003-02",
+   "lesson_id": "LSN-L2-M07-003",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Sarali (Swaravali) Varisai 05: Ṡ N D ___ | M , | Ṡ N ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "P",
+   "explanation": "As printed in the book: Ṡ N D P | M , | Ṡ N ||",
+   "composition_id": "COMP-SARALI-05",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      10
+     ],
+     "printed_pages": [
+      2
+     ],
+     "locator": "Sarali (Swaravali) Varisai 05, āvartanam 3",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-003-03",
+   "lesson_id": "LSN-L2-M07-003",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "How many aksharas are in one āvartanam of Sarali (Swaravali) Varisai 05?",
+   "options": [
+    "6",
+    "8",
+    "10",
+    "16"
+   ],
+   "match_pairs": null,
+   "answer": "8",
+   "explanation": "It is in Ādi tala (1₄ 0₂ 0₂).",
+   "composition_id": "COMP-SARALI-05",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "tala akshara total",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-003-04",
+   "lesson_id": "LSN-L2-M07-003",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Sarali (Swaravali) Varisai 06: S R G M | ___ D | S R ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "P",
+   "explanation": "As printed in the book: S R G M | P D | S R ||",
+   "composition_id": "COMP-SARALI-06",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      10
+     ],
+     "printed_pages": [
+      2
+     ],
+     "locator": "Sarali (Swaravali) Varisai 06, āvartanam 1",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-003-05",
+   "lesson_id": "LSN-L2-M07-003",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Sarali (Swaravali) Varisai 06: Ṡ ___ D P | M G | Ṡ N ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "N",
+   "explanation": "As printed in the book: Ṡ N D P | M G | Ṡ N ||",
+   "composition_id": "COMP-SARALI-06",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      10
+     ],
+     "printed_pages": [
+      2
+     ],
+     "locator": "Sarali (Swaravali) Varisai 06, āvartanam 3",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-003-06",
+   "lesson_id": "LSN-L2-M07-003",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Sarali (Swaravali) Varisai 07: S R G M | ___ D | N , ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "P",
+   "explanation": "As printed in the book: S R G M | P D | N , ||",
+   "composition_id": "COMP-SARALI-07",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      10
+     ],
+     "printed_pages": [
+      2
+     ],
+     "locator": "Sarali (Swaravali) Varisai 07, āvartanam 1",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-003-07",
+   "lesson_id": "LSN-L2-M07-003",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Sarali (Swaravali) Varisai 07: Ṡ ___ D P | M G | R , ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "N",
+   "explanation": "As printed in the book: Ṡ N D P | M G | R , ||",
+   "composition_id": "COMP-SARALI-07",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      10
+     ],
+     "printed_pages": [
+      2
+     ],
+     "locator": "Sarali (Swaravali) Varisai 07, āvartanam 3",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-003-08",
+   "lesson_id": "LSN-L2-M07-003",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Sarali (Swaravali) Varisai 08: S R G M | P M | ___ R ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "G",
+   "explanation": "As printed in the book: S R G M | P M | G R ||",
+   "composition_id": "COMP-SARALI-08",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      10
+     ],
+     "printed_pages": [
+      2
+     ],
+     "locator": "Sarali (Swaravali) Varisai 08, āvartanam 1",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-003-09",
+   "lesson_id": "LSN-L2-M07-003",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Sarali (Swaravali) Varisai 08: Ṡ ___ D P | M P | D N ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "N",
+   "explanation": "As printed in the book: Ṡ N D P | M P | D N ||",
+   "composition_id": "COMP-SARALI-08",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      10
+     ],
+     "printed_pages": [
+      2
+     ],
+     "locator": "Sarali (Swaravali) Varisai 08, āvartanam 3",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-003-10",
+   "lesson_id": "LSN-L2-M07-003",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Sarali (Swaravali) Varisai 09: S R G M | ___ M | D P ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "P",
+   "explanation": "As printed in the book: S R G M | P M | D P ||",
+   "composition_id": "COMP-SARALI-09",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      10
+     ],
+     "printed_pages": [
+      2
+     ],
+     "locator": "Sarali (Swaravali) Varisai 09, āvartanam 1",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-003-11",
+   "lesson_id": "LSN-L2-M07-003",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Sarali (Swaravali) Varisai 09: Ṡ N D P | M P | G ___ ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "M",
+   "explanation": "As printed in the book: Ṡ N D P | M P | G M ||",
+   "composition_id": "COMP-SARALI-09",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      10
+     ],
+     "printed_pages": [
+      2
+     ],
+     "locator": "Sarali (Swaravali) Varisai 09, āvartanam 3",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-003-12",
+   "lesson_id": "LSN-L2-M07-003",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "singing",
+   "difficulty": "easy",
+   "prompt": "Performance check: sing Sarali 05 for a teacher or record yourself.",
+   "options": null,
+   "match_pairs": null,
+   "answer": "Pass if (1) swaras match the notation, (2) pitch matches the drone, (3) tala is kept with the hand without drifting, (4) sahityam (if any) is aligned.",
+   "explanation": "Rubric for practical assessment; a human assessor or a pitch-tracking tool judges the recording.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Performance rubric",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      10
+     ],
+     "printed_pages": [
+      2
+     ],
+     "locator": "Sarali 05",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-004-01",
+   "lesson_id": "LSN-L2-M07-004",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Sarali (Swaravali) Varisai 10: S R G M | ___ , | G M ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "P",
+   "explanation": "As printed in the book: S R G M | P , | G M ||",
+   "composition_id": "COMP-SARALI-10",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      11
+     ],
+     "printed_pages": [
+      3
+     ],
+     "locator": "Sarali (Swaravali) Varisai 10, āvartanam 1",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-004-02",
+   "lesson_id": "LSN-L2-M07-004",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Sarali (Swaravali) Varisai 10: G ___ P D | N D | P M ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "M",
+   "explanation": "As printed in the book: G M P D | N D | P M ||",
+   "composition_id": "COMP-SARALI-10",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      11
+     ],
+     "printed_pages": [
+      3
+     ],
+     "locator": "Sarali (Swaravali) Varisai 10, āvartanam 3",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-004-03",
+   "lesson_id": "LSN-L2-M07-004",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "How many aksharas are in one āvartanam of Sarali (Swaravali) Varisai 10?",
+   "options": [
+    "6",
+    "8",
+    "10",
+    "16"
+   ],
+   "match_pairs": null,
+   "answer": "8",
+   "explanation": "It is in Ādi tala (1₄ 0₂ 0₂).",
+   "composition_id": "COMP-SARALI-10",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "tala akshara total",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-004-04",
+   "lesson_id": "LSN-L2-M07-004",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Sarali (Swaravali) Varisai 11: Ṡ , N D | ___ , | D P ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "N",
+   "explanation": "As printed in the book: Ṡ , N D | N , | D P ||",
+   "composition_id": "COMP-SARALI-11",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      11
+     ],
+     "printed_pages": [
+      3
+     ],
+     "locator": "Sarali (Swaravali) Varisai 11, āvartanam 1",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-004-05",
+   "lesson_id": "LSN-L2-M07-004",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Sarali (Swaravali) Varisai 11: ___ M P D | N D | P M ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "G",
+   "explanation": "As printed in the book: G M P D | N D | P M ||",
+   "composition_id": "COMP-SARALI-11",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      11
+     ],
+     "printed_pages": [
+      3
+     ],
+     "locator": "Sarali (Swaravali) Varisai 11, āvartanam 3",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-004-06",
+   "lesson_id": "LSN-L2-M07-004",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Sarali (Swaravali) Varisai 12: Ṡ ___ N D | N N | D P ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "Ṡ",
+   "explanation": "As printed in the book: Ṡ Ṡ N D | N N | D P ||",
+   "composition_id": "COMP-SARALI-12",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      11
+     ],
+     "printed_pages": [
+      3
+     ],
+     "locator": "Sarali (Swaravali) Varisai 12, āvartanam 1",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-004-07",
+   "lesson_id": "LSN-L2-M07-004",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Sarali (Swaravali) Varisai 12: G M P D | N ___ | P M ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "D",
+   "explanation": "As printed in the book: G M P D | N D | P M ||",
+   "composition_id": "COMP-SARALI-12",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      11
+     ],
+     "printed_pages": [
+      3
+     ],
+     "locator": "Sarali (Swaravali) Varisai 12, āvartanam 3",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-004-08",
+   "lesson_id": "LSN-L2-M07-004",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Sarali (Swaravali) Varisai 13: S ___ G R | G , | G M ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "R",
+   "explanation": "As printed in the book: S R G R | G , | G M ||",
+   "composition_id": "COMP-SARALI-13",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      11
+     ],
+     "printed_pages": [
+      3
+     ],
+     "locator": "Sarali (Swaravali) Varisai 13, āvartanam 1",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-004-09",
+   "lesson_id": "LSN-L2-M07-004",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Sarali (Swaravali) Varisai 13: M P D P | ___ N | D P ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "D",
+   "explanation": "As printed in the book: M P D P | D N | D P ||",
+   "composition_id": "COMP-SARALI-13",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      11
+     ],
+     "printed_pages": [
+      3
+     ],
+     "locator": "Sarali (Swaravali) Varisai 13, āvartanam 3",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-004-10",
+   "lesson_id": "LSN-L2-M07-004",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Sarali (Swaravali) Varisai 14: S R G ___ | P , | P , ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "M",
+   "explanation": "As printed in the book: S R G M | P , | P , ||",
+   "composition_id": "COMP-SARALI-14",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      11
+     ],
+     "printed_pages": [
+      3
+     ],
+     "locator": "Sarali (Swaravali) Varisai 14, āvartanam 1",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-004-11",
+   "lesson_id": "LSN-L2-M07-004",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Sarali (Swaravali) Varisai 14: D N ___ , | Ṡ N | D P ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "Ṡ",
+   "explanation": "As printed in the book: D N Ṡ , | Ṡ N | D P ||",
+   "composition_id": "COMP-SARALI-14",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      11
+     ],
+     "printed_pages": [
+      3
+     ],
+     "locator": "Sarali (Swaravali) Varisai 14, āvartanam 3",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-004-12",
+   "lesson_id": "LSN-L2-M07-004",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "singing",
+   "difficulty": "medium",
+   "prompt": "Performance check: sing Sarali 10 for a teacher or record yourself.",
+   "options": null,
+   "match_pairs": null,
+   "answer": "Pass if (1) swaras match the notation, (2) pitch matches the drone, (3) tala is kept with the hand without drifting, (4) sahityam (if any) is aligned.",
+   "explanation": "Rubric for practical assessment; a human assessor or a pitch-tracking tool judges the recording.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Performance rubric",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      11
+     ],
+     "printed_pages": [
+      3
+     ],
+     "locator": "Sarali 10",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-005-01",
+   "lesson_id": "LSN-L2-M07-005",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "How many swaras per akshara does the book use for Jantai varisai in its FIRST kāla?",
+   "options": [
+    "1",
+    "2",
+    "4",
+    "8"
+   ],
+   "match_pairs": null,
+   "answer": "2",
+   "explanation": "PDF p.16: First Kālā - Two swaras for an Akshara.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      16
+     ],
+     "printed_pages": [
+      8
+     ],
+     "locator": "Three kalas",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-005-02",
+   "lesson_id": "LSN-L2-M07-005",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "Which statement best describes 'Jantai varisai'?",
+   "options": [
+    "A repeating rhythmic cycle, shown with hand beats, finger counts and waves, within which music is sung.",
+    "A short, simple song in a raga and tala, usually sung straight through with one syllable per swara and few ornaments.",
+    "Exercises in which every swara is sung twice in succession (jantai = pair).",
+    "The subdivision of each beat: tisra (3), chatusra (4), khanda (5), misra (7) or sankeerna (9) units per beat."
+   ],
+   "match_pairs": null,
+   "answer": "Exercises in which every swara is sung twice in succession (jantai = pair).",
+   "explanation": "The second of each pair is articulated with a slight stress, which trains clean repetition. The book gives 9 jantai varisais (PDF pp.12-16) and sings two swaras per akshara as its first kāla.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      12,
+      16
+     ],
+     "printed_pages": [
+      4,
+      8
+     ],
+     "locator": "Lesson 2 and three-kala table",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-006-01",
+   "lesson_id": "LSN-L2-M07-006",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Jantai Varisai 01: SS RR GG MM | PP ___ | NN ṠṠ ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "DD",
+   "explanation": "As printed in the book: SS RR GG MM | PP DD | NN ṠṠ ||",
+   "composition_id": "COMP-JANTAI-01",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      12
+     ],
+     "printed_pages": [
+      4
+     ],
+     "locator": "Jantai Varisai 01, āvartanam 1",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-006-02",
+   "lesson_id": "LSN-L2-M07-006",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Jantai Varisai 01: ṠṠ NN DD PP | MM GG | RR ___ ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "SS",
+   "explanation": "As printed in the book: ṠṠ NN DD PP | MM GG | RR SS ||",
+   "composition_id": "COMP-JANTAI-01",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      12
+     ],
+     "printed_pages": [
+      4
+     ],
+     "locator": "Jantai Varisai 01, āvartanam 2",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-006-03",
+   "lesson_id": "LSN-L2-M07-006",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "How many aksharas are in one āvartanam of Jantai Varisai 01?",
+   "options": [
+    "6",
+    "8",
+    "10",
+    "16"
+   ],
+   "match_pairs": null,
+   "answer": "8",
+   "explanation": "It is in Ādi tala (1₄ 0₂ 0₂).",
+   "composition_id": "COMP-JANTAI-01",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "tala akshara total",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-006-04",
+   "lesson_id": "LSN-L2-M07-006",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Jantai Varisai 02: SS RR GG MM | RR GG | ___ PP ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "MM",
+   "explanation": "As printed in the book: SS RR GG MM | RR GG | MM PP ||",
+   "composition_id": "COMP-JANTAI-02",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      12
+     ],
+     "printed_pages": [
+      4
+     ],
+     "locator": "Jantai Varisai 02, āvartanam 1",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-006-05",
+   "lesson_id": "LSN-L2-M07-006",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Jantai Varisai 02: PP DD NN ___ | ṠṠ NN | DD PP ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "ṠṠ",
+   "explanation": "As printed in the book: PP DD NN ṠṠ | ṠṠ NN | DD PP ||",
+   "composition_id": "COMP-JANTAI-02",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      12
+     ],
+     "printed_pages": [
+      4
+     ],
+     "locator": "Jantai Varisai 02, āvartanam 3",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-006-06",
+   "lesson_id": "LSN-L2-M07-006",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Jantai Varisai 03: SS RS SR ___ | SS RR | GG MM ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "SR",
+   "explanation": "As printed in the book: SS R-S SR SR | SS RR | GG MM ||",
+   "composition_id": "COMP-JANTAI-03",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      13
+     ],
+     "printed_pages": [
+      5
+     ],
+     "locator": "Jantai Varisai 03, āvartanam 1",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-006-07",
+   "lesson_id": "LSN-L2-M07-006",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Jantai Varisai 03: ṠṠ NṠ ṠN ___ | ṠṠ NN | DD PP ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "ṠN",
+   "explanation": "As printed in the book: ṠṠ N-Ṡ ṠN ṠN | ṠṠ NN | DD PP ||",
+   "composition_id": "COMP-JANTAI-03",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      13
+     ],
+     "printed_pages": [
+      5
+     ],
+     "locator": "Jantai Varisai 03, āvartanam 6",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-006-08",
+   "lesson_id": "LSN-L2-M07-006",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "singing",
+   "difficulty": "easy",
+   "prompt": "Performance check: sing Jantai 01 for a teacher or record yourself.",
+   "options": null,
+   "match_pairs": null,
+   "answer": "Pass if (1) swaras match the notation, (2) pitch matches the drone, (3) tala is kept with the hand without drifting, (4) sahityam (if any) is aligned.",
+   "explanation": "Rubric for practical assessment; a human assessor or a pitch-tracking tool judges the recording.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Performance rubric",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      12
+     ],
+     "printed_pages": [
+      4
+     ],
+     "locator": "Jantai 01",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-007-01",
+   "lesson_id": "LSN-L2-M07-007",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Jantai Varisai 04: SS RR GS ___ | SS RR | GG MM ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "RG",
+   "explanation": "As printed in the book: SS RR G-S RG | SS RR | GG MM ||",
+   "composition_id": "COMP-JANTAI-04",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      13
+     ],
+     "printed_pages": [
+      5
+     ],
+     "locator": "Jantai Varisai 04, āvartanam 1",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-007-02",
+   "lesson_id": "LSN-L2-M07-007",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Jantai Varisai 04: ṠṠ NN DṠ ___ | ṠṠ NN | DD PP ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "ND",
+   "explanation": "As printed in the book: ṠṠ NN D-Ṡ ND | ṠṠ NN | DD PP ||",
+   "composition_id": "COMP-JANTAI-04",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      13
+     ],
+     "printed_pages": [
+      5
+     ],
+     "locator": "Jantai Varisai 04, āvartanam 6",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-007-03",
+   "lesson_id": "LSN-L2-M07-007",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "How many aksharas are in one āvartanam of Jantai Varisai 04?",
+   "options": [
+    "6",
+    "8",
+    "10",
+    "16"
+   ],
+   "match_pairs": null,
+   "answer": "8",
+   "explanation": "It is in Ādi tala (1₄ 0₂ 0₂).",
+   "composition_id": "COMP-JANTAI-04",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "tala akshara total",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-007-04",
+   "lesson_id": "LSN-L2-M07-007",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Jantai Varisai 05: SS RR GG RR | SS RR | ___ MM ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "GG",
+   "explanation": "As printed in the book: SS RR GG RR | SS RR | GG MM ||",
+   "composition_id": "COMP-JANTAI-05",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      14
+     ],
+     "printed_pages": [
+      6
+     ],
+     "locator": "Jantai Varisai 05, āvartanam 1",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-007-05",
+   "lesson_id": "LSN-L2-M07-007",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Jantai Varisai 05: ṠṠ NN DD NN | ṠṠ ___ | DD PP ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "NN",
+   "explanation": "As printed in the book: ṠṠ NN DD NN | ṠṠ NN | DD PP ||",
+   "composition_id": "COMP-JANTAI-05",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      14
+     ],
+     "printed_pages": [
+      6
+     ],
+     "locator": "Jantai Varisai 05, āvartanam 6",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-007-06",
+   "lesson_id": "LSN-L2-M07-007",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Jantai Varisai 06: SS ,R R, GG | SS RR | ___ MM ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "GG",
+   "explanation": "As printed in the book: SS ,-R R, GG | SS RR | GG MM ||",
+   "composition_id": "COMP-JANTAI-06",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      14
+     ],
+     "printed_pages": [
+      6
+     ],
+     "locator": "Jantai Varisai 06, āvartanam 1",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-007-07",
+   "lesson_id": "LSN-L2-M07-007",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Jantai Varisai 06: ___ ,N N, DD | ṠṠ NN | DD PP ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "ṠṠ",
+   "explanation": "As printed in the book: ṠṠ ,-N N, DD | ṠṠ NN | DD PP ||",
+   "composition_id": "COMP-JANTAI-06",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      14
+     ],
+     "printed_pages": [
+      6
+     ],
+     "locator": "Jantai Varisai 06, āvartanam 6",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-007-08",
+   "lesson_id": "LSN-L2-M07-007",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "singing",
+   "difficulty": "easy",
+   "prompt": "Performance check: sing Jantai 04 for a teacher or record yourself.",
+   "options": null,
+   "match_pairs": null,
+   "answer": "Pass if (1) swaras match the notation, (2) pitch matches the drone, (3) tala is kept with the hand without drifting, (4) sahityam (if any) is aligned.",
+   "explanation": "Rubric for practical assessment; a human assessor or a pitch-tracking tool judges the recording.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Performance rubric",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      13
+     ],
+     "printed_pages": [
+      5
+     ],
+     "locator": "Jantai 04",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-008-01",
+   "lesson_id": "LSN-L2-M07-008",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Jantai Varisai 07: S, SR ___ GG | SS RR | GG MM ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": ",R",
+   "explanation": "As printed in the book: S, S-R ,R GG | SS RR | GG MM ||",
+   "composition_id": "COMP-JANTAI-07",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      15
+     ],
+     "printed_pages": [
+      7
+     ],
+     "locator": "Jantai Varisai 07, āvartanam 1",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-008-02",
+   "lesson_id": "LSN-L2-M07-008",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Jantai Varisai 07: Ṡ, ṠN ___ DD | ṠṠ NN | DD PP ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": ",N",
+   "explanation": "As printed in the book: Ṡ, Ṡ-N ,N DD | ṠṠ NN | DD PP ||",
+   "composition_id": "COMP-JANTAI-07",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      15
+     ],
+     "printed_pages": [
+      7
+     ],
+     "locator": "Jantai Varisai 07, āvartanam 6",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-008-03",
+   "lesson_id": "LSN-L2-M07-008",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "How many aksharas are in one āvartanam of Jantai Varisai 07?",
+   "options": [
+    "6",
+    "8",
+    "10",
+    "16"
+   ],
+   "match_pairs": null,
+   "answer": "8",
+   "explanation": "It is in Ādi tala (1₄ 0₂ 0₂).",
+   "composition_id": "COMP-JANTAI-07",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "tala akshara total",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-008-04",
+   "lesson_id": "LSN-L2-M07-008",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Jantai Varisai 08: ___ SR RR GG | SS RR | GG MM ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "SS",
+   "explanation": "As printed in the book: SS S-R RR GG | SS RR | GG MM ||",
+   "composition_id": "COMP-JANTAI-08",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      15
+     ],
+     "printed_pages": [
+      7
+     ],
+     "locator": "Jantai Varisai 08, āvartanam 1",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-008-05",
+   "lesson_id": "LSN-L2-M07-008",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Jantai Varisai 08: ṠṠ ṠN NN DD | ___ NN | DD PP ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "ṠṠ",
+   "explanation": "As printed in the book: ṠṠ Ṡ-N NN DD | ṠṠ NN | DD PP ||",
+   "composition_id": "COMP-JANTAI-08",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      15
+     ],
+     "printed_pages": [
+      7
+     ],
+     "locator": "Jantai Varisai 08, āvartanam 6",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-008-06",
+   "lesson_id": "LSN-L2-M07-008",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Jantai Varisai 09: ___ MM GG RR | SS RR | GG MM ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "SS",
+   "explanation": "As printed in the book: SS MM GG RR | SS RR | GG MM ||",
+   "composition_id": "COMP-JANTAI-09",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      16
+     ],
+     "printed_pages": [
+      8
+     ],
+     "locator": "Jantai Varisai 09, āvartanam 1",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-008-07",
+   "lesson_id": "LSN-L2-M07-008",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Jantai Varisai 09: ṠṠ ___ DD NN | ṠṠ NN | DD PP ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "PP",
+   "explanation": "As printed in the book: ṠṠ PP DD NN | ṠṠ NN | DD PP ||",
+   "composition_id": "COMP-JANTAI-09",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      16
+     ],
+     "printed_pages": [
+      8
+     ],
+     "locator": "Jantai Varisai 09, āvartanam 6",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-008-08",
+   "lesson_id": "LSN-L2-M07-008",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "singing",
+   "difficulty": "easy",
+   "prompt": "Performance check: sing Jantai 07 for a teacher or record yourself.",
+   "options": null,
+   "match_pairs": null,
+   "answer": "Pass if (1) swaras match the notation, (2) pitch matches the drone, (3) tala is kept with the hand without drifting, (4) sahityam (if any) is aligned.",
+   "explanation": "Rubric for practical assessment; a human assessor or a pitch-tracking tool judges the recording.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Performance rubric",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      15
+     ],
+     "printed_pages": [
+      7
+     ],
+     "locator": "Jantai 07",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-009-01",
+   "lesson_id": "LSN-L2-M07-009",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "What does a dhāttu varisai train most directly?",
+   "options": [
+    "Long held notes",
+    "Accurate leaps between swaras",
+    "Lyrics",
+    "Fast gamakas"
+   ],
+   "match_pairs": null,
+   "answer": "Accurate leaps between swaras",
+   "explanation": "Dhāttu patterns jump rather than step.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      17
+     ],
+     "printed_pages": [
+      9
+     ],
+     "locator": "Lesson 3",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-009-02",
+   "lesson_id": "LSN-L2-M07-009",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "Which statement best describes 'Dhāttu varisai'?",
+   "options": [
+    "A group of six consecutive melakartas sharing the same Ri-Ga and Ma. There are 12 chakras.",
+    "Exercises that skip (leap) between swaras rather than moving step by step.",
+    "Prakriti swaras (Sa and Pa) have one fixed position each. Vikriti swaras (Ri, Ga, Ma, Da, Ni) occur in more than one position.",
+    "The subdivision of each beat: tisra (3), chatusra (4), khanda (5), misra (7) or sankeerna (9) units per beat."
+   ],
+   "match_pairs": null,
+   "answer": "Exercises that skip (leap) between swaras rather than moving step by step.",
+   "explanation": "Dhāttu means a jump. The book's two dhāttu varisais (PDF pp.17-18) zig-zag through the scale, training accurate intervals.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      17,
+      18
+     ],
+     "printed_pages": [
+      9,
+      10
+     ],
+     "locator": "Lesson 3",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-010-01",
+   "lesson_id": "LSN-L2-M07-010",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Dhattu Varisai 01: S R S G | R G | ___ M ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "R",
+   "explanation": "As printed in the book: S R S G | R G | R M ||",
+   "composition_id": "COMP-DHATTU-01",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      17
+     ],
+     "printed_pages": [
+      9
+     ],
+     "locator": "Dhattu Varisai 01, āvartanam 1",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-010-02",
+   "lesson_id": "LSN-L2-M07-010",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Dhattu Varisai 01: Ṡ N Ṡ D | ___ D | N P ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "N",
+   "explanation": "As printed in the book: Ṡ N Ṡ D | N D | N P ||",
+   "composition_id": "COMP-DHATTU-01",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      17
+     ],
+     "printed_pages": [
+      9
+     ],
+     "locator": "Dhattu Varisai 01, āvartanam 11",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-010-03",
+   "lesson_id": "LSN-L2-M07-010",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "How many aksharas are in one āvartanam of Dhattu Varisai 01?",
+   "options": [
+    "6",
+    "8",
+    "10",
+    "16"
+   ],
+   "match_pairs": null,
+   "answer": "8",
+   "explanation": "It is in Ādi tala (1₄ 0₂ 0₂).",
+   "composition_id": "COMP-DHATTU-01",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "tala akshara total",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-010-04",
+   "lesson_id": "LSN-L2-M07-010",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Dhattu Varisai 02: S M ___ M | R G | S R ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "G",
+   "explanation": "As printed in the book: S M G M | R G | S R ||",
+   "composition_id": "COMP-DHATTU-02",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      18
+     ],
+     "printed_pages": [
+      10
+     ],
+     "locator": "Dhattu Varisai 02, āvartanam 1",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-010-05",
+   "lesson_id": "LSN-L2-M07-010",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Dhattu Varisai 02: ___ P D P | N D | Ṡ N ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "Ṡ",
+   "explanation": "As printed in the book: Ṡ P D P | N D | Ṡ N ||",
+   "composition_id": "COMP-DHATTU-02",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      18
+     ],
+     "printed_pages": [
+      10
+     ],
+     "locator": "Dhattu Varisai 02, āvartanam 11",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-010-06",
+   "lesson_id": "LSN-L2-M07-010",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "singing",
+   "difficulty": "easy",
+   "prompt": "Performance check: sing Dhattu 01 for a teacher or record yourself.",
+   "options": null,
+   "match_pairs": null,
+   "answer": "Pass if (1) swaras match the notation, (2) pitch matches the drone, (3) tala is kept with the hand without drifting, (4) sahityam (if any) is aligned.",
+   "explanation": "Rubric for practical assessment; a human assessor or a pitch-tracking tool judges the recording.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Performance rubric",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      17
+     ],
+     "printed_pages": [
+      9
+     ],
+     "locator": "Dhattu 01",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-011-01",
+   "lesson_id": "LSN-L2-M07-011",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "What is the highest swara reached in the book's Mel sthāyi varisai 5?",
+   "options": [
+    "Ṡ",
+    "Ġ",
+    "Ṁ",
+    "Ṗ (tāra Pa)"
+   ],
+   "match_pairs": null,
+   "answer": "Ṗ (tāra Pa)",
+   "explanation": "Line 3: D N Ṡ Ṙ | Ġ Ṁ | Ṗ Ṁ ||.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      20
+     ],
+     "printed_pages": [
+      12
+     ],
+     "locator": "Mel sthayi 5",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-011-02",
+   "lesson_id": "LSN-L2-M07-011",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "Which statement best describes 'Mel sthāyi varisai'?",
+   "options": [
+    "A register or octave. The book names five: anumandra, mandra, madhya, tāra and ati-tāra.",
+    "A word or phrase in the lyrics that identifies the composer.",
+    "Exercises that extend into the upper (tāra) octave.",
+    "Singing on the open vowel 'a' instead of swara names or words."
+   ],
+   "match_pairs": null,
+   "answer": "Exercises that extend into the upper (tāra) octave.",
+   "explanation": "The book's five Upper Sthāyi varisais (PDF pp.19-20) climb to tāra Ri, Ga, Ma and Pa, building range and control above Sa.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      19,
+      20
+     ],
+     "printed_pages": [
+      11,
+      12
+     ],
+     "locator": "Lesson 4",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-012-01",
+   "lesson_id": "LSN-L2-M07-012",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Mel (Upper) Sthayi Varisai 01: S R G M | P ___ | N Ṡ ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "D",
+   "explanation": "As printed in the book: S R G M | P D | N Ṡ ||",
+   "composition_id": "COMP-MELSTHAYI-01",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      19
+     ],
+     "printed_pages": [
+      11
+     ],
+     "locator": "Mel (Upper) Sthayi Varisai 01, āvartanam 1",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-012-02",
+   "lesson_id": "LSN-L2-M07-012",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Mel (Upper) Sthayi Varisai 01: D N ___ Ṙ | Ṡ N | D P ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "Ṡ",
+   "explanation": "As printed in the book: D N Ṡ Ṙ | Ṡ N | D P ||",
+   "composition_id": "COMP-MELSTHAYI-01",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      19
+     ],
+     "printed_pages": [
+      11
+     ],
+     "locator": "Mel (Upper) Sthayi Varisai 01, āvartanam 3",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-012-03",
+   "lesson_id": "LSN-L2-M07-012",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "How many aksharas are in one āvartanam of Mel (Upper) Sthayi Varisai 01?",
+   "options": [
+    "6",
+    "8",
+    "10",
+    "16"
+   ],
+   "match_pairs": null,
+   "answer": "8",
+   "explanation": "It is in Ādi tala (1₄ 0₂ 0₂).",
+   "composition_id": "COMP-MELSTHAYI-01",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "tala akshara total",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-012-04",
+   "lesson_id": "LSN-L2-M07-012",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Mel (Upper) Sthayi Varisai 02: ___ R G M | P D | N Ṡ ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "S",
+   "explanation": "As printed in the book: S R G M | P D | N Ṡ ||",
+   "composition_id": "COMP-MELSTHAYI-02",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      19
+     ],
+     "printed_pages": [
+      11
+     ],
+     "locator": "Mel (Upper) Sthayi Varisai 02, āvartanam 1",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-012-05",
+   "lesson_id": "LSN-L2-M07-012",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Mel (Upper) Sthayi Varisai 02: Ṡ Ṙ Ṡ N | D P | M ___ ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "P",
+   "explanation": "As printed in the book: Ṡ Ṙ Ṡ N | D P | M P ||",
+   "composition_id": "COMP-MELSTHAYI-02",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      19
+     ],
+     "printed_pages": [
+      11
+     ],
+     "locator": "Mel (Upper) Sthayi Varisai 02, āvartanam 4",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-012-06",
+   "lesson_id": "LSN-L2-M07-012",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Mel (Upper) Sthayi Varisai 03: S ___ G M | P D | N Ṡ ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "R",
+   "explanation": "As printed in the book: S R G M | P D | N Ṡ ||",
+   "composition_id": "COMP-MELSTHAYI-03",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      19
+     ],
+     "printed_pages": [
+      11
+     ],
+     "locator": "Mel (Upper) Sthayi Varisai 03, āvartanam 1",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-012-07",
+   "lesson_id": "LSN-L2-M07-012",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Mel (Upper) Sthayi Varisai 03: ___ N Ṡ Ṙ | Ṡ Ṡ | Ṙ Ṡ ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "D",
+   "explanation": "As printed in the book: D N Ṡ Ṙ | Ṡ Ṡ | Ṙ Ṡ ||",
+   "composition_id": "COMP-MELSTHAYI-03",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      19
+     ],
+     "printed_pages": [
+      11
+     ],
+     "locator": "Mel (Upper) Sthayi Varisai 03, āvartanam 5",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-012-08",
+   "lesson_id": "LSN-L2-M07-012",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "singing",
+   "difficulty": "easy",
+   "prompt": "Performance check: sing Melsthayi 01 for a teacher or record yourself.",
+   "options": null,
+   "match_pairs": null,
+   "answer": "Pass if (1) swaras match the notation, (2) pitch matches the drone, (3) tala is kept with the hand without drifting, (4) sahityam (if any) is aligned.",
+   "explanation": "Rubric for practical assessment; a human assessor or a pitch-tracking tool judges the recording.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Performance rubric",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      19
+     ],
+     "printed_pages": [
+      11
+     ],
+     "locator": "Melsthayi 01",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-013-01",
+   "lesson_id": "LSN-L2-M07-013",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Mel (Upper) Sthayi Varisai 04: S ___ G M | P D | N Ṡ ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "R",
+   "explanation": "As printed in the book: S R G M | P D | N Ṡ ||",
+   "composition_id": "COMP-MELSTHAYI-04",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      20
+     ],
+     "printed_pages": [
+      12
+     ],
+     "locator": "Mel (Upper) Sthayi Varisai 04, āvartanam 1",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-013-02",
+   "lesson_id": "LSN-L2-M07-013",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Mel (Upper) Sthayi Varisai 04: Ṡ Ṙ Ṡ N | D P | ___ P ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "M",
+   "explanation": "As printed in the book: Ṡ Ṙ Ṡ N | D P | M P ||",
+   "composition_id": "COMP-MELSTHAYI-04",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      20
+     ],
+     "printed_pages": [
+      12
+     ],
+     "locator": "Mel (Upper) Sthayi Varisai 04, āvartanam 6",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-013-03",
+   "lesson_id": "LSN-L2-M07-013",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "How many aksharas are in one āvartanam of Mel (Upper) Sthayi Varisai 04?",
+   "options": [
+    "6",
+    "8",
+    "10",
+    "16"
+   ],
+   "match_pairs": null,
+   "answer": "8",
+   "explanation": "It is in Ādi tala (1₄ 0₂ 0₂).",
+   "composition_id": "COMP-MELSTHAYI-04",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "tala akshara total",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-013-04",
+   "lesson_id": "LSN-L2-M07-013",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Mel (Upper) Sthayi Varisai 05: S R G ___ | P D | N Ṡ ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "M",
+   "explanation": "As printed in the book: S R G M | P D | N Ṡ ||",
+   "composition_id": "COMP-MELSTHAYI-05",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      20
+     ],
+     "printed_pages": [
+      12
+     ],
+     "locator": "Mel (Upper) Sthayi Varisai 05, āvartanam 1",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-013-05",
+   "lesson_id": "LSN-L2-M07-013",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Mel (Upper) Sthayi Varisai 05: D ___ Ṡ Ṙ | Ġ Ṙ | Ṡ Ṙ ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "N",
+   "explanation": "As printed in the book: D N Ṡ Ṙ | Ġ Ṙ | Ṡ Ṙ ||",
+   "composition_id": "COMP-MELSTHAYI-05",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      20
+     ],
+     "printed_pages": [
+      12
+     ],
+     "locator": "Mel (Upper) Sthayi Varisai 05, āvartanam 7",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-013-06",
+   "lesson_id": "LSN-L2-M07-013",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "singing",
+   "difficulty": "easy",
+   "prompt": "Performance check: sing Melsthayi 04 for a teacher or record yourself.",
+   "options": null,
+   "match_pairs": null,
+   "answer": "Pass if (1) swaras match the notation, (2) pitch matches the drone, (3) tala is kept with the hand without drifting, (4) sahityam (if any) is aligned.",
+   "explanation": "Rubric for practical assessment; a human assessor or a pitch-tracking tool judges the recording.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Performance rubric",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      20
+     ],
+     "printed_pages": [
+      12
+     ],
+     "locator": "Melsthayi 04",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-014-01",
+   "lesson_id": "LSN-L2-M07-014",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "true_false",
+   "difficulty": "easy",
+   "prompt": "The book contains a separate mandra sthāyi varisai lesson.",
+   "options": [
+    "true",
+    "false"
+   ],
+   "match_pairs": null,
+   "answer": "false",
+   "explanation": "The book covers only upper sthāyi varisai (Lesson 4).",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      19
+     ],
+     "printed_pages": [
+      11
+     ],
+     "locator": "Lesson 4",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M07-014-02",
+   "lesson_id": "LSN-L2-M07-014",
+   "module_id": "M07",
+   "level": 2,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "Which statement best describes 'Mandra sthāyi practice'?",
+   "options": [
+    "Exercises in the lower octave, below madhya Sa.",
+    "Exercises that skip (leap) between swaras rather than moving step by step.",
+    "Komal = the lower variety of a vikriti swara; teevra = the higher variety (terms the book borrows from Hindustani usage).",
+    "The exact position (pitch slot) of a swara within the octave. There are 12 sthānas."
+   ],
+   "match_pairs": null,
+   "answer": "Exercises in the lower octave, below madhya Sa.",
+   "explanation": "The book has no separate mandra sthāyi varisai. Many teachers add one to strengthen the lower range. This dataset provides a practice method (not a traditional text) for review.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": "Mandra sthayi varisai is common in other syllabi; not in the book.",
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "requires_review"
+  },
+  {
+   "question_id": "Q-L2-M08-001-01",
+   "lesson_id": "LSN-L2-M08-001",
+   "module_id": "M08",
+   "level": 2,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "In the book's third kāla for Sarali varisai, how many swaras fall on one akshara?",
+   "options": [
+    "1",
+    "2",
+    "4",
+    "8"
+   ],
+   "match_pairs": null,
+   "answer": "4",
+   "explanation": "Book PDF p.12: Third Kālā - Four swaras for an akshara.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      12
+     ],
+     "printed_pages": [
+      4
+     ],
+     "locator": "Three kalas",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M08-001-02",
+   "lesson_id": "LSN-L2-M08-001",
+   "module_id": "M08",
+   "level": 2,
+   "question_type": "mcq",
+   "difficulty": "medium",
+   "prompt": "In the book's third kāla for Jantai varisai, how many swaras fall on one akshara?",
+   "options": [
+    "2",
+    "4",
+    "6",
+    "8"
+   ],
+   "match_pairs": null,
+   "answer": "8",
+   "explanation": "Book PDF p.16: Third Kālā - Eight swaras for an akshara.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      16
+     ],
+     "printed_pages": [
+      8
+     ],
+     "locator": "Three kalas",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M08-001-03",
+   "lesson_id": "LSN-L2-M08-001",
+   "module_id": "M08",
+   "level": 2,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "Which statement best describes 'Kāla (speed)'?",
+   "options": [
+    "A two-akshara anga: a beat and a wave of the hand. Symbol O (written 0₂).",
+    "Komal = the lower variety of a vikriti swara; teevra = the higher variety (terms the book borrows from Hindustani usage).",
+    "Speed level: how many swaras are sung in one akshara. First kāla = 1, second = 2, third = 4 for Sarali varisai.",
+    "The classical art music tradition of South India, built on raga (melody) and tala (rhythm cycle), and centred on composed songs and improvisation."
+   ],
+   "match_pairs": null,
+   "answer": "Speed level: how many swaras are sung in one akshara. First kāla = 1, second = 2, third = 4 for Sarali varisai.",
+   "explanation": "The book shows Sarali varisai in three kālas (PDF p.12) and Jantai varisai with 2, 4 and 8 swaras per akshara (p.16). The tala speed stays the same; only the number of swaras per beat doubles.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      12
+     ],
+     "printed_pages": [
+      4
+     ],
+     "locator": "Sarali in three kalas",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      16
+     ],
+     "printed_pages": [
+      8
+     ],
+     "locator": "Jantai in three kalas",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M08-002-01",
+   "lesson_id": "LSN-L2-M08-002",
+   "module_id": "M08",
+   "level": 2,
+   "question_type": "singing",
+   "difficulty": "medium",
+   "prompt": "Sing Sarali 1 in first, second and third kāla without stopping the tala.",
+   "options": null,
+   "match_pairs": null,
+   "answer": "Pass if the tala tempo never changes and each speed has exactly 1, 2 and 4 swaras per akshara.",
+   "explanation": "Performance check.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      12
+     ],
+     "printed_pages": [
+      4
+     ],
+     "locator": "Three kalas",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Rubric",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M09-001-01",
+   "lesson_id": "LSN-L2-M09-001",
+   "module_id": "M09",
+   "level": 2,
+   "question_type": "match",
+   "difficulty": "medium",
+   "prompt": "Match anga to duration (aksharas).",
+   "options": null,
+   "match_pairs": [
+    [
+     "Anudrutam",
+     "1"
+    ],
+    [
+     "Drutam",
+     "2"
+    ],
+    [
+     "Guru",
+     "8"
+    ],
+    [
+     "Plutham",
+     "12"
+    ],
+    [
+     "Kāka Pādham",
+     "16"
+    ]
+   ],
+   "answer": {
+    "Anudrutam": "1",
+    "Drutam": "2",
+    "Guru": "8",
+    "Plutham": "12",
+    "Kāka Pādham": "16"
+   },
+   "explanation": "Book PDF p.21.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      21
+     ],
+     "printed_pages": [
+      13
+     ],
+     "locator": "Six angas",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M09-001-02",
+   "lesson_id": "LSN-L2-M09-001",
+   "module_id": "M09",
+   "level": 2,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "Which statement best describes 'Anga (tala component)'?",
+   "options": [
+    "A part of a tala. The book lists six: anudrutam, drutam, laghu, guru, plutam, kākapādam.",
+    "Marks used in written Carnatic notation: comma for an extra akshara of duration, single bar for anga divisions, double bar for the end of the tala cycle.",
+    "Short pieces by Muthuswami Dikshitar set to Western-style tunes, in Sankarābharanam with Sanskrit lyrics.",
+    "The ascending (ārōhanam) and descending (avarōhanam) order of swaras that a raga uses."
+   ],
+   "match_pairs": null,
+   "answer": "A part of a tala. The book lists six: anudrutam, drutam, laghu, guru, plutam, kākapādam.",
+   "explanation": "Anudrutam: one beat, 1 akshara (symbol ◡). Drutam: beat and wave, 2 aksharas (O). Laghu: beat plus finger counts, 4 aksharas in chatusra jathi (|). Guru: 8 aksharas (8). Plutam: 12 (8 with a mark). Kākapādam: 16 (+). Only the first three occur in the Saptha talas.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      21
+     ],
+     "printed_pages": [
+      13
+     ],
+     "locator": "Lesson 5: six angas",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M09-001-03",
+   "lesson_id": "LSN-L2-M09-001",
+   "module_id": "M09",
+   "level": 2,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "Which statement best describes 'Anudrutam'?",
+   "options": [
+    "A composition with pallavi (and sometimes anupallavi) and several charanams, each charanam sung first in swaras and then with sahityam.",
+    "A one-akshara anga: a single beat. Symbol ◡ (written U₁ in the 35-tala headings).",
+    "Janaka = parent (melakarta) raga; janya = raga derived from a parent, usually by omitting or reordering swaras.",
+    "Twelve sthānas carry 16 names because four positions have two names each."
+   ],
+   "match_pairs": null,
+   "answer": "A one-akshara anga: a single beat. Symbol ◡ (written U₁ in the 35-tala headings).",
+   "explanation": "It occurs in Jhampa tala.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      21,
+      75
+     ],
+     "printed_pages": [
+      13,
+      67
+     ],
+     "locator": "Anudrutam definition; Jhampa headings",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M09-002-01",
+   "lesson_id": "LSN-L2-M09-002",
+   "module_id": "M09",
+   "level": 2,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "What is the anga pattern of Dhruva tala (1 = laghu, 0 = drutam, ◡ = anudrutam)?",
+   "options": [
+    "0 1",
+    "1",
+    "1 0 0",
+    "1 0 1 1"
+   ],
+   "match_pairs": null,
+   "answer": "1 0 1 1",
+   "explanation": "Book PDF p.21: Dhruva — 1 0 1 1.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      21
+     ],
+     "printed_pages": [
+      13
+     ],
+     "locator": "Saptha Thalas and their Angas",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M09-002-02",
+   "lesson_id": "LSN-L2-M09-002",
+   "module_id": "M09",
+   "level": 2,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "What is the anga pattern of Matya tala (1 = laghu, 0 = drutam, ◡ = anudrutam)?",
+   "options": [
+    "0 1",
+    "1",
+    "1 0 0",
+    "1 0 1"
+   ],
+   "match_pairs": null,
+   "answer": "1 0 1",
+   "explanation": "Book PDF p.21: Matya — 1 0 1.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      21
+     ],
+     "printed_pages": [
+      13
+     ],
+     "locator": "Saptha Thalas and their Angas",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M09-002-03",
+   "lesson_id": "LSN-L2-M09-002",
+   "module_id": "M09",
+   "level": 2,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "What is the anga pattern of Rūpaka tala (1 = laghu, 0 = drutam, ◡ = anudrutam)?",
+   "options": [
+    "0 1",
+    "1",
+    "1 0 0",
+    "1 0 1"
+   ],
+   "match_pairs": null,
+   "answer": "0 1",
+   "explanation": "Book PDF p.21: Rūpaka — 0 1.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      21
+     ],
+     "printed_pages": [
+      13
+     ],
+     "locator": "Saptha Thalas and their Angas",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M09-002-04",
+   "lesson_id": "LSN-L2-M09-002",
+   "module_id": "M09",
+   "level": 2,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "What is the anga pattern of Jhampa tala (1 = laghu, 0 = drutam, ◡ = anudrutam)?",
+   "options": [
+    "0 1",
+    "1",
+    "1 0 0",
+    "1 ◡ 0"
+   ],
+   "match_pairs": null,
+   "answer": "1 ◡ 0",
+   "explanation": "Book PDF p.21: Jhampa — 1 ◡ 0.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      21
+     ],
+     "printed_pages": [
+      13
+     ],
+     "locator": "Saptha Thalas and their Angas",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M09-002-05",
+   "lesson_id": "LSN-L2-M09-002",
+   "module_id": "M09",
+   "level": 2,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "What is the anga pattern of Triputa tala (1 = laghu, 0 = drutam, ◡ = anudrutam)?",
+   "options": [
+    "0 1",
+    "1",
+    "1 0 0",
+    "1 0 1"
+   ],
+   "match_pairs": null,
+   "answer": "1 0 0",
+   "explanation": "Book PDF p.21: Triputa — 1 0 0.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      21
+     ],
+     "printed_pages": [
+      13
+     ],
+     "locator": "Saptha Thalas and their Angas",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M09-002-06",
+   "lesson_id": "LSN-L2-M09-002",
+   "module_id": "M09",
+   "level": 2,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "What is the anga pattern of Ata tala (1 = laghu, 0 = drutam, ◡ = anudrutam)?",
+   "options": [
+    "0 1",
+    "1",
+    "1 0 0",
+    "1 1 0 0"
+   ],
+   "match_pairs": null,
+   "answer": "1 1 0 0",
+   "explanation": "Book PDF p.21: Ata — 1 1 0 0.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      21
+     ],
+     "printed_pages": [
+      13
+     ],
+     "locator": "Saptha Thalas and their Angas",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M09-002-07",
+   "lesson_id": "LSN-L2-M09-002",
+   "module_id": "M09",
+   "level": 2,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "What is the anga pattern of Eka tala (1 = laghu, 0 = drutam, ◡ = anudrutam)?",
+   "options": [
+    "0 1",
+    "1",
+    "1 0 0",
+    "1 0 1"
+   ],
+   "match_pairs": null,
+   "answer": "1",
+   "explanation": "Book PDF p.21: Eka — 1.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      21
+     ],
+     "printed_pages": [
+      13
+     ],
+     "locator": "Saptha Thalas and their Angas",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M09-003-01",
+   "lesson_id": "LSN-L2-M09-003",
+   "module_id": "M09",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "A Tisra jathi laghu contains ___ aksharas.",
+   "options": null,
+   "match_pairs": null,
+   "answer": "3",
+   "explanation": "Book PDF pp.21-22.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      21,
+      22
+     ],
+     "printed_pages": [
+      13,
+      14
+     ],
+     "locator": "Five jathis",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M09-003-02",
+   "lesson_id": "LSN-L2-M09-003",
+   "module_id": "M09",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "A Chatusra jathi laghu contains ___ aksharas.",
+   "options": null,
+   "match_pairs": null,
+   "answer": "4",
+   "explanation": "Book PDF pp.21-22.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      21,
+      22
+     ],
+     "printed_pages": [
+      13,
+      14
+     ],
+     "locator": "Five jathis",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M09-003-03",
+   "lesson_id": "LSN-L2-M09-003",
+   "module_id": "M09",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "A Khanda jathi laghu contains ___ aksharas.",
+   "options": null,
+   "match_pairs": null,
+   "answer": "5",
+   "explanation": "Book PDF pp.21-22.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      21,
+      22
+     ],
+     "printed_pages": [
+      13,
+      14
+     ],
+     "locator": "Five jathis",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M09-003-04",
+   "lesson_id": "LSN-L2-M09-003",
+   "module_id": "M09",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "A Misra jathi laghu contains ___ aksharas.",
+   "options": null,
+   "match_pairs": null,
+   "answer": "7",
+   "explanation": "Book PDF pp.21-22.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      21,
+      22
+     ],
+     "printed_pages": [
+      13,
+      14
+     ],
+     "locator": "Five jathis",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M09-003-05",
+   "lesson_id": "LSN-L2-M09-003",
+   "module_id": "M09",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "A Sankeerna jathi laghu contains ___ aksharas.",
+   "options": null,
+   "match_pairs": null,
+   "answer": "9",
+   "explanation": "Book PDF pp.21-22.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      21,
+      22
+     ],
+     "printed_pages": [
+      13,
+      14
+     ],
+     "locator": "Five jathis",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M09-003-06",
+   "lesson_id": "LSN-L2-M09-003",
+   "module_id": "M09",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "7 Saptha talas × 5 jathis = ___ talas.",
+   "options": null,
+   "match_pairs": null,
+   "answer": "35",
+   "explanation": "Each Saptha tala exists in five jathis.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      70
+     ],
+     "printed_pages": [
+      62
+     ],
+     "locator": "35 Alankaras",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "7 x 5",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M09-004-01",
+   "lesson_id": "LSN-L2-M09-004",
+   "module_id": "M09",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "medium",
+   "prompt": "How many aksharas does Chatusra jathi Dhruva tala have?",
+   "options": null,
+   "match_pairs": null,
+   "answer": "14",
+   "explanation": "laghu 4 + drutam 2 + laghu 4 + laghu 4 = 14.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      21,
+      22
+     ],
+     "printed_pages": [
+      13,
+      14
+     ],
+     "locator": "Lesson 5",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "sum of anga aksharas",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M09-004-02",
+   "lesson_id": "LSN-L2-M09-004",
+   "module_id": "M09",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "medium",
+   "prompt": "How many aksharas does Misra jathi Jhampa tala have?",
+   "options": null,
+   "match_pairs": null,
+   "answer": "10",
+   "explanation": "laghu 7 + anudrutam 1 + drutam 2 = 10.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      21,
+      22
+     ],
+     "printed_pages": [
+      13,
+      14
+     ],
+     "locator": "Lesson 5",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "sum of anga aksharas",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M09-004-03",
+   "lesson_id": "LSN-L2-M09-004",
+   "module_id": "M09",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "medium",
+   "prompt": "How many aksharas does Khanda jathi Ata tala have?",
+   "options": null,
+   "match_pairs": null,
+   "answer": "14",
+   "explanation": "laghu 5 + laghu 5 + drutam 2 + drutam 2 = 14.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      21,
+      22
+     ],
+     "printed_pages": [
+      13,
+      14
+     ],
+     "locator": "Lesson 5",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "sum of anga aksharas",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M09-004-04",
+   "lesson_id": "LSN-L2-M09-004",
+   "module_id": "M09",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "medium",
+   "prompt": "How many aksharas does Tisra jathi Triputa tala have?",
+   "options": null,
+   "match_pairs": null,
+   "answer": "7",
+   "explanation": "laghu 3 + drutam 2 + drutam 2 = 7.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      21,
+      22
+     ],
+     "printed_pages": [
+      13,
+      14
+     ],
+     "locator": "Lesson 5",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "sum of anga aksharas",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M09-004-05",
+   "lesson_id": "LSN-L2-M09-004",
+   "module_id": "M09",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "medium",
+   "prompt": "How many aksharas does Sankeerna jathi Matya tala have?",
+   "options": null,
+   "match_pairs": null,
+   "answer": "20",
+   "explanation": "laghu 9 + drutam 2 + laghu 9 = 20.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      21,
+      22
+     ],
+     "printed_pages": [
+      13,
+      14
+     ],
+     "locator": "Lesson 5",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "sum of anga aksharas",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M09-004-06",
+   "lesson_id": "LSN-L2-M09-004",
+   "module_id": "M09",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "medium",
+   "prompt": "How many aksharas does Khanda jathi Rūpaka tala have?",
+   "options": null,
+   "match_pairs": null,
+   "answer": "7",
+   "explanation": "drutam 2 + laghu 5 = 7.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      21,
+      22
+     ],
+     "printed_pages": [
+      13,
+      14
+     ],
+     "locator": "Lesson 5",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "sum of anga aksharas",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M10-001-01",
+   "lesson_id": "LSN-L2-M10-001",
+   "module_id": "M10",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Saptha Tala Alankaram DHRUVA: S R G M | G R | S R G ___ | S R G M ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "R",
+   "explanation": "As printed in the book: S R G M | G R | S R G R | S R G M ||",
+   "composition_id": "COMP-ALANKARA7-01-DHRUVA",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      22,
+      23
+     ],
+     "printed_pages": [
+      14,
+      15
+     ],
+     "locator": "Saptha Tala Alankaram DHRUVA, āvartanam 1",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M10-001-02",
+   "lesson_id": "LSN-L2-M10-001",
+   "module_id": "M10",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Saptha Tala Alankaram DHRUVA: Ṡ N D P | D N | Ṡ N D N | Ṡ ___ D P ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "N",
+   "explanation": "As printed in the book: Ṡ N D P | D N | Ṡ N D N | Ṡ N D P ||",
+   "composition_id": "COMP-ALANKARA7-01-DHRUVA",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      22,
+      23
+     ],
+     "printed_pages": [
+      14,
+      15
+     ],
+     "locator": "Saptha Tala Alankaram DHRUVA, āvartanam 6",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M10-001-03",
+   "lesson_id": "LSN-L2-M10-001",
+   "module_id": "M10",
+   "level": 2,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "How many aksharas are in one āvartanam of Saptha Tala Alankaram DHRUVA?",
+   "options": [
+    "12",
+    "14",
+    "16",
+    "28"
+   ],
+   "match_pairs": null,
+   "answer": "14",
+   "explanation": "It is in Chatusra jathi Dhruva tala (1₄ + 0₂ + 1₄ + 1₄ = 14).",
+   "composition_id": "COMP-ALANKARA7-01-DHRUVA",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "tala akshara total",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M10-001-04",
+   "lesson_id": "LSN-L2-M10-001",
+   "module_id": "M10",
+   "level": 2,
+   "question_type": "singing",
+   "difficulty": "medium",
+   "prompt": "Performance check: sing Chatusra jathi Dhruva alankāram for a teacher or record yourself.",
+   "options": null,
+   "match_pairs": null,
+   "answer": "Pass if (1) swaras match the notation, (2) pitch matches the drone, (3) tala is kept with the hand without drifting, (4) sahityam (if any) is aligned.",
+   "explanation": "Rubric for practical assessment; a human assessor or a pitch-tracking tool judges the recording.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Performance rubric",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      22,
+      23
+     ],
+     "printed_pages": [
+      14,
+      15
+     ],
+     "locator": "Chatusra jathi Dhruva alankāram",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M10-002-01",
+   "lesson_id": "LSN-L2-M10-002",
+   "module_id": "M10",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Saptha Tala Alankaram MATYA: S R G R | S R | S R G ___ ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "M",
+   "explanation": "As printed in the book: S R G R | S R | S R G M ||",
+   "composition_id": "COMP-ALANKARA7-02-MATYA",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      23
+     ],
+     "printed_pages": [
+      15
+     ],
+     "locator": "Saptha Tala Alankaram MATYA, āvartanam 1",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M10-002-02",
+   "lesson_id": "LSN-L2-M10-002",
+   "module_id": "M10",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Saptha Tala Alankaram MATYA: Ṡ N D ___ | Ṡ N | Ṡ N D P ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "N",
+   "explanation": "As printed in the book: Ṡ N D N | Ṡ N | Ṡ N D P ||",
+   "composition_id": "COMP-ALANKARA7-02-MATYA",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      23
+     ],
+     "printed_pages": [
+      15
+     ],
+     "locator": "Saptha Tala Alankaram MATYA, āvartanam 6",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M10-002-03",
+   "lesson_id": "LSN-L2-M10-002",
+   "module_id": "M10",
+   "level": 2,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "How many aksharas are in one āvartanam of Saptha Tala Alankaram MATYA?",
+   "options": [
+    "8",
+    "10",
+    "12",
+    "20"
+   ],
+   "match_pairs": null,
+   "answer": "10",
+   "explanation": "It is in Chatusra jathi Matya tala (1₄ + 0₂ + 1₄ = 10).",
+   "composition_id": "COMP-ALANKARA7-02-MATYA",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "tala akshara total",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M10-002-04",
+   "lesson_id": "LSN-L2-M10-002",
+   "module_id": "M10",
+   "level": 2,
+   "question_type": "singing",
+   "difficulty": "medium",
+   "prompt": "Performance check: sing Chatusra jathi Matya alankāram for a teacher or record yourself.",
+   "options": null,
+   "match_pairs": null,
+   "answer": "Pass if (1) swaras match the notation, (2) pitch matches the drone, (3) tala is kept with the hand without drifting, (4) sahityam (if any) is aligned.",
+   "explanation": "Rubric for practical assessment; a human assessor or a pitch-tracking tool judges the recording.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Performance rubric",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      23
+     ],
+     "printed_pages": [
+      15
+     ],
+     "locator": "Chatusra jathi Matya alankāram",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M10-003-01",
+   "lesson_id": "LSN-L2-M10-003",
+   "module_id": "M10",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Saptha Tala Alankaram RUPAKA: ___ R | S R G M ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "S",
+   "explanation": "As printed in the book: S R | S R G M ||",
+   "composition_id": "COMP-ALANKARA7-03-RUPAKA",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      24
+     ],
+     "printed_pages": [
+      16
+     ],
+     "locator": "Saptha Tala Alankaram RUPAKA, āvartanam 1",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M10-003-02",
+   "lesson_id": "LSN-L2-M10-003",
+   "module_id": "M10",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Saptha Tala Alankaram RUPAKA: Ṡ N | Ṡ N ___ P ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "D",
+   "explanation": "As printed in the book: Ṡ N | Ṡ N D P ||",
+   "composition_id": "COMP-ALANKARA7-03-RUPAKA",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      24
+     ],
+     "printed_pages": [
+      16
+     ],
+     "locator": "Saptha Tala Alankaram RUPAKA, āvartanam 6",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M10-003-03",
+   "lesson_id": "LSN-L2-M10-003",
+   "module_id": "M10",
+   "level": 2,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "How many aksharas are in one āvartanam of Saptha Tala Alankaram RUPAKA?",
+   "options": [
+    "4",
+    "6",
+    "8",
+    "12"
+   ],
+   "match_pairs": null,
+   "answer": "6",
+   "explanation": "It is in Chatusra jathi Rūpaka tala (0₂ + 1₄ = 6).",
+   "composition_id": "COMP-ALANKARA7-03-RUPAKA",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "tala akshara total",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M10-003-04",
+   "lesson_id": "LSN-L2-M10-003",
+   "module_id": "M10",
+   "level": 2,
+   "question_type": "singing",
+   "difficulty": "medium",
+   "prompt": "Performance check: sing Chatusra jathi Rūpaka alankāram for a teacher or record yourself.",
+   "options": null,
+   "match_pairs": null,
+   "answer": "Pass if (1) swaras match the notation, (2) pitch matches the drone, (3) tala is kept with the hand without drifting, (4) sahityam (if any) is aligned.",
+   "explanation": "Rubric for practical assessment; a human assessor or a pitch-tracking tool judges the recording.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Performance rubric",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      24
+     ],
+     "printed_pages": [
+      16
+     ],
+     "locator": "Chatusra jathi Rūpaka alankāram",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M10-004-01",
+   "lesson_id": "LSN-L2-M10-004",
+   "module_id": "M10",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Saptha Tala Alankaram JHAMPA: S R G S R ___ R | G | M , ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "S",
+   "explanation": "As printed in the book: S R G S R S R | G | M , ||",
+   "composition_id": "COMP-ALANKARA7-04-JHAMPA",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      24,
+      25
+     ],
+     "printed_pages": [
+      16,
+      17
+     ],
+     "locator": "Saptha Tala Alankaram JHAMPA, āvartanam 1",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M10-004-02",
+   "lesson_id": "LSN-L2-M10-004",
+   "module_id": "M10",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Saptha Tala Alankaram JHAMPA: Ṡ N D ___ N Ṡ N | D | P , ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "Ṡ",
+   "explanation": "As printed in the book: Ṡ N D Ṡ N Ṡ N | D | P , ||",
+   "composition_id": "COMP-ALANKARA7-04-JHAMPA",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      24,
+      25
+     ],
+     "printed_pages": [
+      16,
+      17
+     ],
+     "locator": "Saptha Tala Alankaram JHAMPA, āvartanam 6",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M10-004-03",
+   "lesson_id": "LSN-L2-M10-004",
+   "module_id": "M10",
+   "level": 2,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "How many aksharas are in one āvartanam of Saptha Tala Alankaram JHAMPA?",
+   "options": [
+    "8",
+    "10",
+    "12",
+    "20"
+   ],
+   "match_pairs": null,
+   "answer": "10",
+   "explanation": "It is in Misra jathi Jhampa tala (1₇ + U₁ + 0₂ = 10).",
+   "composition_id": "COMP-ALANKARA7-04-JHAMPA",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "tala akshara total",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M10-004-04",
+   "lesson_id": "LSN-L2-M10-004",
+   "module_id": "M10",
+   "level": 2,
+   "question_type": "singing",
+   "difficulty": "medium",
+   "prompt": "Performance check: sing Misra jathi Jhampa alankāram for a teacher or record yourself.",
+   "options": null,
+   "match_pairs": null,
+   "answer": "Pass if (1) swaras match the notation, (2) pitch matches the drone, (3) tala is kept with the hand without drifting, (4) sahityam (if any) is aligned.",
+   "explanation": "Rubric for practical assessment; a human assessor or a pitch-tracking tool judges the recording.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Performance rubric",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      24,
+      25
+     ],
+     "printed_pages": [
+      16,
+      17
+     ],
+     "locator": "Misra jathi Jhampa alankāram",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M10-005-01",
+   "lesson_id": "LSN-L2-M10-005",
+   "module_id": "M10",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Saptha Tala Alankaram TRIPUTA: S R G | S R | G ___ ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "M",
+   "explanation": "As printed in the book: S R G | S R | G M ||",
+   "composition_id": "COMP-ALANKARA7-05-TRIPUTA",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      25
+     ],
+     "printed_pages": [
+      17
+     ],
+     "locator": "Saptha Tala Alankaram TRIPUTA, āvartanam 1",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M10-005-02",
+   "lesson_id": "LSN-L2-M10-005",
+   "module_id": "M10",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Saptha Tala Alankaram TRIPUTA: Ṡ N D | Ṡ N | ___ P ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "D",
+   "explanation": "As printed in the book: Ṡ N D | Ṡ N | D P ||",
+   "composition_id": "COMP-ALANKARA7-05-TRIPUTA",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      25
+     ],
+     "printed_pages": [
+      17
+     ],
+     "locator": "Saptha Tala Alankaram TRIPUTA, āvartanam 6",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M10-005-03",
+   "lesson_id": "LSN-L2-M10-005",
+   "module_id": "M10",
+   "level": 2,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "How many aksharas are in one āvartanam of Saptha Tala Alankaram TRIPUTA?",
+   "options": [
+    "5",
+    "7",
+    "9",
+    "14"
+   ],
+   "match_pairs": null,
+   "answer": "7",
+   "explanation": "It is in Tisra jathi Triputa tala (1₃ + 0₂ + 0₂ = 7).",
+   "composition_id": "COMP-ALANKARA7-05-TRIPUTA",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "tala akshara total",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M10-005-04",
+   "lesson_id": "LSN-L2-M10-005",
+   "module_id": "M10",
+   "level": 2,
+   "question_type": "singing",
+   "difficulty": "medium",
+   "prompt": "Performance check: sing Tisra jathi Triputa alankāram for a teacher or record yourself.",
+   "options": null,
+   "match_pairs": null,
+   "answer": "Pass if (1) swaras match the notation, (2) pitch matches the drone, (3) tala is kept with the hand without drifting, (4) sahityam (if any) is aligned.",
+   "explanation": "Rubric for practical assessment; a human assessor or a pitch-tracking tool judges the recording.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Performance rubric",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      25
+     ],
+     "printed_pages": [
+      17
+     ],
+     "locator": "Tisra jathi Triputa alankāram",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M10-006-01",
+   "lesson_id": "LSN-L2-M10-006",
+   "module_id": "M10",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Saptha Tala Alankaram ATA: S R , G , | S , R ___ , | M , | M , ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "G",
+   "explanation": "As printed in the book: S R , G , | S , R G , | M , | M , ||",
+   "composition_id": "COMP-ALANKARA7-06-ATA",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      26
+     ],
+     "printed_pages": [
+      18
+     ],
+     "locator": "Saptha Tala Alankaram ATA, āvartanam 1",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M10-006-02",
+   "lesson_id": "LSN-L2-M10-006",
+   "module_id": "M10",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Saptha Tala Alankaram ATA: Ṡ N , D , | Ṡ , ___ D , | P , | P , ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "N",
+   "explanation": "As printed in the book: Ṡ N , D , | Ṡ , N D , | P , | P , ||",
+   "composition_id": "COMP-ALANKARA7-06-ATA",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      26
+     ],
+     "printed_pages": [
+      18
+     ],
+     "locator": "Saptha Tala Alankaram ATA, āvartanam 6",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M10-006-03",
+   "lesson_id": "LSN-L2-M10-006",
+   "module_id": "M10",
+   "level": 2,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "How many aksharas are in one āvartanam of Saptha Tala Alankaram ATA?",
+   "options": [
+    "12",
+    "14",
+    "16",
+    "28"
+   ],
+   "match_pairs": null,
+   "answer": "14",
+   "explanation": "It is in Khanda jathi Ata tala (1₅ + 1₅ + 0₂ + 0₂ = 14).",
+   "composition_id": "COMP-ALANKARA7-06-ATA",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "tala akshara total",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M10-006-04",
+   "lesson_id": "LSN-L2-M10-006",
+   "module_id": "M10",
+   "level": 2,
+   "question_type": "singing",
+   "difficulty": "medium",
+   "prompt": "Performance check: sing Khanda jathi Ata alankāram for a teacher or record yourself.",
+   "options": null,
+   "match_pairs": null,
+   "answer": "Pass if (1) swaras match the notation, (2) pitch matches the drone, (3) tala is kept with the hand without drifting, (4) sahityam (if any) is aligned.",
+   "explanation": "Rubric for practical assessment; a human assessor or a pitch-tracking tool judges the recording.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Performance rubric",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      26
+     ],
+     "printed_pages": [
+      18
+     ],
+     "locator": "Khanda jathi Ata alankāram",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M10-007-01",
+   "lesson_id": "LSN-L2-M10-007",
+   "module_id": "M10",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Saptha Tala Alankaram EKA: S R ___ M ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "G",
+   "explanation": "As printed in the book: S R G M ||",
+   "composition_id": "COMP-ALANKARA7-07A-EKA",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      26,
+      27
+     ],
+     "printed_pages": [
+      18,
+      19
+     ],
+     "locator": "Saptha Tala Alankaram EKA, āvartanam 1",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M10-007-02",
+   "lesson_id": "LSN-L2-M10-007",
+   "module_id": "M10",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Saptha Tala Alankaram EKA: ___ N D P ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "Ṡ",
+   "explanation": "As printed in the book: Ṡ N D P ||",
+   "composition_id": "COMP-ALANKARA7-07A-EKA",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      26,
+      27
+     ],
+     "printed_pages": [
+      18,
+      19
+     ],
+     "locator": "Saptha Tala Alankaram EKA, āvartanam 6",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M10-007-03",
+   "lesson_id": "LSN-L2-M10-007",
+   "module_id": "M10",
+   "level": 2,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "How many aksharas are in one āvartanam of Saptha Tala Alankaram EKA?",
+   "options": [
+    "3",
+    "4",
+    "6",
+    "8"
+   ],
+   "match_pairs": null,
+   "answer": "4",
+   "explanation": "It is in Chatusra jathi Eka tala (1₄ = 4).",
+   "composition_id": "COMP-ALANKARA7-07A-EKA",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "tala akshara total",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M10-007-04",
+   "lesson_id": "LSN-L2-M10-007",
+   "module_id": "M10",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Saptha Tala Alankaram SANKEERNA: S , R , ___ , M P D ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "G",
+   "explanation": "As printed in the book: S , R , G , M P D ||",
+   "composition_id": "COMP-ALANKARA7-07B-EKA-SANKEERNA",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      27
+     ],
+     "printed_pages": [
+      19
+     ],
+     "locator": "Saptha Tala Alankaram SANKEERNA, āvartanam 1",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M10-007-05",
+   "lesson_id": "LSN-L2-M10-007",
+   "module_id": "M10",
+   "level": 2,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Saptha Tala Alankaram SANKEERNA: Ṡ , N , D , P M ___ ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "G",
+   "explanation": "As printed in the book: Ṡ , N , D , P M G ||",
+   "composition_id": "COMP-ALANKARA7-07B-EKA-SANKEERNA",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      27
+     ],
+     "printed_pages": [
+      19
+     ],
+     "locator": "Saptha Tala Alankaram SANKEERNA, āvartanam 4",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L2-M10-007-06",
+   "lesson_id": "LSN-L2-M10-007",
+   "module_id": "M10",
+   "level": 2,
+   "question_type": "singing",
+   "difficulty": "medium",
+   "prompt": "Performance check: sing Eka (Chatusra and Sankeerna) alankāram for a teacher or record yourself.",
+   "options": null,
+   "match_pairs": null,
+   "answer": "Pass if (1) swaras match the notation, (2) pitch matches the drone, (3) tala is kept with the hand without drifting, (4) sahityam (if any) is aligned.",
+   "explanation": "Rubric for practical assessment; a human assessor or a pitch-tracking tool judges the recording.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Performance rubric",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      26,
+      27
+     ],
+     "printed_pages": [
+      18,
+      19
+     ],
+     "locator": "Eka (Chatusra and Sankeerna) alankāram",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  }
+ ]
+}

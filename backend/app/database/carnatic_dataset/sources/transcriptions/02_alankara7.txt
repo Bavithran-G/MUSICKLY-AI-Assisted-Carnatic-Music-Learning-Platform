@@ -1,0 +1,93 @@
+# Lesson 6 Saptha Thala Alankaras. Segment separators follow print; anga labels from tala.
+
+@piece ALANKARA7-01-DHRUVA pdf=22-23 raga=MAYAMALAVAGOWLA tala=DHRUVA_CHATHURASRA kind=saptha_tala_alankaram
+S R G M | G R | S R G R | S R G M ||
+R G M P | M G | R G M G | R G M P ||
+G M P D | P M | G M P M | G M P D ||
+M P D N | D P | M P D P | M P D N ||
+P D N S' | N D | P D N D | P D N S' ||
+S' N D P | D N | S' N D N | S' N D P ||
+N D P M | P D | N D P D | N D P M ||
+D P M G | M P | D P M P | D P M G ||
+P M G R | G M | P M G M | P M G R ||
+M G R S | R G | M G R G | M G R S ||
+
+@piece ALANKARA7-02-MATYA pdf=23 raga=MAYAMALAVAGOWLA tala=MATYA_CHATHURASRA kind=saptha_tala_alankaram
+S R G R | S R | S R G M ||
+R G M G | R G | R G M P ||
+G M P M | G M | G M P D ||
+M P D P | M P | M P D N ||
+P D N D | P D | P D N S' ||
+S' N D N | S' N | S' N D P ||
+N D P D | N D | N D P M ||
+D P M P | D P | D P M G ||
+P M G M | P M | P M G R ||
+M G R G | M G | M G R S ||
+
+@piece ALANKARA7-03-RUPAKA pdf=24 raga=MAYAMALAVAGOWLA tala=RUPAKA_CHATHURASRA kind=saptha_tala_alankaram
+S R | S R G M ||
+R G | R G M P ||
+G M | G M P D ||
+M P | M P D N ||
+P D | P D N S' ||
+S' N | S' N D P ||
+N D | N D P M ||
+D P | D P M G ||
+P M | P M G R ||
+M G | M G R S ||
+
+@piece ALANKARA7-04-JHAMPA pdf=24-25 raga=MAYAMALAVAGOWLA tala=JHAMPA_MISRA kind=saptha_tala_alankaram
+S R G S R S R | G | M , ||
+R G M R G R G | M | P , ||
+G M P G M G M | P | D , ||
+M P D M P M P | D | N , ||
+P D N P D P D | N | S' , ||
+S' N D S' N S' N | D | P , ||
+N D P N D N D | P | M , ||
+D P M D P D P | M | G , ||
+P M G P M P M | G | R , ||
+M G R M G M G | R | S , ||
+
+@piece ALANKARA7-05-TRIPUTA pdf=25 raga=MAYAMALAVAGOWLA tala=TRIPUTA_TISRA kind=saptha_tala_alankaram
+S R G | S R | G M ||
+R G M | R G | M P ||
+G M P | G M | P D ||
+M P D | M P | D N ||
+P D N | P D | N S' ||
+S' N D | S' N | D P ||
+N D P | N D | P M ||
+D P M | D P | M G ||
+P M G | P M | G R ||
+M G R | M G | R S ||
+
+@piece ALANKARA7-06-ATA pdf=26 raga=MAYAMALAVAGOWLA tala=ATA_KHANDA kind=saptha_tala_alankaram
+S R , G , | S , R G , | M , | M , ||
+R G , M , | R , G M , | P , | P , ||
+G M , P , | G , M P , | D , | D , ||
+M P , D , | M , P D , | N , | N , ||
+P D , N , | P , D N , | S' , | S' , ||
+S' N , D , | S' , N D , | P , | P , ||
+N D , P , | N , D P , | M , | M , ||
+D P , M , | D , P M , | G , | G , ||
+P M , G , | P , M G , | R , | R , ||
+M G , R , | M , G R , | S , | S , ||
+
+@piece ALANKARA7-07A-EKA pdf=26-27 raga=MAYAMALAVAGOWLA tala=EKA_CHATHURASRA kind=saptha_tala_alankaram
+S R G M ||
+R G M P ||
+G M P D ||
+M P D N ||
+P D N S' ||
+S' N D P ||
+N D P M ||
+D P M G ||
+P M G R ||
+M G R S' ||
+
+@piece ALANKARA7-07B-EKA-SANKEERNA pdf=27 raga=MAYAMALAVAGOWLA tala=EKA_SANKEERNA kind=saptha_tala_alankaram
+S , R , G , M P D ||
+R , G , M , P D N ||
+G , M , P , D N S' ||
+S' , N , D , P M G ||
+N , D , P , M G R ||
+D , P , M , G R S ||

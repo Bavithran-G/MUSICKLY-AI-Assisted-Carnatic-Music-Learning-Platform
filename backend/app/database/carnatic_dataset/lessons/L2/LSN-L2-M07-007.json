@@ -1,0 +1,288 @@
+{
+ "lesson_id": "LSN-L2-M07-007",
+ "title": "Jantai varisai 4-6",
+ "level": 2,
+ "level_key": "beginner",
+ "level_name": "Beginner",
+ "module_id": "M07",
+ "module_title": "Varisai in Māyāmālavagowla",
+ "sequence_number": 29,
+ "sequence_in_module": 7,
+ "learning_objectives": [
+  "Sing Jantai 04, Jantai 05, Jantai 06 accurately with tala",
+  "Keep pitch steady in all three kālas"
+ ],
+ "prerequisites": [
+  "LSN-L2-M07-006"
+ ],
+ "estimated_duration_minutes": 30,
+ "concepts": [],
+ "concepts_reviewed": [
+  "CON-VARISAI"
+ ],
+ "theory": [],
+ "practical_exercises": [
+  {
+   "exercise_id": "EX-L2-M07-007-01",
+   "lesson_id": "LSN-L2-M07-007",
+   "title": "Jantai 04",
+   "exercise_type": "singing_practice",
+   "difficulty": "easy",
+   "instructions": [
+    "Switch on a tambura or shruti app at your chosen Sa.",
+    "Keep Ādi tala with your right hand: beat + 3 finger counts, beat + wave, beat + wave (8 aksharas).",
+    "Sing slowly in first kāla until there are no mistakes.",
+    "Then sing in second kāla (2 swaras per akshara) and third kāla (4 per akshara) as in the book's kāla tables.",
+    "Focus: ',-R' starts with a karvai slot before R."
+   ],
+   "composition_ids": [
+    "COMP-JANTAI-04"
+   ],
+   "expected_outcome": "JANTAI-04 sung accurately in three kālas with tala.",
+   "answer": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      13,
+      14
+     ],
+     "printed_pages": [
+      5,
+      6
+     ],
+     "locator": "Jantai varisai 4-6",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Teaching method",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    }
+   ],
+   "audio_resource_placeholder": {
+    "placeholder_id": "AUD-L2-M07-007-01",
+    "description": "JANTAI-04 in three kālas, Māyāmālavagowla, Ādi tala",
+    "status": "not_available",
+    "required_for": "EX-L2-M07-007-01"
+   },
+   "verification_status": "partially_verified"
+  },
+  {
+   "exercise_id": "EX-L2-M07-007-02",
+   "lesson_id": "LSN-L2-M07-007",
+   "title": "Jantai 05",
+   "exercise_type": "singing_practice",
+   "difficulty": "easy",
+   "instructions": [
+    "Switch on a tambura or shruti app at your chosen Sa.",
+    "Keep Ādi tala with your right hand: beat + 3 finger counts, beat + wave, beat + wave (8 aksharas).",
+    "Sing slowly in first kāla until there are no mistakes.",
+    "Then sing in second kāla (2 swaras per akshara) and third kāla (4 per akshara) as in the book's kāla tables.",
+    "Focus: ',-R' starts with a karvai slot before R."
+   ],
+   "composition_ids": [
+    "COMP-JANTAI-05"
+   ],
+   "expected_outcome": "JANTAI-05 sung accurately in three kālas with tala.",
+   "answer": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      13,
+      14
+     ],
+     "printed_pages": [
+      5,
+      6
+     ],
+     "locator": "Jantai varisai 4-6",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Teaching method",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    }
+   ],
+   "audio_resource_placeholder": {
+    "placeholder_id": "AUD-L2-M07-007-02",
+    "description": "JANTAI-05 in three kālas, Māyāmālavagowla, Ādi tala",
+    "status": "not_available",
+    "required_for": "EX-L2-M07-007-02"
+   },
+   "verification_status": "partially_verified"
+  },
+  {
+   "exercise_id": "EX-L2-M07-007-03",
+   "lesson_id": "LSN-L2-M07-007",
+   "title": "Jantai 06",
+   "exercise_type": "singing_practice",
+   "difficulty": "easy",
+   "instructions": [
+    "Switch on a tambura or shruti app at your chosen Sa.",
+    "Keep Ādi tala with your right hand: beat + 3 finger counts, beat + wave, beat + wave (8 aksharas).",
+    "Sing slowly in first kāla until there are no mistakes.",
+    "Then sing in second kāla (2 swaras per akshara) and third kāla (4 per akshara) as in the book's kāla tables.",
+    "Focus: ',-R' starts with a karvai slot before R."
+   ],
+   "composition_ids": [
+    "COMP-JANTAI-06"
+   ],
+   "expected_outcome": "JANTAI-06 sung accurately in three kālas with tala.",
+   "answer": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      13,
+      14
+     ],
+     "printed_pages": [
+      5,
+      6
+     ],
+     "locator": "Jantai varisai 4-6",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Teaching method",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    }
+   ],
+   "audio_resource_placeholder": {
+    "placeholder_id": "AUD-L2-M07-007-03",
+    "description": "JANTAI-06 in three kālas, Māyāmālavagowla, Ādi tala",
+    "status": "not_available",
+    "required_for": "EX-L2-M07-007-03"
+   },
+   "verification_status": "partially_verified"
+  }
+ ],
+ "composition_ids": [
+  "COMP-JANTAI-04",
+  "COMP-JANTAI-05",
+  "COMP-JANTAI-06"
+ ],
+ "common_mistakes": [
+  "Rushing the karvai (commas).",
+  "Letting the hand tala drift when the swara pattern changes."
+ ],
+ "revision_points": [
+  "Practise slowly first; speed only when clean."
+ ],
+ "assessment": {
+  "question_ids": [
+   "Q-L2-M07-007-01",
+   "Q-L2-M07-007-02",
+   "Q-L2-M07-007-03",
+   "Q-L2-M07-007-04",
+   "Q-L2-M07-007-05",
+   "Q-L2-M07-007-06",
+   "Q-L2-M07-007-07",
+   "Q-L2-M07-007-08"
+  ],
+  "pass_mark_percent": 70
+ },
+ "audio_resource_placeholders": [
+  {
+   "placeholder_id": "AUD-L2-M07-007-01",
+   "description": "JANTAI-04 in three kālas, Māyāmālavagowla, Ādi tala",
+   "status": "not_available",
+   "required_for": "EX-L2-M07-007-01"
+  },
+  {
+   "placeholder_id": "AUD-L2-M07-007-02",
+   "description": "JANTAI-05 in three kālas, Māyāmālavagowla, Ādi tala",
+   "status": "not_available",
+   "required_for": "EX-L2-M07-007-02"
+  },
+  {
+   "placeholder_id": "AUD-L2-M07-007-03",
+   "description": "JANTAI-06 in three kālas, Māyāmālavagowla, Ādi tala",
+   "status": "not_available",
+   "required_for": "EX-L2-M07-007-03"
+  }
+ ],
+ "previous_lesson_id": "LSN-L2-M07-006",
+ "next_lesson_id": "LSN-L2-M07-008",
+ "content_basis": "book",
+ "source_references": [
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    13,
+    14
+   ],
+   "printed_pages": [
+    5,
+    6
+   ],
+   "locator": "Jantai varisai 4-6",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-PED-001",
+   "source_type": "pedagogical_design",
+   "locator": "Teaching method",
+   "verification_status": "requires_review",
+   "evidence": "pedagogy"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    13
+   ],
+   "printed_pages": [
+    5
+   ],
+   "locator": "Jantai Varisai 04",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    14
+   ],
+   "printed_pages": [
+    6
+   ],
+   "locator": "Jantai Varisai 05",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    14
+   ],
+   "printed_pages": [
+    6
+   ],
+   "locator": "Jantai Varisai 06",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  }
+ ],
+ "verification_status": "partially_verified"
+}

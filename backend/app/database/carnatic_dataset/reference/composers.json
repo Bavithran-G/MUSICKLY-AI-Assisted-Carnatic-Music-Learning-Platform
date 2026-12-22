@@ -1,0 +1,197 @@
+{
+ "composers": [
+  {
+   "id": "COMPOSER-PURANDARA-DASA",
+   "name": "Purandara Dāsa",
+   "period": "c. 1484-1564 (traditional dates)",
+   "language": "Kannada",
+   "role": "Often called the 'Pitāmaha' (grandfather) of Carnatic music; credited with organising the elementary lesson sequence and the Malahari geethams.",
+   "mudra": "Purandara Vittala",
+   "in_book": [
+    "COMP-GEETHAM-03",
+    "COMP-GEETHAM-04"
+   ],
+   "evidence": "Mudra appears in book sahityam (PDF pp.34, 36); biography from established knowledge.",
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      34,
+      36
+     ],
+     "printed_pages": [
+      26,
+      28
+     ],
+     "locator": "Mudra in sahityam",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": "Dates and role",
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "requires_review"
+  },
+  {
+   "id": "COMPOSER-MUTHUSWAMI-DIKSHITAR",
+   "name": "Muthuswāmi Dīkshitar",
+   "period": "1775-1835",
+   "language": "Sanskrit",
+   "role": "One of the Trinity of Carnatic music; composed the nottuswarams (notes) and many kritis.",
+   "mudra": "Guruguha",
+   "in_book": [
+    "COMP-NOTE-01",
+    "COMP-NOTE-02",
+    "COMP-NOTE-03",
+    "COMP-NOTE-04",
+    "COMP-NOTE-05"
+   ],
+   "evidence": "'Guruguha' appears in every Note's sahityam (PDF pp.56-59).",
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      56,
+      59
+     ],
+     "printed_pages": [
+      48,
+      51
+     ],
+     "locator": "Mudra in sahityam",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": "Dates and role",
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "requires_review"
+  },
+  {
+   "id": "COMPOSER-CHINNIKRISHNA-DASAR",
+   "name": "Chinnikrishna Dāsar",
+   "period": "requires_review",
+   "language": "Telugu (sahityam of the Kāmās swarajathi)",
+   "role": "Composer associated with the Kāmās swarajathi 'Sāmbasivāyanavē'.",
+   "mudra": "Chinnikrishna",
+   "in_book": [
+    "COMP-SWARAJATHI-02"
+   ],
+   "evidence": "'chinnikrishnu' appears in Charanam-5 sahityam (PDF p.54).",
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      54
+     ],
+     "printed_pages": [
+      46
+     ],
+     "locator": "Mudra in sahityam",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": "Attribution",
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "requires_review"
+  },
+  {
+   "id": "COMPOSER-TYAGARAJA",
+   "name": "Tyāgarāja",
+   "period": "1767-1847",
+   "language": "Telugu",
+   "role": "One of the Trinity; the book opens 'Sadguru Sri Thyāgarāja Swāmi Thunai' (PDF p.9).",
+   "mudra": "Tyāgarāja",
+   "in_book": [],
+   "evidence": "Invocation only.",
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      9
+     ],
+     "printed_pages": [
+      1
+     ],
+     "locator": "Invocation line",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": "Dates and role",
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "requires_review"
+  },
+  {
+   "id": "COMPOSER-SYAMA-SASTRI",
+   "name": "Syāma Sāstri",
+   "period": "1762-1827",
+   "language": "Telugu",
+   "role": "One of the Trinity; known for swarajathis and kritis.",
+   "mudra": "Syāmakrishna",
+   "in_book": [],
+   "evidence": "Not in the book.",
+   "source_references": [
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": "Dates and role",
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "requires_review"
+  },
+  {
+   "id": "AUTHOR-PANCHAPAKESA-IYER",
+   "name": "A. S. Panchapakesa Iyer",
+   "period": "20th century",
+   "language": "English (book)",
+   "role": "Author of Gānāmrutha Bōdhini; former principal of Rasika Ranjani Sabha Music School, Bharatiya Music College (Mumbai) and Sivan Arts Academy.",
+   "mudra": null,
+   "in_book": [],
+   "evidence": "Title page and foreword.",
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      1,
+      3,
+      7
+     ],
+     "printed_pages": [],
+     "locator": "Title page; foreword; preface",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  }
+ ]
+}

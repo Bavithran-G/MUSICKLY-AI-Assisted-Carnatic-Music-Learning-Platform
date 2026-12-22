@@ -1,0 +1,590 @@
+{
+ "count": 44,
+ "items": [
+  {
+   "item_id": "UNR-001",
+   "category": "notation_print_issue",
+   "entity_id": "COMP-ALANKARA35-04-POORNA",
+   "pdf_pages": [
+    71
+   ],
+   "location": "line 1 first laghu",
+   "printed": "S Ṙ G M P D Ṗ",
+   "note": "Dots printed above R and P in an ascending madhya-sthayi phrase; treated as print specks",
+   "proposed_reading": "S R G M P D P",
+   "dataset_action": "Stored as printed; proposal recorded here.",
+   "status": "requires_review"
+  },
+  {
+   "item_id": "UNR-002",
+   "category": "notation_print_issue",
+   "entity_id": "COMP-ALANKARA35-18-CHANA",
+   "pdf_pages": [
+    75
+   ],
+   "location": "line 4",
+   "printed": "Ṡ . (full stop)",
+   "note": "Full stop where karvai expected",
+   "proposed_reading": "Ṡ ,",
+   "dataset_action": "Stored as printed; proposal recorded here.",
+   "status": "requires_review"
+  },
+  {
+   "item_id": "UNR-003",
+   "category": "notation_print_issue",
+   "entity_id": "COMP-ALANKARA35-22-ADI",
+   "pdf_pages": [
+    76,
+    77
+   ],
+   "location": "line 5 first laghu",
+   "printed": "P S N D",
+   "note": "S printed without tara dot; parallel exercise 17 (Makara) has P Ṡ N D",
+   "proposed_reading": "P Ṡ N D",
+   "dataset_action": "Stored as printed; proposal recorded here.",
+   "status": "requires_review"
+  },
+  {
+   "item_id": "UNR-004",
+   "category": "notation_print_issue",
+   "entity_id": "COMP-ALANKARA35-28-VITHALA",
+   "pdf_pages": [
+    78
+   ],
+   "location": "line 5 last drutam",
+   "printed": "S ,",
+   "note": "Printed without tara dot while preceding drutam is Ṡ ,",
+   "proposed_reading": "Ṡ ,",
+   "dataset_action": "Stored as printed; proposal recorded here.",
+   "status": "requires_review"
+  },
+  {
+   "item_id": "UNR-005",
+   "category": "notation_print_issue",
+   "entity_id": "COMP-ALANKARA35-29-LOYA",
+   "pdf_pages": [
+    78
+   ],
+   "location": "first laghu of every line",
+   "printed": "8 symbols (e.g. S , R , G M P D)",
+   "note": "Misra laghu should hold 7 aksharas (heading: 7+7+2+2=18); second laghu has 7. One comma appears extra",
+   "proposed_reading": "remove one karvai; confirm with teacher",
+   "dataset_action": "Stored as printed; proposal recorded here.",
+   "status": "requires_review"
+  },
+  {
+   "item_id": "UNR-006",
+   "category": "notation_print_issue",
+   "entity_id": "COMP-ALANKARA35-33-RATHA",
+   "pdf_pages": [
+    79
+   ],
+   "location": "bar lines",
+   "printed": "single bars between avartanams",
+   "note": "Each 5-swara group is a full Eka avartanam; printed with | instead of ||",
+   "proposed_reading": "||",
+   "dataset_action": "Stored as printed; proposal recorded here.",
+   "status": "requires_review"
+  },
+  {
+   "item_id": "UNR-007",
+   "category": "notation_print_issue",
+   "entity_id": "COMP-ALANKARA7-04-JHAMPA",
+   "pdf_pages": [
+    24,
+    25
+   ],
+   "location": "anga label over drutam",
+   "printed": "1₂",
+   "note": "Print shows \"1₂\" above the drutam column; angam line says 1 ◡ 0 and total 7+1+2=10",
+   "proposed_reading": "0₂",
+   "dataset_action": "Stored as printed; proposal recorded here.",
+   "status": "requires_review"
+  },
+  {
+   "item_id": "UNR-008",
+   "category": "notation_print_issue",
+   "entity_id": "COMP-ALANKARA7-06-ATA",
+   "pdf_pages": [
+    26
+   ],
+   "location": "anga labels over druta columns",
+   "printed": "1₂ 1₂",
+   "note": "Print shows \"1₂\" above both drutams; angam line says 1 1 0 0",
+   "proposed_reading": "0₂ 0₂",
+   "dataset_action": "Stored as printed; proposal recorded here.",
+   "status": "requires_review"
+  },
+  {
+   "item_id": "UNR-009",
+   "category": "notation_print_issue",
+   "entity_id": "COMP-ALANKARA7-07A-EKA",
+   "pdf_pages": [
+    26,
+    27
+   ],
+   "location": "line 10 last swara",
+   "printed": "S with dot above (tara)",
+   "note": "Descending line ending M G R; a tara S would be a leap; very likely a stray dot",
+   "proposed_reading": "S (madhya)",
+   "dataset_action": "Stored as printed; proposal recorded here.",
+   "status": "requires_review"
+  },
+  {
+   "item_id": "UNR-010",
+   "category": "notation_print_issue",
+   "entity_id": "COMP-BRUGA-01",
+   "pdf_pages": [
+    60
+   ],
+   "location": "line 3 group 2",
+   "printed": "Ṡ N N .",
+   "note": "Full stop printed where a comma (karvai) is expected",
+   "proposed_reading": "Ṡ N N ,",
+   "dataset_action": "Stored as printed; proposal recorded here.",
+   "status": "requires_review"
+  },
+  {
+   "item_id": "UNR-011",
+   "category": "notation_print_issue",
+   "entity_id": "COMP-GEETHAM-05",
+   "pdf_pages": [
+    36,
+    37
+   ],
+   "location": "header avarohanam",
+   "printed": "Ava — first swara printed with tara dot, glyph reads like R",
+   "note": "Avarohanam of Suddha Saveri normally begins at tara S",
+   "proposed_reading": "Ṡ D2 P M1 R2 S",
+   "dataset_action": "Stored as printed; proposal recorded here.",
+   "status": "requires_review"
+  },
+  {
+   "item_id": "UNR-012",
+   "category": "notation_print_issue",
+   "entity_id": "COMP-GEETHAM-05",
+   "pdf_pages": [
+    36,
+    37
+   ],
+   "location": "line 3 first laghu",
+   "printed": "P  P (comma not visible)",
+   "note": "Same line reprinted on p.37 shows P , P; transcribed from p.37",
+   "proposed_reading": "P , P",
+   "dataset_action": "Stored as printed; proposal recorded here.",
+   "status": "requires_review"
+  },
+  {
+   "item_id": "UNR-013",
+   "category": "notation_print_issue",
+   "entity_id": "COMP-GEETHAM-05",
+   "pdf_pages": [
+    36,
+    37
+   ],
+   "location": "sahitya 'sthrapu'",
+   "printed": "sthrapu printed under two swaras (D P)",
+   "note": "Split editorially into two syllables for alignment",
+   "proposed_reading": "sthra pu",
+   "dataset_action": "Stored as printed; proposal recorded here.",
+   "status": "requires_review"
+  },
+  {
+   "item_id": "UNR-014",
+   "category": "notation_print_issue",
+   "entity_id": "COMP-GEETHAM-06",
+   "pdf_pages": [
+    37,
+    38
+   ],
+   "location": "line 6 second avartanam akshara 2",
+   "printed": "Ṡ (gap) Ṡ ,",
+   "note": "Only 3 symbols printed for 4 aksharas; sahitya śee - lā - implies karvai",
+   "proposed_reading": "Ṡ , Ṡ ,",
+   "dataset_action": "Stored as printed; proposal recorded here.",
+   "status": "requires_review"
+  },
+  {
+   "item_id": "UNR-015",
+   "category": "notation_print_issue",
+   "entity_id": "COMP-GEETHAM-06",
+   "pdf_pages": [
+    37,
+    38
+   ],
+   "location": "sahitya 'nchitha'",
+   "printed": "nchitha printed under two swaras (Ṡ D)",
+   "note": "Split editorially into two syllables for alignment (vāñchita)",
+   "proposed_reading": "nchi tha",
+   "dataset_action": "Stored as printed; proposal recorded here.",
+   "status": "requires_review"
+  },
+  {
+   "item_id": "UNR-016",
+   "category": "notation_print_issue",
+   "entity_id": "COMP-GEETHAM-07",
+   "pdf_pages": [
+    38,
+    39
+   ],
+   "location": "line 3 sahitya",
+   "printed": "kama -",
+   "note": "Two syllables printed as one under 2 swaras",
+   "proposed_reading": "ka ma -",
+   "dataset_action": "Stored as printed; proposal recorded here.",
+   "status": "requires_review"
+  },
+  {
+   "item_id": "UNR-017",
+   "category": "notation_print_issue",
+   "entity_id": "COMP-GEETHAM-08",
+   "pdf_pages": [
+    39,
+    40
+   ],
+   "location": "header arohanam",
+   "printed": "Ārō — S1 R1 M1 P D1 Ṡ",
+   "note": "Subscript 1 printed on S; Sa has no variants",
+   "proposed_reading": "S R1 M1 P D1 Ṡ",
+   "dataset_action": "Stored as printed; proposal recorded here.",
+   "status": "requires_review"
+  },
+  {
+   "item_id": "UNR-018",
+   "category": "notation_print_issue",
+   "entity_id": "COMP-GEETHAM-08",
+   "pdf_pages": [
+    39,
+    40
+   ],
+   "location": "line 4 first swara",
+   "printed": "P with dot below (mandra P)",
+   "note": "Phrase P M G R R M; a mandra P before madhya M is an unusual leap; dot may be a print mark",
+   "proposed_reading": "review against a teacher's version",
+   "dataset_action": "Stored as printed; proposal recorded here.",
+   "status": "requires_review"
+  },
+  {
+   "item_id": "UNR-019",
+   "category": "notation_print_issue",
+   "entity_id": "COMP-GEETHAM-12",
+   "pdf_pages": [
+    44,
+    45
+   ],
+   "location": "line 6 (Yuddhamithra)",
+   "printed": "Ṙ , Ṗ Ṁ | , Ṗ | Ṙ Ṗ Ṗ Ṁ",
+   "note": "Tara-sthayi P and M printed with dots above; very high range for vocal singing; confirm against a teacher's version",
+   "proposed_reading": "as printed",
+   "dataset_action": "Stored as printed; proposal recorded here.",
+   "status": "requires_review"
+  },
+  {
+   "item_id": "UNR-020",
+   "category": "notation_print_issue",
+   "entity_id": "COMP-GEETHAM-12",
+   "pdf_pages": [
+    44,
+    45
+   ],
+   "location": "header avarohanam",
+   "printed": "Ṡ N1 P M1 R2 G1 R2 S",
+   "note": "Recorded as printed; some sources give Shree avarohanam with a D phrase (S N P D N P M R G R S)",
+   "proposed_reading": "variant note",
+   "dataset_action": "Stored as printed; proposal recorded here.",
+   "status": "requires_review"
+  },
+  {
+   "item_id": "UNR-021",
+   "category": "notation_print_issue",
+   "entity_id": "COMP-LAKSHANA-GEETHAM-01",
+   "pdf_pages": [
+    47,
+    48,
+    49
+   ],
+   "location": "whole piece",
+   "printed": "madhya sthayi",
+   "note": "Author's note (PDF p.69): composed for instrument / tara sthayi, printed in madhya sthayi for easy singing",
+   "proposed_reading": "store as adapted version",
+   "dataset_action": "Stored as printed; proposal recorded here.",
+   "status": "requires_review"
+  },
+  {
+   "item_id": "UNR-022",
+   "category": "notation_print_issue",
+   "entity_id": "COMP-LAKSHANA-GEETHAM-01",
+   "pdf_pages": [
+    47,
+    48,
+    49
+   ],
+   "location": "last line",
+   "printed": "Ṁ Ġ Ṙ | Ṡ , || , , ||",
+   "note": "Double bar printed after Ṡ , ; earlier identical lines use single bar",
+   "proposed_reading": "Ṁ Ġ Ṙ | Ṡ , | , , ||",
+   "dataset_action": "Stored as printed; proposal recorded here.",
+   "status": "requires_review"
+  },
+  {
+   "item_id": "UNR-023",
+   "category": "notation_print_issue",
+   "entity_id": "COMP-NOTE-01",
+   "pdf_pages": [
+    56
+   ],
+   "location": "avartanam 4",
+   "printed": "double bar after first printed row",
+   "note": "Print shows || after laghu row (M , P M ||); other avartanams use single bar",
+   "proposed_reading": "single bar",
+   "dataset_action": "Stored as printed; proposal recorded here.",
+   "status": "requires_review"
+  },
+  {
+   "item_id": "UNR-024",
+   "category": "notation_print_issue",
+   "entity_id": "COMP-NOTE-02",
+   "pdf_pages": [
+    56,
+    57
+   ],
+   "location": "tala notation",
+   "printed": "3 groups per avartanam, no internal bar",
+   "note": "Rupaka printed as 3 four-slot groups; interpreted as 2 aksharas per group (6 aksharas)",
+   "proposed_reading": "confirm counting convention",
+   "dataset_action": "Stored as printed; proposal recorded here.",
+   "status": "requires_review"
+  },
+  {
+   "item_id": "UNR-025",
+   "category": "notation_print_issue",
+   "entity_id": "COMP-NOTE-04",
+   "pdf_pages": [
+    58,
+    59
+   ],
+   "location": "line 5 group 3",
+   "printed": "N Ṡ N S",
+   "note": "Last S printed without tara dot before Ġ; likely Ṡ",
+   "proposed_reading": "N Ṡ N Ṡ",
+   "dataset_action": "Stored as printed; proposal recorded here.",
+   "status": "requires_review"
+  },
+  {
+   "item_id": "UNR-026",
+   "category": "notation_print_issue",
+   "entity_id": "COMP-NOTE-05",
+   "pdf_pages": [
+    59
+   ],
+   "location": "last avartanam",
+   "printed": "single bar at end",
+   "note": "Ends with | instead of ||",
+   "proposed_reading": "||",
+   "dataset_action": "Stored as printed; proposal recorded here.",
+   "status": "requires_review"
+  },
+  {
+   "item_id": "UNR-027",
+   "category": "notation_print_issue",
+   "entity_id": "COMP-SWARAJATHI-01",
+   "pdf_pages": [
+    49,
+    50,
+    51
+   ],
+   "location": "Charanam-3 avartanam 4 laghu",
+   "printed": "S R G D",
+   "note": "Bilahari arohana skips M; G-D leap printed clearly; confirm",
+   "proposed_reading": "as printed",
+   "dataset_action": "Stored as printed; proposal recorded here.",
+   "status": "requires_review"
+  },
+  {
+   "item_id": "UNR-028",
+   "category": "notation_print_issue",
+   "entity_id": "COMP-SWARAJATHI-02",
+   "pdf_pages": [
+    51,
+    52,
+    53,
+    54
+   ],
+   "location": "Charanam-5 sahitya",
+   "printed": "Khanda gathi syllable layout",
+   "note": "Five-slot syllable alignment approximated from print; sahitya contains mudra 'chinnikrishnu' (Chinnikrishna Dasar)",
+   "proposed_reading": "verify alignment",
+   "dataset_action": "Stored as printed; proposal recorded here.",
+   "status": "requires_review"
+  },
+  {
+   "item_id": "UNR-029",
+   "category": "notation_print_issue",
+   "entity_id": "COMP-SWARAJATHI-02",
+   "pdf_pages": [
+    51,
+    52,
+    53,
+    54
+   ],
+   "location": "Charanam-4 avartanam 4",
+   "printed": "dhiā na mu (3 syllables over 4 slots)",
+   "note": "Hyphen likely missing",
+   "proposed_reading": "dhiā - na mu",
+   "dataset_action": "Stored as printed; proposal recorded here.",
+   "status": "requires_review"
+  },
+  {
+   "item_id": "UNR-030",
+   "category": "notation_print_issue",
+   "entity_id": "COMP-SWARAJATHI-03",
+   "pdf_pages": [
+    54,
+    55
+   ],
+   "location": "end of piece",
+   "printed": "no return marker after Charanam-2",
+   "note": "Earlier sections end with (Rā); last charanam has none printed",
+   "proposed_reading": "return to Pallavi (Rā) presumed",
+   "dataset_action": "Stored as printed; proposal recorded here.",
+   "status": "requires_review"
+  },
+  {
+   "item_id": "UNR-031",
+   "category": "transcription_proofread",
+   "scope": "ALL COMPOSITIONS",
+   "note": "All 100 pieces were transcribed by hand from the page images in one reading pass, with a spot re-check of 4 pieces. No human musician has proofread them.",
+   "dataset_action": "Proofread every piece against the scan (and ideally against a teacher's rendition) and set transcription.human_proofread = true.",
+   "status": "requires_review"
+  },
+  {
+   "item_id": "UNR-032",
+   "category": "terminology_variant",
+   "scope": "CON-TAMIL-SWARA-NAMES",
+   "note": "Book: Ri = Uzhai, Ma = Thuttham. Other Tamil Isai sources: Ri = Thuttham, Ma = Uzhai.",
+   "dataset_action": "Expert decision on the primary mapping; keep the other as a variant.",
+   "status": "requires_review"
+  },
+  {
+   "item_id": "UNR-033",
+   "category": "attribution",
+   "entity_ids": [
+    "COMP-GEETHAM-01",
+    "COMP-GEETHAM-02"
+   ],
+   "note": "Attributed to Purandara Dasa from established knowledge only; the book prints no composer.",
+   "dataset_action": "Confirm with an authoritative source.",
+   "status": "requires_review"
+  },
+  {
+   "item_id": "UNR-034",
+   "category": "attribution",
+   "entity_ids": [
+    "COMP-SWARAJATHI-01",
+    "COMP-SWARAJATHI-03",
+    "COMP-LAKSHANA-GEETHAM-01",
+    "COMP-GEETHAM-05",
+    "COMP-GEETHAM-06",
+    "COMP-GEETHAM-07",
+    "COMP-GEETHAM-08",
+    "COMP-GEETHAM-09",
+    "COMP-GEETHAM-10",
+    "COMP-GEETHAM-11",
+    "COMP-GEETHAM-12",
+    "COMP-GEETHAM-13"
+   ],
+   "note": "No composer printed and none assigned.",
+   "dataset_action": "Research composers; do not guess.",
+   "status": "requires_review"
+  },
+  {
+   "item_id": "UNR-035",
+   "category": "attribution",
+   "scope": "COMP-SWARAJATHI-02",
+   "note": "Composer inferred from the mudra 'chinnikrishnu' in Charanam-5.",
+   "dataset_action": "Confirm Chinnikrishna Dasar attribution and dates.",
+   "status": "requires_review"
+  },
+  {
+   "item_id": "UNR-036",
+   "category": "title",
+   "scope": "COMP-SWARAJATHI-03",
+   "note": "Title 'Rave Memaguva' taken from the opening sahityam as printed; the conventional title may differ.",
+   "dataset_action": "Confirm the piece's commonly used title.",
+   "status": "requires_review"
+  },
+  {
+   "item_id": "UNR-037",
+   "category": "language",
+   "scope": "ALL GEETHAMS/SWARAJATHIS/NOTES",
+   "note": "Sahityam language recorded only where the book states it (Geetham 5: Telugu).",
+   "dataset_action": "Fill language_of_sahitya from an authoritative source.",
+   "status": "requires_review"
+  },
+  {
+   "item_id": "UNR-038",
+   "category": "pronunciation_key",
+   "scope": "reference/notation.json",
+   "note": "Transliteration key (PDF p.31) read from the scan; diacritics approximated.",
+   "dataset_action": "Check against the page.",
+   "status": "requires_review"
+  },
+  {
+   "item_id": "UNR-039",
+   "category": "external_content",
+   "scope": "Levels 4-5, M01, M02, M05, M11 (chakras, katapayadi, janya types), M14 (gamaka), M15",
+   "note": "Content from established knowledge (SRC-EK-001), not from the book.",
+   "dataset_action": "Verify each item against a university syllabus or standard text; upgrade status.",
+   "status": "requires_review"
+  },
+  {
+   "item_id": "UNR-040",
+   "category": "raga_variants",
+   "entity_ids": [
+    "RAGA-SHREE",
+    "RAGA-KAMBOJI",
+    "RAGA-BILAHARI",
+    "RAGA-KAMAS",
+    "RAGA-ANANDA-BHAIRAVI",
+    "RAGA-MOHANA"
+   ],
+   "note": "Anya swaras and alternative scales noted from established knowledge.",
+   "dataset_action": "Verify and decide what the app teaches.",
+   "status": "requires_review"
+  },
+  {
+   "item_id": "UNR-041",
+   "category": "ambiguous_swaras",
+   "entity_ids": [
+    "COMP-GEETHAM-13"
+   ],
+   "note": "Letter D in Bhairavi may be D1 or D2; the notation does not mark which. Stored with both candidates.",
+   "dataset_action": "Mark each D by phrase direction with a teacher's guidance.",
+   "status": "requires_review"
+  },
+  {
+   "item_id": "UNR-042",
+   "category": "audit_correction",
+   "scope": "Phase 1 audit",
+   "note": "The audit said Swarajathi 1 has Charanams 1-5. On full reading it has Charanams 1-3; the 5-charanam piece is Swarajathi 2 (Kāmās).",
+   "dataset_action": "None; corrected in this dataset.",
+   "status": "requires_review"
+  },
+  {
+   "item_id": "UNR-043",
+   "category": "permission",
+   "scope": "SRC-BOOK-001",
+   "note": "Permission to use the book's content was stated by the dataset owner; this build did not see the permission document.",
+   "dataset_action": "Keep the written permission on file.",
+   "status": "requires_review"
+  },
+  {
+   "item_id": "UNR-044",
+   "category": "audio",
+   "scope": "assessments/audio_placeholders.json",
+   "note": "No recordings exist; every audio item is a placeholder.",
+   "dataset_action": "Produce or license recordings.",
+   "status": "requires_review"
+  }
+ ]
+}

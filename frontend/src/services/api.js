@@ -10,3 +10,54 @@ export async function getApiStatus() {
 
   return response.json()
 }
+
+async function fetchJson(path) {
+  const response = await fetch(`${API_BASE_URL}${path}`)
+  if (!response.ok) {
+    let detail = `Request failed (${response.status})`
+    try {
+      const err = await response.json()
+      if (err.detail) detail = err.detail
+    } catch {
+      // ignore non-JSON error bodies
+    }
+    throw new Error(detail)
+  }
+  return response.json()
+}
+
+export function getCurriculum() {
+  return fetchJson('/api/learning/curriculum')
+}
+
+export function getLevel(level) {
+  return fetchJson(`/api/learning/levels/${level}`)
+}
+
+export function getLesson(lessonId) {
+  return fetchJson(`/api/learning/lessons/${encodeURIComponent(lessonId)}`)
+}
+
+export function getCompositions(params = {}) {
+  const query = new URLSearchParams()
+  if (params.kind) query.set('kind', params.kind)
+  if (params.raga_id) query.set('raga_id', params.raga_id)
+  const qs = query.toString()
+  return fetchJson(`/api/learning/compositions${qs ? `?${qs}` : ''}`)
+}
+
+export function getComposition(compositionId) {
+  return fetchJson(`/api/learning/compositions/${encodeURIComponent(compositionId)}`)
+}
+
+export function getAssessment(level) {
+  return fetchJson(`/api/learning/assessments/${level}`)
+}
+
+export function getRagas() {
+  return fetchJson('/api/learning/reference/ragas')
+}
+
+export function getTalas() {
+  return fetchJson('/api/learning/reference/talas')
+}

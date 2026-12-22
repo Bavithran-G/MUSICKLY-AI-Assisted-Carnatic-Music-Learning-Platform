@@ -1,0 +1,260 @@
+{
+ "lesson_id": "LSN-L5-M18-004",
+ "title": "35 talas: Ata and Eka families",
+ "level": 5,
+ "level_key": "advanced",
+ "level_name": "Advanced",
+ "module_id": "M18",
+ "module_title": "Advanced tala and laya",
+ "sequence_number": 102,
+ "sequence_in_module": 4,
+ "learning_objectives": [
+  "Keep each tala of the family with the hand",
+  "Sing its alankāram"
+ ],
+ "prerequisites": [
+  "LSN-L5-M18-003"
+ ],
+ "estimated_duration_minutes": 45,
+ "concepts": [],
+ "concepts_reviewed": [],
+ "theory": [],
+ "practical_exercises": [
+  {
+   "exercise_id": "EX-L5-M18-004-01",
+   "lesson_id": "LSN-L5-M18-004",
+   "title": "35 talas: Ata and Eka families",
+   "exercise_type": "tala_practice",
+   "difficulty": "hard",
+   "instructions": [
+    "For each tala: clap the angas alone, then sing the alankāram in first kāla, then second."
+   ],
+   "composition_ids": [
+    "COMP-ALANKARA35-26-GUPTHA",
+    "COMP-ALANKARA35-27-LEKA",
+    "COMP-ALANKARA35-28-VITHALA",
+    "COMP-ALANKARA35-29-LOYA",
+    "COMP-ALANKARA35-30-DHEERA",
+    "COMP-ALANKARA35-31-TISRA",
+    "COMP-ALANKARA35-32-MANA",
+    "COMP-ALANKARA35-33-RATHA",
+    "COMP-ALANKARA35-34-RAGA",
+    "COMP-ALANKARA35-35-VASU"
+   ],
+   "expected_outcome": "All talas of the family sung with correct counts.",
+   "answer": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      77,
+      79
+     ],
+     "printed_pages": [
+      69,
+      71
+     ],
+     "locator": "35 Alankaras",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  }
+ ],
+ "composition_ids": [
+  "COMP-ALANKARA35-26-GUPTHA",
+  "COMP-ALANKARA35-27-LEKA",
+  "COMP-ALANKARA35-28-VITHALA",
+  "COMP-ALANKARA35-29-LOYA",
+  "COMP-ALANKARA35-30-DHEERA",
+  "COMP-ALANKARA35-31-TISRA",
+  "COMP-ALANKARA35-32-MANA",
+  "COMP-ALANKARA35-33-RATHA",
+  "COMP-ALANKARA35-34-RAGA",
+  "COMP-ALANKARA35-35-VASU"
+ ],
+ "common_mistakes": [
+  "Counting the wrong number of fingers for the laghu of this jathi.",
+  "Speeding up in second and third kāla."
+ ],
+ "revision_points": [
+  "Guptha: Māyāmālavagowla, ārōhanam S R1 G2 M1 P D1 N2 Ṡ / avarōhanam Ṡ N2 D1 P M1 G2 R1 S (book labels; modern: S R1 G3 M1 P D1 N3 Ṡ / Ṡ N3 D1 P M1 G3 R1 S).",
+  "Tala: Tisra jathi Ata = 10 aksharas per āvartanam.",
+  "Leka: Māyāmālavagowla, ārōhanam S R1 G2 M1 P D1 N2 Ṡ / avarōhanam Ṡ N2 D1 P M1 G2 R1 S (book labels; modern: S R1 G3 M1 P D1 N3 Ṡ / Ṡ N3 D1 P M1 G3 R1 S).",
+  "Tala: Chatusra jathi Ata = 12 aksharas per āvartanam.",
+  "Vithala: Māyāmālavagowla, ārōhanam S R1 G2 M1 P D1 N2 Ṡ / avarōhanam Ṡ N2 D1 P M1 G2 R1 S (book labels; modern: S R1 G3 M1 P D1 N3 Ṡ / Ṡ N3 D1 P M1 G3 R1 S).",
+  "Tala: Khanda jathi Ata = 14 aksharas per āvartanam."
+ ],
+ "assessment": {
+  "question_ids": [
+   "Q-L5-M18-004-01",
+   "Q-L5-M18-004-02",
+   "Q-L5-M18-004-03",
+   "Q-L5-M18-004-04",
+   "Q-L5-M18-004-05",
+   "Q-L5-M18-004-06",
+   "Q-L5-M18-004-07",
+   "Q-L5-M18-004-08",
+   "Q-L5-M18-004-09",
+   "Q-L5-M18-004-10",
+   "Q-L5-M18-004-11"
+  ],
+  "pass_mark_percent": 70
+ },
+ "audio_resource_placeholders": [],
+ "previous_lesson_id": "LSN-L5-M18-003",
+ "next_lesson_id": "LSN-L5-M18-005",
+ "content_basis": "book",
+ "source_references": [
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    77,
+    79
+   ],
+   "printed_pages": [
+    69,
+    71
+   ],
+   "locator": "35 Alankaras",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    77
+   ],
+   "printed_pages": [
+    69
+   ],
+   "locator": "Guptha",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    78
+   ],
+   "printed_pages": [
+    70
+   ],
+   "locator": "Leka",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    78
+   ],
+   "printed_pages": [
+    70
+   ],
+   "locator": "Vithala",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    78
+   ],
+   "printed_pages": [
+    70
+   ],
+   "locator": "Loya",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    78,
+    79
+   ],
+   "printed_pages": [
+    70,
+    71
+   ],
+   "locator": "Dheera",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    79
+   ],
+   "printed_pages": [
+    71
+   ],
+   "locator": "Tisra",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    79
+   ],
+   "printed_pages": [
+    71
+   ],
+   "locator": "Mana",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    79
+   ],
+   "printed_pages": [
+    71
+   ],
+   "locator": "Ratha",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    79
+   ],
+   "printed_pages": [
+    71
+   ],
+   "locator": "Raga",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    79
+   ],
+   "printed_pages": [
+    71
+   ],
+   "locator": "Vasu",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  }
+ ],
+ "verification_status": "partially_verified"
+}

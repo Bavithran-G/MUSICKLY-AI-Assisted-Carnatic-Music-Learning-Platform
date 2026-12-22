@@ -1,0 +1,66 @@
+{
+ "access_date": "2026-12-21",
+ "sources": [
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "title": "Gānāmrutha Bōdhini (Sangeetha Bāla Pādam)",
+   "author": "A. S. Panchapakesa Iyer",
+   "publisher": "Gānāmrutha Prachuram, Chennai",
+   "edition": "August 2015 (foreword dated 1953)",
+   "file": "english_book.pdf",
+   "pages": 80,
+   "page_numbering": "Printed page = PDF page - 8 for PDF pp.9-79 (PDF p.9 = printed p.1, p.79 = printed p.71); PDF pp.1-8 and p.80 are unnumbered",
+   "role": "primary, authoritative",
+   "usage_permission": "Permission to use the book's content, tables and notation confirmed by the dataset owner on 2026-12-21 (not independently verified by the build).",
+   "quality": "Image-only scan; no text layer. All notation transcribed manually from page images."
+  },
+  {
+   "source_id": "SRC-BOOK-001-OCR",
+   "source_type": "ocr_text",
+   "title": "Adobe OCR of SRC-BOOK-001",
+   "file": "english_book-ocr.docx",
+   "role": "supplementary (prose only)",
+   "quality": "Unusable for notation: drops all octave dots, misreads tala subscripts, drops table rows and headings. Used only for searchable prose after cross-checking with the scan (front matter, geetham meanings, PDF p.69 note)."
+  },
+  {
+   "source_id": "SRC-PPT-001",
+   "source_type": "uploaded_ppt",
+   "title": "HackSprint.pptx (Music Buddy pitch deck)",
+   "file": "HackSprint.pptx",
+   "slides": 6,
+   "role": "product context only; no musical content",
+   "quality": "Contains unsourced statistics; not cited for any musical fact."
+  },
+  {
+   "source_id": "SRC-DOC-001",
+   "source_type": "uploaded_report",
+   "title": "HACKSPRINT Phase 1 Ideathon Report, Team 15 (Music Buddy)",
+   "file": "HACKSPRINT_Phase1_Ideathon_Report.pdf",
+   "pages": 12,
+   "role": "product context only (stack: Flask, Librosa, compIAM)",
+   "quality": "No musical content."
+  },
+  {
+   "source_id": "SRC-EK-001",
+   "source_type": "established_knowledge",
+   "title": "Established Carnatic music knowledge supplied by the dataset author (language model)",
+   "role": "fills topics absent from the book",
+   "quality": "Not a citation. Every item from this source is marked requires_review until checked against an authoritative external reference (e.g. university syllabus, P. Sambamoorthy's South Indian Music, Music Academy publications)."
+  },
+  {
+   "source_id": "SRC-DERIVED-001",
+   "source_type": "derived_computation",
+   "title": "Values computed by the dataset build scripts",
+   "role": "melakarta swaras (6x6x2 rule), tala akshara totals, swara-label mapping, notation validation",
+   "quality": "Deterministic; inputs documented in tools/ and verification/."
+  },
+  {
+   "source_id": "SRC-PED-001",
+   "source_type": "pedagogical_design",
+   "title": "Pedagogical design by the dataset authors",
+   "role": "lesson sequencing, practice instructions, common mistakes, assessments",
+   "quality": "Teaching advice, not musical fact; marked as such."
+  }
+ ]
+}

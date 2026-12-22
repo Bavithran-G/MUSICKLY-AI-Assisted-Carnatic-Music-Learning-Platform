@@ -1,0 +1,138 @@
+{
+ "name": "MUSICKLY Carnatic Music Dataset",
+ "version": "1.0.0-rc1",
+ "created": "2026-12-21",
+ "language": "en (with romanised Sanskrit/Telugu/Kannada/Tamil terms)",
+ "encoding": "UTF-8",
+ "json_standard": "RFC 8259 (no JSON5)",
+ "primary_source": "SRC-BOOK-001",
+ "schema_dialect": "JSON Schema 2020-12",
+ "stats": {
+  "compositions": {
+   "total": 100,
+   "by_kind": {
+    "sarali_varisai": 14,
+    "jantai_varisai": 9,
+    "dhattu_varisai": 2,
+    "mel_sthayi_varisai": 5,
+    "saptha_tala_alankaram": 8,
+    "geetham": 13,
+    "lakshana_geetham": 1,
+    "swarajathi": 3,
+    "nottuswaram": 5,
+    "bruga_varisai": 5,
+    "suladi_alankaram": 35
+   },
+   "avartanams": 924,
+   "review_items": 30
+  },
+  "lessons": {
+   "total": 109,
+   "by_level": {
+    "1": {
+     "name": "Absolute Beginner",
+     "lessons": 18,
+     "hours": 5.9
+    },
+    "2": {
+     "name": "Beginner",
+     "lessons": 31,
+     "hours": 13.2
+    },
+    "3": {
+     "name": "Intermediate",
+     "lessons": 39,
+     "hours": 21.0
+    },
+    "4": {
+     "name": "Upper Intermediate",
+     "lessons": 10,
+     "hours": 4.3
+    },
+    "5": {
+     "name": "Advanced",
+     "lessons": 11,
+     "hours": 6.7
+    }
+   },
+   "by_basis": {
+    "book": 69,
+    "external": 21,
+    "mixed": 13,
+    "pedagogy": 6
+   },
+   "by_status": {
+    "partially_verified": 82,
+    "requires_review": 27
+   },
+   "exercises": 160,
+   "total_hours": 51.1
+  },
+  "questions": {
+   "total": 464,
+   "by_type": {
+    "arrange": 7,
+    "mcq": 197,
+    "true_false": 9,
+    "conceptual": 16,
+    "match": 5,
+    "listening": 6,
+    "fill_blank": 176,
+    "identify_raga": 8,
+    "singing": 40
+   },
+   "by_status": {
+    "requires_review": 52,
+    "partially_verified": 412
+   }
+  },
+  "concepts": {
+   "total": 72,
+   "by_status": {
+    "partially_verified": 47,
+    "requires_review": 25
+   }
+  },
+  "unresolved": {
+   "total": 44,
+   "by_category": {
+    "notation_print_issue": 30,
+    "transcription_proofread": 1,
+    "terminology_variant": 1,
+    "attribution": 3,
+    "title": 1,
+    "language": 1,
+    "pronunciation_key": 1,
+    "external_content": 1,
+    "raga_variants": 1,
+    "ambiguous_swaras": 1,
+    "audit_correction": 1,
+    "permission": 1,
+    "audio": 1
+   }
+  },
+  "audio_placeholders": 81,
+  "validation": {
+   "errors": 0,
+   "warnings": 4,
+   "json_files": 245,
+   "unique_ids": 1028,
+   "slots": 10503
+  }
+ },
+ "entry_points": {
+  "curriculum": "curriculum/curriculum.json",
+  "compositions": "compositions/index.json",
+  "concepts": "reference/concepts.json",
+  "sources": "sources/sources.json",
+  "validation": "tools/validate.py"
+ },
+ "verification_scale": [
+  "verified_primary",
+  "verified_secondary",
+  "cross_verified",
+  "partially_verified",
+  "requires_review",
+  "unverified"
+ ]
+}

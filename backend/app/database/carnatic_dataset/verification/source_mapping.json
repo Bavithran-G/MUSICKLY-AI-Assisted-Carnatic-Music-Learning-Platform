@@ -1,0 +1,3917 @@
+{
+ "entities": [
+  {
+   "entity_id": "COMP-ALANKARA35-35-VASU",
+   "entity_type": "composition",
+   "pdf_pages": [
+    79
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-ALANKARA35-01-MANI",
+   "entity_type": "composition",
+   "pdf_pages": [
+    70
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-ALANKARA7-07A-EKA",
+   "entity_type": "composition",
+   "pdf_pages": [
+    26,
+    27
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-ALANKARA7-04-JHAMPA",
+   "entity_type": "composition",
+   "pdf_pages": [
+    24,
+    25
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-ALANKARA7-01-DHRUVA",
+   "entity_type": "composition",
+   "pdf_pages": [
+    22,
+    23
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-ALANKARA35-09-UDHEENA",
+   "entity_type": "composition",
+   "pdf_pages": [
+    73
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-ALANKARA35-02-SAMA",
+   "entity_type": "composition",
+   "pdf_pages": [
+    70,
+    71
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-ALANKARA35-30-DHEERA",
+   "entity_type": "composition",
+   "pdf_pages": [
+    78,
+    79
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-ALANKARA35-28-VITHALA",
+   "entity_type": "composition",
+   "pdf_pages": [
+    78
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-ALANKARA35-15-BINDU",
+   "entity_type": "composition",
+   "pdf_pages": [
+    74
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-ALANKARA35-06-SARA",
+   "entity_type": "composition",
+   "pdf_pages": [
+    72
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-ALANKARA35-16-KADAMBA",
+   "entity_type": "composition",
+   "pdf_pages": [
+    75
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-ALANKARA35-14-KULA",
+   "entity_type": "composition",
+   "pdf_pages": [
+    74
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-ALANKARA35-26-GUPTHA",
+   "entity_type": "composition",
+   "pdf_pages": [
+    77
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-ALANKARA35-05-BHUVANA",
+   "entity_type": "composition",
+   "pdf_pages": [
+    71,
+    72
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-ALANKARA35-17-MAKARA",
+   "entity_type": "composition",
+   "pdf_pages": [
+    75
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-ALANKARA35-24-LEELA",
+   "entity_type": "composition",
+   "pdf_pages": [
+    77
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-ALANKARA35-04-POORNA",
+   "entity_type": "composition",
+   "pdf_pages": [
+    71
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-ALANKARA35-10-RAVA",
+   "entity_type": "composition",
+   "pdf_pages": [
+    73
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-ALANKARA35-19-SURA",
+   "entity_type": "composition",
+   "pdf_pages": [
+    75,
+    76
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-ALANKARA35-34-RAGA",
+   "entity_type": "composition",
+   "pdf_pages": [
+    79
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-ALANKARA7-07B-EKA-SANKEERNA",
+   "entity_type": "composition",
+   "pdf_pages": [
+    27
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-ALANKARA7-05-TRIPUTA",
+   "entity_type": "composition",
+   "pdf_pages": [
+    25
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-ALANKARA35-22-ADI",
+   "entity_type": "composition",
+   "pdf_pages": [
+    76,
+    77
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-ALANKARA35-08-UDAYA",
+   "entity_type": "composition",
+   "pdf_pages": [
+    72,
+    73
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-ALANKARA35-32-MANA",
+   "entity_type": "composition",
+   "pdf_pages": [
+    79
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-ALANKARA35-13-RAJA",
+   "entity_type": "composition",
+   "pdf_pages": [
+    74
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-ALANKARA35-21-SANKA",
+   "entity_type": "composition",
+   "pdf_pages": [
+    76
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-ALANKARA35-23-DUSHKARA",
+   "entity_type": "composition",
+   "pdf_pages": [
+    77
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-ALANKARA7-06-ATA",
+   "entity_type": "composition",
+   "pdf_pages": [
+    26
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-ALANKARA7-03-RUPAKA",
+   "entity_type": "composition",
+   "pdf_pages": [
+    24
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-ALANKARA35-07-SAMA",
+   "entity_type": "composition",
+   "pdf_pages": [
+    72
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-ALANKARA35-18-CHANA",
+   "entity_type": "composition",
+   "pdf_pages": [
+    75
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-ALANKARA7-02-MATYA",
+   "entity_type": "composition",
+   "pdf_pages": [
+    23
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-ALANKARA35-33-RATHA",
+   "entity_type": "composition",
+   "pdf_pages": [
+    79
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-ALANKARA35-29-LOYA",
+   "entity_type": "composition",
+   "pdf_pages": [
+    78
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-ALANKARA35-12-PATHTHI",
+   "entity_type": "composition",
+   "pdf_pages": [
+    74
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-ALANKARA35-03-PRAMANA",
+   "entity_type": "composition",
+   "pdf_pages": [
+    71
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-ALANKARA35-25-BOGA",
+   "entity_type": "composition",
+   "pdf_pages": [
+    77
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-ALANKARA35-11-CHAKRA",
+   "entity_type": "composition",
+   "pdf_pages": [
+    73
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-ALANKARA35-31-TISRA",
+   "entity_type": "composition",
+   "pdf_pages": [
+    79
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-ALANKARA35-27-LEKA",
+   "entity_type": "composition",
+   "pdf_pages": [
+    78
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-ALANKARA35-20-KARA",
+   "entity_type": "composition",
+   "pdf_pages": [
+    76
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-NOTE-05",
+   "entity_type": "composition",
+   "pdf_pages": [
+    59
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-NOTE-01",
+   "entity_type": "composition",
+   "pdf_pages": [
+    56
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-NOTE-02",
+   "entity_type": "composition",
+   "pdf_pages": [
+    56,
+    57
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-NOTE-04",
+   "entity_type": "composition",
+   "pdf_pages": [
+    58,
+    59
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-NOTE-03",
+   "entity_type": "composition",
+   "pdf_pages": [
+    58
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-JANTAI-02",
+   "entity_type": "composition",
+   "pdf_pages": [
+    12
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-SARALI-06",
+   "entity_type": "composition",
+   "pdf_pages": [
+    10
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-BRUGA-05",
+   "entity_type": "composition",
+   "pdf_pages": [
+    63
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-JANTAI-03",
+   "entity_type": "composition",
+   "pdf_pages": [
+    13
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-JANTAI-05",
+   "entity_type": "composition",
+   "pdf_pages": [
+    14
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-JANTAI-06",
+   "entity_type": "composition",
+   "pdf_pages": [
+    14
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-JANTAI-07",
+   "entity_type": "composition",
+   "pdf_pages": [
+    15
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-DHATTU-02",
+   "entity_type": "composition",
+   "pdf_pages": [
+    18
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-SARALI-14",
+   "entity_type": "composition",
+   "pdf_pages": [
+    11
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-SARALI-12",
+   "entity_type": "composition",
+   "pdf_pages": [
+    11
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-JANTAI-04",
+   "entity_type": "composition",
+   "pdf_pages": [
+    13
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-SARALI-13",
+   "entity_type": "composition",
+   "pdf_pages": [
+    11
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-MELSTHAYI-05",
+   "entity_type": "composition",
+   "pdf_pages": [
+    20
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-SARALI-08",
+   "entity_type": "composition",
+   "pdf_pages": [
+    10
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-DHATTU-01",
+   "entity_type": "composition",
+   "pdf_pages": [
+    17
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-SARALI-09",
+   "entity_type": "composition",
+   "pdf_pages": [
+    10
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-MELSTHAYI-04",
+   "entity_type": "composition",
+   "pdf_pages": [
+    20
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-MELSTHAYI-03",
+   "entity_type": "composition",
+   "pdf_pages": [
+    19
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-SARALI-11",
+   "entity_type": "composition",
+   "pdf_pages": [
+    11
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-SARALI-05",
+   "entity_type": "composition",
+   "pdf_pages": [
+    10
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-BRUGA-01",
+   "entity_type": "composition",
+   "pdf_pages": [
+    60
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-SARALI-10",
+   "entity_type": "composition",
+   "pdf_pages": [
+    11
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-BRUGA-04",
+   "entity_type": "composition",
+   "pdf_pages": [
+    61,
+    62
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-SARALI-03",
+   "entity_type": "composition",
+   "pdf_pages": [
+    9
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-SARALI-01",
+   "entity_type": "composition",
+   "pdf_pages": [
+    9
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-JANTAI-08",
+   "entity_type": "composition",
+   "pdf_pages": [
+    15
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-SARALI-04",
+   "entity_type": "composition",
+   "pdf_pages": [
+    9
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-SARALI-07",
+   "entity_type": "composition",
+   "pdf_pages": [
+    10
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-BRUGA-03",
+   "entity_type": "composition",
+   "pdf_pages": [
+    60,
+    61
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-SARALI-02",
+   "entity_type": "composition",
+   "pdf_pages": [
+    9
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-BRUGA-02",
+   "entity_type": "composition",
+   "pdf_pages": [
+    60
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-MELSTHAYI-01",
+   "entity_type": "composition",
+   "pdf_pages": [
+    19
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-JANTAI-01",
+   "entity_type": "composition",
+   "pdf_pages": [
+    12
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-MELSTHAYI-02",
+   "entity_type": "composition",
+   "pdf_pages": [
+    19
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-JANTAI-09",
+   "entity_type": "composition",
+   "pdf_pages": [
+    16
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-SWARAJATHI-02",
+   "entity_type": "composition",
+   "pdf_pages": [
+    51,
+    52,
+    53,
+    54
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-SWARAJATHI-01",
+   "entity_type": "composition",
+   "pdf_pages": [
+    49,
+    50,
+    51
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-SWARAJATHI-03",
+   "entity_type": "composition",
+   "pdf_pages": [
+    54,
+    55
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-GEETHAM-09",
+   "entity_type": "composition",
+   "pdf_pages": [
+    40,
+    41
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-GEETHAM-01",
+   "entity_type": "composition",
+   "pdf_pages": [
+    32
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-GEETHAM-11",
+   "entity_type": "composition",
+   "pdf_pages": [
+    42,
+    43,
+    44
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-GEETHAM-05",
+   "entity_type": "composition",
+   "pdf_pages": [
+    36,
+    37
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-GEETHAM-04",
+   "entity_type": "composition",
+   "pdf_pages": [
+    35,
+    36
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-GEETHAM-12",
+   "entity_type": "composition",
+   "pdf_pages": [
+    44,
+    45
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-GEETHAM-07",
+   "entity_type": "composition",
+   "pdf_pages": [
+    38,
+    39
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-GEETHAM-03",
+   "entity_type": "composition",
+   "pdf_pages": [
+    34
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-GEETHAM-08",
+   "entity_type": "composition",
+   "pdf_pages": [
+    39,
+    40
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-LAKSHANA-GEETHAM-01",
+   "entity_type": "composition",
+   "pdf_pages": [
+    47,
+    48,
+    49
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-GEETHAM-13",
+   "entity_type": "composition",
+   "pdf_pages": [
+    46
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-GEETHAM-02",
+   "entity_type": "composition",
+   "pdf_pages": [
+    33
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-GEETHAM-06",
+   "entity_type": "composition",
+   "pdf_pages": [
+    37,
+    38
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-GEETHAM-10",
+   "entity_type": "composition",
+   "pdf_pages": [
+    41,
+    42
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "LSN-L2-M09-003",
+   "entity_type": "lesson",
+   "pdf_pages": [
+    21,
+    22
+   ],
+   "evidence": [
+    "book_page",
+    "pedagogy"
+   ]
+  },
+  {
+   "entity_id": "LSN-L2-M06-001",
+   "entity_type": "lesson",
+   "pdf_pages": [
+    29
+   ],
+   "evidence": [
+    "book_page",
+    "pedagogy"
+   ]
+  },
+  {
+   "entity_id": "LSN-L2-M10-002",
+   "entity_type": "lesson",
+   "pdf_pages": [
+    23,
+    27
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "LSN-L2-M10-007",
+   "entity_type": "lesson",
+   "pdf_pages": [
+    26,
+    27
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "LSN-L2-M07-003",
+   "entity_type": "lesson",
+   "pdf_pages": [
+    10
+   ],
+   "evidence": [
+    "book_page",
+    "pedagogy"
+   ]
+  },
+  {
+   "entity_id": "LSN-L2-M07-014",
+   "entity_type": "lesson",
+   "pdf_pages": [],
+   "evidence": [
+    "established_knowledge",
+    "pedagogy"
+   ]
+  },
+  {
+   "entity_id": "LSN-L2-M10-005",
+   "entity_type": "lesson",
+   "pdf_pages": [
+    25,
+    27
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "LSN-L2-M07-004",
+   "entity_type": "lesson",
+   "pdf_pages": [
+    11
+   ],
+   "evidence": [
+    "book_page",
+    "pedagogy"
+   ]
+  },
+  {
+   "entity_id": "LSN-L2-M07-011",
+   "entity_type": "lesson",
+   "pdf_pages": [
+    19,
+    20
+   ],
+   "evidence": [
+    "book_page",
+    "established_knowledge",
+    "pedagogy"
+   ]
+  },
+  {
+   "entity_id": "LSN-L2-M06-003",
+   "entity_type": "lesson",
+   "pdf_pages": [
+    28,
+    29,
+    30,
+    32
+   ],
+   "evidence": [
+    "book_page",
+    "computed"
+   ]
+  },
+  {
+   "entity_id": "LSN-L2-M06-004",
+   "entity_type": "lesson",
+   "pdf_pages": [
+    8,
+    9
+   ],
+   "evidence": [
+    "book_page",
+    "computed",
+    "pedagogy"
+   ]
+  },
+  {
+   "entity_id": "LSN-L2-M10-001",
+   "entity_type": "lesson",
+   "pdf_pages": [
+    22,
+    23,
+    27
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "LSN-L2-M07-012",
+   "entity_type": "lesson",
+   "pdf_pages": [
+    19
+   ],
+   "evidence": [
+    "book_page",
+    "pedagogy"
+   ]
+  },
+  {
+   "entity_id": "LSN-L2-M07-010",
+   "entity_type": "lesson",
+   "pdf_pages": [
+    17,
+    18
+   ],
+   "evidence": [
+    "book_page",
+    "pedagogy"
+   ]
+  },
+  {
+   "entity_id": "LSN-L2-M10-003",
+   "entity_type": "lesson",
+   "pdf_pages": [
+    24,
+    27
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "LSN-L2-M07-008",
+   "entity_type": "lesson",
+   "pdf_pages": [
+    15,
+    16
+   ],
+   "evidence": [
+    "book_page",
+    "pedagogy"
+   ]
+  },
+  {
+   "entity_id": "LSN-L2-M10-004",
+   "entity_type": "lesson",
+   "pdf_pages": [
+    24,
+    25,
+    27
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "LSN-L2-M07-007",
+   "entity_type": "lesson",
+   "pdf_pages": [
+    13,
+    14
+   ],
+   "evidence": [
+    "book_page",
+    "pedagogy"
+   ]
+  },
+  {
+   "entity_id": "LSN-L2-M07-006",
+   "entity_type": "lesson",
+   "pdf_pages": [
+    12,
+    13
+   ],
+   "evidence": [
+    "book_page",
+    "pedagogy"
+   ]
+  },
+  {
+   "entity_id": "LSN-L2-M06-002",
+   "entity_type": "lesson",
+   "pdf_pages": [
+    29,
+    30
+   ],
+   "evidence": [
+    "book_page",
+    "pedagogy"
+   ]
+  },
+  {
+   "entity_id": "LSN-L2-M07-013",
+   "entity_type": "lesson",
+   "pdf_pages": [
+    20
+   ],
+   "evidence": [
+    "book_page",
+    "pedagogy"
+   ]
+  },
+  {
+   "entity_id": "LSN-L2-M10-006",
+   "entity_type": "lesson",
+   "pdf_pages": [
+    26,
+    27
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "LSN-L2-M08-002",
+   "entity_type": "lesson",
+   "pdf_pages": [
+    12,
+    16
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "LSN-L2-M07-005",
+   "entity_type": "lesson",
+   "pdf_pages": [
+    12,
+    16
+   ],
+   "evidence": [
+    "book_page",
+    "established_knowledge",
+    "pedagogy"
+   ]
+  },
+  {
+   "entity_id": "LSN-L2-M07-009",
+   "entity_type": "lesson",
+   "pdf_pages": [
+    17,
+    18
+   ],
+   "evidence": [
+    "book_page",
+    "pedagogy"
+   ]
+  },
+  {
+   "entity_id": "LSN-L2-M09-002",
+   "entity_type": "lesson",
+   "pdf_pages": [
+    21,
+    22
+   ],
+   "evidence": [
+    "book_page",
+    "pedagogy"
+   ]
+  },
+  {
+   "entity_id": "LSN-L2-M07-002",
+   "entity_type": "lesson",
+   "pdf_pages": [
+    9
+   ],
+   "evidence": [
+    "book_page",
+    "pedagogy"
+   ]
+  },
+  {
+   "entity_id": "LSN-L2-M07-001",
+   "entity_type": "lesson",
+   "pdf_pages": [
+    9,
+    10,
+    11,
+    12,
+    17,
+    19,
+    60
+   ],
+   "evidence": [
+    "book_page",
+    "pedagogy"
+   ]
+  },
+  {
+   "entity_id": "LSN-L2-M09-001",
+   "entity_type": "lesson",
+   "pdf_pages": [
+    21,
+    75
+   ],
+   "evidence": [
+    "book_page",
+    "pedagogy"
+   ]
+  },
+  {
+   "entity_id": "LSN-L2-M09-004",
+   "entity_type": "lesson",
+   "pdf_pages": [
+    22
+   ],
+   "evidence": [
+    "book_page",
+    "pedagogy"
+   ]
+  },
+  {
+   "entity_id": "LSN-L2-M08-001",
+   "entity_type": "lesson",
+   "pdf_pages": [
+    12,
+    16
+   ],
+   "evidence": [
+    "book_page",
+    "pedagogy"
+   ]
+  },
+  {
+   "entity_id": "LSN-L1-M02-002",
+   "entity_type": "lesson",
+   "pdf_pages": [
+    80
+   ],
+   "evidence": [
+    "book_page",
+    "established_knowledge",
+    "pedagogy"
+   ]
+  },
+  {
+   "entity_id": "LSN-L1-M04-003",
+   "entity_type": "lesson",
+   "pdf_pages": [
+    9,
+    21,
+    40,
+    42
+   ],
+   "evidence": [
+    "book_page",
+    "pedagogy"
+   ]
+  },
+  {
+   "entity_id": "LSN-L1-M02-004",
+   "entity_type": "lesson",
+   "pdf_pages": [
+    28
+   ],
+   "evidence": [
+    "book_page",
+    "pedagogy"
+   ]
+  },
+  {
+   "entity_id": "LSN-L1-M02-003",
+   "entity_type": "lesson",
+   "pdf_pages": [
+    9,
+    28
+   ],
+   "evidence": [
+    "book_page",
+    "established_knowledge",
+    "pedagogy"
+   ]
+  },
+  {
+   "entity_id": "LSN-L1-M02-001",
+   "entity_type": "lesson",
+   "pdf_pages": [
+    28,
+    29
+   ],
+   "evidence": [
+    "book_page",
+    "established_knowledge",
+    "pedagogy"
+   ]
+  },
+  {
+   "entity_id": "LSN-L1-M01-003",
+   "entity_type": "lesson",
+   "pdf_pages": [
+    80
+   ],
+   "evidence": [
+    "book_page",
+    "established_knowledge",
+    "pedagogy"
+   ]
+  },
+  {
+   "entity_id": "LSN-L1-M05-003",
+   "entity_type": "lesson",
+   "pdf_pages": [],
+   "evidence": [
+    "pedagogy"
+   ]
+  },
+  {
+   "entity_id": "LSN-L1-M04-004",
+   "entity_type": "lesson",
+   "pdf_pages": [
+    9
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "LSN-L1-M02-005",
+   "entity_type": "lesson",
+   "pdf_pages": [],
+   "evidence": [
+    "pedagogy"
+   ]
+  },
+  {
+   "entity_id": "LSN-L1-M03-001",
+   "entity_type": "lesson",
+   "pdf_pages": [
+    9,
+    31
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "LSN-L1-M04-002",
+   "entity_type": "lesson",
+   "pdf_pages": [
+    21,
+    22
+   ],
+   "evidence": [
+    "book_page",
+    "pedagogy"
+   ]
+  },
+  {
+   "entity_id": "LSN-L1-M04-001",
+   "entity_type": "lesson",
+   "pdf_pages": [
+    21,
+    22,
+    31
+   ],
+   "evidence": [
+    "book_page",
+    "pedagogy"
+   ]
+  },
+  {
+   "entity_id": "LSN-L1-M05-001",
+   "entity_type": "lesson",
+   "pdf_pages": [
+    63
+   ],
+   "evidence": [
+    "book_page",
+    "established_knowledge",
+    "pedagogy"
+   ]
+  },
+  {
+   "entity_id": "LSN-L1-M01-001",
+   "entity_type": "lesson",
+   "pdf_pages": [
+    3,
+    4,
+    7,
+    9
+   ],
+   "evidence": [
+    "book_page",
+    "established_knowledge",
+    "pedagogy"
+   ]
+  },
+  {
+   "entity_id": "LSN-L1-M01-002",
+   "entity_type": "lesson",
+   "pdf_pages": [
+    4,
+    6
+   ],
+   "evidence": [
+    "book_page",
+    "established_knowledge",
+    "pedagogy"
+   ]
+  },
+  {
+   "entity_id": "LSN-L1-M05-002",
+   "entity_type": "lesson",
+   "pdf_pages": [],
+   "evidence": [
+    "pedagogy"
+   ]
+  },
+  {
+   "entity_id": "LSN-L1-M03-002",
+   "entity_type": "lesson",
+   "pdf_pages": [
+    11,
+    31
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "LSN-L1-M03-003",
+   "entity_type": "lesson",
+   "pdf_pages": [
+    9
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "LSN-L4-M16-003",
+   "entity_type": "lesson",
+   "pdf_pages": [],
+   "evidence": [
+    "established_knowledge",
+    "pedagogy"
+   ]
+  },
+  {
+   "entity_id": "LSN-L4-M17-003",
+   "entity_type": "lesson",
+   "pdf_pages": [
+    37
+   ],
+   "evidence": [
+    "book_page",
+    "established_knowledge",
+    "pedagogy"
+   ]
+  },
+  {
+   "entity_id": "LSN-L4-M16-005",
+   "entity_type": "lesson",
+   "pdf_pages": [],
+   "evidence": [
+    "pedagogy"
+   ]
+  },
+  {
+   "entity_id": "LSN-L4-M16-001",
+   "entity_type": "lesson",
+   "pdf_pages": [],
+   "evidence": [
+    "established_knowledge",
+    "pedagogy"
+   ]
+  },
+  {
+   "entity_id": "LSN-L4-M17-002",
+   "entity_type": "lesson",
+   "pdf_pages": [
+    37,
+    38
+   ],
+   "evidence": [
+    "book_page",
+    "established_knowledge",
+    "pedagogy"
+   ]
+  },
+  {
+   "entity_id": "LSN-L4-M16-002",
+   "entity_type": "lesson",
+   "pdf_pages": [],
+   "evidence": [
+    "established_knowledge",
+    "pedagogy"
+   ]
+  },
+  {
+   "entity_id": "LSN-L4-M16-004",
+   "entity_type": "lesson",
+   "pdf_pages": [
+    68
+   ],
+   "evidence": [
+    "book_page",
+    "pedagogy"
+   ]
+  },
+  {
+   "entity_id": "LSN-L4-M17-001",
+   "entity_type": "lesson",
+   "pdf_pages": [],
+   "evidence": [
+    "established_knowledge",
+    "pedagogy"
+   ]
+  },
+  {
+   "entity_id": "LSN-L4-M17-005",
+   "entity_type": "lesson",
+   "pdf_pages": [],
+   "evidence": [
+    "pedagogy"
+   ]
+  },
+  {
+   "entity_id": "LSN-L4-M17-004",
+   "entity_type": "lesson",
+   "pdf_pages": [],
+   "evidence": [
+    "established_knowledge",
+    "pedagogy"
+   ]
+  },
+  {
+   "entity_id": "LSN-L5-M18-005",
+   "entity_type": "lesson",
+   "pdf_pages": [
+    53,
+    58,
+    59
+   ],
+   "evidence": [
+    "book_page",
+    "established_knowledge"
+   ]
+  },
+  {
+   "entity_id": "LSN-L5-M18-002",
+   "entity_type": "lesson",
+   "pdf_pages": [
+    72,
+    73,
+    74
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "LSN-L5-M19-006",
+   "entity_type": "lesson",
+   "pdf_pages": [],
+   "evidence": [
+    "pedagogy"
+   ]
+  },
+  {
+   "entity_id": "LSN-L5-M18-003",
+   "entity_type": "lesson",
+   "pdf_pages": [
+    75,
+    76,
+    77
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "LSN-L5-M19-003",
+   "entity_type": "lesson",
+   "pdf_pages": [],
+   "evidence": [
+    "established_knowledge",
+    "pedagogy"
+   ]
+  },
+  {
+   "entity_id": "LSN-L5-M19-002",
+   "entity_type": "lesson",
+   "pdf_pages": [],
+   "evidence": [
+    "established_knowledge",
+    "pedagogy"
+   ]
+  },
+  {
+   "entity_id": "LSN-L5-M19-001",
+   "entity_type": "lesson",
+   "pdf_pages": [],
+   "evidence": [
+    "established_knowledge",
+    "pedagogy"
+   ]
+  },
+  {
+   "entity_id": "LSN-L5-M18-004",
+   "entity_type": "lesson",
+   "pdf_pages": [
+    77,
+    78,
+    79
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "LSN-L5-M19-004",
+   "entity_type": "lesson",
+   "pdf_pages": [
+    32,
+    39
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "LSN-L5-M19-005",
+   "entity_type": "lesson",
+   "pdf_pages": [],
+   "evidence": [
+    "established_knowledge",
+    "pedagogy"
+   ]
+  },
+  {
+   "entity_id": "LSN-L5-M18-001",
+   "entity_type": "lesson",
+   "pdf_pages": [
+    70,
+    71,
+    72,
+    79
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "LSN-L3-M12-014",
+   "entity_type": "lesson",
+   "pdf_pages": [
+    46,
+    64,
+    68
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "LSN-L3-M13-003",
+   "entity_type": "lesson",
+   "pdf_pages": [
+    51,
+    52,
+    53,
+    54,
+    58,
+    59
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "LSN-L3-M13-005",
+   "entity_type": "lesson",
+   "pdf_pages": [],
+   "evidence": [
+    "established_knowledge",
+    "pedagogy"
+   ]
+  },
+  {
+   "entity_id": "LSN-L3-M11-004",
+   "entity_type": "lesson",
+   "pdf_pages": [
+    8
+   ],
+   "evidence": [
+    "book_page",
+    "computed",
+    "pedagogy"
+   ]
+  },
+  {
+   "entity_id": "LSN-L3-M12-007",
+   "entity_type": "lesson",
+   "pdf_pages": [
+    37,
+    38,
+    64,
+    68
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "LSN-L3-M13-008",
+   "entity_type": "lesson",
+   "pdf_pages": [
+    58,
+    59
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "LSN-L3-M12-004",
+   "entity_type": "lesson",
+   "pdf_pages": [
+    34,
+    64,
+    68
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "LSN-L3-M15-002",
+   "entity_type": "lesson",
+   "pdf_pages": [],
+   "evidence": [
+    "established_knowledge",
+    "pedagogy"
+   ]
+  },
+  {
+   "entity_id": "LSN-L3-M12-010",
+   "entity_type": "lesson",
+   "pdf_pages": [
+    40,
+    41,
+    64,
+    68
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "LSN-L3-M13-004",
+   "entity_type": "lesson",
+   "pdf_pages": [
+    54,
+    55
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "LSN-L3-M11-006",
+   "entity_type": "lesson",
+   "pdf_pages": [],
+   "evidence": [
+    "established_knowledge",
+    "pedagogy"
+   ]
+  },
+  {
+   "entity_id": "LSN-L3-M14-003",
+   "entity_type": "lesson",
+   "pdf_pages": [
+    60,
+    63
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "LSN-L3-M12-013",
+   "entity_type": "lesson",
+   "pdf_pages": [
+    44,
+    45,
+    64,
+    68
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "LSN-L3-M11-002",
+   "entity_type": "lesson",
+   "pdf_pages": [
+    30,
+    32
+   ],
+   "evidence": [
+    "book_page",
+    "pedagogy"
+   ]
+  },
+  {
+   "entity_id": "LSN-L3-M13-009",
+   "entity_type": "lesson",
+   "pdf_pages": [
+    59
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "LSN-L3-M15-003",
+   "entity_type": "lesson",
+   "pdf_pages": [],
+   "evidence": [
+    "pedagogy"
+   ]
+  },
+  {
+   "entity_id": "LSN-L3-M13-007",
+   "entity_type": "lesson",
+   "pdf_pages": [
+    56,
+    57
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "LSN-L3-M12-001",
+   "entity_type": "lesson",
+   "pdf_pages": [
+    31,
+    32,
+    34,
+    36,
+    49,
+    54,
+    56
+   ],
+   "evidence": [
+    "book_page",
+    "established_knowledge",
+    "pedagogy"
+   ]
+  },
+  {
+   "entity_id": "LSN-L3-M11-001",
+   "entity_type": "lesson",
+   "pdf_pages": [
+    30
+   ],
+   "evidence": [
+    "book_page",
+    "established_knowledge",
+    "pedagogy"
+   ]
+  },
+  {
+   "entity_id": "LSN-L3-M15-004",
+   "entity_type": "lesson",
+   "pdf_pages": [],
+   "evidence": [
+    "pedagogy"
+   ]
+  },
+  {
+   "entity_id": "LSN-L3-M12-002",
+   "entity_type": "lesson",
+   "pdf_pages": [
+    32,
+    64,
+    68
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "LSN-L3-M12-012",
+   "entity_type": "lesson",
+   "pdf_pages": [
+    42,
+    43,
+    44,
+    64,
+    68
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "LSN-L3-M13-001",
+   "entity_type": "lesson",
+   "pdf_pages": [
+    49,
+    50,
+    53,
+    54,
+    55
+   ],
+   "evidence": [
+    "book_page",
+    "established_knowledge",
+    "pedagogy"
+   ]
+  },
+  {
+   "entity_id": "LSN-L3-M14-002",
+   "entity_type": "lesson",
+   "pdf_pages": [],
+   "evidence": [
+    "established_knowledge",
+    "pedagogy"
+   ]
+  },
+  {
+   "entity_id": "LSN-L3-M12-005",
+   "entity_type": "lesson",
+   "pdf_pages": [
+    35,
+    36,
+    64,
+    68
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "LSN-L3-M11-005",
+   "entity_type": "lesson",
+   "pdf_pages": [],
+   "evidence": [
+    "established_knowledge",
+    "pedagogy"
+   ]
+  },
+  {
+   "entity_id": "LSN-L3-M13-006",
+   "entity_type": "lesson",
+   "pdf_pages": [
+    56,
+    59
+   ],
+   "evidence": [
+    "book_page",
+    "established_knowledge",
+    "pedagogy"
+   ]
+  },
+  {
+   "entity_id": "LSN-L3-M12-009",
+   "entity_type": "lesson",
+   "pdf_pages": [
+    39,
+    40,
+    64,
+    68
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "LSN-L3-M11-007",
+   "entity_type": "lesson",
+   "pdf_pages": [
+    32,
+    39
+   ],
+   "evidence": [
+    "book_page",
+    "established_knowledge",
+    "pedagogy"
+   ]
+  },
+  {
+   "entity_id": "LSN-L3-M14-001",
+   "entity_type": "lesson",
+   "pdf_pages": [
+    60,
+    63
+   ],
+   "evidence": [
+    "book_page",
+    "established_knowledge",
+    "pedagogy"
+   ]
+  },
+  {
+   "entity_id": "LSN-L3-M12-008",
+   "entity_type": "lesson",
+   "pdf_pages": [
+    38,
+    39,
+    64,
+    68
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "LSN-L3-M12-006",
+   "entity_type": "lesson",
+   "pdf_pages": [
+    36,
+    37,
+    64,
+    68
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "LSN-L3-M14-004",
+   "entity_type": "lesson",
+   "pdf_pages": [
+    60,
+    61,
+    62,
+    63
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "LSN-L3-M11-003",
+   "entity_type": "lesson",
+   "pdf_pages": [
+    32,
+    38
+   ],
+   "evidence": [
+    "book_page",
+    "pedagogy"
+   ]
+  },
+  {
+   "entity_id": "LSN-L3-M13-002",
+   "entity_type": "lesson",
+   "pdf_pages": [
+    49,
+    50,
+    51
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "LSN-L3-M12-015",
+   "entity_type": "lesson",
+   "pdf_pages": [
+    47,
+    48,
+    49,
+    69
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "LSN-L3-M12-003",
+   "entity_type": "lesson",
+   "pdf_pages": [
+    33,
+    64,
+    68
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "LSN-L3-M12-011",
+   "entity_type": "lesson",
+   "pdf_pages": [
+    41,
+    42,
+    64,
+    68
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "LSN-L3-M15-001",
+   "entity_type": "lesson",
+   "pdf_pages": [],
+   "evidence": [
+    "established_knowledge",
+    "pedagogy"
+   ]
+  },
+  {
+   "entity_id": "CON-CARNATIC-MUSIC",
+   "entity_type": "concept",
+   "pdf_pages": [
+    3,
+    4
+   ],
+   "evidence": [
+    "book_page",
+    "established_knowledge"
+   ]
+  },
+  {
+   "entity_id": "CON-ABHYASA-GANAM",
+   "entity_type": "concept",
+   "pdf_pages": [
+    4,
+    7
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "CON-SABHA-GANAM",
+   "entity_type": "concept",
+   "pdf_pages": [],
+   "evidence": [
+    "established_knowledge"
+   ]
+  },
+  {
+   "entity_id": "CON-ORAL-TRADITION",
+   "entity_type": "concept",
+   "pdf_pages": [
+    4,
+    6
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "CON-NADA",
+   "entity_type": "concept",
+   "pdf_pages": [],
+   "evidence": [
+    "established_knowledge"
+   ]
+  },
+  {
+   "entity_id": "CON-SHRUTI",
+   "entity_type": "concept",
+   "pdf_pages": [
+    28
+   ],
+   "evidence": [
+    "book_page",
+    "established_knowledge"
+   ]
+  },
+  {
+   "entity_id": "CON-SA-MOVABLE",
+   "entity_type": "concept",
+   "pdf_pages": [
+    28,
+    29
+   ],
+   "evidence": [
+    "book_page",
+    "established_knowledge"
+   ]
+  },
+  {
+   "entity_id": "CON-TAMBURA",
+   "entity_type": "concept",
+   "pdf_pages": [
+    80
+   ],
+   "evidence": [
+    "book_page",
+    "established_knowledge"
+   ]
+  },
+  {
+   "entity_id": "CON-SWARA",
+   "entity_type": "concept",
+   "pdf_pages": [
+    28
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "CON-SAPTA-SWARAS",
+   "entity_type": "concept",
+   "pdf_pages": [
+    28
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "CON-TAMIL-SWARA-NAMES",
+   "entity_type": "concept",
+   "pdf_pages": [
+    28
+   ],
+   "evidence": [
+    "book_page",
+    "established_knowledge"
+   ]
+  },
+  {
+   "entity_id": "CON-PRAKRITI-VIKRITI",
+   "entity_type": "concept",
+   "pdf_pages": [
+    28
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "CON-STHAYI",
+   "entity_type": "concept",
+   "pdf_pages": [
+    31
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "CON-NOTATION-SYMBOLS",
+   "entity_type": "concept",
+   "pdf_pages": [
+    31
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "CON-AKSHARA",
+   "entity_type": "concept",
+   "pdf_pages": [
+    21
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "CON-TALA",
+   "entity_type": "concept",
+   "pdf_pages": [
+    21,
+    22
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "CON-AVARTANAM",
+   "entity_type": "concept",
+   "pdf_pages": [
+    31
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "CON-ADI-TALA",
+   "entity_type": "concept",
+   "pdf_pages": [
+    9,
+    21,
+    40,
+    42
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "CON-KALA",
+   "entity_type": "concept",
+   "pdf_pages": [
+    12,
+    16
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "CON-SWARA-STHANA",
+   "entity_type": "concept",
+   "pdf_pages": [
+    29
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "CON-16-SWARA-NAMES",
+   "entity_type": "concept",
+   "pdf_pages": [
+    29,
+    30
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "CON-NOTATION-SCHEMES",
+   "entity_type": "concept",
+   "pdf_pages": [
+    29,
+    30
+   ],
+   "evidence": [
+    "book_page",
+    "computed"
+   ]
+  },
+  {
+   "entity_id": "CON-KOMAL-TEEVRA",
+   "entity_type": "concept",
+   "pdf_pages": [
+    28,
+    29
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "CON-ARO-AVA",
+   "entity_type": "concept",
+   "pdf_pages": [
+    30,
+    32
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "CON-VARISAI",
+   "entity_type": "concept",
+   "pdf_pages": [
+    9,
+    12,
+    17,
+    19,
+    60
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "CON-SARALI",
+   "entity_type": "concept",
+   "pdf_pages": [
+    9,
+    10,
+    11
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "CON-JANTAI",
+   "entity_type": "concept",
+   "pdf_pages": [
+    12,
+    16
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "CON-DHATTU",
+   "entity_type": "concept",
+   "pdf_pages": [
+    17,
+    18
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "CON-MEL-STHAYI",
+   "entity_type": "concept",
+   "pdf_pages": [
+    19,
+    20
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "CON-MANDRA-STHAYI",
+   "entity_type": "concept",
+   "pdf_pages": [],
+   "evidence": [
+    "established_knowledge"
+   ]
+  },
+  {
+   "entity_id": "CON-ANGA",
+   "entity_type": "concept",
+   "pdf_pages": [
+    21
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "CON-LAGHU",
+   "entity_type": "concept",
+   "pdf_pages": [
+    21,
+    22
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "CON-DRUTAM",
+   "entity_type": "concept",
+   "pdf_pages": [
+    21
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "CON-ANUDRUTAM",
+   "entity_type": "concept",
+   "pdf_pages": [
+    21,
+    75
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "CON-JATHI",
+   "entity_type": "concept",
+   "pdf_pages": [
+    21,
+    22
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "CON-SAPTA-TALAS",
+   "entity_type": "concept",
+   "pdf_pages": [
+    21,
+    22
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "CON-35-TALAS",
+   "entity_type": "concept",
+   "pdf_pages": [
+    70,
+    79
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "CON-ALANKARAM",
+   "entity_type": "concept",
+   "pdf_pages": [
+    22,
+    27
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "CON-RAGA",
+   "entity_type": "concept",
+   "pdf_pages": [
+    30
+   ],
+   "evidence": [
+    "book_page",
+    "established_knowledge"
+   ]
+  },
+  {
+   "entity_id": "CON-MELAKARTA",
+   "entity_type": "concept",
+   "pdf_pages": [
+    8
+   ],
+   "evidence": [
+    "book_page",
+    "computed"
+   ]
+  },
+  {
+   "entity_id": "CON-CHAKRA",
+   "entity_type": "concept",
+   "pdf_pages": [],
+   "evidence": [
+    "established_knowledge"
+   ]
+  },
+  {
+   "entity_id": "CON-KATAPAYADI",
+   "entity_type": "concept",
+   "pdf_pages": [],
+   "evidence": [
+    "established_knowledge"
+   ]
+  },
+  {
+   "entity_id": "CON-JANAKA-JANYA",
+   "entity_type": "concept",
+   "pdf_pages": [
+    32,
+    38
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "CON-JANYA-TYPES",
+   "entity_type": "concept",
+   "pdf_pages": [],
+   "evidence": [
+    "established_knowledge"
+   ]
+  },
+  {
+   "entity_id": "CON-GEETHAM",
+   "entity_type": "concept",
+   "pdf_pages": [
+    32,
+    49
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "CON-LAKSHANA-GEETHAM",
+   "entity_type": "concept",
+   "pdf_pages": [
+    47,
+    69
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "CON-SAHITYAM",
+   "entity_type": "concept",
+   "pdf_pages": [
+    31
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "CON-SWARAJATHI",
+   "entity_type": "concept",
+   "pdf_pages": [
+    49,
+    55
+   ],
+   "evidence": [
+    "book_page",
+    "established_knowledge"
+   ]
+  },
+  {
+   "entity_id": "CON-JATHISWARAM",
+   "entity_type": "concept",
+   "pdf_pages": [],
+   "evidence": [
+    "established_knowledge"
+   ]
+  },
+  {
+   "entity_id": "CON-NOTTUSWARAM",
+   "entity_type": "concept",
+   "pdf_pages": [
+    56,
+    59
+   ],
+   "evidence": [
+    "book_page",
+    "established_knowledge"
+   ]
+  },
+  {
+   "entity_id": "CON-MUDRA",
+   "entity_type": "concept",
+   "pdf_pages": [
+    34,
+    36,
+    54,
+    56
+   ],
+   "evidence": [
+    "book_page",
+    "established_knowledge"
+   ]
+  },
+  {
+   "entity_id": "CON-PALLAVI",
+   "entity_type": "concept",
+   "pdf_pages": [
+    49,
+    50
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "CON-ANUPALLAVI",
+   "entity_type": "concept",
+   "pdf_pages": [
+    54
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "CON-CHARANAM",
+   "entity_type": "concept",
+   "pdf_pages": [
+    50,
+    53
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "CON-GATI",
+   "entity_type": "concept",
+   "pdf_pages": [
+    53,
+    58,
+    59
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "CON-GAMAKA",
+   "entity_type": "concept",
+   "pdf_pages": [
+    60,
+    63
+   ],
+   "evidence": [
+    "book_page",
+    "established_knowledge"
+   ]
+  },
+  {
+   "entity_id": "CON-BRIGA",
+   "entity_type": "concept",
+   "pdf_pages": [
+    60,
+    63
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "CON-AKARAM",
+   "entity_type": "concept",
+   "pdf_pages": [
+    63
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "CON-VARNAM",
+   "entity_type": "concept",
+   "pdf_pages": [],
+   "evidence": [
+    "established_knowledge"
+   ]
+  },
+  {
+   "entity_id": "CON-KRITI",
+   "entity_type": "concept",
+   "pdf_pages": [],
+   "evidence": [
+    "established_knowledge"
+   ]
+  },
+  {
+   "entity_id": "CON-SANGATI",
+   "entity_type": "concept",
+   "pdf_pages": [],
+   "evidence": [
+    "established_knowledge"
+   ]
+  },
+  {
+   "entity_id": "CON-CHITTASWARAM",
+   "entity_type": "concept",
+   "pdf_pages": [],
+   "evidence": [
+    "established_knowledge"
+   ]
+  },
+  {
+   "entity_id": "CON-MANODHARMA",
+   "entity_type": "concept",
+   "pdf_pages": [],
+   "evidence": [
+    "established_knowledge"
+   ]
+  },
+  {
+   "entity_id": "CON-ALAPANA",
+   "entity_type": "concept",
+   "pdf_pages": [],
+   "evidence": [
+    "established_knowledge"
+   ]
+  },
+  {
+   "entity_id": "CON-NIRAVAL",
+   "entity_type": "concept",
+   "pdf_pages": [],
+   "evidence": [
+    "established_knowledge"
+   ]
+  },
+  {
+   "entity_id": "CON-KALPANASWARAM",
+   "entity_type": "concept",
+   "pdf_pages": [],
+   "evidence": [
+    "established_knowledge"
+   ]
+  },
+  {
+   "entity_id": "CON-EDUPPU",
+   "entity_type": "concept",
+   "pdf_pages": [],
+   "evidence": [
+    "established_knowledge"
+   ]
+  },
+  {
+   "entity_id": "CON-KORVAI",
+   "entity_type": "concept",
+   "pdf_pages": [],
+   "evidence": [
+    "established_knowledge"
+   ]
+  },
+  {
+   "entity_id": "CON-TANAM",
+   "entity_type": "concept",
+   "pdf_pages": [],
+   "evidence": [
+    "established_knowledge"
+   ]
+  },
+  {
+   "entity_id": "CON-RTP",
+   "entity_type": "concept",
+   "pdf_pages": [],
+   "evidence": [
+    "established_knowledge"
+   ]
+  },
+  {
+   "entity_id": "CON-ALLIED-RAGAS",
+   "entity_type": "concept",
+   "pdf_pages": [
+    32,
+    39
+   ],
+   "evidence": [
+    "book_page",
+    "established_knowledge"
+   ]
+  },
+  {
+   "entity_id": "CON-CONCERT-FORMAT",
+   "entity_type": "concept",
+   "pdf_pages": [],
+   "evidence": [
+    "established_knowledge"
+   ]
+  },
+  {
+   "entity_id": "RAGA-MAYAMALAVAGOWLA",
+   "entity_type": "raga",
+   "pdf_pages": [
+    8,
+    9
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "RAGA-MALAHARI",
+   "entity_type": "raga",
+   "pdf_pages": [
+    32
+   ],
+   "evidence": [
+    "book_page",
+    "established_knowledge"
+   ]
+  },
+  {
+   "entity_id": "RAGA-SUDDHA-SAVERI",
+   "entity_type": "raga",
+   "pdf_pages": [
+    36
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "RAGA-MOHANA",
+   "entity_type": "raga",
+   "pdf_pages": [
+    37
+   ],
+   "evidence": [
+    "book_page",
+    "established_knowledge"
+   ]
+  },
+  {
+   "entity_id": "RAGA-KALYANI",
+   "entity_type": "raga",
+   "pdf_pages": [
+    38
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "RAGA-SAVERI",
+   "entity_type": "raga",
+   "pdf_pages": [
+    39
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "RAGA-KAMBOJI",
+   "entity_type": "raga",
+   "pdf_pages": [
+    40
+   ],
+   "evidence": [
+    "book_page",
+    "established_knowledge"
+   ]
+  },
+  {
+   "entity_id": "RAGA-ARABHI",
+   "entity_type": "raga",
+   "pdf_pages": [
+    41
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "RAGA-ANANDA-BHAIRAVI",
+   "entity_type": "raga",
+   "pdf_pages": [
+    42,
+    54
+   ],
+   "evidence": [
+    "book_page",
+    "established_knowledge"
+   ]
+  },
+  {
+   "entity_id": "RAGA-SHREE",
+   "entity_type": "raga",
+   "pdf_pages": [
+    44
+   ],
+   "evidence": [
+    "book_page",
+    "established_knowledge"
+   ]
+  },
+  {
+   "entity_id": "RAGA-BHAIRAVI",
+   "entity_type": "raga",
+   "pdf_pages": [
+    46
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "RAGA-HARI-KEDARAGOWLA",
+   "entity_type": "raga",
+   "pdf_pages": [
+    47
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "RAGA-BILAHARI",
+   "entity_type": "raga",
+   "pdf_pages": [
+    49
+   ],
+   "evidence": [
+    "book_page",
+    "established_knowledge"
+   ]
+  },
+  {
+   "entity_id": "RAGA-KAMAS",
+   "entity_type": "raga",
+   "pdf_pages": [
+    51
+   ],
+   "evidence": [
+    "book_page",
+    "established_knowledge"
+   ]
+  },
+  {
+   "entity_id": "RAGA-SANKARABHARANAM",
+   "entity_type": "raga",
+   "pdf_pages": [
+    56
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "TALA-ADI",
+   "entity_type": "tala",
+   "pdf_pages": [
+    9,
+    40,
+    42
+   ],
+   "evidence": [
+    "book_page",
+    "established_knowledge"
+   ]
+  },
+  {
+   "entity_id": "TALA-DHRUVA-TISRA",
+   "entity_type": "tala",
+   "pdf_pages": [
+    21,
+    22,
+    70,
+    79
+   ],
+   "evidence": [
+    "book_page",
+    "computed"
+   ]
+  },
+  {
+   "entity_id": "TALA-DHRUVA-CHATHURASRA",
+   "entity_type": "tala",
+   "pdf_pages": [
+    21,
+    22,
+    70,
+    79
+   ],
+   "evidence": [
+    "book_page",
+    "computed"
+   ]
+  },
+  {
+   "entity_id": "TALA-DHRUVA-KHANDA",
+   "entity_type": "tala",
+   "pdf_pages": [
+    21,
+    22,
+    70,
+    79
+   ],
+   "evidence": [
+    "book_page",
+    "computed"
+   ]
+  },
+  {
+   "entity_id": "TALA-DHRUVA-MISRA",
+   "entity_type": "tala",
+   "pdf_pages": [
+    21,
+    22,
+    70,
+    79
+   ],
+   "evidence": [
+    "book_page",
+    "computed"
+   ]
+  },
+  {
+   "entity_id": "TALA-DHRUVA-SANKEERNA",
+   "entity_type": "tala",
+   "pdf_pages": [
+    21,
+    22,
+    70,
+    79
+   ],
+   "evidence": [
+    "book_page",
+    "computed"
+   ]
+  },
+  {
+   "entity_id": "TALA-MATYA-TISRA",
+   "entity_type": "tala",
+   "pdf_pages": [
+    21,
+    22,
+    70,
+    79
+   ],
+   "evidence": [
+    "book_page",
+    "computed"
+   ]
+  },
+  {
+   "entity_id": "TALA-MATYA-CHATHURASRA",
+   "entity_type": "tala",
+   "pdf_pages": [
+    21,
+    22,
+    70,
+    79
+   ],
+   "evidence": [
+    "book_page",
+    "computed"
+   ]
+  },
+  {
+   "entity_id": "TALA-MATYA-KHANDA",
+   "entity_type": "tala",
+   "pdf_pages": [
+    21,
+    22,
+    70,
+    79
+   ],
+   "evidence": [
+    "book_page",
+    "computed"
+   ]
+  },
+  {
+   "entity_id": "TALA-MATYA-MISRA",
+   "entity_type": "tala",
+   "pdf_pages": [
+    21,
+    22,
+    70,
+    79
+   ],
+   "evidence": [
+    "book_page",
+    "computed"
+   ]
+  },
+  {
+   "entity_id": "TALA-MATYA-SANKEERNA",
+   "entity_type": "tala",
+   "pdf_pages": [
+    21,
+    22,
+    70,
+    79
+   ],
+   "evidence": [
+    "book_page",
+    "computed"
+   ]
+  },
+  {
+   "entity_id": "TALA-RUPAKA-TISRA",
+   "entity_type": "tala",
+   "pdf_pages": [
+    21,
+    22,
+    70,
+    79
+   ],
+   "evidence": [
+    "book_page",
+    "computed"
+   ]
+  },
+  {
+   "entity_id": "TALA-RUPAKA-CHATHURASRA",
+   "entity_type": "tala",
+   "pdf_pages": [
+    21,
+    22,
+    70,
+    79
+   ],
+   "evidence": [
+    "book_page",
+    "computed"
+   ]
+  },
+  {
+   "entity_id": "TALA-RUPAKA-KHANDA",
+   "entity_type": "tala",
+   "pdf_pages": [
+    21,
+    22,
+    70,
+    79
+   ],
+   "evidence": [
+    "book_page",
+    "computed"
+   ]
+  },
+  {
+   "entity_id": "TALA-RUPAKA-MISRA",
+   "entity_type": "tala",
+   "pdf_pages": [
+    21,
+    22,
+    70,
+    79
+   ],
+   "evidence": [
+    "book_page",
+    "computed"
+   ]
+  },
+  {
+   "entity_id": "TALA-RUPAKA-SANKEERNA",
+   "entity_type": "tala",
+   "pdf_pages": [
+    21,
+    22,
+    70,
+    79
+   ],
+   "evidence": [
+    "book_page",
+    "computed"
+   ]
+  },
+  {
+   "entity_id": "TALA-JHAMPA-TISRA",
+   "entity_type": "tala",
+   "pdf_pages": [
+    21,
+    22,
+    70,
+    79
+   ],
+   "evidence": [
+    "book_page",
+    "computed"
+   ]
+  },
+  {
+   "entity_id": "TALA-JHAMPA-CHATHURASRA",
+   "entity_type": "tala",
+   "pdf_pages": [
+    21,
+    22,
+    70,
+    79
+   ],
+   "evidence": [
+    "book_page",
+    "computed"
+   ]
+  },
+  {
+   "entity_id": "TALA-JHAMPA-KHANDA",
+   "entity_type": "tala",
+   "pdf_pages": [
+    21,
+    22,
+    70,
+    79
+   ],
+   "evidence": [
+    "book_page",
+    "computed"
+   ]
+  },
+  {
+   "entity_id": "TALA-JHAMPA-MISRA",
+   "entity_type": "tala",
+   "pdf_pages": [
+    21,
+    22,
+    70,
+    79
+   ],
+   "evidence": [
+    "book_page",
+    "computed"
+   ]
+  },
+  {
+   "entity_id": "TALA-JHAMPA-SANKEERNA",
+   "entity_type": "tala",
+   "pdf_pages": [
+    21,
+    22,
+    70,
+    79
+   ],
+   "evidence": [
+    "book_page",
+    "computed"
+   ]
+  },
+  {
+   "entity_id": "TALA-TRIPUTA-TISRA",
+   "entity_type": "tala",
+   "pdf_pages": [
+    21,
+    22,
+    70,
+    79
+   ],
+   "evidence": [
+    "book_page",
+    "computed"
+   ]
+  },
+  {
+   "entity_id": "TALA-TRIPUTA-CHATHURASRA",
+   "entity_type": "tala",
+   "pdf_pages": [
+    21,
+    22,
+    70,
+    79
+   ],
+   "evidence": [
+    "book_page",
+    "computed"
+   ]
+  },
+  {
+   "entity_id": "TALA-TRIPUTA-KHANDA",
+   "entity_type": "tala",
+   "pdf_pages": [
+    21,
+    22,
+    70,
+    79
+   ],
+   "evidence": [
+    "book_page",
+    "computed"
+   ]
+  },
+  {
+   "entity_id": "TALA-TRIPUTA-MISRA",
+   "entity_type": "tala",
+   "pdf_pages": [
+    21,
+    22,
+    70,
+    79
+   ],
+   "evidence": [
+    "book_page",
+    "computed"
+   ]
+  },
+  {
+   "entity_id": "TALA-TRIPUTA-SANKEERNA",
+   "entity_type": "tala",
+   "pdf_pages": [
+    21,
+    22,
+    70,
+    79
+   ],
+   "evidence": [
+    "book_page",
+    "computed"
+   ]
+  },
+  {
+   "entity_id": "TALA-ATA-TISRA",
+   "entity_type": "tala",
+   "pdf_pages": [
+    21,
+    22,
+    70,
+    79
+   ],
+   "evidence": [
+    "book_page",
+    "computed"
+   ]
+  },
+  {
+   "entity_id": "TALA-ATA-CHATHURASRA",
+   "entity_type": "tala",
+   "pdf_pages": [
+    21,
+    22,
+    70,
+    79
+   ],
+   "evidence": [
+    "book_page",
+    "computed"
+   ]
+  },
+  {
+   "entity_id": "TALA-ATA-KHANDA",
+   "entity_type": "tala",
+   "pdf_pages": [
+    21,
+    22,
+    70,
+    79
+   ],
+   "evidence": [
+    "book_page",
+    "computed"
+   ]
+  },
+  {
+   "entity_id": "TALA-ATA-MISRA",
+   "entity_type": "tala",
+   "pdf_pages": [
+    21,
+    22,
+    70,
+    79
+   ],
+   "evidence": [
+    "book_page",
+    "computed"
+   ]
+  },
+  {
+   "entity_id": "TALA-ATA-SANKEERNA",
+   "entity_type": "tala",
+   "pdf_pages": [
+    21,
+    22,
+    70,
+    79
+   ],
+   "evidence": [
+    "book_page",
+    "computed"
+   ]
+  },
+  {
+   "entity_id": "TALA-EKA-TISRA",
+   "entity_type": "tala",
+   "pdf_pages": [
+    21,
+    22,
+    70,
+    79
+   ],
+   "evidence": [
+    "book_page",
+    "computed"
+   ]
+  },
+  {
+   "entity_id": "TALA-EKA-CHATHURASRA",
+   "entity_type": "tala",
+   "pdf_pages": [
+    21,
+    22,
+    70,
+    79
+   ],
+   "evidence": [
+    "book_page",
+    "computed"
+   ]
+  },
+  {
+   "entity_id": "TALA-EKA-KHANDA",
+   "entity_type": "tala",
+   "pdf_pages": [
+    21,
+    22,
+    70,
+    79
+   ],
+   "evidence": [
+    "book_page",
+    "computed"
+   ]
+  },
+  {
+   "entity_id": "TALA-EKA-MISRA",
+   "entity_type": "tala",
+   "pdf_pages": [
+    21,
+    22,
+    70,
+    79
+   ],
+   "evidence": [
+    "book_page",
+    "computed"
+   ]
+  },
+  {
+   "entity_id": "TALA-EKA-SANKEERNA",
+   "entity_type": "tala",
+   "pdf_pages": [
+    21,
+    22,
+    70,
+    79
+   ],
+   "evidence": [
+    "book_page",
+    "computed"
+   ]
+  },
+  {
+   "entity_id": "COMP-GEETHAM-01#meaning",
+   "entity_type": "geetham_meaning",
+   "pdf_pages": [
+    64
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-GEETHAM-02#meaning",
+   "entity_type": "geetham_meaning",
+   "pdf_pages": [
+    64
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-GEETHAM-03#meaning",
+   "entity_type": "geetham_meaning",
+   "pdf_pages": [
+    64,
+    65
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-GEETHAM-04#meaning",
+   "entity_type": "geetham_meaning",
+   "pdf_pages": [
+    65
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-GEETHAM-05#meaning",
+   "entity_type": "geetham_meaning",
+   "pdf_pages": [
+    65,
+    69
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-GEETHAM-06#meaning",
+   "entity_type": "geetham_meaning",
+   "pdf_pages": [
+    65,
+    66
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-GEETHAM-07#meaning",
+   "entity_type": "geetham_meaning",
+   "pdf_pages": [
+    66
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-GEETHAM-08#meaning",
+   "entity_type": "geetham_meaning",
+   "pdf_pages": [
+    66
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-GEETHAM-09#meaning",
+   "entity_type": "geetham_meaning",
+   "pdf_pages": [
+    66,
+    67
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-GEETHAM-10#meaning",
+   "entity_type": "geetham_meaning",
+   "pdf_pages": [
+    67
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-GEETHAM-11#meaning",
+   "entity_type": "geetham_meaning",
+   "pdf_pages": [
+    67
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-GEETHAM-12#meaning",
+   "entity_type": "geetham_meaning",
+   "pdf_pages": [
+    67,
+    68
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "COMP-GEETHAM-13#meaning",
+   "entity_type": "geetham_meaning",
+   "pdf_pages": [
+    68
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  },
+  {
+   "entity_id": "SRC-BOOK-001#front_matter",
+   "entity_type": "source_metadata",
+   "pdf_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "evidence": [
+    "book_page"
+   ]
+  }
+ ],
+ "book_pages_cited": {
+  "1": 1,
+  "2": 1,
+  "3": 3,
+  "4": 6,
+  "5": 1,
+  "6": 3,
+  "7": 3,
+  "8": 4,
+  "9": 18,
+  "10": 8,
+  "11": 9,
+  "12": 10,
+  "13": 4,
+  "14": 3,
+  "15": 3,
+  "16": 7,
+  "17": 6,
+  "18": 4,
+  "19": 8,
+  "20": 5,
+  "21": 50,
+  "22": 47,
+  "23": 4,
+  "24": 4,
+  "25": 4,
+  "26": 4,
+  "27": 10,
+  "28": 11,
+  "29": 9,
+  "30": 8,
+  "31": 8,
+  "32": 13,
+  "33": 2,
+  "34": 4,
+  "35": 2,
+  "36": 7,
+  "37": 7,
+  "38": 8,
+  "39": 8,
+  "40": 8,
+  "41": 5,
+  "42": 8,
+  "43": 2,
+  "44": 5,
+  "45": 2,
+  "46": 3,
+  "47": 4,
+  "48": 2,
+  "49": 10,
+  "50": 5,
+  "51": 5,
+  "52": 2,
+  "53": 6,
+  "54": 9,
+  "55": 4,
+  "56": 8,
+  "57": 2,
+  "58": 6,
+  "59": 9,
+  "60": 10,
+  "61": 3,
+  "62": 2,
+  "63": 8,
+  "64": 16,
+  "65": 4,
+  "66": 4,
+  "67": 4,
+  "68": 16,
+  "69": 3,
+  "70": 39,
+  "71": 5,
+  "72": 6,
+  "73": 5,
+  "74": 5,
+  "75": 7,
+  "76": 5,
+  "77": 7,
+  "78": 5,
+  "79": 44,
+  "80": 3
+ },
+ "book_pages_not_cited": []
+}

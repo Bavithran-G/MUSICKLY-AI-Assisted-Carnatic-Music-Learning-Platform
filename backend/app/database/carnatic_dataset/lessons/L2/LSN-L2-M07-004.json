@@ -1,0 +1,420 @@
+{
+ "lesson_id": "LSN-L2-M07-004",
+ "title": "Sarali varisai 10-14",
+ "level": 2,
+ "level_key": "beginner",
+ "level_name": "Beginner",
+ "module_id": "M07",
+ "module_title": "Varisai in Māyāmālavagowla",
+ "sequence_number": 26,
+ "sequence_in_module": 4,
+ "learning_objectives": [
+  "Sing Sarali 10, Sarali 11, Sarali 12, Sarali 13, Sarali 14 accurately with tala",
+  "Keep pitch steady in all three kālas"
+ ],
+ "prerequisites": [
+  "LSN-L2-M07-003"
+ ],
+ "estimated_duration_minutes": 35,
+ "concepts": [],
+ "concepts_reviewed": [
+  "CON-VARISAI"
+ ],
+ "theory": [],
+ "practical_exercises": [
+  {
+   "exercise_id": "EX-L2-M07-004-01",
+   "lesson_id": "LSN-L2-M07-004",
+   "title": "Sarali 10",
+   "exercise_type": "singing_practice",
+   "difficulty": "medium",
+   "instructions": [
+    "Switch on a tambura or shruti app at your chosen Sa.",
+    "Keep Ādi tala with your right hand: beat + 3 finger counts, beat + wave, beat + wave (8 aksharas).",
+    "Sing slowly in first kāla until there are no mistakes.",
+    "Then sing in second kāla (2 swaras per akshara) and third kāla (4 per akshara) as in the book's kāla tables.",
+    "Focus: long held swaras (P , , ,) without losing pitch."
+   ],
+   "composition_ids": [
+    "COMP-SARALI-10"
+   ],
+   "expected_outcome": "SARALI-10 sung accurately in three kālas with tala.",
+   "answer": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      11
+     ],
+     "printed_pages": [
+      3
+     ],
+     "locator": "Sarali varisai 10-14",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Teaching method",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    }
+   ],
+   "audio_resource_placeholder": {
+    "placeholder_id": "AUD-L2-M07-004-01",
+    "description": "SARALI-10 in three kālas, Māyāmālavagowla, Ādi tala",
+    "status": "not_available",
+    "required_for": "EX-L2-M07-004-01"
+   },
+   "verification_status": "partially_verified"
+  },
+  {
+   "exercise_id": "EX-L2-M07-004-02",
+   "lesson_id": "LSN-L2-M07-004",
+   "title": "Sarali 11",
+   "exercise_type": "singing_practice",
+   "difficulty": "medium",
+   "instructions": [
+    "Switch on a tambura or shruti app at your chosen Sa.",
+    "Keep Ādi tala with your right hand: beat + 3 finger counts, beat + wave, beat + wave (8 aksharas).",
+    "Sing slowly in first kāla until there are no mistakes.",
+    "Then sing in second kāla (2 swaras per akshara) and third kāla (4 per akshara) as in the book's kāla tables.",
+    "Focus: long held swaras (P , , ,) without losing pitch."
+   ],
+   "composition_ids": [
+    "COMP-SARALI-11"
+   ],
+   "expected_outcome": "SARALI-11 sung accurately in three kālas with tala.",
+   "answer": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      11
+     ],
+     "printed_pages": [
+      3
+     ],
+     "locator": "Sarali varisai 10-14",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Teaching method",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    }
+   ],
+   "audio_resource_placeholder": {
+    "placeholder_id": "AUD-L2-M07-004-02",
+    "description": "SARALI-11 in three kālas, Māyāmālavagowla, Ādi tala",
+    "status": "not_available",
+    "required_for": "EX-L2-M07-004-02"
+   },
+   "verification_status": "partially_verified"
+  },
+  {
+   "exercise_id": "EX-L2-M07-004-03",
+   "lesson_id": "LSN-L2-M07-004",
+   "title": "Sarali 12",
+   "exercise_type": "singing_practice",
+   "difficulty": "medium",
+   "instructions": [
+    "Switch on a tambura or shruti app at your chosen Sa.",
+    "Keep Ādi tala with your right hand: beat + 3 finger counts, beat + wave, beat + wave (8 aksharas).",
+    "Sing slowly in first kāla until there are no mistakes.",
+    "Then sing in second kāla (2 swaras per akshara) and third kāla (4 per akshara) as in the book's kāla tables.",
+    "Focus: long held swaras (P , , ,) without losing pitch."
+   ],
+   "composition_ids": [
+    "COMP-SARALI-12"
+   ],
+   "expected_outcome": "SARALI-12 sung accurately in three kālas with tala.",
+   "answer": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      11
+     ],
+     "printed_pages": [
+      3
+     ],
+     "locator": "Sarali varisai 10-14",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Teaching method",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    }
+   ],
+   "audio_resource_placeholder": {
+    "placeholder_id": "AUD-L2-M07-004-03",
+    "description": "SARALI-12 in three kālas, Māyāmālavagowla, Ādi tala",
+    "status": "not_available",
+    "required_for": "EX-L2-M07-004-03"
+   },
+   "verification_status": "partially_verified"
+  },
+  {
+   "exercise_id": "EX-L2-M07-004-04",
+   "lesson_id": "LSN-L2-M07-004",
+   "title": "Sarali 13",
+   "exercise_type": "singing_practice",
+   "difficulty": "medium",
+   "instructions": [
+    "Switch on a tambura or shruti app at your chosen Sa.",
+    "Keep Ādi tala with your right hand: beat + 3 finger counts, beat + wave, beat + wave (8 aksharas).",
+    "Sing slowly in first kāla until there are no mistakes.",
+    "Then sing in second kāla (2 swaras per akshara) and third kāla (4 per akshara) as in the book's kāla tables.",
+    "Focus: long held swaras (P , , ,) without losing pitch."
+   ],
+   "composition_ids": [
+    "COMP-SARALI-13"
+   ],
+   "expected_outcome": "SARALI-13 sung accurately in three kālas with tala.",
+   "answer": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      11
+     ],
+     "printed_pages": [
+      3
+     ],
+     "locator": "Sarali varisai 10-14",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Teaching method",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    }
+   ],
+   "audio_resource_placeholder": {
+    "placeholder_id": "AUD-L2-M07-004-04",
+    "description": "SARALI-13 in three kālas, Māyāmālavagowla, Ādi tala",
+    "status": "not_available",
+    "required_for": "EX-L2-M07-004-04"
+   },
+   "verification_status": "partially_verified"
+  },
+  {
+   "exercise_id": "EX-L2-M07-004-05",
+   "lesson_id": "LSN-L2-M07-004",
+   "title": "Sarali 14",
+   "exercise_type": "singing_practice",
+   "difficulty": "medium",
+   "instructions": [
+    "Switch on a tambura or shruti app at your chosen Sa.",
+    "Keep Ādi tala with your right hand: beat + 3 finger counts, beat + wave, beat + wave (8 aksharas).",
+    "Sing slowly in first kāla until there are no mistakes.",
+    "Then sing in second kāla (2 swaras per akshara) and third kāla (4 per akshara) as in the book's kāla tables.",
+    "Focus: long held swaras (P , , ,) without losing pitch."
+   ],
+   "composition_ids": [
+    "COMP-SARALI-14"
+   ],
+   "expected_outcome": "SARALI-14 sung accurately in three kālas with tala.",
+   "answer": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      11
+     ],
+     "printed_pages": [
+      3
+     ],
+     "locator": "Sarali varisai 10-14",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Teaching method",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    }
+   ],
+   "audio_resource_placeholder": {
+    "placeholder_id": "AUD-L2-M07-004-05",
+    "description": "SARALI-14 in three kālas, Māyāmālavagowla, Ādi tala",
+    "status": "not_available",
+    "required_for": "EX-L2-M07-004-05"
+   },
+   "verification_status": "partially_verified"
+  }
+ ],
+ "composition_ids": [
+  "COMP-SARALI-10",
+  "COMP-SARALI-11",
+  "COMP-SARALI-12",
+  "COMP-SARALI-13",
+  "COMP-SARALI-14"
+ ],
+ "common_mistakes": [
+  "Rushing the karvai (commas).",
+  "Letting the hand tala drift when the swara pattern changes."
+ ],
+ "revision_points": [
+  "Practise slowly first; speed only when clean."
+ ],
+ "assessment": {
+  "question_ids": [
+   "Q-L2-M07-004-01",
+   "Q-L2-M07-004-02",
+   "Q-L2-M07-004-03",
+   "Q-L2-M07-004-04",
+   "Q-L2-M07-004-05",
+   "Q-L2-M07-004-06",
+   "Q-L2-M07-004-07",
+   "Q-L2-M07-004-08",
+   "Q-L2-M07-004-09",
+   "Q-L2-M07-004-10",
+   "Q-L2-M07-004-11",
+   "Q-L2-M07-004-12"
+  ],
+  "pass_mark_percent": 70
+ },
+ "audio_resource_placeholders": [
+  {
+   "placeholder_id": "AUD-L2-M07-004-01",
+   "description": "SARALI-10 in three kālas, Māyāmālavagowla, Ādi tala",
+   "status": "not_available",
+   "required_for": "EX-L2-M07-004-01"
+  },
+  {
+   "placeholder_id": "AUD-L2-M07-004-02",
+   "description": "SARALI-11 in three kālas, Māyāmālavagowla, Ādi tala",
+   "status": "not_available",
+   "required_for": "EX-L2-M07-004-02"
+  },
+  {
+   "placeholder_id": "AUD-L2-M07-004-03",
+   "description": "SARALI-12 in three kālas, Māyāmālavagowla, Ādi tala",
+   "status": "not_available",
+   "required_for": "EX-L2-M07-004-03"
+  },
+  {
+   "placeholder_id": "AUD-L2-M07-004-04",
+   "description": "SARALI-13 in three kālas, Māyāmālavagowla, Ādi tala",
+   "status": "not_available",
+   "required_for": "EX-L2-M07-004-04"
+  },
+  {
+   "placeholder_id": "AUD-L2-M07-004-05",
+   "description": "SARALI-14 in three kālas, Māyāmālavagowla, Ādi tala",
+   "status": "not_available",
+   "required_for": "EX-L2-M07-004-05"
+  }
+ ],
+ "previous_lesson_id": "LSN-L2-M07-003",
+ "next_lesson_id": "LSN-L2-M07-005",
+ "content_basis": "book",
+ "source_references": [
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    11
+   ],
+   "printed_pages": [
+    3
+   ],
+   "locator": "Sarali varisai 10-14",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-PED-001",
+   "source_type": "pedagogical_design",
+   "locator": "Teaching method",
+   "verification_status": "requires_review",
+   "evidence": "pedagogy"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    11
+   ],
+   "printed_pages": [
+    3
+   ],
+   "locator": "Sarali (Swaravali) Varisai 10",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    11
+   ],
+   "printed_pages": [
+    3
+   ],
+   "locator": "Sarali (Swaravali) Varisai 11",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    11
+   ],
+   "printed_pages": [
+    3
+   ],
+   "locator": "Sarali (Swaravali) Varisai 12",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    11
+   ],
+   "printed_pages": [
+    3
+   ],
+   "locator": "Sarali (Swaravali) Varisai 13",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    11
+   ],
+   "printed_pages": [
+    3
+   ],
+   "locator": "Sarali (Swaravali) Varisai 14",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  }
+ ],
+ "verification_status": "partially_verified"
+}

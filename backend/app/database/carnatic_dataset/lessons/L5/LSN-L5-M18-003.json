@@ -1,0 +1,262 @@
+{
+ "lesson_id": "LSN-L5-M18-003",
+ "title": "35 talas: Jhampa and Triputa families",
+ "level": 5,
+ "level_key": "advanced",
+ "level_name": "Advanced",
+ "module_id": "M18",
+ "module_title": "Advanced tala and laya",
+ "sequence_number": 101,
+ "sequence_in_module": 3,
+ "learning_objectives": [
+  "Keep each tala of the family with the hand",
+  "Sing its alankāram"
+ ],
+ "prerequisites": [
+  "LSN-L5-M18-002"
+ ],
+ "estimated_duration_minutes": 45,
+ "concepts": [],
+ "concepts_reviewed": [],
+ "theory": [],
+ "practical_exercises": [
+  {
+   "exercise_id": "EX-L5-M18-003-01",
+   "lesson_id": "LSN-L5-M18-003",
+   "title": "35 talas: Jhampa and Triputa families",
+   "exercise_type": "tala_practice",
+   "difficulty": "hard",
+   "instructions": [
+    "For each tala: clap the angas alone, then sing the alankāram in first kāla, then second."
+   ],
+   "composition_ids": [
+    "COMP-ALANKARA35-16-KADAMBA",
+    "COMP-ALANKARA35-17-MAKARA",
+    "COMP-ALANKARA35-18-CHANA",
+    "COMP-ALANKARA35-19-SURA",
+    "COMP-ALANKARA35-20-KARA",
+    "COMP-ALANKARA35-21-SANKA",
+    "COMP-ALANKARA35-22-ADI",
+    "COMP-ALANKARA35-23-DUSHKARA",
+    "COMP-ALANKARA35-24-LEELA",
+    "COMP-ALANKARA35-25-BOGA"
+   ],
+   "expected_outcome": "All talas of the family sung with correct counts.",
+   "answer": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      75,
+      77
+     ],
+     "printed_pages": [
+      67,
+      69
+     ],
+     "locator": "35 Alankaras",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  }
+ ],
+ "composition_ids": [
+  "COMP-ALANKARA35-16-KADAMBA",
+  "COMP-ALANKARA35-17-MAKARA",
+  "COMP-ALANKARA35-18-CHANA",
+  "COMP-ALANKARA35-19-SURA",
+  "COMP-ALANKARA35-20-KARA",
+  "COMP-ALANKARA35-21-SANKA",
+  "COMP-ALANKARA35-22-ADI",
+  "COMP-ALANKARA35-23-DUSHKARA",
+  "COMP-ALANKARA35-24-LEELA",
+  "COMP-ALANKARA35-25-BOGA"
+ ],
+ "common_mistakes": [
+  "Counting the wrong number of fingers for the laghu of this jathi.",
+  "Speeding up in second and third kāla."
+ ],
+ "revision_points": [
+  "Kadamba: Māyāmālavagowla, ārōhanam S R1 G2 M1 P D1 N2 Ṡ / avarōhanam Ṡ N2 D1 P M1 G2 R1 S (book labels; modern: S R1 G3 M1 P D1 N3 Ṡ / Ṡ N3 D1 P M1 G3 R1 S).",
+  "Tala: Tisra jathi Jhampa = 6 aksharas per āvartanam.",
+  "Makara: Māyāmālavagowla, ārōhanam S R1 G2 M1 P D1 N2 Ṡ / avarōhanam Ṡ N2 D1 P M1 G2 R1 S (book labels; modern: S R1 G3 M1 P D1 N3 Ṡ / Ṡ N3 D1 P M1 G3 R1 S).",
+  "Tala: Chatusra jathi Jhampa = 7 aksharas per āvartanam.",
+  "Chana: Māyāmālavagowla, ārōhanam S R1 G2 M1 P D1 N2 Ṡ / avarōhanam Ṡ N2 D1 P M1 G2 R1 S (book labels; modern: S R1 G3 M1 P D1 N3 Ṡ / Ṡ N3 D1 P M1 G3 R1 S).",
+  "Tala: Khanda jathi Jhampa = 8 aksharas per āvartanam."
+ ],
+ "assessment": {
+  "question_ids": [
+   "Q-L5-M18-003-01",
+   "Q-L5-M18-003-02",
+   "Q-L5-M18-003-03",
+   "Q-L5-M18-003-04",
+   "Q-L5-M18-003-05",
+   "Q-L5-M18-003-06",
+   "Q-L5-M18-003-07",
+   "Q-L5-M18-003-08",
+   "Q-L5-M18-003-09",
+   "Q-L5-M18-003-10",
+   "Q-L5-M18-003-11"
+  ],
+  "pass_mark_percent": 70
+ },
+ "audio_resource_placeholders": [],
+ "previous_lesson_id": "LSN-L5-M18-002",
+ "next_lesson_id": "LSN-L5-M18-004",
+ "content_basis": "book",
+ "source_references": [
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    75,
+    77
+   ],
+   "printed_pages": [
+    67,
+    69
+   ],
+   "locator": "35 Alankaras",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    75
+   ],
+   "printed_pages": [
+    67
+   ],
+   "locator": "Kadamba",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    75
+   ],
+   "printed_pages": [
+    67
+   ],
+   "locator": "Makara",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    75
+   ],
+   "printed_pages": [
+    67
+   ],
+   "locator": "Chana",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    75,
+    76
+   ],
+   "printed_pages": [
+    67,
+    68
+   ],
+   "locator": "Sura",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    76
+   ],
+   "printed_pages": [
+    68
+   ],
+   "locator": "Kara",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    76
+   ],
+   "printed_pages": [
+    68
+   ],
+   "locator": "Sanka",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    76,
+    77
+   ],
+   "printed_pages": [
+    68,
+    69
+   ],
+   "locator": "Adi",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    77
+   ],
+   "printed_pages": [
+    69
+   ],
+   "locator": "Dushkara",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    77
+   ],
+   "printed_pages": [
+    69
+   ],
+   "locator": "Leela",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    77
+   ],
+   "printed_pages": [
+    69
+   ],
+   "locator": "Boga",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  }
+ ],
+ "verification_status": "partially_verified"
+}

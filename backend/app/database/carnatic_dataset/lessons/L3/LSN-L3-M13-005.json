@@ -1,0 +1,107 @@
+{
+ "lesson_id": "LSN-L3-M13-005",
+ "title": "Jathiswaram (form only)",
+ "level": 3,
+ "level_key": "intermediate",
+ "level_name": "Intermediate",
+ "module_id": "M13",
+ "module_title": "Swarajathis, jathiswaram and notes",
+ "sequence_number": 76,
+ "sequence_in_module": 5,
+ "learning_objectives": [
+  "Describe the jathiswaram form"
+ ],
+ "prerequisites": [
+  "LSN-L3-M13-004"
+ ],
+ "estimated_duration_minutes": 15,
+ "concepts": [
+  {
+   "concept_id": "CON-JATHISWARAM",
+   "term": "Jathiswaram",
+   "definition": "A composition sung entirely in swaras (no lyrics), with pallavi and charanams; widely used in Bharatanatyam."
+  }
+ ],
+ "concepts_reviewed": [],
+ "theory": [
+  {
+   "heading": "No notation here",
+   "body": "The book contains no jathiswaram. Learn one from a teacher or a published notation; this dataset records only the form.",
+   "source_references": [
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": null,
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ]
+  }
+ ],
+ "practical_exercises": [
+  {
+   "exercise_id": "EX-L3-M13-005-01",
+   "lesson_id": "LSN-L3-M13-005",
+   "title": "Explain it back",
+   "exercise_type": "conceptual",
+   "difficulty": "easy",
+   "instructions": [
+    "In 3-4 sentences, explain Jathiswaram to a friend who has never learnt music.",
+    "Give one example from the book or this lesson."
+   ],
+   "composition_ids": [],
+   "expected_outcome": "A correct plain-language explanation with an example.",
+   "answer": null,
+   "source_references": [
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Review exercise",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    }
+   ],
+   "verification_status": "requires_review"
+  }
+ ],
+ "composition_ids": [],
+ "common_mistakes": [],
+ "revision_points": [
+  "A composition sung entirely in swaras (no lyrics), with pallavi and charanams; widely used in Bharatanatyam."
+ ],
+ "assessment": {
+  "question_ids": [
+   "Q-L3-M13-005-01",
+   "Q-L3-M13-005-02"
+  ],
+  "pass_mark_percent": 70
+ },
+ "audio_resource_placeholders": [],
+ "previous_lesson_id": "LSN-L3-M13-004",
+ "next_lesson_id": "LSN-L3-M13-006",
+ "content_basis": "external",
+ "source_references": [
+  {
+   "source_id": "SRC-EK-001",
+   "source_type": "established_knowledge",
+   "locator": null,
+   "verification_status": "requires_review",
+   "evidence": "established_knowledge"
+  },
+  {
+   "source_id": "SRC-PED-001",
+   "source_type": "pedagogical_design",
+   "locator": "Review exercise",
+   "verification_status": "requires_review",
+   "evidence": "pedagogy"
+  },
+  {
+   "source_id": "SRC-EK-001",
+   "source_type": "established_knowledge",
+   "locator": "Not in the book.",
+   "verification_status": "requires_review",
+   "evidence": "established_knowledge"
+  }
+ ],
+ "verification_status": "requires_review"
+}

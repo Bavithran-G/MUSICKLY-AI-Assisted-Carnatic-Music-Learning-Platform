@@ -1,0 +1,225 @@
+{
+ "lesson_id": "LSN-L1-M02-001",
+ "title": "Sound, pitch and shruti",
+ "level": 1,
+ "level_key": "absolute_beginner",
+ "level_name": "Absolute Beginner",
+ "module_id": "M02",
+ "module_title": "Nāda, shruti and swara",
+ "sequence_number": 4,
+ "sequence_in_module": 1,
+ "learning_objectives": [
+  "Explain what 'shruti' means in daily practice",
+  "Choose a comfortable Sa"
+ ],
+ "prerequisites": [
+  "LSN-L1-M01-003"
+ ],
+ "estimated_duration_minutes": 20,
+ "concepts": [
+  {
+   "concept_id": "CON-NADA",
+   "term": "Nāda",
+   "definition": "Musical sound: sound that is pleasant and steady enough to be used as music."
+  },
+  {
+   "concept_id": "CON-SHRUTI",
+   "term": "Shruti",
+   "definition": "(1) The reference pitch (the singer's Sa) to which everything is tuned; (2) in theory, a fine pitch interval."
+  },
+  {
+   "concept_id": "CON-SA-MOVABLE",
+   "term": "Sa is movable (relative pitch)",
+   "definition": "Sa is not a fixed frequency. Each performer chooses a comfortable base pitch and all other swaras are sung relative to it."
+  }
+ ],
+ "concepts_reviewed": [],
+ "theory": [
+  {
+   "heading": "Musical sound",
+   "body": "Music uses steady, sustained tones. Traditional theory calls such sound nāda.",
+   "source_references": [
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": null,
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ]
+  },
+  {
+   "heading": "Your shruti",
+   "body": "In practice, 'shruti' means your base pitch (Sa). Each singer chooses a Sa that lets them sing comfortably from the lower Pa to the upper Pa. Everything else is sung relative to it.",
+   "source_references": [
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": null,
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ]
+  },
+  {
+   "heading": "Relative, not fixed",
+   "body": "The book compares Sa to C, Ri to D-flat and so on (PDF p.29). That comparison is true only if your Sa happens to be C. Carnatic pitch is relative.",
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      29
+     ],
+     "printed_pages": [
+      21
+     ],
+     "locator": "European equivalents",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ]
+  }
+ ],
+ "practical_exercises": [
+  {
+   "exercise_id": "EX-L1-M02-001-01",
+   "lesson_id": "LSN-L1-M02-001",
+   "title": "Find your Sa",
+   "exercise_type": "voice_practice",
+   "difficulty": "easy",
+   "instructions": [
+    "Hum gently from low to high and back.",
+    "Pick a pitch in the lower-middle part of your range where you can sustain 'aa' easily.",
+    "Set the drone app to that pitch (e.g. C, C#, D for many men; G, G#, A for many women).",
+    "Check: can you sing the Pa below and the Pa above without strain?"
+   ],
+   "composition_ids": [],
+   "expected_outcome": "Learner has chosen and recorded their shruti.",
+   "answer": null,
+   "source_references": [
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Teaching method",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    }
+   ],
+   "audio_resource_placeholder": {
+    "placeholder_id": "AUD-L1-M02-001-01",
+    "description": "Demonstration of choosing a shruti",
+    "status": "not_available",
+    "required_for": "EX-L1-M02-001-01"
+   },
+   "verification_status": "requires_review"
+  }
+ ],
+ "composition_ids": [],
+ "common_mistakes": [
+  "Choosing Sa too high to sound bright, which strains the upper range.",
+  "Thinking Sa must always be C."
+ ],
+ "revision_points": [
+  "Shruti = your chosen Sa.",
+  "Sa is movable; swaras are relative to it."
+ ],
+ "assessment": {
+  "question_ids": [
+   "Q-L1-M02-001-01",
+   "Q-L1-M02-001-02",
+   "Q-L1-M02-001-03"
+  ],
+  "pass_mark_percent": 70
+ },
+ "audio_resource_placeholders": [
+  {
+   "placeholder_id": "AUD-L1-M02-001-01",
+   "description": "Demonstration of choosing a shruti",
+   "status": "not_available",
+   "required_for": "EX-L1-M02-001-01"
+  }
+ ],
+ "previous_lesson_id": "LSN-L1-M01-003",
+ "next_lesson_id": "LSN-L1-M02-002",
+ "content_basis": "mixed",
+ "source_references": [
+  {
+   "source_id": "SRC-EK-001",
+   "source_type": "established_knowledge",
+   "locator": null,
+   "verification_status": "requires_review",
+   "evidence": "established_knowledge"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    29
+   ],
+   "printed_pages": [
+    21
+   ],
+   "locator": "European equivalents",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-PED-001",
+   "source_type": "pedagogical_design",
+   "locator": "Teaching method",
+   "verification_status": "requires_review",
+   "evidence": "pedagogy"
+  },
+  {
+   "source_id": "SRC-EK-001",
+   "source_type": "established_knowledge",
+   "locator": "Concept not covered in the book.",
+   "verification_status": "requires_review",
+   "evidence": "established_knowledge"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    28
+   ],
+   "printed_pages": [
+    20
+   ],
+   "locator": "'12 notes (sruthis or swaras)'",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-EK-001",
+   "source_type": "established_knowledge",
+   "locator": "Reference-pitch meaning and the 22-shruti scheme are not in the book.",
+   "verification_status": "requires_review",
+   "evidence": "established_knowledge"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    28,
+    29
+   ],
+   "printed_pages": [
+    20,
+    21
+   ],
+   "locator": "European equivalents table",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-EK-001",
+   "source_type": "established_knowledge",
+   "locator": "Relative pitch principle",
+   "verification_status": "requires_review",
+   "evidence": "established_knowledge"
+  }
+ ],
+ "verification_status": "partially_verified"
+}

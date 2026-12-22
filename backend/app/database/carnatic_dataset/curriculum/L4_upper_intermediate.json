@@ -1,0 +1,42 @@
+{
+ "level": 4,
+ "name": "Upper Intermediate",
+ "modules": [
+  {
+   "module_id": "M16",
+   "level": 4,
+   "title": "Kriti",
+   "goal": "Understand kriti structure, sangatis and interpretation.",
+   "lesson_ids": [
+    "LSN-L4-M16-001",
+    "LSN-L4-M16-002",
+    "LSN-L4-M16-003",
+    "LSN-L4-M16-004",
+    "LSN-L4-M16-005"
+   ],
+   "estimated_duration_minutes": 125,
+   "content_basis": [
+    "external",
+    "pedagogy"
+   ]
+  },
+  {
+   "module_id": "M17",
+   "level": 4,
+   "title": "Manodharma foundations",
+   "goal": "Begin ālāpana, kalpanaswaram and niraval; identify ragas by ear.",
+   "lesson_ids": [
+    "LSN-L4-M17-001",
+    "LSN-L4-M17-002",
+    "LSN-L4-M17-003",
+    "LSN-L4-M17-004",
+    "LSN-L4-M17-005"
+   ],
+   "estimated_duration_minutes": 135,
+   "content_basis": [
+    "external",
+    "mixed"
+   ]
+  }
+ ]
+}

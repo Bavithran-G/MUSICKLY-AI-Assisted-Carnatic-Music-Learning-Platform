@@ -1,0 +1,3541 @@
+{
+ "id": "COMP-BRUGA-04",
+ "piece_code": "BRUGA-04",
+ "kind": "bruga_varisai",
+ "kind_label": "Bruga Sadhaka Varisai",
+ "title": "Bruga Sadhaka Varisai 04",
+ "raga_id": "RAGA-MAYAMALAVAGOWLA",
+ "tala_id": "TALA-ADI",
+ "tala_alternative_id": null,
+ "aksharas_per_avartanam": 8,
+ "aksharas_per_token": 1,
+ "slots_per_akshara": 4,
+ "book_lesson": 11,
+ "language_of_sahitya": null,
+ "sections": [
+  {
+   "section_index": 1,
+   "name": null,
+   "avartanams": [
+    {
+     "avartanam_index": 1,
+     "notation_line": "S,RS S,RS S,RS S,,, | R,GR R,GR | R,GR R,,, ||",
+     "display": "S,RS S,RS S,RS S,,, | R,GR R,GR | R,GR R,,, ||",
+     "sahitya_line": null,
+     "aksharas_total": 8,
+     "segments": [
+      {
+       "aksharas": [
+        {
+         "notation": "S,RS",
+         "display": "S,RS",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "S",
+           "octave": 0,
+           "sthana": 0,
+           "modern": "S",
+           "book": "S",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "swara",
+           "swara": "R",
+           "octave": 0,
+           "sthana": 1,
+           "modern": "R1",
+           "book": "R1",
+           "in_raga": true
+          },
+          {
+           "type": "swara",
+           "swara": "S",
+           "octave": 0,
+           "sthana": 0,
+           "modern": "S",
+           "book": "S",
+           "in_raga": true
+          }
+         ]
+        },
+        {
+         "notation": "S,RS",
+         "display": "S,RS",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "S",
+           "octave": 0,
+           "sthana": 0,
+           "modern": "S",
+           "book": "S",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "swara",
+           "swara": "R",
+           "octave": 0,
+           "sthana": 1,
+           "modern": "R1",
+           "book": "R1",
+           "in_raga": true
+          },
+          {
+           "type": "swara",
+           "swara": "S",
+           "octave": 0,
+           "sthana": 0,
+           "modern": "S",
+           "book": "S",
+           "in_raga": true
+          }
+         ]
+        },
+        {
+         "notation": "S,RS",
+         "display": "S,RS",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "S",
+           "octave": 0,
+           "sthana": 0,
+           "modern": "S",
+           "book": "S",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "swara",
+           "swara": "R",
+           "octave": 0,
+           "sthana": 1,
+           "modern": "R1",
+           "book": "R1",
+           "in_raga": true
+          },
+          {
+           "type": "swara",
+           "swara": "S",
+           "octave": 0,
+           "sthana": 0,
+           "modern": "S",
+           "book": "S",
+           "in_raga": true
+          }
+         ]
+        },
+        {
+         "notation": "S,,,",
+         "display": "S,,,",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "S",
+           "octave": 0,
+           "sthana": 0,
+           "modern": "S",
+           "book": "S",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          }
+         ]
+        }
+       ],
+       "anga": "laghu",
+       "anga_aksharas": 4
+      },
+      {
+       "aksharas": [
+        {
+         "notation": "R,GR",
+         "display": "R,GR",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "R",
+           "octave": 0,
+           "sthana": 1,
+           "modern": "R1",
+           "book": "R1",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "swara",
+           "swara": "G",
+           "octave": 0,
+           "sthana": 4,
+           "modern": "G3",
+           "book": "G2",
+           "in_raga": true
+          },
+          {
+           "type": "swara",
+           "swara": "R",
+           "octave": 0,
+           "sthana": 1,
+           "modern": "R1",
+           "book": "R1",
+           "in_raga": true
+          }
+         ]
+        },
+        {
+         "notation": "R,GR",
+         "display": "R,GR",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "R",
+           "octave": 0,
+           "sthana": 1,
+           "modern": "R1",
+           "book": "R1",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "swara",
+           "swara": "G",
+           "octave": 0,
+           "sthana": 4,
+           "modern": "G3",
+           "book": "G2",
+           "in_raga": true
+          },
+          {
+           "type": "swara",
+           "swara": "R",
+           "octave": 0,
+           "sthana": 1,
+           "modern": "R1",
+           "book": "R1",
+           "in_raga": true
+          }
+         ]
+        }
+       ],
+       "anga": "drutam",
+       "anga_aksharas": 2
+      },
+      {
+       "aksharas": [
+        {
+         "notation": "R,GR",
+         "display": "R,GR",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "R",
+           "octave": 0,
+           "sthana": 1,
+           "modern": "R1",
+           "book": "R1",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "swara",
+           "swara": "G",
+           "octave": 0,
+           "sthana": 4,
+           "modern": "G3",
+           "book": "G2",
+           "in_raga": true
+          },
+          {
+           "type": "swara",
+           "swara": "R",
+           "octave": 0,
+           "sthana": 1,
+           "modern": "R1",
+           "book": "R1",
+           "in_raga": true
+          }
+         ]
+        },
+        {
+         "notation": "R,,,",
+         "display": "R,,,",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "R",
+           "octave": 0,
+           "sthana": 1,
+           "modern": "R1",
+           "book": "R1",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          }
+         ]
+        }
+       ],
+       "anga": "drutam",
+       "anga_aksharas": 2
+      }
+     ]
+    },
+    {
+     "avartanam_index": 2,
+     "notation_line": "G,MG G,MG G,MG G,,, | M,PM M,PM | M,PM M,,, ||",
+     "display": "G,MG G,MG G,MG G,,, | M,PM M,PM | M,PM M,,, ||",
+     "sahitya_line": null,
+     "aksharas_total": 8,
+     "segments": [
+      {
+       "aksharas": [
+        {
+         "notation": "G,MG",
+         "display": "G,MG",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "G",
+           "octave": 0,
+           "sthana": 4,
+           "modern": "G3",
+           "book": "G2",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "swara",
+           "swara": "M",
+           "octave": 0,
+           "sthana": 5,
+           "modern": "M1",
+           "book": "M1",
+           "in_raga": true
+          },
+          {
+           "type": "swara",
+           "swara": "G",
+           "octave": 0,
+           "sthana": 4,
+           "modern": "G3",
+           "book": "G2",
+           "in_raga": true
+          }
+         ]
+        },
+        {
+         "notation": "G,MG",
+         "display": "G,MG",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "G",
+           "octave": 0,
+           "sthana": 4,
+           "modern": "G3",
+           "book": "G2",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "swara",
+           "swara": "M",
+           "octave": 0,
+           "sthana": 5,
+           "modern": "M1",
+           "book": "M1",
+           "in_raga": true
+          },
+          {
+           "type": "swara",
+           "swara": "G",
+           "octave": 0,
+           "sthana": 4,
+           "modern": "G3",
+           "book": "G2",
+           "in_raga": true
+          }
+         ]
+        },
+        {
+         "notation": "G,MG",
+         "display": "G,MG",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "G",
+           "octave": 0,
+           "sthana": 4,
+           "modern": "G3",
+           "book": "G2",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "swara",
+           "swara": "M",
+           "octave": 0,
+           "sthana": 5,
+           "modern": "M1",
+           "book": "M1",
+           "in_raga": true
+          },
+          {
+           "type": "swara",
+           "swara": "G",
+           "octave": 0,
+           "sthana": 4,
+           "modern": "G3",
+           "book": "G2",
+           "in_raga": true
+          }
+         ]
+        },
+        {
+         "notation": "G,,,",
+         "display": "G,,,",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "G",
+           "octave": 0,
+           "sthana": 4,
+           "modern": "G3",
+           "book": "G2",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          }
+         ]
+        }
+       ],
+       "anga": "laghu",
+       "anga_aksharas": 4
+      },
+      {
+       "aksharas": [
+        {
+         "notation": "M,PM",
+         "display": "M,PM",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "M",
+           "octave": 0,
+           "sthana": 5,
+           "modern": "M1",
+           "book": "M1",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "swara",
+           "swara": "P",
+           "octave": 0,
+           "sthana": 7,
+           "modern": "P",
+           "book": "P",
+           "in_raga": true
+          },
+          {
+           "type": "swara",
+           "swara": "M",
+           "octave": 0,
+           "sthana": 5,
+           "modern": "M1",
+           "book": "M1",
+           "in_raga": true
+          }
+         ]
+        },
+        {
+         "notation": "M,PM",
+         "display": "M,PM",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "M",
+           "octave": 0,
+           "sthana": 5,
+           "modern": "M1",
+           "book": "M1",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "swara",
+           "swara": "P",
+           "octave": 0,
+           "sthana": 7,
+           "modern": "P",
+           "book": "P",
+           "in_raga": true
+          },
+          {
+           "type": "swara",
+           "swara": "M",
+           "octave": 0,
+           "sthana": 5,
+           "modern": "M1",
+           "book": "M1",
+           "in_raga": true
+          }
+         ]
+        }
+       ],
+       "anga": "drutam",
+       "anga_aksharas": 2
+      },
+      {
+       "aksharas": [
+        {
+         "notation": "M,PM",
+         "display": "M,PM",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "M",
+           "octave": 0,
+           "sthana": 5,
+           "modern": "M1",
+           "book": "M1",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "swara",
+           "swara": "P",
+           "octave": 0,
+           "sthana": 7,
+           "modern": "P",
+           "book": "P",
+           "in_raga": true
+          },
+          {
+           "type": "swara",
+           "swara": "M",
+           "octave": 0,
+           "sthana": 5,
+           "modern": "M1",
+           "book": "M1",
+           "in_raga": true
+          }
+         ]
+        },
+        {
+         "notation": "M,,,",
+         "display": "M,,,",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "M",
+           "octave": 0,
+           "sthana": 5,
+           "modern": "M1",
+           "book": "M1",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          }
+         ]
+        }
+       ],
+       "anga": "drutam",
+       "anga_aksharas": 2
+      }
+     ]
+    },
+    {
+     "avartanam_index": 3,
+     "notation_line": "P,DP P,DP P,DP P,,, | D,ND D,ND | D,ND D,,, ||",
+     "display": "P,DP P,DP P,DP P,,, | D,ND D,ND | D,ND D,,, ||",
+     "sahitya_line": null,
+     "aksharas_total": 8,
+     "segments": [
+      {
+       "aksharas": [
+        {
+         "notation": "P,DP",
+         "display": "P,DP",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "P",
+           "octave": 0,
+           "sthana": 7,
+           "modern": "P",
+           "book": "P",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "swara",
+           "swara": "D",
+           "octave": 0,
+           "sthana": 8,
+           "modern": "D1",
+           "book": "D1",
+           "in_raga": true
+          },
+          {
+           "type": "swara",
+           "swara": "P",
+           "octave": 0,
+           "sthana": 7,
+           "modern": "P",
+           "book": "P",
+           "in_raga": true
+          }
+         ]
+        },
+        {
+         "notation": "P,DP",
+         "display": "P,DP",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "P",
+           "octave": 0,
+           "sthana": 7,
+           "modern": "P",
+           "book": "P",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "swara",
+           "swara": "D",
+           "octave": 0,
+           "sthana": 8,
+           "modern": "D1",
+           "book": "D1",
+           "in_raga": true
+          },
+          {
+           "type": "swara",
+           "swara": "P",
+           "octave": 0,
+           "sthana": 7,
+           "modern": "P",
+           "book": "P",
+           "in_raga": true
+          }
+         ]
+        },
+        {
+         "notation": "P,DP",
+         "display": "P,DP",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "P",
+           "octave": 0,
+           "sthana": 7,
+           "modern": "P",
+           "book": "P",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "swara",
+           "swara": "D",
+           "octave": 0,
+           "sthana": 8,
+           "modern": "D1",
+           "book": "D1",
+           "in_raga": true
+          },
+          {
+           "type": "swara",
+           "swara": "P",
+           "octave": 0,
+           "sthana": 7,
+           "modern": "P",
+           "book": "P",
+           "in_raga": true
+          }
+         ]
+        },
+        {
+         "notation": "P,,,",
+         "display": "P,,,",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "P",
+           "octave": 0,
+           "sthana": 7,
+           "modern": "P",
+           "book": "P",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          }
+         ]
+        }
+       ],
+       "anga": "laghu",
+       "anga_aksharas": 4
+      },
+      {
+       "aksharas": [
+        {
+         "notation": "D,ND",
+         "display": "D,ND",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "D",
+           "octave": 0,
+           "sthana": 8,
+           "modern": "D1",
+           "book": "D1",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "swara",
+           "swara": "N",
+           "octave": 0,
+           "sthana": 11,
+           "modern": "N3",
+           "book": "N2",
+           "in_raga": true
+          },
+          {
+           "type": "swara",
+           "swara": "D",
+           "octave": 0,
+           "sthana": 8,
+           "modern": "D1",
+           "book": "D1",
+           "in_raga": true
+          }
+         ]
+        },
+        {
+         "notation": "D,ND",
+         "display": "D,ND",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "D",
+           "octave": 0,
+           "sthana": 8,
+           "modern": "D1",
+           "book": "D1",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "swara",
+           "swara": "N",
+           "octave": 0,
+           "sthana": 11,
+           "modern": "N3",
+           "book": "N2",
+           "in_raga": true
+          },
+          {
+           "type": "swara",
+           "swara": "D",
+           "octave": 0,
+           "sthana": 8,
+           "modern": "D1",
+           "book": "D1",
+           "in_raga": true
+          }
+         ]
+        }
+       ],
+       "anga": "drutam",
+       "anga_aksharas": 2
+      },
+      {
+       "aksharas": [
+        {
+         "notation": "D,ND",
+         "display": "D,ND",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "D",
+           "octave": 0,
+           "sthana": 8,
+           "modern": "D1",
+           "book": "D1",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "swara",
+           "swara": "N",
+           "octave": 0,
+           "sthana": 11,
+           "modern": "N3",
+           "book": "N2",
+           "in_raga": true
+          },
+          {
+           "type": "swara",
+           "swara": "D",
+           "octave": 0,
+           "sthana": 8,
+           "modern": "D1",
+           "book": "D1",
+           "in_raga": true
+          }
+         ]
+        },
+        {
+         "notation": "D,,,",
+         "display": "D,,,",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "D",
+           "octave": 0,
+           "sthana": 8,
+           "modern": "D1",
+           "book": "D1",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          }
+         ]
+        }
+       ],
+       "anga": "drutam",
+       "anga_aksharas": 2
+      }
+     ]
+    },
+    {
+     "avartanam_index": 4,
+     "notation_line": "N,S'N N,S'N N,S'N N,,, | S',R'S' S',R'S' | S',R'S' S',,, ||",
+     "display": "N,ṠN N,ṠN N,ṠN N,,, | Ṡ,ṘṠ Ṡ,ṘṠ | Ṡ,ṘṠ Ṡ,,, ||",
+     "sahitya_line": null,
+     "aksharas_total": 8,
+     "segments": [
+      {
+       "aksharas": [
+        {
+         "notation": "N,S'N",
+         "display": "N,ṠN",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "N",
+           "octave": 0,
+           "sthana": 11,
+           "modern": "N3",
+           "book": "N2",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "swara",
+           "swara": "S",
+           "octave": 1,
+           "sthana": 0,
+           "modern": "S",
+           "book": "S",
+           "in_raga": true
+          },
+          {
+           "type": "swara",
+           "swara": "N",
+           "octave": 0,
+           "sthana": 11,
+           "modern": "N3",
+           "book": "N2",
+           "in_raga": true
+          }
+         ]
+        },
+        {
+         "notation": "N,S'N",
+         "display": "N,ṠN",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "N",
+           "octave": 0,
+           "sthana": 11,
+           "modern": "N3",
+           "book": "N2",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "swara",
+           "swara": "S",
+           "octave": 1,
+           "sthana": 0,
+           "modern": "S",
+           "book": "S",
+           "in_raga": true
+          },
+          {
+           "type": "swara",
+           "swara": "N",
+           "octave": 0,
+           "sthana": 11,
+           "modern": "N3",
+           "book": "N2",
+           "in_raga": true
+          }
+         ]
+        },
+        {
+         "notation": "N,S'N",
+         "display": "N,ṠN",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "N",
+           "octave": 0,
+           "sthana": 11,
+           "modern": "N3",
+           "book": "N2",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "swara",
+           "swara": "S",
+           "octave": 1,
+           "sthana": 0,
+           "modern": "S",
+           "book": "S",
+           "in_raga": true
+          },
+          {
+           "type": "swara",
+           "swara": "N",
+           "octave": 0,
+           "sthana": 11,
+           "modern": "N3",
+           "book": "N2",
+           "in_raga": true
+          }
+         ]
+        },
+        {
+         "notation": "N,,,",
+         "display": "N,,,",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "N",
+           "octave": 0,
+           "sthana": 11,
+           "modern": "N3",
+           "book": "N2",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          }
+         ]
+        }
+       ],
+       "anga": "laghu",
+       "anga_aksharas": 4
+      },
+      {
+       "aksharas": [
+        {
+         "notation": "S',R'S'",
+         "display": "Ṡ,ṘṠ",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "S",
+           "octave": 1,
+           "sthana": 0,
+           "modern": "S",
+           "book": "S",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "swara",
+           "swara": "R",
+           "octave": 1,
+           "sthana": 1,
+           "modern": "R1",
+           "book": "R1",
+           "in_raga": true
+          },
+          {
+           "type": "swara",
+           "swara": "S",
+           "octave": 1,
+           "sthana": 0,
+           "modern": "S",
+           "book": "S",
+           "in_raga": true
+          }
+         ]
+        },
+        {
+         "notation": "S',R'S'",
+         "display": "Ṡ,ṘṠ",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "S",
+           "octave": 1,
+           "sthana": 0,
+           "modern": "S",
+           "book": "S",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "swara",
+           "swara": "R",
+           "octave": 1,
+           "sthana": 1,
+           "modern": "R1",
+           "book": "R1",
+           "in_raga": true
+          },
+          {
+           "type": "swara",
+           "swara": "S",
+           "octave": 1,
+           "sthana": 0,
+           "modern": "S",
+           "book": "S",
+           "in_raga": true
+          }
+         ]
+        }
+       ],
+       "anga": "drutam",
+       "anga_aksharas": 2
+      },
+      {
+       "aksharas": [
+        {
+         "notation": "S',R'S'",
+         "display": "Ṡ,ṘṠ",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "S",
+           "octave": 1,
+           "sthana": 0,
+           "modern": "S",
+           "book": "S",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "swara",
+           "swara": "R",
+           "octave": 1,
+           "sthana": 1,
+           "modern": "R1",
+           "book": "R1",
+           "in_raga": true
+          },
+          {
+           "type": "swara",
+           "swara": "S",
+           "octave": 1,
+           "sthana": 0,
+           "modern": "S",
+           "book": "S",
+           "in_raga": true
+          }
+         ]
+        },
+        {
+         "notation": "S',,,",
+         "display": "Ṡ,,,",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "S",
+           "octave": 1,
+           "sthana": 0,
+           "modern": "S",
+           "book": "S",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          }
+         ]
+        }
+       ],
+       "anga": "drutam",
+       "anga_aksharas": 2
+      }
+     ]
+    },
+    {
+     "avartanam_index": 5,
+     "notation_line": "S',R'S' S',R'S' S',R'S' S',,, | R',G'R' R',G'R' | R',G'R' R',,, ||",
+     "display": "Ṡ,ṘṠ Ṡ,ṘṠ Ṡ,ṘṠ Ṡ,,, | Ṙ,ĠṘ Ṙ,ĠṘ | Ṙ,ĠṘ Ṙ,,, ||",
+     "sahitya_line": null,
+     "aksharas_total": 8,
+     "segments": [
+      {
+       "aksharas": [
+        {
+         "notation": "S',R'S'",
+         "display": "Ṡ,ṘṠ",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "S",
+           "octave": 1,
+           "sthana": 0,
+           "modern": "S",
+           "book": "S",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "swara",
+           "swara": "R",
+           "octave": 1,
+           "sthana": 1,
+           "modern": "R1",
+           "book": "R1",
+           "in_raga": true
+          },
+          {
+           "type": "swara",
+           "swara": "S",
+           "octave": 1,
+           "sthana": 0,
+           "modern": "S",
+           "book": "S",
+           "in_raga": true
+          }
+         ]
+        },
+        {
+         "notation": "S',R'S'",
+         "display": "Ṡ,ṘṠ",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "S",
+           "octave": 1,
+           "sthana": 0,
+           "modern": "S",
+           "book": "S",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "swara",
+           "swara": "R",
+           "octave": 1,
+           "sthana": 1,
+           "modern": "R1",
+           "book": "R1",
+           "in_raga": true
+          },
+          {
+           "type": "swara",
+           "swara": "S",
+           "octave": 1,
+           "sthana": 0,
+           "modern": "S",
+           "book": "S",
+           "in_raga": true
+          }
+         ]
+        },
+        {
+         "notation": "S',R'S'",
+         "display": "Ṡ,ṘṠ",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "S",
+           "octave": 1,
+           "sthana": 0,
+           "modern": "S",
+           "book": "S",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "swara",
+           "swara": "R",
+           "octave": 1,
+           "sthana": 1,
+           "modern": "R1",
+           "book": "R1",
+           "in_raga": true
+          },
+          {
+           "type": "swara",
+           "swara": "S",
+           "octave": 1,
+           "sthana": 0,
+           "modern": "S",
+           "book": "S",
+           "in_raga": true
+          }
+         ]
+        },
+        {
+         "notation": "S',,,",
+         "display": "Ṡ,,,",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "S",
+           "octave": 1,
+           "sthana": 0,
+           "modern": "S",
+           "book": "S",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          }
+         ]
+        }
+       ],
+       "anga": "laghu",
+       "anga_aksharas": 4
+      },
+      {
+       "aksharas": [
+        {
+         "notation": "R',G'R'",
+         "display": "Ṙ,ĠṘ",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "R",
+           "octave": 1,
+           "sthana": 1,
+           "modern": "R1",
+           "book": "R1",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "swara",
+           "swara": "G",
+           "octave": 1,
+           "sthana": 4,
+           "modern": "G3",
+           "book": "G2",
+           "in_raga": true
+          },
+          {
+           "type": "swara",
+           "swara": "R",
+           "octave": 1,
+           "sthana": 1,
+           "modern": "R1",
+           "book": "R1",
+           "in_raga": true
+          }
+         ]
+        },
+        {
+         "notation": "R',G'R'",
+         "display": "Ṙ,ĠṘ",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "R",
+           "octave": 1,
+           "sthana": 1,
+           "modern": "R1",
+           "book": "R1",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "swara",
+           "swara": "G",
+           "octave": 1,
+           "sthana": 4,
+           "modern": "G3",
+           "book": "G2",
+           "in_raga": true
+          },
+          {
+           "type": "swara",
+           "swara": "R",
+           "octave": 1,
+           "sthana": 1,
+           "modern": "R1",
+           "book": "R1",
+           "in_raga": true
+          }
+         ]
+        }
+       ],
+       "anga": "drutam",
+       "anga_aksharas": 2
+      },
+      {
+       "aksharas": [
+        {
+         "notation": "R',G'R'",
+         "display": "Ṙ,ĠṘ",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "R",
+           "octave": 1,
+           "sthana": 1,
+           "modern": "R1",
+           "book": "R1",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "swara",
+           "swara": "G",
+           "octave": 1,
+           "sthana": 4,
+           "modern": "G3",
+           "book": "G2",
+           "in_raga": true
+          },
+          {
+           "type": "swara",
+           "swara": "R",
+           "octave": 1,
+           "sthana": 1,
+           "modern": "R1",
+           "book": "R1",
+           "in_raga": true
+          }
+         ]
+        },
+        {
+         "notation": "R',,,",
+         "display": "Ṙ,,,",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "R",
+           "octave": 1,
+           "sthana": 1,
+           "modern": "R1",
+           "book": "R1",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          }
+         ]
+        }
+       ],
+       "anga": "drutam",
+       "anga_aksharas": 2
+      }
+     ]
+    },
+    {
+     "avartanam_index": 6,
+     "notation_line": "G',M'G' G',M'G' G',M'G' G',,, | M',P'M' M',P'M' | M',P'M' M',,, ||",
+     "display": "Ġ,ṀĠ Ġ,ṀĠ Ġ,ṀĠ Ġ,,, | Ṁ,ṖṀ Ṁ,ṖṀ | Ṁ,ṖṀ Ṁ,,, ||",
+     "sahitya_line": null,
+     "aksharas_total": 8,
+     "segments": [
+      {
+       "aksharas": [
+        {
+         "notation": "G',M'G'",
+         "display": "Ġ,ṀĠ",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "G",
+           "octave": 1,
+           "sthana": 4,
+           "modern": "G3",
+           "book": "G2",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "swara",
+           "swara": "M",
+           "octave": 1,
+           "sthana": 5,
+           "modern": "M1",
+           "book": "M1",
+           "in_raga": true
+          },
+          {
+           "type": "swara",
+           "swara": "G",
+           "octave": 1,
+           "sthana": 4,
+           "modern": "G3",
+           "book": "G2",
+           "in_raga": true
+          }
+         ]
+        },
+        {
+         "notation": "G',M'G'",
+         "display": "Ġ,ṀĠ",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "G",
+           "octave": 1,
+           "sthana": 4,
+           "modern": "G3",
+           "book": "G2",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "swara",
+           "swara": "M",
+           "octave": 1,
+           "sthana": 5,
+           "modern": "M1",
+           "book": "M1",
+           "in_raga": true
+          },
+          {
+           "type": "swara",
+           "swara": "G",
+           "octave": 1,
+           "sthana": 4,
+           "modern": "G3",
+           "book": "G2",
+           "in_raga": true
+          }
+         ]
+        },
+        {
+         "notation": "G',M'G'",
+         "display": "Ġ,ṀĠ",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "G",
+           "octave": 1,
+           "sthana": 4,
+           "modern": "G3",
+           "book": "G2",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "swara",
+           "swara": "M",
+           "octave": 1,
+           "sthana": 5,
+           "modern": "M1",
+           "book": "M1",
+           "in_raga": true
+          },
+          {
+           "type": "swara",
+           "swara": "G",
+           "octave": 1,
+           "sthana": 4,
+           "modern": "G3",
+           "book": "G2",
+           "in_raga": true
+          }
+         ]
+        },
+        {
+         "notation": "G',,,",
+         "display": "Ġ,,,",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "G",
+           "octave": 1,
+           "sthana": 4,
+           "modern": "G3",
+           "book": "G2",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          }
+         ]
+        }
+       ],
+       "anga": "laghu",
+       "anga_aksharas": 4
+      },
+      {
+       "aksharas": [
+        {
+         "notation": "M',P'M'",
+         "display": "Ṁ,ṖṀ",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "M",
+           "octave": 1,
+           "sthana": 5,
+           "modern": "M1",
+           "book": "M1",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "swara",
+           "swara": "P",
+           "octave": 1,
+           "sthana": 7,
+           "modern": "P",
+           "book": "P",
+           "in_raga": true
+          },
+          {
+           "type": "swara",
+           "swara": "M",
+           "octave": 1,
+           "sthana": 5,
+           "modern": "M1",
+           "book": "M1",
+           "in_raga": true
+          }
+         ]
+        },
+        {
+         "notation": "M',P'M'",
+         "display": "Ṁ,ṖṀ",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "M",
+           "octave": 1,
+           "sthana": 5,
+           "modern": "M1",
+           "book": "M1",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "swara",
+           "swara": "P",
+           "octave": 1,
+           "sthana": 7,
+           "modern": "P",
+           "book": "P",
+           "in_raga": true
+          },
+          {
+           "type": "swara",
+           "swara": "M",
+           "octave": 1,
+           "sthana": 5,
+           "modern": "M1",
+           "book": "M1",
+           "in_raga": true
+          }
+         ]
+        }
+       ],
+       "anga": "drutam",
+       "anga_aksharas": 2
+      },
+      {
+       "aksharas": [
+        {
+         "notation": "M',P'M'",
+         "display": "Ṁ,ṖṀ",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "M",
+           "octave": 1,
+           "sthana": 5,
+           "modern": "M1",
+           "book": "M1",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "swara",
+           "swara": "P",
+           "octave": 1,
+           "sthana": 7,
+           "modern": "P",
+           "book": "P",
+           "in_raga": true
+          },
+          {
+           "type": "swara",
+           "swara": "M",
+           "octave": 1,
+           "sthana": 5,
+           "modern": "M1",
+           "book": "M1",
+           "in_raga": true
+          }
+         ]
+        },
+        {
+         "notation": "M',,,",
+         "display": "Ṁ,,,",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "M",
+           "octave": 1,
+           "sthana": 5,
+           "modern": "M1",
+           "book": "M1",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          }
+         ]
+        }
+       ],
+       "anga": "drutam",
+       "anga_aksharas": 2
+      }
+     ]
+    },
+    {
+     "avartanam_index": 7,
+     "notation_line": "M',P'M' M',P'M' M',P'M' M',,, | G',M'G' G',M'G' | G',M'G' G',,, ||",
+     "display": "Ṁ,ṖṀ Ṁ,ṖṀ Ṁ,ṖṀ Ṁ,,, | Ġ,ṀĠ Ġ,ṀĠ | Ġ,ṀĠ Ġ,,, ||",
+     "sahitya_line": null,
+     "aksharas_total": 8,
+     "segments": [
+      {
+       "aksharas": [
+        {
+         "notation": "M',P'M'",
+         "display": "Ṁ,ṖṀ",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "M",
+           "octave": 1,
+           "sthana": 5,
+           "modern": "M1",
+           "book": "M1",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "swara",
+           "swara": "P",
+           "octave": 1,
+           "sthana": 7,
+           "modern": "P",
+           "book": "P",
+           "in_raga": true
+          },
+          {
+           "type": "swara",
+           "swara": "M",
+           "octave": 1,
+           "sthana": 5,
+           "modern": "M1",
+           "book": "M1",
+           "in_raga": true
+          }
+         ]
+        },
+        {
+         "notation": "M',P'M'",
+         "display": "Ṁ,ṖṀ",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "M",
+           "octave": 1,
+           "sthana": 5,
+           "modern": "M1",
+           "book": "M1",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "swara",
+           "swara": "P",
+           "octave": 1,
+           "sthana": 7,
+           "modern": "P",
+           "book": "P",
+           "in_raga": true
+          },
+          {
+           "type": "swara",
+           "swara": "M",
+           "octave": 1,
+           "sthana": 5,
+           "modern": "M1",
+           "book": "M1",
+           "in_raga": true
+          }
+         ]
+        },
+        {
+         "notation": "M',P'M'",
+         "display": "Ṁ,ṖṀ",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "M",
+           "octave": 1,
+           "sthana": 5,
+           "modern": "M1",
+           "book": "M1",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "swara",
+           "swara": "P",
+           "octave": 1,
+           "sthana": 7,
+           "modern": "P",
+           "book": "P",
+           "in_raga": true
+          },
+          {
+           "type": "swara",
+           "swara": "M",
+           "octave": 1,
+           "sthana": 5,
+           "modern": "M1",
+           "book": "M1",
+           "in_raga": true
+          }
+         ]
+        },
+        {
+         "notation": "M',,,",
+         "display": "Ṁ,,,",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "M",
+           "octave": 1,
+           "sthana": 5,
+           "modern": "M1",
+           "book": "M1",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          }
+         ]
+        }
+       ],
+       "anga": "laghu",
+       "anga_aksharas": 4
+      },
+      {
+       "aksharas": [
+        {
+         "notation": "G',M'G'",
+         "display": "Ġ,ṀĠ",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "G",
+           "octave": 1,
+           "sthana": 4,
+           "modern": "G3",
+           "book": "G2",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "swara",
+           "swara": "M",
+           "octave": 1,
+           "sthana": 5,
+           "modern": "M1",
+           "book": "M1",
+           "in_raga": true
+          },
+          {
+           "type": "swara",
+           "swara": "G",
+           "octave": 1,
+           "sthana": 4,
+           "modern": "G3",
+           "book": "G2",
+           "in_raga": true
+          }
+         ]
+        },
+        {
+         "notation": "G',M'G'",
+         "display": "Ġ,ṀĠ",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "G",
+           "octave": 1,
+           "sthana": 4,
+           "modern": "G3",
+           "book": "G2",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "swara",
+           "swara": "M",
+           "octave": 1,
+           "sthana": 5,
+           "modern": "M1",
+           "book": "M1",
+           "in_raga": true
+          },
+          {
+           "type": "swara",
+           "swara": "G",
+           "octave": 1,
+           "sthana": 4,
+           "modern": "G3",
+           "book": "G2",
+           "in_raga": true
+          }
+         ]
+        }
+       ],
+       "anga": "drutam",
+       "anga_aksharas": 2
+      },
+      {
+       "aksharas": [
+        {
+         "notation": "G',M'G'",
+         "display": "Ġ,ṀĠ",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "G",
+           "octave": 1,
+           "sthana": 4,
+           "modern": "G3",
+           "book": "G2",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "swara",
+           "swara": "M",
+           "octave": 1,
+           "sthana": 5,
+           "modern": "M1",
+           "book": "M1",
+           "in_raga": true
+          },
+          {
+           "type": "swara",
+           "swara": "G",
+           "octave": 1,
+           "sthana": 4,
+           "modern": "G3",
+           "book": "G2",
+           "in_raga": true
+          }
+         ]
+        },
+        {
+         "notation": "G',,,",
+         "display": "Ġ,,,",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "G",
+           "octave": 1,
+           "sthana": 4,
+           "modern": "G3",
+           "book": "G2",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          }
+         ]
+        }
+       ],
+       "anga": "drutam",
+       "anga_aksharas": 2
+      }
+     ]
+    },
+    {
+     "avartanam_index": 8,
+     "notation_line": "R',G'R' R',G'R' R',G'R' R',,, | S',R'S' S',R'S' | S',R'S' S',,, ||",
+     "display": "Ṙ,ĠṘ Ṙ,ĠṘ Ṙ,ĠṘ Ṙ,,, | Ṡ,ṘṠ Ṡ,ṘṠ | Ṡ,ṘṠ Ṡ,,, ||",
+     "sahitya_line": null,
+     "aksharas_total": 8,
+     "segments": [
+      {
+       "aksharas": [
+        {
+         "notation": "R',G'R'",
+         "display": "Ṙ,ĠṘ",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "R",
+           "octave": 1,
+           "sthana": 1,
+           "modern": "R1",
+           "book": "R1",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "swara",
+           "swara": "G",
+           "octave": 1,
+           "sthana": 4,
+           "modern": "G3",
+           "book": "G2",
+           "in_raga": true
+          },
+          {
+           "type": "swara",
+           "swara": "R",
+           "octave": 1,
+           "sthana": 1,
+           "modern": "R1",
+           "book": "R1",
+           "in_raga": true
+          }
+         ]
+        },
+        {
+         "notation": "R',G'R'",
+         "display": "Ṙ,ĠṘ",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "R",
+           "octave": 1,
+           "sthana": 1,
+           "modern": "R1",
+           "book": "R1",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "swara",
+           "swara": "G",
+           "octave": 1,
+           "sthana": 4,
+           "modern": "G3",
+           "book": "G2",
+           "in_raga": true
+          },
+          {
+           "type": "swara",
+           "swara": "R",
+           "octave": 1,
+           "sthana": 1,
+           "modern": "R1",
+           "book": "R1",
+           "in_raga": true
+          }
+         ]
+        },
+        {
+         "notation": "R',G'R'",
+         "display": "Ṙ,ĠṘ",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "R",
+           "octave": 1,
+           "sthana": 1,
+           "modern": "R1",
+           "book": "R1",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "swara",
+           "swara": "G",
+           "octave": 1,
+           "sthana": 4,
+           "modern": "G3",
+           "book": "G2",
+           "in_raga": true
+          },
+          {
+           "type": "swara",
+           "swara": "R",
+           "octave": 1,
+           "sthana": 1,
+           "modern": "R1",
+           "book": "R1",
+           "in_raga": true
+          }
+         ]
+        },
+        {
+         "notation": "R',,,",
+         "display": "Ṙ,,,",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "R",
+           "octave": 1,
+           "sthana": 1,
+           "modern": "R1",
+           "book": "R1",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          }
+         ]
+        }
+       ],
+       "anga": "laghu",
+       "anga_aksharas": 4
+      },
+      {
+       "aksharas": [
+        {
+         "notation": "S',R'S'",
+         "display": "Ṡ,ṘṠ",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "S",
+           "octave": 1,
+           "sthana": 0,
+           "modern": "S",
+           "book": "S",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "swara",
+           "swara": "R",
+           "octave": 1,
+           "sthana": 1,
+           "modern": "R1",
+           "book": "R1",
+           "in_raga": true
+          },
+          {
+           "type": "swara",
+           "swara": "S",
+           "octave": 1,
+           "sthana": 0,
+           "modern": "S",
+           "book": "S",
+           "in_raga": true
+          }
+         ]
+        },
+        {
+         "notation": "S',R'S'",
+         "display": "Ṡ,ṘṠ",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "S",
+           "octave": 1,
+           "sthana": 0,
+           "modern": "S",
+           "book": "S",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "swara",
+           "swara": "R",
+           "octave": 1,
+           "sthana": 1,
+           "modern": "R1",
+           "book": "R1",
+           "in_raga": true
+          },
+          {
+           "type": "swara",
+           "swara": "S",
+           "octave": 1,
+           "sthana": 0,
+           "modern": "S",
+           "book": "S",
+           "in_raga": true
+          }
+         ]
+        }
+       ],
+       "anga": "drutam",
+       "anga_aksharas": 2
+      },
+      {
+       "aksharas": [
+        {
+         "notation": "S',R'S'",
+         "display": "Ṡ,ṘṠ",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "S",
+           "octave": 1,
+           "sthana": 0,
+           "modern": "S",
+           "book": "S",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "swara",
+           "swara": "R",
+           "octave": 1,
+           "sthana": 1,
+           "modern": "R1",
+           "book": "R1",
+           "in_raga": true
+          },
+          {
+           "type": "swara",
+           "swara": "S",
+           "octave": 1,
+           "sthana": 0,
+           "modern": "S",
+           "book": "S",
+           "in_raga": true
+          }
+         ]
+        },
+        {
+         "notation": "S',,,",
+         "display": "Ṡ,,,",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "S",
+           "octave": 1,
+           "sthana": 0,
+           "modern": "S",
+           "book": "S",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          }
+         ]
+        }
+       ],
+       "anga": "drutam",
+       "anga_aksharas": 2
+      }
+     ]
+    },
+    {
+     "avartanam_index": 9,
+     "notation_line": "S',R'S' S',R'S' S',R'S' S',,, | N,S'N N,S'N | N,S'N N,,, ||",
+     "display": "Ṡ,ṘṠ Ṡ,ṘṠ Ṡ,ṘṠ Ṡ,,, | N,ṠN N,ṠN | N,ṠN N,,, ||",
+     "sahitya_line": null,
+     "aksharas_total": 8,
+     "segments": [
+      {
+       "aksharas": [
+        {
+         "notation": "S',R'S'",
+         "display": "Ṡ,ṘṠ",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "S",
+           "octave": 1,
+           "sthana": 0,
+           "modern": "S",
+           "book": "S",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "swara",
+           "swara": "R",
+           "octave": 1,
+           "sthana": 1,
+           "modern": "R1",
+           "book": "R1",
+           "in_raga": true
+          },
+          {
+           "type": "swara",
+           "swara": "S",
+           "octave": 1,
+           "sthana": 0,
+           "modern": "S",
+           "book": "S",
+           "in_raga": true
+          }
+         ]
+        },
+        {
+         "notation": "S',R'S'",
+         "display": "Ṡ,ṘṠ",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "S",
+           "octave": 1,
+           "sthana": 0,
+           "modern": "S",
+           "book": "S",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "swara",
+           "swara": "R",
+           "octave": 1,
+           "sthana": 1,
+           "modern": "R1",
+           "book": "R1",
+           "in_raga": true
+          },
+          {
+           "type": "swara",
+           "swara": "S",
+           "octave": 1,
+           "sthana": 0,
+           "modern": "S",
+           "book": "S",
+           "in_raga": true
+          }
+         ]
+        },
+        {
+         "notation": "S',R'S'",
+         "display": "Ṡ,ṘṠ",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "S",
+           "octave": 1,
+           "sthana": 0,
+           "modern": "S",
+           "book": "S",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "swara",
+           "swara": "R",
+           "octave": 1,
+           "sthana": 1,
+           "modern": "R1",
+           "book": "R1",
+           "in_raga": true
+          },
+          {
+           "type": "swara",
+           "swara": "S",
+           "octave": 1,
+           "sthana": 0,
+           "modern": "S",
+           "book": "S",
+           "in_raga": true
+          }
+         ]
+        },
+        {
+         "notation": "S',,,",
+         "display": "Ṡ,,,",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "S",
+           "octave": 1,
+           "sthana": 0,
+           "modern": "S",
+           "book": "S",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          }
+         ]
+        }
+       ],
+       "anga": "laghu",
+       "anga_aksharas": 4
+      },
+      {
+       "aksharas": [
+        {
+         "notation": "N,S'N",
+         "display": "N,ṠN",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "N",
+           "octave": 0,
+           "sthana": 11,
+           "modern": "N3",
+           "book": "N2",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "swara",
+           "swara": "S",
+           "octave": 1,
+           "sthana": 0,
+           "modern": "S",
+           "book": "S",
+           "in_raga": true
+          },
+          {
+           "type": "swara",
+           "swara": "N",
+           "octave": 0,
+           "sthana": 11,
+           "modern": "N3",
+           "book": "N2",
+           "in_raga": true
+          }
+         ]
+        },
+        {
+         "notation": "N,S'N",
+         "display": "N,ṠN",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "N",
+           "octave": 0,
+           "sthana": 11,
+           "modern": "N3",
+           "book": "N2",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "swara",
+           "swara": "S",
+           "octave": 1,
+           "sthana": 0,
+           "modern": "S",
+           "book": "S",
+           "in_raga": true
+          },
+          {
+           "type": "swara",
+           "swara": "N",
+           "octave": 0,
+           "sthana": 11,
+           "modern": "N3",
+           "book": "N2",
+           "in_raga": true
+          }
+         ]
+        }
+       ],
+       "anga": "drutam",
+       "anga_aksharas": 2
+      },
+      {
+       "aksharas": [
+        {
+         "notation": "N,S'N",
+         "display": "N,ṠN",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "N",
+           "octave": 0,
+           "sthana": 11,
+           "modern": "N3",
+           "book": "N2",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "swara",
+           "swara": "S",
+           "octave": 1,
+           "sthana": 0,
+           "modern": "S",
+           "book": "S",
+           "in_raga": true
+          },
+          {
+           "type": "swara",
+           "swara": "N",
+           "octave": 0,
+           "sthana": 11,
+           "modern": "N3",
+           "book": "N2",
+           "in_raga": true
+          }
+         ]
+        },
+        {
+         "notation": "N,,,",
+         "display": "N,,,",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "N",
+           "octave": 0,
+           "sthana": 11,
+           "modern": "N3",
+           "book": "N2",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          }
+         ]
+        }
+       ],
+       "anga": "drutam",
+       "anga_aksharas": 2
+      }
+     ]
+    },
+    {
+     "avartanam_index": 10,
+     "notation_line": "D,ND D,ND D,ND D,,, | P,DP P,DP | P,DP P,,, ||",
+     "display": "D,ND D,ND D,ND D,,, | P,DP P,DP | P,DP P,,, ||",
+     "sahitya_line": null,
+     "aksharas_total": 8,
+     "segments": [
+      {
+       "aksharas": [
+        {
+         "notation": "D,ND",
+         "display": "D,ND",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "D",
+           "octave": 0,
+           "sthana": 8,
+           "modern": "D1",
+           "book": "D1",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "swara",
+           "swara": "N",
+           "octave": 0,
+           "sthana": 11,
+           "modern": "N3",
+           "book": "N2",
+           "in_raga": true
+          },
+          {
+           "type": "swara",
+           "swara": "D",
+           "octave": 0,
+           "sthana": 8,
+           "modern": "D1",
+           "book": "D1",
+           "in_raga": true
+          }
+         ]
+        },
+        {
+         "notation": "D,ND",
+         "display": "D,ND",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "D",
+           "octave": 0,
+           "sthana": 8,
+           "modern": "D1",
+           "book": "D1",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "swara",
+           "swara": "N",
+           "octave": 0,
+           "sthana": 11,
+           "modern": "N3",
+           "book": "N2",
+           "in_raga": true
+          },
+          {
+           "type": "swara",
+           "swara": "D",
+           "octave": 0,
+           "sthana": 8,
+           "modern": "D1",
+           "book": "D1",
+           "in_raga": true
+          }
+         ]
+        },
+        {
+         "notation": "D,ND",
+         "display": "D,ND",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "D",
+           "octave": 0,
+           "sthana": 8,
+           "modern": "D1",
+           "book": "D1",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "swara",
+           "swara": "N",
+           "octave": 0,
+           "sthana": 11,
+           "modern": "N3",
+           "book": "N2",
+           "in_raga": true
+          },
+          {
+           "type": "swara",
+           "swara": "D",
+           "octave": 0,
+           "sthana": 8,
+           "modern": "D1",
+           "book": "D1",
+           "in_raga": true
+          }
+         ]
+        },
+        {
+         "notation": "D,,,",
+         "display": "D,,,",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "D",
+           "octave": 0,
+           "sthana": 8,
+           "modern": "D1",
+           "book": "D1",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          }
+         ]
+        }
+       ],
+       "anga": "laghu",
+       "anga_aksharas": 4
+      },
+      {
+       "aksharas": [
+        {
+         "notation": "P,DP",
+         "display": "P,DP",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "P",
+           "octave": 0,
+           "sthana": 7,
+           "modern": "P",
+           "book": "P",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "swara",
+           "swara": "D",
+           "octave": 0,
+           "sthana": 8,
+           "modern": "D1",
+           "book": "D1",
+           "in_raga": true
+          },
+          {
+           "type": "swara",
+           "swara": "P",
+           "octave": 0,
+           "sthana": 7,
+           "modern": "P",
+           "book": "P",
+           "in_raga": true
+          }
+         ]
+        },
+        {
+         "notation": "P,DP",
+         "display": "P,DP",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "P",
+           "octave": 0,
+           "sthana": 7,
+           "modern": "P",
+           "book": "P",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "swara",
+           "swara": "D",
+           "octave": 0,
+           "sthana": 8,
+           "modern": "D1",
+           "book": "D1",
+           "in_raga": true
+          },
+          {
+           "type": "swara",
+           "swara": "P",
+           "octave": 0,
+           "sthana": 7,
+           "modern": "P",
+           "book": "P",
+           "in_raga": true
+          }
+         ]
+        }
+       ],
+       "anga": "drutam",
+       "anga_aksharas": 2
+      },
+      {
+       "aksharas": [
+        {
+         "notation": "P,DP",
+         "display": "P,DP",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "P",
+           "octave": 0,
+           "sthana": 7,
+           "modern": "P",
+           "book": "P",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "swara",
+           "swara": "D",
+           "octave": 0,
+           "sthana": 8,
+           "modern": "D1",
+           "book": "D1",
+           "in_raga": true
+          },
+          {
+           "type": "swara",
+           "swara": "P",
+           "octave": 0,
+           "sthana": 7,
+           "modern": "P",
+           "book": "P",
+           "in_raga": true
+          }
+         ]
+        },
+        {
+         "notation": "P,,,",
+         "display": "P,,,",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "P",
+           "octave": 0,
+           "sthana": 7,
+           "modern": "P",
+           "book": "P",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          }
+         ]
+        }
+       ],
+       "anga": "drutam",
+       "anga_aksharas": 2
+      }
+     ]
+    },
+    {
+     "avartanam_index": 11,
+     "notation_line": "M,PM M,PM M,PM M,,, | G,MG G,MG | G,MG G,,, ||",
+     "display": "M,PM M,PM M,PM M,,, | G,MG G,MG | G,MG G,,, ||",
+     "sahitya_line": null,
+     "aksharas_total": 8,
+     "segments": [
+      {
+       "aksharas": [
+        {
+         "notation": "M,PM",
+         "display": "M,PM",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "M",
+           "octave": 0,
+           "sthana": 5,
+           "modern": "M1",
+           "book": "M1",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "swara",
+           "swara": "P",
+           "octave": 0,
+           "sthana": 7,
+           "modern": "P",
+           "book": "P",
+           "in_raga": true
+          },
+          {
+           "type": "swara",
+           "swara": "M",
+           "octave": 0,
+           "sthana": 5,
+           "modern": "M1",
+           "book": "M1",
+           "in_raga": true
+          }
+         ]
+        },
+        {
+         "notation": "M,PM",
+         "display": "M,PM",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "M",
+           "octave": 0,
+           "sthana": 5,
+           "modern": "M1",
+           "book": "M1",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "swara",
+           "swara": "P",
+           "octave": 0,
+           "sthana": 7,
+           "modern": "P",
+           "book": "P",
+           "in_raga": true
+          },
+          {
+           "type": "swara",
+           "swara": "M",
+           "octave": 0,
+           "sthana": 5,
+           "modern": "M1",
+           "book": "M1",
+           "in_raga": true
+          }
+         ]
+        },
+        {
+         "notation": "M,PM",
+         "display": "M,PM",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "M",
+           "octave": 0,
+           "sthana": 5,
+           "modern": "M1",
+           "book": "M1",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "swara",
+           "swara": "P",
+           "octave": 0,
+           "sthana": 7,
+           "modern": "P",
+           "book": "P",
+           "in_raga": true
+          },
+          {
+           "type": "swara",
+           "swara": "M",
+           "octave": 0,
+           "sthana": 5,
+           "modern": "M1",
+           "book": "M1",
+           "in_raga": true
+          }
+         ]
+        },
+        {
+         "notation": "M,,,",
+         "display": "M,,,",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "M",
+           "octave": 0,
+           "sthana": 5,
+           "modern": "M1",
+           "book": "M1",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          }
+         ]
+        }
+       ],
+       "anga": "laghu",
+       "anga_aksharas": 4
+      },
+      {
+       "aksharas": [
+        {
+         "notation": "G,MG",
+         "display": "G,MG",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "G",
+           "octave": 0,
+           "sthana": 4,
+           "modern": "G3",
+           "book": "G2",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "swara",
+           "swara": "M",
+           "octave": 0,
+           "sthana": 5,
+           "modern": "M1",
+           "book": "M1",
+           "in_raga": true
+          },
+          {
+           "type": "swara",
+           "swara": "G",
+           "octave": 0,
+           "sthana": 4,
+           "modern": "G3",
+           "book": "G2",
+           "in_raga": true
+          }
+         ]
+        },
+        {
+         "notation": "G,MG",
+         "display": "G,MG",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "G",
+           "octave": 0,
+           "sthana": 4,
+           "modern": "G3",
+           "book": "G2",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "swara",
+           "swara": "M",
+           "octave": 0,
+           "sthana": 5,
+           "modern": "M1",
+           "book": "M1",
+           "in_raga": true
+          },
+          {
+           "type": "swara",
+           "swara": "G",
+           "octave": 0,
+           "sthana": 4,
+           "modern": "G3",
+           "book": "G2",
+           "in_raga": true
+          }
+         ]
+        }
+       ],
+       "anga": "drutam",
+       "anga_aksharas": 2
+      },
+      {
+       "aksharas": [
+        {
+         "notation": "G,MG",
+         "display": "G,MG",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "G",
+           "octave": 0,
+           "sthana": 4,
+           "modern": "G3",
+           "book": "G2",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "swara",
+           "swara": "M",
+           "octave": 0,
+           "sthana": 5,
+           "modern": "M1",
+           "book": "M1",
+           "in_raga": true
+          },
+          {
+           "type": "swara",
+           "swara": "G",
+           "octave": 0,
+           "sthana": 4,
+           "modern": "G3",
+           "book": "G2",
+           "in_raga": true
+          }
+         ]
+        },
+        {
+         "notation": "G,,,",
+         "display": "G,,,",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "G",
+           "octave": 0,
+           "sthana": 4,
+           "modern": "G3",
+           "book": "G2",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          }
+         ]
+        }
+       ],
+       "anga": "drutam",
+       "anga_aksharas": 2
+      }
+     ]
+    },
+    {
+     "avartanam_index": 12,
+     "notation_line": "R,GR R,GR R,GR R,,, | S,RS S,RS | S,RS S,,, ||",
+     "display": "R,GR R,GR R,GR R,,, | S,RS S,RS | S,RS S,,, ||",
+     "sahitya_line": null,
+     "aksharas_total": 8,
+     "segments": [
+      {
+       "aksharas": [
+        {
+         "notation": "R,GR",
+         "display": "R,GR",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "R",
+           "octave": 0,
+           "sthana": 1,
+           "modern": "R1",
+           "book": "R1",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "swara",
+           "swara": "G",
+           "octave": 0,
+           "sthana": 4,
+           "modern": "G3",
+           "book": "G2",
+           "in_raga": true
+          },
+          {
+           "type": "swara",
+           "swara": "R",
+           "octave": 0,
+           "sthana": 1,
+           "modern": "R1",
+           "book": "R1",
+           "in_raga": true
+          }
+         ]
+        },
+        {
+         "notation": "R,GR",
+         "display": "R,GR",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "R",
+           "octave": 0,
+           "sthana": 1,
+           "modern": "R1",
+           "book": "R1",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "swara",
+           "swara": "G",
+           "octave": 0,
+           "sthana": 4,
+           "modern": "G3",
+           "book": "G2",
+           "in_raga": true
+          },
+          {
+           "type": "swara",
+           "swara": "R",
+           "octave": 0,
+           "sthana": 1,
+           "modern": "R1",
+           "book": "R1",
+           "in_raga": true
+          }
+         ]
+        },
+        {
+         "notation": "R,GR",
+         "display": "R,GR",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "R",
+           "octave": 0,
+           "sthana": 1,
+           "modern": "R1",
+           "book": "R1",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "swara",
+           "swara": "G",
+           "octave": 0,
+           "sthana": 4,
+           "modern": "G3",
+           "book": "G2",
+           "in_raga": true
+          },
+          {
+           "type": "swara",
+           "swara": "R",
+           "octave": 0,
+           "sthana": 1,
+           "modern": "R1",
+           "book": "R1",
+           "in_raga": true
+          }
+         ]
+        },
+        {
+         "notation": "R,,,",
+         "display": "R,,,",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "R",
+           "octave": 0,
+           "sthana": 1,
+           "modern": "R1",
+           "book": "R1",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          }
+         ]
+        }
+       ],
+       "anga": "laghu",
+       "anga_aksharas": 4
+      },
+      {
+       "aksharas": [
+        {
+         "notation": "S,RS",
+         "display": "S,RS",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "S",
+           "octave": 0,
+           "sthana": 0,
+           "modern": "S",
+           "book": "S",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "swara",
+           "swara": "R",
+           "octave": 0,
+           "sthana": 1,
+           "modern": "R1",
+           "book": "R1",
+           "in_raga": true
+          },
+          {
+           "type": "swara",
+           "swara": "S",
+           "octave": 0,
+           "sthana": 0,
+           "modern": "S",
+           "book": "S",
+           "in_raga": true
+          }
+         ]
+        },
+        {
+         "notation": "S,RS",
+         "display": "S,RS",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "S",
+           "octave": 0,
+           "sthana": 0,
+           "modern": "S",
+           "book": "S",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "swara",
+           "swara": "R",
+           "octave": 0,
+           "sthana": 1,
+           "modern": "R1",
+           "book": "R1",
+           "in_raga": true
+          },
+          {
+           "type": "swara",
+           "swara": "S",
+           "octave": 0,
+           "sthana": 0,
+           "modern": "S",
+           "book": "S",
+           "in_raga": true
+          }
+         ]
+        }
+       ],
+       "anga": "drutam",
+       "anga_aksharas": 2
+      },
+      {
+       "aksharas": [
+        {
+         "notation": "S,RS",
+         "display": "S,RS",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "S",
+           "octave": 0,
+           "sthana": 0,
+           "modern": "S",
+           "book": "S",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "swara",
+           "swara": "R",
+           "octave": 0,
+           "sthana": 1,
+           "modern": "R1",
+           "book": "R1",
+           "in_raga": true
+          },
+          {
+           "type": "swara",
+           "swara": "S",
+           "octave": 0,
+           "sthana": 0,
+           "modern": "S",
+           "book": "S",
+           "in_raga": true
+          }
+         ]
+        },
+        {
+         "notation": "S,,,",
+         "display": "S,,,",
+         "slots": [
+          {
+           "type": "swara",
+           "swara": "S",
+           "octave": 0,
+           "sthana": 0,
+           "modern": "S",
+           "book": "S",
+           "in_raga": true
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          },
+          {
+           "type": "karvai"
+          }
+         ]
+        }
+       ],
+       "anga": "drutam",
+       "anga_aksharas": 2
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "end_instruction_printed": null,
+ "notation_conventions": "Token = one akshara as printed. Display uses combining dot above (U+0307) for tara sthayi and dot below (U+0323) for mandra sthayi; ',' = karvai (one slot); '-' = the book's split mark (not a slot). Each swara slot carries the book label (1/2 scheme) and the modern 16-name label resolved from the raga.",
+ "transcription": {
+  "method": "manual transcription from page images of the scanned book (100-130 dpi), one reading pass; Adobe OCR not used for notation",
+  "human_proofread": false
+ },
+ "source_references": [
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    61,
+    62
+   ],
+   "printed_pages": [
+    53,
+    54
+   ],
+   "locator": "Lesson 11",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  }
+ ],
+ "verification_status": "partially_verified",
+ "review_items": [],
+ "composer": null
+}

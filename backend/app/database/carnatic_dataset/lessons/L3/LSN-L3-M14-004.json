@@ -1,0 +1,155 @@
+{
+ "lesson_id": "LSN-L3-M14-004",
+ "title": "Bruga sādhaka varisai 3-5",
+ "level": 3,
+ "level_key": "intermediate",
+ "level_name": "Intermediate",
+ "module_id": "M14",
+ "module_title": "Gamaka foundations",
+ "sequence_number": 84,
+ "sequence_in_module": 4,
+ "learning_objectives": [
+  "Sing bruga varisais 3-5 at increasing speed"
+ ],
+ "prerequisites": [
+  "LSN-L3-M14-003"
+ ],
+ "estimated_duration_minutes": 40,
+ "concepts": [],
+ "concepts_reviewed": [],
+ "theory": [],
+ "practical_exercises": [
+  {
+   "exercise_id": "EX-L3-M14-004-01",
+   "lesson_id": "LSN-L3-M14-004",
+   "title": "Bruga 3-5",
+   "exercise_type": "singing_practice",
+   "difficulty": "hard",
+   "instructions": [
+    "Switch on a tambura or shruti app at your chosen Sa.",
+    "Keep Ādi tala with your right hand: beat + 3 finger counts, beat + wave, beat + wave (8 aksharas).",
+    "The dash (—) links groups across the bar; keep the phrase connected."
+   ],
+   "composition_ids": [
+    "COMP-BRUGA-03",
+    "COMP-BRUGA-04",
+    "COMP-BRUGA-05"
+   ],
+   "expected_outcome": "Connected fast phrases.",
+   "answer": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      60,
+      63
+     ],
+     "printed_pages": [
+      52,
+      55
+     ],
+     "locator": "Lesson 11",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  }
+ ],
+ "composition_ids": [
+  "COMP-BRUGA-03",
+  "COMP-BRUGA-04",
+  "COMP-BRUGA-05"
+ ],
+ "common_mistakes": [
+  "Counting the wrong number of fingers for the laghu of this jathi.",
+  "Speeding up in second and third kāla."
+ ],
+ "revision_points": [
+  "Bruga Sadhaka Varisai 03: Māyāmālavagowla, ārōhanam S R1 G2 M1 P D1 N2 Ṡ / avarōhanam Ṡ N2 D1 P M1 G2 R1 S (book labels; modern: S R1 G3 M1 P D1 N3 Ṡ / Ṡ N3 D1 P M1 G3 R1 S).",
+  "Tala: Ādi = 8 aksharas per āvartanam.",
+  "Bruga Sadhaka Varisai 04: Māyāmālavagowla, ārōhanam S R1 G2 M1 P D1 N2 Ṡ / avarōhanam Ṡ N2 D1 P M1 G2 R1 S (book labels; modern: S R1 G3 M1 P D1 N3 Ṡ / Ṡ N3 D1 P M1 G3 R1 S).",
+  "Tala: Ādi = 8 aksharas per āvartanam.",
+  "Bruga Sadhaka Varisai 05: Māyāmālavagowla, ārōhanam S R1 G2 M1 P D1 N2 Ṡ / avarōhanam Ṡ N2 D1 P M1 G2 R1 S (book labels; modern: S R1 G3 M1 P D1 N3 Ṡ / Ṡ N3 D1 P M1 G3 R1 S).",
+  "Tala: Ādi = 8 aksharas per āvartanam."
+ ],
+ "assessment": {
+  "question_ids": [
+   "Q-L3-M14-004-01",
+   "Q-L3-M14-004-02",
+   "Q-L3-M14-004-03",
+   "Q-L3-M14-004-04",
+   "Q-L3-M14-004-05",
+   "Q-L3-M14-004-06",
+   "Q-L3-M14-004-07",
+   "Q-L3-M14-004-08"
+  ],
+  "pass_mark_percent": 70
+ },
+ "audio_resource_placeholders": [],
+ "previous_lesson_id": "LSN-L3-M14-003",
+ "next_lesson_id": "LSN-L3-M15-001",
+ "content_basis": "book",
+ "source_references": [
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    60,
+    63
+   ],
+   "printed_pages": [
+    52,
+    55
+   ],
+   "locator": "Lesson 11",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    60,
+    61
+   ],
+   "printed_pages": [
+    52,
+    53
+   ],
+   "locator": "Bruga Sadhaka Varisai 03",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    61,
+    62
+   ],
+   "printed_pages": [
+    53,
+    54
+   ],
+   "locator": "Bruga Sadhaka Varisai 04",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    63
+   ],
+   "printed_pages": [
+    55
+   ],
+   "locator": "Bruga Sadhaka Varisai 05",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  }
+ ],
+ "verification_status": "partially_verified"
+}

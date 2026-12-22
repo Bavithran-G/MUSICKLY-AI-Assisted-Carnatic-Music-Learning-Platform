@@ -1,0 +1,4490 @@
+{
+ "note": "Entity-level claims. Status scale per the project brief. No item has human sign-off yet; 'partially_verified' = checked against the scan by the dataset author (model) only; 'requires_review' = established knowledge not yet checked against an external authority.",
+ "count": 301,
+ "claims": [
+  {
+   "claim_id": "CLM-00001",
+   "entity_id": "CON-16-SWARA-NAMES",
+   "entity_type": "concept",
+   "claim": "Twelve sthānas carry 16 names because four positions have two names each.",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    29,
+    30
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00002",
+   "entity_id": "CON-35-TALAS",
+   "entity_type": "concept",
+   "claim": "The 7 Saptha talas × 5 jathis. Each has a traditional name (e.g. Dhruva: Mani, Sama, Pramāna, Poorna, Bhuvana).",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    70,
+    79
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00003",
+   "entity_id": "CON-ABHYASA-GANAM",
+   "entity_type": "concept",
+   "claim": "Practice music: the graded exercises and simple pieces a student learns before concert repertoire.",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    4,
+    7
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00004",
+   "entity_id": "CON-ADI-TALA",
+   "entity_type": "concept",
+   "claim": "The most common Carnatic tala: chatusra-jathi triputa tala, 8 aksharas = laghu (4) + drutam (2) + drutam (2).",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    9,
+    21,
+    40,
+    42
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00005",
+   "entity_id": "CON-AKARAM",
+   "entity_type": "concept",
+   "claim": "Singing on the open vowel 'a' instead of swara names or words.",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    63
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00006",
+   "entity_id": "CON-AKSHARA",
+   "entity_type": "concept",
+   "claim": "The basic counting unit of a tala; each count of the hand is one akshara.",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    21
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00007",
+   "entity_id": "CON-ALANKARAM",
+   "entity_type": "concept",
+   "claim": "Swara exercises set to each of the Saptha talas, sung in three speeds and in different ragas.",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    22,
+    27
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00008",
+   "entity_id": "CON-ALAPANA",
+   "entity_type": "concept",
+   "claim": "Unmetred improvisation that unfolds a raga, sung on vowels and syllables without tala.",
+   "verification_status": "requires_review",
+   "evidence": [
+    "established_knowledge"
+   ],
+   "pdf_pages": [],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00009",
+   "entity_id": "CON-ALLIED-RAGAS",
+   "entity_type": "concept",
+   "claim": "Ragas that share most swaras but differ in phrases or one swara, which must be kept distinct.",
+   "verification_status": "requires_review",
+   "evidence": [
+    "book_page",
+    "established_knowledge"
+   ],
+   "pdf_pages": [
+    32,
+    39
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00010",
+   "entity_id": "CON-ANGA",
+   "entity_type": "concept",
+   "claim": "A part of a tala. The book lists six: anudrutam, drutam, laghu, guru, plutam, kākapādam.",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    21
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00011",
+   "entity_id": "CON-ANUDRUTAM",
+   "entity_type": "concept",
+   "claim": "A one-akshara anga: a single beat. Symbol ◡ (written U₁ in the 35-tala headings).",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    21,
+    75
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00012",
+   "entity_id": "CON-ANUPALLAVI",
+   "entity_type": "concept",
+   "claim": "The second section of a composition, usually rising to a higher register, sung after the pallavi.",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    54
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00013",
+   "entity_id": "CON-ARO-AVA",
+   "entity_type": "concept",
+   "claim": "The ascending (ārōhanam) and descending (avarōhanam) order of swaras that a raga uses.",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    30,
+    32
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00014",
+   "entity_id": "CON-AVARTANAM",
+   "entity_type": "concept",
+   "claim": "One complete cycle of a tala. In notation it ends with a double bar '||'.",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    31
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00015",
+   "entity_id": "CON-BRIGA",
+   "entity_type": "concept",
+   "claim": "Fast, crisp clusters of swaras that add brilliance to a phrase.",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    60,
+    63
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00016",
+   "entity_id": "CON-CARNATIC-MUSIC",
+   "entity_type": "concept",
+   "claim": "The classical art music tradition of South India, built on raga (melody) and tala (rhythm cycle), and centred on composed songs and improvisation.",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "established_knowledge"
+   ],
+   "pdf_pages": [
+    3,
+    4
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00017",
+   "entity_id": "CON-CHAKRA",
+   "entity_type": "concept",
+   "claim": "A group of six consecutive melakartas sharing the same Ri-Ga and Ma. There are 12 chakras.",
+   "verification_status": "requires_review",
+   "evidence": [
+    "established_knowledge"
+   ],
+   "pdf_pages": [],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00018",
+   "entity_id": "CON-CHARANAM",
+   "entity_type": "concept",
+   "claim": "A later section of a composition (there may be several), each usually followed by a return to the pallavi.",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    50,
+    53
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00019",
+   "entity_id": "CON-CHITTASWARAM",
+   "entity_type": "concept",
+   "claim": "A pre-composed passage of swaras attached to a kriti or varnam, usually sung after the anupallavi or charanam.",
+   "verification_status": "requires_review",
+   "evidence": [
+    "established_knowledge"
+   ],
+   "pdf_pages": [],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00020",
+   "entity_id": "CON-CONCERT-FORMAT",
+   "entity_type": "concept",
+   "claim": "The customary order of a concert: varnam, short pieces, a main kriti with ālāpana, niraval and swaras, often an RTP, then lighter pieces.",
+   "verification_status": "requires_review",
+   "evidence": [
+    "established_knowledge"
+   ],
+   "pdf_pages": [],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00021",
+   "entity_id": "CON-DHATTU",
+   "entity_type": "concept",
+   "claim": "Exercises that skip (leap) between swaras rather than moving step by step.",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    17,
+    18
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00022",
+   "entity_id": "CON-DRUTAM",
+   "entity_type": "concept",
+   "claim": "A two-akshara anga: a beat and a wave of the hand. Symbol O (written 0₂).",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    21
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00023",
+   "entity_id": "CON-EDUPPU",
+   "entity_type": "concept",
+   "claim": "The point in the tala cycle where a line or composition starts: on the beat (samam), before it (atīta) or after it (anāgata).",
+   "verification_status": "requires_review",
+   "evidence": [
+    "established_knowledge"
+   ],
+   "pdf_pages": [],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00024",
+   "entity_id": "CON-GAMAKA",
+   "entity_type": "concept",
+   "claim": "Ornamentation of a swara: oscillation, slide or inflection that gives a raga its character.",
+   "verification_status": "requires_review",
+   "evidence": [
+    "book_page",
+    "established_knowledge"
+   ],
+   "pdf_pages": [
+    60,
+    63
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00025",
+   "entity_id": "CON-GATI",
+   "entity_type": "concept",
+   "claim": "The subdivision of each beat: tisra (3), chatusra (4), khanda (5), misra (7) or sankeerna (9) units per beat.",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    53,
+    58,
+    59
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00026",
+   "entity_id": "CON-GEETHAM",
+   "entity_type": "concept",
+   "claim": "A short, simple song in a raga and tala, usually sung straight through with one syllable per swara and few ornaments.",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    32,
+    49
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00027",
+   "entity_id": "CON-JANAKA-JANYA",
+   "entity_type": "concept",
+   "claim": "Janaka = parent (melakarta) raga; janya = raga derived from a parent, usually by omitting or reordering swaras.",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    32,
+    38
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00028",
+   "entity_id": "CON-JANTAI",
+   "entity_type": "concept",
+   "claim": "Exercises in which every swara is sung twice in succession (jantai = pair).",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    12,
+    16
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00029",
+   "entity_id": "CON-JANYA-TYPES",
+   "entity_type": "concept",
+   "claim": "Varja (some swaras omitted), vakra (zig-zag order), upānga (only parent's swaras), bhāshānga (adds an outside swara).",
+   "verification_status": "requires_review",
+   "evidence": [
+    "established_knowledge"
+   ],
+   "pdf_pages": [],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00030",
+   "entity_id": "CON-JATHI",
+   "entity_type": "concept",
+   "claim": "The class of laghu that fixes its count: Tisra 3, Chatusra 4, Khanda 5, Misra 7, Sankeerna 9.",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    21,
+    22
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00031",
+   "entity_id": "CON-JATHISWARAM",
+   "entity_type": "concept",
+   "claim": "A composition sung entirely in swaras (no lyrics), with pallavi and charanams; widely used in Bharatanatyam.",
+   "verification_status": "requires_review",
+   "evidence": [
+    "established_knowledge"
+   ],
+   "pdf_pages": [],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00032",
+   "entity_id": "CON-KALA",
+   "entity_type": "concept",
+   "claim": "Speed level: how many swaras are sung in one akshara. First kāla = 1, second = 2, third = 4 for Sarali varisai.",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    12,
+    16
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00033",
+   "entity_id": "CON-KALPANASWARAM",
+   "entity_type": "concept",
+   "claim": "Improvised swara passages sung in tala, each ending by landing on a chosen point (eduppu) of the composition's line.",
+   "verification_status": "requires_review",
+   "evidence": [
+    "established_knowledge"
+   ],
+   "pdf_pages": [],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00034",
+   "entity_id": "CON-KATAPAYADI",
+   "entity_type": "concept",
+   "claim": "A traditional code in which the first two syllables of a melakarta name give its number.",
+   "verification_status": "requires_review",
+   "evidence": [
+    "established_knowledge"
+   ],
+   "pdf_pages": [],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00035",
+   "entity_id": "CON-KOMAL-TEEVRA",
+   "entity_type": "concept",
+   "claim": "Komal = the lower variety of a vikriti swara; teevra = the higher variety (terms the book borrows from Hindustani usage).",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    28,
+    29
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00036",
+   "entity_id": "CON-KORVAI",
+   "entity_type": "concept",
+   "claim": "A rhythmic-melodic pattern repeated (often three times) to end a passage exactly on a target point in the tala.",
+   "verification_status": "requires_review",
+   "evidence": [
+    "established_knowledge"
+   ],
+   "pdf_pages": [],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00037",
+   "entity_id": "CON-KRITI",
+   "entity_type": "concept",
+   "claim": "The main concert composition form, usually in pallavi, anupallavi and charanam(s), emphasising both melody and lyrics.",
+   "verification_status": "requires_review",
+   "evidence": [
+    "established_knowledge"
+   ],
+   "pdf_pages": [],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00038",
+   "entity_id": "CON-LAGHU",
+   "entity_type": "concept",
+   "claim": "The variable anga: a beat followed by finger counts. Its length depends on the jathi (3, 4, 5, 7 or 9 aksharas).",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    21,
+    22
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00039",
+   "entity_id": "CON-LAKSHANA-GEETHAM",
+   "entity_type": "concept",
+   "claim": "A geetham whose words describe the features (lakshana) of a raga or of music theory.",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    47,
+    69
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00040",
+   "entity_id": "CON-MANDRA-STHAYI",
+   "entity_type": "concept",
+   "claim": "Exercises in the lower octave, below madhya Sa.",
+   "verification_status": "requires_review",
+   "evidence": [
+    "established_knowledge"
+   ],
+   "pdf_pages": [],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00041",
+   "entity_id": "CON-MANODHARMA",
+   "entity_type": "concept",
+   "claim": "Creative improvisation within a raga and tala: ālāpana, tānam, niraval and kalpanaswaram.",
+   "verification_status": "requires_review",
+   "evidence": [
+    "established_knowledge"
+   ],
+   "pdf_pages": [],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00042",
+   "entity_id": "CON-MEL-STHAYI",
+   "entity_type": "concept",
+   "claim": "Exercises that extend into the upper (tāra) octave.",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    19,
+    20
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00043",
+   "entity_id": "CON-MELAKARTA",
+   "entity_type": "concept",
+   "claim": "A parent scale using all seven swaras, one form of each, in strict ascending and descending order. There are 72.",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    8
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00044",
+   "entity_id": "CON-MUDRA",
+   "entity_type": "concept",
+   "claim": "A word or phrase in the lyrics that identifies the composer.",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "established_knowledge"
+   ],
+   "pdf_pages": [
+    34,
+    36,
+    54,
+    56
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00045",
+   "entity_id": "CON-NADA",
+   "entity_type": "concept",
+   "claim": "Musical sound: sound that is pleasant and steady enough to be used as music.",
+   "verification_status": "requires_review",
+   "evidence": [
+    "established_knowledge"
+   ],
+   "pdf_pages": [],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00046",
+   "entity_id": "CON-NIRAVAL",
+   "entity_type": "concept",
+   "claim": "Improvised melodic variations on one line of a composition's lyrics, keeping the words in place in the tala.",
+   "verification_status": "requires_review",
+   "evidence": [
+    "established_knowledge"
+   ],
+   "pdf_pages": [],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00047",
+   "entity_id": "CON-NOTATION-SCHEMES",
+   "entity_type": "concept",
+   "claim": "The book marks swaras 1 (komal, lower) and 2 (teevra, higher). Modern texts number by name: R1 R2 R3, G1 G2 G3, D1 D2 D3, N1 N2 N3.",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    29,
+    30
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00048",
+   "entity_id": "CON-NOTATION-SYMBOLS",
+   "entity_type": "concept",
+   "claim": "Marks used in written Carnatic notation: comma for an extra akshara of duration, single bar for anga divisions, double bar for the end of the tala cycle.",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    31
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00049",
+   "entity_id": "CON-NOTTUSWARAM",
+   "entity_type": "concept",
+   "claim": "Short pieces by Muthuswami Dikshitar set to Western-style tunes, in Sankarābharanam with Sanskrit lyrics.",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "established_knowledge"
+   ],
+   "pdf_pages": [
+    56,
+    59
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00050",
+   "entity_id": "CON-ORAL-TRADITION",
+   "entity_type": "concept",
+   "claim": "Carnatic music is taught mainly by listening and imitating a teacher; written notation supports memory but does not capture everything.",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    4,
+    6
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00051",
+   "entity_id": "CON-PALLAVI",
+   "entity_type": "concept",
+   "claim": "The opening section of a composition, which returns after each later section.",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    49,
+    50
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00052",
+   "entity_id": "CON-PRAKRITI-VIKRITI",
+   "entity_type": "concept",
+   "claim": "Prakriti swaras (Sa and Pa) have one fixed position each. Vikriti swaras (Ri, Ga, Ma, Da, Ni) occur in more than one position.",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    28
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00053",
+   "entity_id": "CON-RAGA",
+   "entity_type": "concept",
+   "claim": "A melodic framework: a set of swaras with characteristic ascent, descent, phrases, ornaments and mood.",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "established_knowledge"
+   ],
+   "pdf_pages": [
+    30
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00054",
+   "entity_id": "CON-RTP",
+   "entity_type": "concept",
+   "claim": "The extended concert centrepiece: ālāpana, then tānam, then a single-line pallavi developed with niraval, tri-speed and kalpanaswaram.",
+   "verification_status": "requires_review",
+   "evidence": [
+    "established_knowledge"
+   ],
+   "pdf_pages": [],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00055",
+   "entity_id": "CON-SA-MOVABLE",
+   "entity_type": "concept",
+   "claim": "Sa is not a fixed frequency. Each performer chooses a comfortable base pitch and all other swaras are sung relative to it.",
+   "verification_status": "requires_review",
+   "evidence": [
+    "book_page",
+    "established_knowledge"
+   ],
+   "pdf_pages": [
+    28,
+    29
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00056",
+   "entity_id": "CON-SABHA-GANAM",
+   "entity_type": "concept",
+   "claim": "Concert music: compositions and improvisation presented to an audience, such as kritis, varnams, ālāpana and kalpanaswaram.",
+   "verification_status": "requires_review",
+   "evidence": [
+    "established_knowledge"
+   ],
+   "pdf_pages": [],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00057",
+   "entity_id": "CON-SAHITYAM",
+   "entity_type": "concept",
+   "claim": "The words (lyrics) of a composition, sung to the notated swaras.",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    31
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00058",
+   "entity_id": "CON-SANGATI",
+   "entity_type": "concept",
+   "claim": "A composed variation of a line in a kriti, each repetition adding ornaments or new phrases.",
+   "verification_status": "requires_review",
+   "evidence": [
+    "established_knowledge"
+   ],
+   "pdf_pages": [],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00059",
+   "entity_id": "CON-SAPTA-SWARAS",
+   "entity_type": "concept",
+   "claim": "The seven swaras Sa Ri Ga Ma Pa Da Ni taken together.",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    28
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00060",
+   "entity_id": "CON-SAPTA-TALAS",
+   "entity_type": "concept",
+   "claim": "The seven basic talas: Dhruva (1 0 1 1), Matya (1 0 1), Rūpaka (0 1), Jhampa (1 ◡ 0), Triputa (1 0 0), Ata (1 1 0 0), Eka (1).",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    21,
+    22
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00061",
+   "entity_id": "CON-SARALI",
+   "entity_type": "concept",
+   "claim": "Plain swara exercises in straight sequences, the first lessons of Carnatic music.",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    9,
+    10,
+    11
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00062",
+   "entity_id": "CON-SHRUTI",
+   "entity_type": "concept",
+   "claim": "(1) The reference pitch (the singer's Sa) to which everything is tuned; (2) in theory, a fine pitch interval.",
+   "verification_status": "requires_review",
+   "evidence": [
+    "book_page",
+    "established_knowledge"
+   ],
+   "pdf_pages": [
+    28
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00063",
+   "entity_id": "CON-STHAYI",
+   "entity_type": "concept",
+   "claim": "A register or octave. The book names five: anumandra, mandra, madhya, tāra and ati-tāra.",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    31
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00064",
+   "entity_id": "CON-SWARA",
+   "entity_type": "concept",
+   "claim": "A musical note. Carnatic music has seven basic swaras: Sa, Ri, Ga, Ma, Pa, Da, Ni.",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    28
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00065",
+   "entity_id": "CON-SWARA-STHANA",
+   "entity_type": "concept",
+   "claim": "The exact position (pitch slot) of a swara within the octave. There are 12 sthānas.",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    29
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00066",
+   "entity_id": "CON-SWARAJATHI",
+   "entity_type": "concept",
+   "claim": "A composition with pallavi (and sometimes anupallavi) and several charanams, each charanam sung first in swaras and then with sahityam.",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "established_knowledge"
+   ],
+   "pdf_pages": [
+    49,
+    55
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00067",
+   "entity_id": "CON-TALA",
+   "entity_type": "concept",
+   "claim": "A repeating rhythmic cycle, shown with hand beats, finger counts and waves, within which music is sung.",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    21,
+    22
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00068",
+   "entity_id": "CON-TAMBURA",
+   "entity_type": "concept",
+   "claim": "A long-necked plucked instrument that sounds a continuous drone of Sa and Pa (or Ma, or Ni) to give the singer a fixed reference.",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "established_knowledge"
+   ],
+   "pdf_pages": [
+    80
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00069",
+   "entity_id": "CON-TAMIL-SWARA-NAMES",
+   "entity_type": "concept",
+   "claim": "Names used in ancient Tamil music for the seven notes: Kural, Thuttham, Kaikilai, Uzhai, Ili, Vilari, Thāram (assignment varies by source).",
+   "verification_status": "requires_review",
+   "evidence": [
+    "book_page",
+    "established_knowledge"
+   ],
+   "pdf_pages": [
+    28
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00070",
+   "entity_id": "CON-TANAM",
+   "entity_type": "concept",
+   "claim": "Rhythmic improvisation of a raga on syllables such as 'ta', 'nam', 'tom', with pulse but without tala.",
+   "verification_status": "requires_review",
+   "evidence": [
+    "established_knowledge"
+   ],
+   "pdf_pages": [],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00071",
+   "entity_id": "CON-VARISAI",
+   "entity_type": "concept",
+   "claim": "Graded swara exercises sung in a fixed raga and tala to train pitch, voice and rhythm.",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    9,
+    12,
+    17,
+    19,
+    60
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00072",
+   "entity_id": "CON-VARNAM",
+   "entity_type": "concept",
+   "claim": "A composition bridging exercises and concert music, with pūrvāngam (pallavi, anupallavi, muktāyi swaram) and uttarāngam (charanam and chittaswarams).",
+   "verification_status": "requires_review",
+   "evidence": [
+    "established_knowledge"
+   ],
+   "pdf_pages": [],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00073",
+   "entity_id": "RAGA-MAYAMALAVAGOWLA",
+   "entity_type": "raga",
+   "claim": "Māyāmālavagowla: ārōhanam S R1 G2 M1 P D1 N2 S^ / avarōhanam S^ N2 D1 P M1 G2 R1 S (book labels), mela 15",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    8,
+    9
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00074",
+   "entity_id": "RAGA-MALAHARI",
+   "entity_type": "raga",
+   "claim": "Malahari: ārōhanam S R1 M1 P D1 S^ / avarōhanam S^ D1 P M1 G2 R1 S (book labels), mela 15",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    32
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00075",
+   "entity_id": "RAGA-SUDDHA-SAVERI",
+   "entity_type": "raga",
+   "claim": "Suddha Sāvēri: ārōhanam S R2 M1 P D2 S^ / avarōhanam S^ D2 P M1 R2 S (book labels), mela 29",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    36
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00076",
+   "entity_id": "RAGA-MOHANA",
+   "entity_type": "raga",
+   "claim": "Mōhana: ārōhanam S R2 G2 P D2 S^ / avarōhanam S^ D2 P G2 R2 S (book labels), mela 28",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    37
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00077",
+   "entity_id": "RAGA-KALYANI",
+   "entity_type": "raga",
+   "claim": "Kalyāni: ārōhanam S R2 G2 M2 P D2 N2 S^ / avarōhanam S^ N2 D2 P M2 G2 R2 S (book labels), mela 65",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    38
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00078",
+   "entity_id": "RAGA-SAVERI",
+   "entity_type": "raga",
+   "claim": "Sāvēri: ārōhanam S R1 M1 P D1 S^ / avarōhanam S^ N2 D1 P M1 G2 R1 S (book labels), mela 15",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    39
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00079",
+   "entity_id": "RAGA-KAMBOJI",
+   "entity_type": "raga",
+   "claim": "Kāmbōji: ārōhanam S R2 G2 M1 P D2 S^ / avarōhanam S^ N1 D2 P M1 G2 R2 S (book labels), mela 28",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    40
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00080",
+   "entity_id": "RAGA-ARABHI",
+   "entity_type": "raga",
+   "claim": "Ārabhi: ārōhanam S R2 M1 P D2 S^ / avarōhanam S^ N2 D2 P M1 G2 R2 S (book labels), mela 29",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    41
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00081",
+   "entity_id": "RAGA-ANANDA-BHAIRAVI",
+   "entity_type": "raga",
+   "claim": "Ānanda Bhairavi: ārōhanam S G1 R2 G1 M1 P D2 P S^ / avarōhanam S^ N1 D2 P M1 G1 R2 S (book labels), mela 20",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    42,
+    54
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00082",
+   "entity_id": "RAGA-SHREE",
+   "entity_type": "raga",
+   "claim": "Shree: ārōhanam S R2 M1 P N1 S^ / avarōhanam S^ N1 P M1 R2 G1 R2 S (book labels), mela 22",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    44
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00083",
+   "entity_id": "RAGA-BHAIRAVI",
+   "entity_type": "raga",
+   "claim": "Bhairavi: ārōhanam S G1 R2 G1 M1 P D2 N1 S^ / avarōhanam S^ N1 D1 P M1 G1 R2 S (book labels), mela 20",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    46
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00084",
+   "entity_id": "RAGA-HARI-KEDARAGOWLA",
+   "entity_type": "raga",
+   "claim": "Hari Kēdāragowla: ārōhanam S R2 M1 P N1 S^ / avarōhanam S^ N1 D2 P M1 G2 R2 S (book labels), mela 28",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    47
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00085",
+   "entity_id": "RAGA-BILAHARI",
+   "entity_type": "raga",
+   "claim": "Bilahari: ārōhanam S R2 G2 P D2 S^ / avarōhanam S^ N2 D2 P M1 G2 R2 S (book labels), mela 29",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    49
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00086",
+   "entity_id": "RAGA-KAMAS",
+   "entity_type": "raga",
+   "claim": "Kāmās: ārōhanam S M1 G2 M1 P D2 N1 S^ / avarōhanam S^ N1 D2 P M1 G2 R2 S (book labels), mela 28",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    51
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00087",
+   "entity_id": "RAGA-SANKARABHARANAM",
+   "entity_type": "raga",
+   "claim": "Sankarābharanam (Dheerasankarābharanam): ārōhanam S R2 G2 M1 P D2 N2 S^ / avarōhanam S^ N2 D2 P M1 G2 R2 S (book labels), mela 29",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    56
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00088",
+   "entity_id": "TALA-ADI",
+   "entity_type": "tala",
+   "claim": "Ādi = 8 aksharas",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "established_knowledge"
+   ],
+   "pdf_pages": [
+    9,
+    40,
+    42
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00089",
+   "entity_id": "TALA-DHRUVA-TISRA",
+   "entity_type": "tala",
+   "claim": "Tisra jathi Dhruva = 11 aksharas",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    21,
+    22,
+    70,
+    79
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00090",
+   "entity_id": "TALA-DHRUVA-CHATHURASRA",
+   "entity_type": "tala",
+   "claim": "Chatusra jathi Dhruva = 14 aksharas",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    21,
+    22,
+    70,
+    79
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00091",
+   "entity_id": "TALA-DHRUVA-KHANDA",
+   "entity_type": "tala",
+   "claim": "Khanda jathi Dhruva = 17 aksharas",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    21,
+    22,
+    70,
+    79
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00092",
+   "entity_id": "TALA-DHRUVA-MISRA",
+   "entity_type": "tala",
+   "claim": "Misra jathi Dhruva = 23 aksharas",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    21,
+    22,
+    70,
+    79
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00093",
+   "entity_id": "TALA-DHRUVA-SANKEERNA",
+   "entity_type": "tala",
+   "claim": "Sankeerna jathi Dhruva = 29 aksharas",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    21,
+    22,
+    70,
+    79
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00094",
+   "entity_id": "TALA-MATYA-TISRA",
+   "entity_type": "tala",
+   "claim": "Tisra jathi Matya = 8 aksharas",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    21,
+    22,
+    70,
+    79
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00095",
+   "entity_id": "TALA-MATYA-CHATHURASRA",
+   "entity_type": "tala",
+   "claim": "Chatusra jathi Matya = 10 aksharas",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    21,
+    22,
+    70,
+    79
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00096",
+   "entity_id": "TALA-MATYA-KHANDA",
+   "entity_type": "tala",
+   "claim": "Khanda jathi Matya = 12 aksharas",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    21,
+    22,
+    70,
+    79
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00097",
+   "entity_id": "TALA-MATYA-MISRA",
+   "entity_type": "tala",
+   "claim": "Misra jathi Matya = 16 aksharas",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    21,
+    22,
+    70,
+    79
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00098",
+   "entity_id": "TALA-MATYA-SANKEERNA",
+   "entity_type": "tala",
+   "claim": "Sankeerna jathi Matya = 20 aksharas",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    21,
+    22,
+    70,
+    79
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00099",
+   "entity_id": "TALA-RUPAKA-TISRA",
+   "entity_type": "tala",
+   "claim": "Tisra jathi Rūpaka = 5 aksharas",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    21,
+    22,
+    70,
+    79
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00100",
+   "entity_id": "TALA-RUPAKA-CHATHURASRA",
+   "entity_type": "tala",
+   "claim": "Chatusra jathi Rūpaka = 6 aksharas",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    21,
+    22,
+    70,
+    79
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00101",
+   "entity_id": "TALA-RUPAKA-KHANDA",
+   "entity_type": "tala",
+   "claim": "Khanda jathi Rūpaka = 7 aksharas",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    21,
+    22,
+    70,
+    79
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00102",
+   "entity_id": "TALA-RUPAKA-MISRA",
+   "entity_type": "tala",
+   "claim": "Misra jathi Rūpaka = 9 aksharas",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    21,
+    22,
+    70,
+    79
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00103",
+   "entity_id": "TALA-RUPAKA-SANKEERNA",
+   "entity_type": "tala",
+   "claim": "Sankeerna jathi Rūpaka = 11 aksharas",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    21,
+    22,
+    70,
+    79
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00104",
+   "entity_id": "TALA-JHAMPA-TISRA",
+   "entity_type": "tala",
+   "claim": "Tisra jathi Jhampa = 6 aksharas",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    21,
+    22,
+    70,
+    79
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00105",
+   "entity_id": "TALA-JHAMPA-CHATHURASRA",
+   "entity_type": "tala",
+   "claim": "Chatusra jathi Jhampa = 7 aksharas",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    21,
+    22,
+    70,
+    79
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00106",
+   "entity_id": "TALA-JHAMPA-KHANDA",
+   "entity_type": "tala",
+   "claim": "Khanda jathi Jhampa = 8 aksharas",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    21,
+    22,
+    70,
+    79
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00107",
+   "entity_id": "TALA-JHAMPA-MISRA",
+   "entity_type": "tala",
+   "claim": "Misra jathi Jhampa = 10 aksharas",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    21,
+    22,
+    70,
+    79
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00108",
+   "entity_id": "TALA-JHAMPA-SANKEERNA",
+   "entity_type": "tala",
+   "claim": "Sankeerna jathi Jhampa = 12 aksharas",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    21,
+    22,
+    70,
+    79
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00109",
+   "entity_id": "TALA-TRIPUTA-TISRA",
+   "entity_type": "tala",
+   "claim": "Tisra jathi Triputa = 7 aksharas",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    21,
+    22,
+    70,
+    79
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00110",
+   "entity_id": "TALA-TRIPUTA-CHATHURASRA",
+   "entity_type": "tala",
+   "claim": "Chatusra jathi Triputa = 8 aksharas",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    21,
+    22,
+    70,
+    79
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00111",
+   "entity_id": "TALA-TRIPUTA-KHANDA",
+   "entity_type": "tala",
+   "claim": "Khanda jathi Triputa = 9 aksharas",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    21,
+    22,
+    70,
+    79
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00112",
+   "entity_id": "TALA-TRIPUTA-MISRA",
+   "entity_type": "tala",
+   "claim": "Misra jathi Triputa = 11 aksharas",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    21,
+    22,
+    70,
+    79
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00113",
+   "entity_id": "TALA-TRIPUTA-SANKEERNA",
+   "entity_type": "tala",
+   "claim": "Sankeerna jathi Triputa = 13 aksharas",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    21,
+    22,
+    70,
+    79
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00114",
+   "entity_id": "TALA-ATA-TISRA",
+   "entity_type": "tala",
+   "claim": "Tisra jathi Ata = 10 aksharas",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    21,
+    22,
+    70,
+    79
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00115",
+   "entity_id": "TALA-ATA-CHATHURASRA",
+   "entity_type": "tala",
+   "claim": "Chatusra jathi Ata = 12 aksharas",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    21,
+    22,
+    70,
+    79
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00116",
+   "entity_id": "TALA-ATA-KHANDA",
+   "entity_type": "tala",
+   "claim": "Khanda jathi Ata = 14 aksharas",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    21,
+    22,
+    70,
+    79
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00117",
+   "entity_id": "TALA-ATA-MISRA",
+   "entity_type": "tala",
+   "claim": "Misra jathi Ata = 18 aksharas",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    21,
+    22,
+    70,
+    79
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00118",
+   "entity_id": "TALA-ATA-SANKEERNA",
+   "entity_type": "tala",
+   "claim": "Sankeerna jathi Ata = 22 aksharas",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    21,
+    22,
+    70,
+    79
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00119",
+   "entity_id": "TALA-EKA-TISRA",
+   "entity_type": "tala",
+   "claim": "Tisra jathi Eka = 3 aksharas",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    21,
+    22,
+    70,
+    79
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00120",
+   "entity_id": "TALA-EKA-CHATHURASRA",
+   "entity_type": "tala",
+   "claim": "Chatusra jathi Eka = 4 aksharas",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    21,
+    22,
+    70,
+    79
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00121",
+   "entity_id": "TALA-EKA-KHANDA",
+   "entity_type": "tala",
+   "claim": "Khanda jathi Eka = 5 aksharas",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    21,
+    22,
+    70,
+    79
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00122",
+   "entity_id": "TALA-EKA-MISRA",
+   "entity_type": "tala",
+   "claim": "Misra jathi Eka = 7 aksharas",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    21,
+    22,
+    70,
+    79
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00123",
+   "entity_id": "TALA-EKA-SANKEERNA",
+   "entity_type": "tala",
+   "claim": "Sankeerna jathi Eka = 9 aksharas",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    21,
+    22,
+    70,
+    79
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00124",
+   "entity_id": "MELA-01",
+   "entity_type": "melakarta",
+   "claim": "1 Kanakāngi: S R1 G1 M1 P D1 N1",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    8
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00125",
+   "entity_id": "MELA-02",
+   "entity_type": "melakarta",
+   "claim": "2 Rathnāngi: S R1 G1 M1 P D1 N2",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    8
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00126",
+   "entity_id": "MELA-03",
+   "entity_type": "melakarta",
+   "claim": "3 Gānamoorthy: S R1 G1 M1 P D1 N3",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    8
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00127",
+   "entity_id": "MELA-04",
+   "entity_type": "melakarta",
+   "claim": "4 Vanaspathy: S R1 G1 M1 P D2 N2",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    8
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00128",
+   "entity_id": "MELA-05",
+   "entity_type": "melakarta",
+   "claim": "5 Mānavathy: S R1 G1 M1 P D2 N3",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    8
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00129",
+   "entity_id": "MELA-06",
+   "entity_type": "melakarta",
+   "claim": "6 Thānaroopy: S R1 G1 M1 P D3 N3",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    8
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00130",
+   "entity_id": "MELA-07",
+   "entity_type": "melakarta",
+   "claim": "7 Sēnāvathy: S R1 G2 M1 P D1 N1",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    8
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00131",
+   "entity_id": "MELA-08",
+   "entity_type": "melakarta",
+   "claim": "8 Hanumathōdi: S R1 G2 M1 P D1 N2",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    8
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00132",
+   "entity_id": "MELA-09",
+   "entity_type": "melakarta",
+   "claim": "9 Dhēnuka: S R1 G2 M1 P D1 N3",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    8
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00133",
+   "entity_id": "MELA-10",
+   "entity_type": "melakarta",
+   "claim": "10 Nātakapriya: S R1 G2 M1 P D2 N2",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    8
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00134",
+   "entity_id": "MELA-11",
+   "entity_type": "melakarta",
+   "claim": "11 Kōkilapriya: S R1 G2 M1 P D2 N3",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    8
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00135",
+   "entity_id": "MELA-12",
+   "entity_type": "melakarta",
+   "claim": "12 Roopavathy: S R1 G2 M1 P D3 N3",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    8
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00136",
+   "entity_id": "MELA-13",
+   "entity_type": "melakarta",
+   "claim": "13 Gāyakapriya: S R1 G3 M1 P D1 N1",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    8
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00137",
+   "entity_id": "MELA-14",
+   "entity_type": "melakarta",
+   "claim": "14 Vagulābharanam: S R1 G3 M1 P D1 N2",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    8
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00138",
+   "entity_id": "MELA-15",
+   "entity_type": "melakarta",
+   "claim": "15 Māyāmālavagoula: S R1 G3 M1 P D1 N3",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    8
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00139",
+   "entity_id": "MELA-16",
+   "entity_type": "melakarta",
+   "claim": "16 Chakravākam: S R1 G3 M1 P D2 N2",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    8
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00140",
+   "entity_id": "MELA-17",
+   "entity_type": "melakarta",
+   "claim": "17 Sooryakāntham: S R1 G3 M1 P D2 N3",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    8
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00141",
+   "entity_id": "MELA-18",
+   "entity_type": "melakarta",
+   "claim": "18 Hātakāmbari: S R1 G3 M1 P D3 N3",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    8
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00142",
+   "entity_id": "MELA-19",
+   "entity_type": "melakarta",
+   "claim": "19 Jhankāradhwani: S R2 G2 M1 P D1 N1",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    8
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00143",
+   "entity_id": "MELA-20",
+   "entity_type": "melakarta",
+   "claim": "20 Natabhairavi: S R2 G2 M1 P D1 N2",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    8
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00144",
+   "entity_id": "MELA-21",
+   "entity_type": "melakarta",
+   "claim": "21 Keeravāni: S R2 G2 M1 P D1 N3",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    8
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00145",
+   "entity_id": "MELA-22",
+   "entity_type": "melakarta",
+   "claim": "22 Kharaharapriya: S R2 G2 M1 P D2 N2",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    8
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00146",
+   "entity_id": "MELA-23",
+   "entity_type": "melakarta",
+   "claim": "23 Gowrimanōhari: S R2 G2 M1 P D2 N3",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    8
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00147",
+   "entity_id": "MELA-24",
+   "entity_type": "melakarta",
+   "claim": "24 Varunapriya: S R2 G2 M1 P D3 N3",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    8
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00148",
+   "entity_id": "MELA-25",
+   "entity_type": "melakarta",
+   "claim": "25 Māraranjani: S R2 G3 M1 P D1 N1",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    8
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00149",
+   "entity_id": "MELA-26",
+   "entity_type": "melakarta",
+   "claim": "26 Chārukēsi: S R2 G3 M1 P D1 N2",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    8
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00150",
+   "entity_id": "MELA-27",
+   "entity_type": "melakarta",
+   "claim": "27 Sarasāngi: S R2 G3 M1 P D1 N3",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    8
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00151",
+   "entity_id": "MELA-28",
+   "entity_type": "melakarta",
+   "claim": "28 Harikāmbōji: S R2 G3 M1 P D2 N2",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    8
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00152",
+   "entity_id": "MELA-29",
+   "entity_type": "melakarta",
+   "claim": "29 Dheerasankarābaranam: S R2 G3 M1 P D2 N3",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    8
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00153",
+   "entity_id": "MELA-30",
+   "entity_type": "melakarta",
+   "claim": "30 Nāgānandini: S R2 G3 M1 P D3 N3",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    8
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00154",
+   "entity_id": "MELA-31",
+   "entity_type": "melakarta",
+   "claim": "31 Yāgapriya: S R3 G3 M1 P D1 N1",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    8
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00155",
+   "entity_id": "MELA-32",
+   "entity_type": "melakarta",
+   "claim": "32 Rāgavardhani: S R3 G3 M1 P D1 N2",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    8
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00156",
+   "entity_id": "MELA-33",
+   "entity_type": "melakarta",
+   "claim": "33 Gāngēyabhooshani: S R3 G3 M1 P D1 N3",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    8
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00157",
+   "entity_id": "MELA-34",
+   "entity_type": "melakarta",
+   "claim": "34 Vāgadeeswari: S R3 G3 M1 P D2 N2",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    8
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00158",
+   "entity_id": "MELA-35",
+   "entity_type": "melakarta",
+   "claim": "35 Soolini: S R3 G3 M1 P D2 N3",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    8
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00159",
+   "entity_id": "MELA-36",
+   "entity_type": "melakarta",
+   "claim": "36 Chalanātai: S R3 G3 M1 P D3 N3",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    8
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00160",
+   "entity_id": "MELA-37",
+   "entity_type": "melakarta",
+   "claim": "37 Sālakam: S R1 G1 M2 P D1 N1",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    8
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00161",
+   "entity_id": "MELA-38",
+   "entity_type": "melakarta",
+   "claim": "38 Jalārnavam: S R1 G1 M2 P D1 N2",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    8
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00162",
+   "entity_id": "MELA-39",
+   "entity_type": "melakarta",
+   "claim": "39 Jālavarāli: S R1 G1 M2 P D1 N3",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    8
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00163",
+   "entity_id": "MELA-40",
+   "entity_type": "melakarta",
+   "claim": "40 Navaneetham: S R1 G1 M2 P D2 N2",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    8
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00164",
+   "entity_id": "MELA-41",
+   "entity_type": "melakarta",
+   "claim": "41 Pāvani: S R1 G1 M2 P D2 N3",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    8
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00165",
+   "entity_id": "MELA-42",
+   "entity_type": "melakarta",
+   "claim": "42 Raghupriya: S R1 G1 M2 P D3 N3",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    8
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00166",
+   "entity_id": "MELA-43",
+   "entity_type": "melakarta",
+   "claim": "43 Gavāmbōdhi: S R1 G2 M2 P D1 N1",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    8
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00167",
+   "entity_id": "MELA-44",
+   "entity_type": "melakarta",
+   "claim": "44 Bhavapriya: S R1 G2 M2 P D1 N2",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    8
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00168",
+   "entity_id": "MELA-45",
+   "entity_type": "melakarta",
+   "claim": "45 Subhapanthuvarāli: S R1 G2 M2 P D1 N3",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    8
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00169",
+   "entity_id": "MELA-46",
+   "entity_type": "melakarta",
+   "claim": "46 Shadvithamārgini: S R1 G2 M2 P D2 N2",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    8
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00170",
+   "entity_id": "MELA-47",
+   "entity_type": "melakarta",
+   "claim": "47 Suvarnāngi: S R1 G2 M2 P D2 N3",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    8
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00171",
+   "entity_id": "MELA-48",
+   "entity_type": "melakarta",
+   "claim": "48 Divyamani: S R1 G2 M2 P D3 N3",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    8
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00172",
+   "entity_id": "MELA-49",
+   "entity_type": "melakarta",
+   "claim": "49 Davalāmbari: S R1 G3 M2 P D1 N1",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    8
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00173",
+   "entity_id": "MELA-50",
+   "entity_type": "melakarta",
+   "claim": "50 Nāmanārāyani: S R1 G3 M2 P D1 N2",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    8
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00174",
+   "entity_id": "MELA-51",
+   "entity_type": "melakarta",
+   "claim": "51 Kāmavardhani: S R1 G3 M2 P D1 N3",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    8
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00175",
+   "entity_id": "MELA-52",
+   "entity_type": "melakarta",
+   "claim": "52 Rāmapriya: S R1 G3 M2 P D2 N2",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    8
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00176",
+   "entity_id": "MELA-53",
+   "entity_type": "melakarta",
+   "claim": "53 Gamanāsrama: S R1 G3 M2 P D2 N3",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    8
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00177",
+   "entity_id": "MELA-54",
+   "entity_type": "melakarta",
+   "claim": "54 Viswambari: S R1 G3 M2 P D3 N3",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    8
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00178",
+   "entity_id": "MELA-55",
+   "entity_type": "melakarta",
+   "claim": "55 Syāmalāngi: S R2 G2 M2 P D1 N1",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    8
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00179",
+   "entity_id": "MELA-56",
+   "entity_type": "melakarta",
+   "claim": "56 Shanmukapriya: S R2 G2 M2 P D1 N2",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    8
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00180",
+   "entity_id": "MELA-57",
+   "entity_type": "melakarta",
+   "claim": "57 Simhēndramadhyamam: S R2 G2 M2 P D1 N3",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    8
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00181",
+   "entity_id": "MELA-58",
+   "entity_type": "melakarta",
+   "claim": "58 Hēmavathy: S R2 G2 M2 P D2 N2",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    8
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00182",
+   "entity_id": "MELA-59",
+   "entity_type": "melakarta",
+   "claim": "59 Dharmavathy: S R2 G2 M2 P D2 N3",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    8
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00183",
+   "entity_id": "MELA-60",
+   "entity_type": "melakarta",
+   "claim": "60 Neethimathy: S R2 G2 M2 P D3 N3",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    8
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00184",
+   "entity_id": "MELA-61",
+   "entity_type": "melakarta",
+   "claim": "61 Kanthāmany: S R2 G3 M2 P D1 N1",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    8
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00185",
+   "entity_id": "MELA-62",
+   "entity_type": "melakarta",
+   "claim": "62 Rishabhapriya: S R2 G3 M2 P D1 N2",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    8
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00186",
+   "entity_id": "MELA-63",
+   "entity_type": "melakarta",
+   "claim": "63 Lathāngi: S R2 G3 M2 P D1 N3",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    8
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00187",
+   "entity_id": "MELA-64",
+   "entity_type": "melakarta",
+   "claim": "64 Vāchaspathy: S R2 G3 M2 P D2 N2",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    8
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00188",
+   "entity_id": "MELA-65",
+   "entity_type": "melakarta",
+   "claim": "65 Mēchakalyāni: S R2 G3 M2 P D2 N3",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    8
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00189",
+   "entity_id": "MELA-66",
+   "entity_type": "melakarta",
+   "claim": "66 Chithrāmbari: S R2 G3 M2 P D3 N3",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    8
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00190",
+   "entity_id": "MELA-67",
+   "entity_type": "melakarta",
+   "claim": "67 Sucharithram: S R3 G3 M2 P D1 N1",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    8
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00191",
+   "entity_id": "MELA-68",
+   "entity_type": "melakarta",
+   "claim": "68 Jōthiswaroopini: S R3 G3 M2 P D1 N2",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    8
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00192",
+   "entity_id": "MELA-69",
+   "entity_type": "melakarta",
+   "claim": "69 Dhāthuvardhani: S R3 G3 M2 P D1 N3",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    8
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00193",
+   "entity_id": "MELA-70",
+   "entity_type": "melakarta",
+   "claim": "70 Nāsikābhooshani: S R3 G3 M2 P D2 N2",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    8
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00194",
+   "entity_id": "MELA-71",
+   "entity_type": "melakarta",
+   "claim": "71 Kōsalam: S R3 G3 M2 P D2 N3",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    8
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00195",
+   "entity_id": "MELA-72",
+   "entity_type": "melakarta",
+   "claim": "72 Rasikapriya: S R3 G3 M2 P D3 N3",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page",
+    "computed"
+   ],
+   "pdf_pages": [
+    8
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00196",
+   "entity_id": "COMP-ALANKARA35-01-MANI",
+   "entity_type": "composition",
+   "claim": "Mani notation (8 āvartanams) in RAGA-MAYAMALAVAGOWLA / TALA-DHRUVA-TISRA",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    70
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00197",
+   "entity_id": "COMP-ALANKARA35-02-SAMA",
+   "entity_type": "composition",
+   "claim": "Sama notation (10 āvartanams) in RAGA-MAYAMALAVAGOWLA / TALA-DHRUVA-CHATHURASRA",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    70,
+    71
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00198",
+   "entity_id": "COMP-ALANKARA35-03-PRAMANA",
+   "entity_type": "composition",
+   "claim": "Pramana notation (8 āvartanams) in RAGA-MAYAMALAVAGOWLA / TALA-DHRUVA-KHANDA",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    71
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00199",
+   "entity_id": "COMP-ALANKARA35-04-POORNA",
+   "entity_type": "composition",
+   "claim": "Poorna notation (4 āvartanams) in RAGA-MAYAMALAVAGOWLA / TALA-DHRUVA-MISRA",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    71
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00200",
+   "entity_id": "COMP-ALANKARA35-05-BHUVANA",
+   "entity_type": "composition",
+   "claim": "Bhuvana notation (6 āvartanams) in RAGA-MAYAMALAVAGOWLA / TALA-DHRUVA-SANKEERNA",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    71,
+    72
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00201",
+   "entity_id": "COMP-ALANKARA35-06-SARA",
+   "entity_type": "composition",
+   "claim": "Sara notation (8 āvartanams) in RAGA-MAYAMALAVAGOWLA / TALA-MATYA-TISRA",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    72
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00202",
+   "entity_id": "COMP-ALANKARA35-07-SAMA",
+   "entity_type": "composition",
+   "claim": "Sama notation (10 āvartanams) in RAGA-MAYAMALAVAGOWLA / TALA-MATYA-CHATHURASRA",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    72
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00203",
+   "entity_id": "COMP-ALANKARA35-08-UDAYA",
+   "entity_type": "composition",
+   "claim": "Udaya notation (8 āvartanams) in RAGA-MAYAMALAVAGOWLA / TALA-MATYA-KHANDA",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    72,
+    73
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00204",
+   "entity_id": "COMP-ALANKARA35-09-UDHEENA",
+   "entity_type": "composition",
+   "claim": "Udheena notation (4 āvartanams) in RAGA-MAYAMALAVAGOWLA / TALA-MATYA-MISRA",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    73
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00205",
+   "entity_id": "COMP-ALANKARA35-10-RAVA",
+   "entity_type": "composition",
+   "claim": "Rava notation (6 āvartanams) in RAGA-MAYAMALAVAGOWLA / TALA-MATYA-SANKEERNA",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    73
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00206",
+   "entity_id": "COMP-ALANKARA35-11-CHAKRA",
+   "entity_type": "composition",
+   "claim": "Chakra notation (8 āvartanams) in RAGA-MAYAMALAVAGOWLA / TALA-RUPAKA-TISRA",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    73
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00207",
+   "entity_id": "COMP-ALANKARA35-12-PATHTHI",
+   "entity_type": "composition",
+   "claim": "Paththi notation (10 āvartanams) in RAGA-MAYAMALAVAGOWLA / TALA-RUPAKA-CHATHURASRA",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    74
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00208",
+   "entity_id": "COMP-ALANKARA35-13-RAJA",
+   "entity_type": "composition",
+   "claim": "Raja notation (8 āvartanams) in RAGA-MAYAMALAVAGOWLA / TALA-RUPAKA-KHANDA",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    74
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00209",
+   "entity_id": "COMP-ALANKARA35-14-KULA",
+   "entity_type": "composition",
+   "claim": "Kula notation (4 āvartanams) in RAGA-MAYAMALAVAGOWLA / TALA-RUPAKA-MISRA",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    74
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00210",
+   "entity_id": "COMP-ALANKARA35-15-BINDU",
+   "entity_type": "composition",
+   "claim": "Bindu notation (6 āvartanams) in RAGA-MAYAMALAVAGOWLA / TALA-RUPAKA-SANKEERNA",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    74
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00211",
+   "entity_id": "COMP-ALANKARA35-16-KADAMBA",
+   "entity_type": "composition",
+   "claim": "Kadamba notation (8 āvartanams) in RAGA-MAYAMALAVAGOWLA / TALA-JHAMPA-TISRA",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    75
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00212",
+   "entity_id": "COMP-ALANKARA35-17-MAKARA",
+   "entity_type": "composition",
+   "claim": "Makara notation (10 āvartanams) in RAGA-MAYAMALAVAGOWLA / TALA-JHAMPA-CHATHURASRA",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    75
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00213",
+   "entity_id": "COMP-ALANKARA35-18-CHANA",
+   "entity_type": "composition",
+   "claim": "Chana notation (8 āvartanams) in RAGA-MAYAMALAVAGOWLA / TALA-JHAMPA-KHANDA",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    75
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00214",
+   "entity_id": "COMP-ALANKARA35-19-SURA",
+   "entity_type": "composition",
+   "claim": "Sura notation (10 āvartanams) in RAGA-MAYAMALAVAGOWLA / TALA-JHAMPA-MISRA",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    75,
+    76
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00215",
+   "entity_id": "COMP-ALANKARA35-20-KARA",
+   "entity_type": "composition",
+   "claim": "Kara notation (6 āvartanams) in RAGA-MAYAMALAVAGOWLA / TALA-JHAMPA-SANKEERNA",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    76
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00216",
+   "entity_id": "COMP-ALANKARA35-21-SANKA",
+   "entity_type": "composition",
+   "claim": "Sanka notation (10 āvartanams) in RAGA-MAYAMALAVAGOWLA / TALA-TRIPUTA-TISRA",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    76
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00217",
+   "entity_id": "COMP-ALANKARA35-22-ADI",
+   "entity_type": "composition",
+   "claim": "Adi notation (10 āvartanams) in RAGA-MAYAMALAVAGOWLA / TALA-TRIPUTA-CHATHURASRA",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    76,
+    77
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00218",
+   "entity_id": "COMP-ALANKARA35-23-DUSHKARA",
+   "entity_type": "composition",
+   "claim": "Dushkara notation (6 āvartanams) in RAGA-MAYAMALAVAGOWLA / TALA-TRIPUTA-KHANDA",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    77
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00219",
+   "entity_id": "COMP-ALANKARA35-24-LEELA",
+   "entity_type": "composition",
+   "claim": "Leela notation (4 āvartanams) in RAGA-MAYAMALAVAGOWLA / TALA-TRIPUTA-MISRA",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    77
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00220",
+   "entity_id": "COMP-ALANKARA35-25-BOGA",
+   "entity_type": "composition",
+   "claim": "Boga notation (4 āvartanams) in RAGA-MAYAMALAVAGOWLA / TALA-TRIPUTA-SANKEERNA",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    77
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00221",
+   "entity_id": "COMP-ALANKARA35-26-GUPTHA",
+   "entity_type": "composition",
+   "claim": "Guptha notation (8 āvartanams) in RAGA-MAYAMALAVAGOWLA / TALA-ATA-TISRA",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    77
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00222",
+   "entity_id": "COMP-ALANKARA35-27-LEKA",
+   "entity_type": "composition",
+   "claim": "Leka notation (8 āvartanams) in RAGA-MAYAMALAVAGOWLA / TALA-ATA-CHATHURASRA",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    78
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00223",
+   "entity_id": "COMP-ALANKARA35-28-VITHALA",
+   "entity_type": "composition",
+   "claim": "Vithala notation (10 āvartanams) in RAGA-MAYAMALAVAGOWLA / TALA-ATA-KHANDA",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    78
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00224",
+   "entity_id": "COMP-ALANKARA35-29-LOYA",
+   "entity_type": "composition",
+   "claim": "Loya notation (4 āvartanams) in RAGA-MAYAMALAVAGOWLA / TALA-ATA-MISRA",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    78
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00225",
+   "entity_id": "COMP-ALANKARA35-30-DHEERA",
+   "entity_type": "composition",
+   "claim": "Dheera notation (4 āvartanams) in RAGA-MAYAMALAVAGOWLA / TALA-ATA-SANKEERNA",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    78,
+    79
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00226",
+   "entity_id": "COMP-ALANKARA35-31-TISRA",
+   "entity_type": "composition",
+   "claim": "Tisra notation (12 āvartanams) in RAGA-MAYAMALAVAGOWLA / TALA-EKA-TISRA",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    79
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00227",
+   "entity_id": "COMP-ALANKARA35-32-MANA",
+   "entity_type": "composition",
+   "claim": "Mana notation (10 āvartanams) in RAGA-MAYAMALAVAGOWLA / TALA-EKA-CHATHURASRA",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    79
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00228",
+   "entity_id": "COMP-ALANKARA35-33-RATHA",
+   "entity_type": "composition",
+   "claim": "Ratha notation (8 āvartanams) in RAGA-MAYAMALAVAGOWLA / TALA-EKA-KHANDA",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    79
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00229",
+   "entity_id": "COMP-ALANKARA35-34-RAGA",
+   "entity_type": "composition",
+   "claim": "Raga notation (4 āvartanams) in RAGA-MAYAMALAVAGOWLA / TALA-EKA-MISRA",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    79
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00230",
+   "entity_id": "COMP-ALANKARA35-35-VASU",
+   "entity_type": "composition",
+   "claim": "Vasu notation (6 āvartanams) in RAGA-MAYAMALAVAGOWLA / TALA-EKA-SANKEERNA",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    79
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00231",
+   "entity_id": "COMP-ALANKARA7-01-DHRUVA",
+   "entity_type": "composition",
+   "claim": "Saptha Tala Alankaram DHRUVA notation (10 āvartanams) in RAGA-MAYAMALAVAGOWLA / TALA-DHRUVA-CHATHURASRA",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    22,
+    23
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00232",
+   "entity_id": "COMP-ALANKARA7-02-MATYA",
+   "entity_type": "composition",
+   "claim": "Saptha Tala Alankaram MATYA notation (10 āvartanams) in RAGA-MAYAMALAVAGOWLA / TALA-MATYA-CHATHURASRA",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    23
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00233",
+   "entity_id": "COMP-ALANKARA7-03-RUPAKA",
+   "entity_type": "composition",
+   "claim": "Saptha Tala Alankaram RUPAKA notation (10 āvartanams) in RAGA-MAYAMALAVAGOWLA / TALA-RUPAKA-CHATHURASRA",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    24
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00234",
+   "entity_id": "COMP-ALANKARA7-04-JHAMPA",
+   "entity_type": "composition",
+   "claim": "Saptha Tala Alankaram JHAMPA notation (10 āvartanams) in RAGA-MAYAMALAVAGOWLA / TALA-JHAMPA-MISRA",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    24,
+    25
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00235",
+   "entity_id": "COMP-ALANKARA7-05-TRIPUTA",
+   "entity_type": "composition",
+   "claim": "Saptha Tala Alankaram TRIPUTA notation (10 āvartanams) in RAGA-MAYAMALAVAGOWLA / TALA-TRIPUTA-TISRA",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    25
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00236",
+   "entity_id": "COMP-ALANKARA7-06-ATA",
+   "entity_type": "composition",
+   "claim": "Saptha Tala Alankaram ATA notation (10 āvartanams) in RAGA-MAYAMALAVAGOWLA / TALA-ATA-KHANDA",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    26
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00237",
+   "entity_id": "COMP-ALANKARA7-07A-EKA",
+   "entity_type": "composition",
+   "claim": "Saptha Tala Alankaram EKA notation (10 āvartanams) in RAGA-MAYAMALAVAGOWLA / TALA-EKA-CHATHURASRA",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    26,
+    27
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00238",
+   "entity_id": "COMP-ALANKARA7-07B-EKA-SANKEERNA",
+   "entity_type": "composition",
+   "claim": "Saptha Tala Alankaram SANKEERNA notation (6 āvartanams) in RAGA-MAYAMALAVAGOWLA / TALA-EKA-SANKEERNA",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    27
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00239",
+   "entity_id": "COMP-BRUGA-01",
+   "entity_type": "composition",
+   "claim": "Bruga Sadhaka Varisai 01 notation (3 āvartanams) in RAGA-MAYAMALAVAGOWLA / TALA-ADI",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    60
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00240",
+   "entity_id": "COMP-BRUGA-02",
+   "entity_type": "composition",
+   "claim": "Bruga Sadhaka Varisai 02 notation (6 āvartanams) in RAGA-MAYAMALAVAGOWLA / TALA-ADI",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    60
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00241",
+   "entity_id": "COMP-BRUGA-03",
+   "entity_type": "composition",
+   "claim": "Bruga Sadhaka Varisai 03 notation (9 āvartanams) in RAGA-MAYAMALAVAGOWLA / TALA-ADI",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    60,
+    61
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00242",
+   "entity_id": "COMP-BRUGA-04",
+   "entity_type": "composition",
+   "claim": "Bruga Sadhaka Varisai 04 notation (12 āvartanams) in RAGA-MAYAMALAVAGOWLA / TALA-ADI",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    61,
+    62
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00243",
+   "entity_id": "COMP-BRUGA-05",
+   "entity_type": "composition",
+   "claim": "Bruga Sadhaka Varisai 05 notation (6 āvartanams) in RAGA-MAYAMALAVAGOWLA / TALA-ADI",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    63
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00244",
+   "entity_id": "COMP-DHATTU-01",
+   "entity_type": "composition",
+   "claim": "Dhattu Varisai 01 notation (20 āvartanams) in RAGA-MAYAMALAVAGOWLA / TALA-ADI",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    17
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00245",
+   "entity_id": "COMP-DHATTU-02",
+   "entity_type": "composition",
+   "claim": "Dhattu Varisai 02 notation (20 āvartanams) in RAGA-MAYAMALAVAGOWLA / TALA-ADI",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    18
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00246",
+   "entity_id": "COMP-GEETHAM-01",
+   "entity_type": "composition",
+   "claim": "Sree Gananatha notation (18 āvartanams) in RAGA-MALAHARI / TALA-RUPAKA-CHATHURASRA",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    32
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00247",
+   "entity_id": "COMP-GEETHAM-02",
+   "entity_type": "composition",
+   "claim": "Kunda Goura notation (16 āvartanams) in RAGA-MALAHARI / TALA-RUPAKA-CHATHURASRA",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    33
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00248",
+   "entity_id": "COMP-GEETHAM-03",
+   "entity_type": "composition",
+   "claim": "Kereya Neeranu notation (20 āvartanams) in RAGA-MALAHARI / TALA-TRIPUTA-TISRA",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    34
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00249",
+   "entity_id": "COMP-GEETHAM-04",
+   "entity_type": "composition",
+   "claim": "Padumanabha notation (28 āvartanams) in RAGA-MALAHARI / TALA-TRIPUTA-TISRA",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    35,
+    36
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00250",
+   "entity_id": "COMP-GEETHAM-05",
+   "entity_type": "composition",
+   "claim": "Analekara notation (21 āvartanams) in RAGA-SUDDHA-SAVERI / TALA-TRIPUTA-TISRA",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    36,
+    37
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00251",
+   "entity_id": "COMP-GEETHAM-06",
+   "entity_type": "composition",
+   "claim": "Varaveena notation (19 āvartanams) in RAGA-MOHANA / TALA-RUPAKA-CHATHURASRA",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    37,
+    38
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00252",
+   "entity_id": "COMP-GEETHAM-07",
+   "entity_type": "composition",
+   "claim": "Kamalajadala notation (14 āvartanams) in RAGA-KALYANI / TALA-TRIPUTA-TISRA",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    38,
+    39
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00253",
+   "entity_id": "COMP-GEETHAM-08",
+   "entity_type": "composition",
+   "claim": "Janakasutha notation (18 āvartanams) in RAGA-SAVERI / TALA-RUPAKA-CHATHURASRA",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    39,
+    40
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00254",
+   "entity_id": "COMP-GEETHAM-09",
+   "entity_type": "composition",
+   "claim": "Mandaradhara notation (13 āvartanams) in RAGA-KAMBOJI / TALA-ADI",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    40,
+    41
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00255",
+   "entity_id": "COMP-GEETHAM-10",
+   "entity_type": "composition",
+   "claim": "Rere Sri Ramachandra notation (21 āvartanams) in RAGA-ARABHI / TALA-TRIPUTA-TISRA",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    41,
+    42
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00256",
+   "entity_id": "COMP-GEETHAM-11",
+   "entity_type": "composition",
+   "claim": "Kamalasulochana notation (17 āvartanams) in RAGA-ANANDA-BHAIRAVI / TALA-ADI",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    42,
+    43,
+    44
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00257",
+   "entity_id": "COMP-GEETHAM-12",
+   "entity_type": "composition",
+   "claim": "Meenakshi Jaya Kamakshi notation (17 āvartanams) in RAGA-SHREE / TALA-DHRUVA-CHATHURASRA",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    44,
+    45
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00258",
+   "entity_id": "COMP-GEETHAM-13",
+   "entity_type": "composition",
+   "claim": "Shree Rama Chandra notation (7 āvartanams) in RAGA-BHAIRAVI / TALA-DHRUVA-CHATHURASRA",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    46
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00259",
+   "entity_id": "COMP-JANTAI-01",
+   "entity_type": "composition",
+   "claim": "Jantai Varisai 01 notation (2 āvartanams) in RAGA-MAYAMALAVAGOWLA / TALA-ADI",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    12
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00260",
+   "entity_id": "COMP-JANTAI-02",
+   "entity_type": "composition",
+   "claim": "Jantai Varisai 02 notation (5 āvartanams) in RAGA-MAYAMALAVAGOWLA / TALA-ADI",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    12
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00261",
+   "entity_id": "COMP-JANTAI-03",
+   "entity_type": "composition",
+   "claim": "Jantai Varisai 03 notation (10 āvartanams) in RAGA-MAYAMALAVAGOWLA / TALA-ADI",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    13
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00262",
+   "entity_id": "COMP-JANTAI-04",
+   "entity_type": "composition",
+   "claim": "Jantai Varisai 04 notation (10 āvartanams) in RAGA-MAYAMALAVAGOWLA / TALA-ADI",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    13
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00263",
+   "entity_id": "COMP-JANTAI-05",
+   "entity_type": "composition",
+   "claim": "Jantai Varisai 05 notation (10 āvartanams) in RAGA-MAYAMALAVAGOWLA / TALA-ADI",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    14
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00264",
+   "entity_id": "COMP-JANTAI-06",
+   "entity_type": "composition",
+   "claim": "Jantai Varisai 06 notation (10 āvartanams) in RAGA-MAYAMALAVAGOWLA / TALA-ADI",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    14
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00265",
+   "entity_id": "COMP-JANTAI-07",
+   "entity_type": "composition",
+   "claim": "Jantai Varisai 07 notation (10 āvartanams) in RAGA-MAYAMALAVAGOWLA / TALA-ADI",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    15
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00266",
+   "entity_id": "COMP-JANTAI-08",
+   "entity_type": "composition",
+   "claim": "Jantai Varisai 08 notation (10 āvartanams) in RAGA-MAYAMALAVAGOWLA / TALA-ADI",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    15
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00267",
+   "entity_id": "COMP-JANTAI-09",
+   "entity_type": "composition",
+   "claim": "Jantai Varisai 09 notation (10 āvartanams) in RAGA-MAYAMALAVAGOWLA / TALA-ADI",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    16
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00268",
+   "entity_id": "COMP-LAKSHANA-GEETHAM-01",
+   "entity_type": "composition",
+   "claim": "Sree Natha Guruche notation (51 āvartanams) in RAGA-HARI-KEDARAGOWLA / TALA-TRIPUTA-TISRA",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    47,
+    48,
+    49
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00269",
+   "entity_id": "COMP-MELSTHAYI-01",
+   "entity_type": "composition",
+   "claim": "Mel (Upper) Sthayi Varisai 01 notation (4 āvartanams) in RAGA-MAYAMALAVAGOWLA / TALA-ADI",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    19
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00270",
+   "entity_id": "COMP-MELSTHAYI-02",
+   "entity_type": "composition",
+   "claim": "Mel (Upper) Sthayi Varisai 02 notation (6 āvartanams) in RAGA-MAYAMALAVAGOWLA / TALA-ADI",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    19
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00271",
+   "entity_id": "COMP-MELSTHAYI-03",
+   "entity_type": "composition",
+   "claim": "Mel (Upper) Sthayi Varisai 03 notation (8 āvartanams) in RAGA-MAYAMALAVAGOWLA / TALA-ADI",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    19
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00272",
+   "entity_id": "COMP-MELSTHAYI-04",
+   "entity_type": "composition",
+   "claim": "Mel (Upper) Sthayi Varisai 04 notation (10 āvartanams) in RAGA-MAYAMALAVAGOWLA / TALA-ADI",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    20
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00273",
+   "entity_id": "COMP-MELSTHAYI-05",
+   "entity_type": "composition",
+   "claim": "Mel (Upper) Sthayi Varisai 05 notation (12 āvartanams) in RAGA-MAYAMALAVAGOWLA / TALA-ADI",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    20
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00274",
+   "entity_id": "COMP-NOTE-01",
+   "entity_type": "composition",
+   "claim": "Shyamale Meenakshi notation (4 āvartanams) in RAGA-SANKARABHARANAM / TALA-ADI",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    56
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00275",
+   "entity_id": "COMP-NOTE-02",
+   "entity_type": "composition",
+   "claim": "Santatam Pahimam notation (14 āvartanams) in RAGA-SANKARABHARANAM / TALA-RUPAKA-CHATHURASRA",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    56,
+    57
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00276",
+   "entity_id": "COMP-NOTE-03",
+   "entity_type": "composition",
+   "claim": "Shakti Sahita Ganapatim notation (4 āvartanams) in RAGA-SANKARABHARANAM / TALA-ADI",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    58
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00277",
+   "entity_id": "COMP-NOTE-04",
+   "entity_type": "composition",
+   "claim": "Vara Shiva Balam notation (6 āvartanams) in RAGA-SANKARABHARANAM / TALA-EKA-CHATHURASRA",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    58,
+    59
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00278",
+   "entity_id": "COMP-NOTE-05",
+   "entity_type": "composition",
+   "claim": "Rama Janardhana notation (4 āvartanams) in RAGA-SANKARABHARANAM / TALA-ADI",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    59
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00279",
+   "entity_id": "COMP-SARALI-01",
+   "entity_type": "composition",
+   "claim": "Sarali (Swaravali) Varisai 01 notation (2 āvartanams) in RAGA-MAYAMALAVAGOWLA / TALA-ADI",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    9
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00280",
+   "entity_id": "COMP-SARALI-02",
+   "entity_type": "composition",
+   "claim": "Sarali (Swaravali) Varisai 02 notation (4 āvartanams) in RAGA-MAYAMALAVAGOWLA / TALA-ADI",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    9
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00281",
+   "entity_id": "COMP-SARALI-03",
+   "entity_type": "composition",
+   "claim": "Sarali (Swaravali) Varisai 03 notation (4 āvartanams) in RAGA-MAYAMALAVAGOWLA / TALA-ADI",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    9
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00282",
+   "entity_id": "COMP-SARALI-04",
+   "entity_type": "composition",
+   "claim": "Sarali (Swaravali) Varisai 04 notation (4 āvartanams) in RAGA-MAYAMALAVAGOWLA / TALA-ADI",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    9
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00283",
+   "entity_id": "COMP-SARALI-05",
+   "entity_type": "composition",
+   "claim": "Sarali (Swaravali) Varisai 05 notation (4 āvartanams) in RAGA-MAYAMALAVAGOWLA / TALA-ADI",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    10
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00284",
+   "entity_id": "COMP-SARALI-06",
+   "entity_type": "composition",
+   "claim": "Sarali (Swaravali) Varisai 06 notation (4 āvartanams) in RAGA-MAYAMALAVAGOWLA / TALA-ADI",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    10
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00285",
+   "entity_id": "COMP-SARALI-07",
+   "entity_type": "composition",
+   "claim": "Sarali (Swaravali) Varisai 07 notation (4 āvartanams) in RAGA-MAYAMALAVAGOWLA / TALA-ADI",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    10
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00286",
+   "entity_id": "COMP-SARALI-08",
+   "entity_type": "composition",
+   "claim": "Sarali (Swaravali) Varisai 08 notation (4 āvartanams) in RAGA-MAYAMALAVAGOWLA / TALA-ADI",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    10
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00287",
+   "entity_id": "COMP-SARALI-09",
+   "entity_type": "composition",
+   "claim": "Sarali (Swaravali) Varisai 09 notation (4 āvartanams) in RAGA-MAYAMALAVAGOWLA / TALA-ADI",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    10
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00288",
+   "entity_id": "COMP-SARALI-10",
+   "entity_type": "composition",
+   "claim": "Sarali (Swaravali) Varisai 10 notation (4 āvartanams) in RAGA-MAYAMALAVAGOWLA / TALA-ADI",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    11
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00289",
+   "entity_id": "COMP-SARALI-11",
+   "entity_type": "composition",
+   "claim": "Sarali (Swaravali) Varisai 11 notation (4 āvartanams) in RAGA-MAYAMALAVAGOWLA / TALA-ADI",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    11
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00290",
+   "entity_id": "COMP-SARALI-12",
+   "entity_type": "composition",
+   "claim": "Sarali (Swaravali) Varisai 12 notation (4 āvartanams) in RAGA-MAYAMALAVAGOWLA / TALA-ADI",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    11
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00291",
+   "entity_id": "COMP-SARALI-13",
+   "entity_type": "composition",
+   "claim": "Sarali (Swaravali) Varisai 13 notation (4 āvartanams) in RAGA-MAYAMALAVAGOWLA / TALA-ADI",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    11
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00292",
+   "entity_id": "COMP-SARALI-14",
+   "entity_type": "composition",
+   "claim": "Sarali (Swaravali) Varisai 14 notation (4 āvartanams) in RAGA-MAYAMALAVAGOWLA / TALA-ADI",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    11
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00293",
+   "entity_id": "COMP-SWARAJATHI-01",
+   "entity_type": "composition",
+   "claim": "Rara Venugopabala notation (10 āvartanams) in RAGA-BILAHARI / TALA-ADI",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    49,
+    50,
+    51
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00294",
+   "entity_id": "COMP-SWARAJATHI-02",
+   "entity_type": "composition",
+   "claim": "Sambasivayanave notation (13 āvartanams) in RAGA-KAMAS / TALA-ADI",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    51,
+    52,
+    53,
+    54
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00295",
+   "entity_id": "COMP-SWARAJATHI-03",
+   "entity_type": "composition",
+   "claim": "Rave Memaguva notation (8 āvartanams) in RAGA-ANANDA-BHAIRAVI / TALA-ADI",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    54,
+    55
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00296",
+   "entity_id": "COMPOSER-PURANDARA-DASA",
+   "entity_type": "composer",
+   "claim": "Purandara Dāsa (c. 1484-1564 (traditional dates))",
+   "verification_status": "requires_review",
+   "evidence": [
+    "book_page",
+    "established_knowledge"
+   ],
+   "pdf_pages": [
+    34,
+    36
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00297",
+   "entity_id": "COMPOSER-MUTHUSWAMI-DIKSHITAR",
+   "entity_type": "composer",
+   "claim": "Muthuswāmi Dīkshitar (1775-1835)",
+   "verification_status": "requires_review",
+   "evidence": [
+    "book_page",
+    "established_knowledge"
+   ],
+   "pdf_pages": [
+    56,
+    59
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00298",
+   "entity_id": "COMPOSER-CHINNIKRISHNA-DASAR",
+   "entity_type": "composer",
+   "claim": "Chinnikrishna Dāsar (requires_review)",
+   "verification_status": "requires_review",
+   "evidence": [
+    "book_page",
+    "established_knowledge"
+   ],
+   "pdf_pages": [
+    54
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00299",
+   "entity_id": "COMPOSER-TYAGARAJA",
+   "entity_type": "composer",
+   "claim": "Tyāgarāja (1767-1847)",
+   "verification_status": "requires_review",
+   "evidence": [
+    "book_page",
+    "established_knowledge"
+   ],
+   "pdf_pages": [
+    9
+   ],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00300",
+   "entity_id": "COMPOSER-SYAMA-SASTRI",
+   "entity_type": "composer",
+   "claim": "Syāma Sāstri (1762-1827)",
+   "verification_status": "requires_review",
+   "evidence": [
+    "established_knowledge"
+   ],
+   "pdf_pages": [],
+   "human_signoff": false
+  },
+  {
+   "claim_id": "CLM-00301",
+   "entity_id": "AUTHOR-PANCHAPAKESA-IYER",
+   "entity_type": "composer",
+   "claim": "A. S. Panchapakesa Iyer (20th century)",
+   "verification_status": "partially_verified",
+   "evidence": [
+    "book_page"
+   ],
+   "pdf_pages": [
+    1,
+    3,
+    7
+   ],
+   "human_signoff": false
+  }
+ ]
+}

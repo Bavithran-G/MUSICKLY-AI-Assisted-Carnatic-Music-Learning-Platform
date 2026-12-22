@@ -1,0 +1,88 @@
+{
+ "level": 1,
+ "name": "Absolute Beginner",
+ "modules": [
+  {
+   "module_id": "M01",
+   "level": 1,
+   "title": "Orientation to Carnatic music",
+   "goal": "Know what Carnatic music is, how it is learnt, and its instruments.",
+   "lesson_ids": [
+    "LSN-L1-M01-001",
+    "LSN-L1-M01-002",
+    "LSN-L1-M01-003"
+   ],
+   "estimated_duration_minutes": 50,
+   "content_basis": [
+    "mixed"
+   ]
+  },
+  {
+   "module_id": "M02",
+   "level": 1,
+   "title": "Nāda, shruti and swara",
+   "goal": "Find your Sa, sing the seven swaras and understand fixed and variable swaras.",
+   "lesson_ids": [
+    "LSN-L1-M02-001",
+    "LSN-L1-M02-002",
+    "LSN-L1-M02-003",
+    "LSN-L1-M02-004",
+    "LSN-L1-M02-005"
+   ],
+   "estimated_duration_minutes": 110,
+   "content_basis": [
+    "book",
+    "external",
+    "mixed",
+    "pedagogy"
+   ]
+  },
+  {
+   "module_id": "M03",
+   "level": 1,
+   "title": "Sthāyi and notation",
+   "goal": "Read octave dots, commas and bar lines in Carnatic notation.",
+   "lesson_ids": [
+    "LSN-L1-M03-001",
+    "LSN-L1-M03-002",
+    "LSN-L1-M03-003"
+   ],
+   "estimated_duration_minutes": 60,
+   "content_basis": [
+    "book"
+   ]
+  },
+  {
+   "module_id": "M04",
+   "level": 1,
+   "title": "Beat and tala basics",
+   "goal": "Keep Ādi tala with the hand while singing.",
+   "lesson_ids": [
+    "LSN-L1-M04-001",
+    "LSN-L1-M04-002",
+    "LSN-L1-M04-003",
+    "LSN-L1-M04-004"
+   ],
+   "estimated_duration_minutes": 80,
+   "content_basis": [
+    "book"
+   ]
+  },
+  {
+   "module_id": "M05",
+   "level": 1,
+   "title": "Voice and listening",
+   "goal": "Build healthy voice habits and listening routines.",
+   "lesson_ids": [
+    "LSN-L1-M05-001",
+    "LSN-L1-M05-002",
+    "LSN-L1-M05-003"
+   ],
+   "estimated_duration_minutes": 55,
+   "content_basis": [
+    "mixed",
+    "pedagogy"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "lesson_id": "LSN-L1-M04-004",
+ "title": "Singing with tala",
+ "level": 1,
+ "level_key": "absolute_beginner",
+ "level_name": "Absolute Beginner",
+ "module_id": "M04",
+ "module_title": "Beat and tala basics",
+ "sequence_number": 15,
+ "sequence_in_module": 4,
+ "learning_objectives": [
+  "Sing Sarali 1 while keeping Ādi tala"
+ ],
+ "prerequisites": [
+  "LSN-L1-M04-003"
+ ],
+ "estimated_duration_minutes": 25,
+ "concepts": [],
+ "concepts_reviewed": [
+  "CON-ADI-TALA"
+ ],
+ "theory": [],
+ "practical_exercises": [
+  {
+   "exercise_id": "EX-L1-M04-004-01",
+   "lesson_id": "LSN-L1-M04-004",
+   "title": "Sarali 1 with tala",
+   "exercise_type": "singing_practice",
+   "difficulty": "easy",
+   "instructions": [
+    "Switch on a tambura or shruti app at your chosen Sa.",
+    "Keep Ādi tala with your right hand: beat + 3 finger counts, beat + wave, beat + wave (8 aksharas).",
+    "Sing one swara per akshara: S on the beat, R on the little finger, G ring, M middle, P beat, D wave, N beat, Ṡ wave."
+   ],
+   "composition_ids": [
+    "COMP-SARALI-01"
+   ],
+   "expected_outcome": "Swaras land exactly on the counts.",
+   "answer": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      9
+     ],
+     "printed_pages": [
+      1
+     ],
+     "locator": "Sarali 1",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "audio_resource_placeholder": {
+    "placeholder_id": "AUD-L1-M04-004-01",
+    "description": "Sarali 1 with tala shown",
+    "status": "not_available",
+    "required_for": "EX-L1-M04-004-01"
+   },
+   "verification_status": "partially_verified"
+  }
+ ],
+ "composition_ids": [],
+ "common_mistakes": [],
+ "revision_points": [
+  "Sing Sarali 1 while keeping Ādi tala"
+ ],
+ "assessment": {
+  "question_ids": [
+   "Q-L1-M04-004-01"
+  ],
+  "pass_mark_percent": 70
+ },
+ "audio_resource_placeholders": [
+  {
+   "placeholder_id": "AUD-L1-M04-004-01",
+   "description": "Sarali 1 with tala shown",
+   "status": "not_available",
+   "required_for": "EX-L1-M04-004-01"
+  }
+ ],
+ "previous_lesson_id": "LSN-L1-M04-003",
+ "next_lesson_id": "LSN-L1-M05-001",
+ "content_basis": "book",
+ "source_references": [
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    9
+   ],
+   "printed_pages": [
+    1
+   ],
+   "locator": "Sarali 1",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  }
+ ],
+ "verification_status": "partially_verified"
+}

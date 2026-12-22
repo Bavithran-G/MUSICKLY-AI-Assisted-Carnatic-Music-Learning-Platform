@@ -1,0 +1,85 @@
+{
+ "lesson_id": "LSN-L1-M05-002",
+ "title": "Matching pitch",
+ "level": 1,
+ "level_key": "absolute_beginner",
+ "level_name": "Absolute Beginner",
+ "module_id": "M05",
+ "module_title": "Voice and listening",
+ "sequence_number": 17,
+ "sequence_in_module": 2,
+ "learning_objectives": [
+  "Match single swaras played on a keyboard or app"
+ ],
+ "prerequisites": [
+  "LSN-L1-M05-001"
+ ],
+ "estimated_duration_minutes": 20,
+ "concepts": [],
+ "concepts_reviewed": [],
+ "theory": [],
+ "practical_exercises": [
+  {
+   "exercise_id": "EX-L1-M05-002-01",
+   "lesson_id": "LSN-L1-M05-002",
+   "title": "Echo game",
+   "exercise_type": "listening",
+   "difficulty": "easy",
+   "instructions": [
+    "A partner or app plays one swara of Māyāmālavagowla.",
+    "Sing it back and name it."
+   ],
+   "composition_ids": [],
+   "expected_outcome": "Correct echo and naming for 8 out of 10 swaras.",
+   "answer": null,
+   "source_references": [
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Teaching method",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    }
+   ],
+   "audio_resource_placeholder": {
+    "placeholder_id": "AUD-L1-M05-002-01",
+    "description": "Single swaras for echo practice",
+    "status": "not_available",
+    "required_for": "EX-L1-M05-002-01"
+   },
+   "verification_status": "requires_review"
+  }
+ ],
+ "composition_ids": [],
+ "common_mistakes": [],
+ "revision_points": [
+  "Match single swaras played on a keyboard or app"
+ ],
+ "assessment": {
+  "question_ids": [
+   "Q-L1-M05-002-01"
+  ],
+  "pass_mark_percent": 70
+ },
+ "audio_resource_placeholders": [
+  {
+   "placeholder_id": "AUD-L1-M05-002-01",
+   "description": "Single swaras for echo practice",
+   "status": "not_available",
+   "required_for": "EX-L1-M05-002-01"
+  }
+ ],
+ "previous_lesson_id": "LSN-L1-M05-001",
+ "next_lesson_id": "LSN-L1-M05-003",
+ "content_basis": "pedagogy",
+ "source_references": [
+  {
+   "source_id": "SRC-PED-001",
+   "source_type": "pedagogical_design",
+   "locator": "Teaching method",
+   "verification_status": "requires_review",
+   "evidence": "pedagogy"
+  }
+ ],
+ "verification_status": "requires_review"
+}

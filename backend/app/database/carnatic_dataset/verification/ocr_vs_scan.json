@@ -1,0 +1,71 @@
+{
+ "source_id": "SRC-BOOK-001-OCR",
+ "conclusion": "OCR not used for any notation; used for prose only after comparison with the scan.",
+ "systematic_errors": [
+  {
+   "type": "octave dots dropped",
+   "example_book": "Ṡ, Ṙ, Ġ, Ṇ",
+   "example_ocr": "S, s•, plain letters",
+   "pages": "all notation pages",
+   "impact": "every notation line ambiguous"
+  },
+  {
+   "type": "tala subscripts read as digits",
+   "example_book": "1₃ + 0₂ + 1₃ + 1₃ = 11",
+   "example_ocr": "13+02+13+13 = 11",
+   "pages": "70-79"
+  },
+  {
+   "type": "anga symbols garbled",
+   "example_book": "◡ (anudrutam), | (laghu)",
+   "example_ocr": "'_,' and 'J'",
+   "pages": "21"
+  },
+  {
+   "type": "table rows dropped",
+   "example_book": "12-row swara table",
+   "example_ocr": "rows 4-9 missing",
+   "pages": "29"
+  },
+  {
+   "type": "raga header dropped",
+   "example_book": "Ārō — S R2 M1 P N1 Ṡ (Shree)",
+   "example_ocr": "absent",
+   "pages": "44"
+  },
+  {
+   "type": "headings lost or wrong",
+   "example_book": "LESSON-11 BRUGA SĀDAKA VARISĀS",
+   "example_ocr": "LESSON-1 BRUGA SADAK.A VARISAS",
+   "pages": "60"
+  },
+  {
+   "type": "script glyphs garbled",
+   "example_book": "Sanskrit/Tamil pronunciation key",
+   "example_ocr": "replacement characters",
+   "pages": "31"
+  },
+  {
+   "type": "diagram missing",
+   "example_book": "ārōhanam/avarōhanam staircase",
+   "example_ocr": "absent",
+   "pages": "30"
+  }
+ ],
+ "prose_used": [
+  {
+   "pdf_pages": [
+    3,
+    7
+   ],
+   "use": "front-matter facts"
+  },
+  {
+   "pdf_pages": [
+    64,
+    69
+   ],
+   "use": "geetham sahityam and meanings; checked against PDF pp.65 and 67 at full resolution"
+  }
+ ]
+}

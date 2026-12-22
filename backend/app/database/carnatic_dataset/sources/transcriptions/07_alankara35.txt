@@ -1,0 +1,298 @@
+# 35 Alankaras (Suladi sapta tala x 5 jathis), PDF pp.70-79. Generated from the compact transcription in make35.py. Pages printed in two columns (ascending left, descending right) are read column by column.
+
+@piece ALANKARA35-01-MANI pdf=70 raga=MAYAMALAVAGOWLA tala=DHRUVA_TISRA kind=suladi_alankaram title="Mani"
+S R G | S G | R G M | G M P ||
+R G M | R M | G M P | M P D ||
+G M P | G P | M P D | P D N ||
+M P D | M D | P D N | D N S' ||
+S' N D | S' D | N D P | D P M ||
+N D P | N P | D P M | P M G ||
+D P M | D M | P M G | M G R ||
+P M G | P G | M G R | G R S ||
+
+@piece ALANKARA35-02-SAMA pdf=70-71 raga=MAYAMALAVAGOWLA tala=DHRUVA_CHATHURASRA kind=suladi_alankaram title="Sama"
+S R G M | G R | S R G R | S R G M ||
+R G M P | M G | R G M G | R G M P ||
+G M P D | P M | G M P M | G M P D ||
+M P D N | D P | M P D P | M P D N ||
+P D N S' | N D | P D N D | P D N S' ||
+S' N D P | D N | S' N D N | S' N D P ||
+N D P M | P D | N D P D | N D P M ||
+D P M G | M P | D P M P | D P M G ||
+P M G R | G M | P M G M | P M G R ||
+M G R S | R G | M G R G | M G R S ||
+
+@piece ALANKARA35-03-PRAMANA pdf=71 raga=MAYAMALAVAGOWLA tala=DHRUVA_KHANDA kind=suladi_alankaram title="Pramana"
+S R G M P | M G | S R G M G | S R G M P ||
+R G M P D | P M | R G M P M | R G M P D ||
+G M P D N | D P | G M P D P | G M P D N ||
+M P D N S' | N D | M P D N D | M P D N S' ||
+S' N D P M | P D | S' N D P D | S' N D P M ||
+N D P M G | M P | N D P M P | N D P M G ||
+D P M G R | G M | D P M G M | D P M G R ||
+P M G R S | R G | P M G R G | P M G R S ||
+
+@piece ALANKARA35-04-POORNA pdf=71 raga=MAYAMALAVAGOWLA tala=DHRUVA_MISRA kind=suladi_alankaram title="Poorna"
+S R G M P D P | M G | S R G M P M G | S R G M P D N ||
+R G M P D N D | P M | R G M P D P M | R G M P D N S' ||
+S' N D P M G M | P D | S' N D P M P D | S' N D P M G R ||
+N D P M G R G | M P | N D P M G M P | N D P M G R S ||
+
+@piece ALANKARA35-05-BHUVANA pdf=71-72 raga=MAYAMALAVAGOWLA tala=DHRUVA_SANKEERNA kind=suladi_alankaram title="Bhuvana"
+S , R , G , M P D | P M | S , R , G , M P M | S , R , G , M P D ||
+R , G , M , P D N | D P | R , G , M , P D P | R , G , M , P D N ||
+G , M , P , D N S' | N D | G , M , P , D N D | G , M , P , D N S' ||
+S' , N , D , P M G | M P | S' , N , D , P M P | S' , N , D , P M G ||
+N , D , P , M G R | G M | N , D , P , M G M | N , D , P , M G R ||
+D , P , M , G R S | R G | D , P , M , G R G | D , P , M , G R S ||
+
+@piece ALANKARA35-06-SARA pdf=72 raga=MAYAMALAVAGOWLA tala=MATYA_TISRA kind=suladi_alankaram title="Sara"
+S R G | S R | G M P ||
+R G M | R G | M P D ||
+G M P | G M | P D N ||
+M P D | M P | D N S' ||
+S' N D | S' N | D P M ||
+N D P | N D | P M G ||
+D P M | D P | M G R ||
+P M G | P M | G R S ||
+
+@piece ALANKARA35-07-SAMA pdf=72 raga=MAYAMALAVAGOWLA tala=MATYA_CHATHURASRA kind=suladi_alankaram title="Sama"
+S R G R | S R | S R G M ||
+R G M G | R G | R G M P ||
+G M P M | G M | G M P D ||
+M P D P | M P | M P D N ||
+P D N D | P D | P D N S' ||
+S' N D N | S' N | S' N D P ||
+N D P D | N D | N D P M ||
+D P M P | D P | D P M G ||
+P M G M | P M | P M G R ||
+M G R G | M G | M G R S ||
+
+@piece ALANKARA35-08-UDAYA pdf=72-73 raga=MAYAMALAVAGOWLA tala=MATYA_KHANDA kind=suladi_alankaram title="Udaya"
+S R G M G | R G | S R G M P ||
+R G M P M | G M | R G M P D ||
+G M P D P | M P | G M P D N ||
+M P D N D | P D | M P D N S' ||
+S' N D P D | N D | S' N D P M ||
+N D P M P | D P | N D P M G ||
+D P M G M | P M | D P M G R ||
+P M G R G | M G | P M G R S ||
+
+@piece ALANKARA35-09-UDHEENA pdf=73 raga=MAYAMALAVAGOWLA tala=MATYA_MISRA kind=suladi_alankaram title="Udheena"
+S R G M P D P | M G | S R G M P D N ||
+R G M P D N D | P M | R G M P D N S' ||
+S' N D P M G M | P D | S' N D P M G R ||
+N D P M G R G | M P | N D P M G R S ||
+
+@piece ALANKARA35-10-RAVA pdf=73 raga=MAYAMALAVAGOWLA tala=MATYA_SANKEERNA kind=suladi_alankaram title="Rava"
+S , R , G , M P M | D P | S , R , G , M P D ||
+R , G , M , P D P | N D | R , G , M , P D N ||
+G , M , P , D N D | S' N | G , M , P , D N S' ||
+S' , N , D , P M P | G M | S' , N , D , P M G ||
+N , D , P , M G M | R G | N , D , P , M G R ||
+D , P , M , G R G | S R | D , P , M , G R S ||
+
+@piece ALANKARA35-11-CHAKRA pdf=73 raga=MAYAMALAVAGOWLA tala=RUPAKA_TISRA kind=suladi_alankaram title="Chakra"
+S R | G M P ||
+R G | M P D ||
+G M | P D N ||
+M P | D N S' ||
+S' N | D P M ||
+N D | P M G ||
+D P | M G R ||
+P M | G R S ||
+
+@piece ALANKARA35-12-PATHTHI pdf=74 raga=MAYAMALAVAGOWLA tala=RUPAKA_CHATHURASRA kind=suladi_alankaram title="Paththi"
+S R | S R G M ||
+R G | R G M P ||
+G M | G M P D ||
+M P | M P D N ||
+P D | P D N S' ||
+S' N | S' N D P ||
+N D | N D P M ||
+D P | D P M G ||
+P M | P M G R ||
+M G | M G R S ||
+
+@piece ALANKARA35-13-RAJA pdf=74 raga=MAYAMALAVAGOWLA tala=RUPAKA_KHANDA kind=suladi_alankaram title="Raja"
+S R | S R G M P ||
+R G | R G M P D ||
+G M | G M P D N ||
+M P | M P D N S' ||
+S' N | S' N D P M ||
+N D | N D P M G ||
+D P | D P M G R ||
+P M | P M G R S ||
+
+@piece ALANKARA35-14-KULA pdf=74 raga=MAYAMALAVAGOWLA tala=RUPAKA_MISRA kind=suladi_alankaram title="Kula"
+S R | S R G M P D N ||
+R G | R G M P D N S' ||
+S' N | S' N D P M G R ||
+N D | N D P M G R S ||
+
+@piece ALANKARA35-15-BINDU pdf=74 raga=MAYAMALAVAGOWLA tala=RUPAKA_SANKEERNA kind=suladi_alankaram title="Bindu"
+S R | S , R , G , M P D ||
+R G | R , G , M , P D N ||
+G M | G , M , P , D N S' ||
+S' N | S' , N , D , P M G ||
+N D | N , D , P , M G R ||
+D P | D , P , M , G R S ||
+
+@piece ALANKARA35-16-KADAMBA pdf=75 raga=MAYAMALAVAGOWLA tala=JHAMPA_TISRA kind=suladi_alankaram title="Kadamba"
+S R G | M | P , ||
+R G M | P | D , ||
+G M P | D | N , ||
+M P D | N | S' , ||
+S' N D | P | M , ||
+N D P | M | G , ||
+D P M | G | R , ||
+P M G | R | S , ||
+
+@piece ALANKARA35-17-MAKARA pdf=75 raga=MAYAMALAVAGOWLA tala=JHAMPA_CHATHURASRA kind=suladi_alankaram title="Makara"
+S M G R | G | M , ||
+R P M G | M | P , ||
+G D P M | P | D , ||
+M N D P | D | N , ||
+P S' N D | N | S' , ||
+S' P D N | D | P , ||
+N M P D | P | M , ||
+D G M P | M | G , ||
+P R G M | G | R , ||
+M S R G | R | S , ||
+
+@piece ALANKARA35-18-CHANA pdf=75 raga=MAYAMALAVAGOWLA tala=JHAMPA_KHANDA kind=suladi_alankaram title="Chana"
+S R G M G | M | P , ||
+R G M P M | P | D , ||
+G M P D P | D | N , ||
+M P D N D | N | S' , ||
+S' N D P D | P | M , ||
+N D P M P | M | G , ||
+D P M G M | G | R , ||
+P M G R G | R | S , ||
+
+@piece ALANKARA35-19-SURA pdf=75-76 raga=MAYAMALAVAGOWLA tala=JHAMPA_MISRA kind=suladi_alankaram title="Sura"
+S R G S R S R | G | M , ||
+R G M R G R G | M | P , ||
+G M P G M G M | P | D , ||
+M P D M P M P | D | N , ||
+P D N P D P D | N | S' , ||
+S' N D S' N S' N | D | P , ||
+N D P N D N D | P | M , ||
+D P M D P D P | M | G , ||
+P M G P M P M | G | R , ||
+M G R M G M R | R | S , ||
+
+@piece ALANKARA35-20-KARA pdf=76 raga=MAYAMALAVAGOWLA tala=JHAMPA_SANKEERNA kind=suladi_alankaram title="Kara"
+S , R , G , M P M | P | D , ||
+R , G , M , P D P | D | N , ||
+G , M , P , D N D | N | S' , ||
+S' , N , D , P M P | M | G , ||
+N , D , P , M G M | G | R , ||
+D , P , M , G R G | R | S , ||
+
+@piece ALANKARA35-21-SANKA pdf=76 raga=MAYAMALAVAGOWLA tala=TRIPUTA_TISRA kind=suladi_alankaram title="Sanka"
+S R G | S R | G M ||
+R G M | R G | M P ||
+G M P | G M | P D ||
+M P D | M P | D N ||
+P D N | P D | N S' ||
+S' N D | S' N | D P ||
+N D P | N D | P M ||
+D P M | D P | M G ||
+P M G | P M | G R ||
+M G R | M G | R S ||
+
+@piece ALANKARA35-22-ADI pdf=76-77 raga=MAYAMALAVAGOWLA tala=TRIPUTA_CHATHURASRA kind=suladi_alankaram title="Adi"
+S M G R | S R | G M ||
+R P M G | R G | M P ||
+G D P M | G M | P D ||
+M N D P | M P | D N ||
+P S N D | P D | N S' ||
+S' P D N | S' N | D P ||
+N M P D | N D | P M ||
+D G M P | D P | M G ||
+P R G M | P M | G R ||
+M S R G | M G | R S ||
+
+@piece ALANKARA35-23-DUSHKARA pdf=77 raga=MAYAMALAVAGOWLA tala=TRIPUTA_KHANDA kind=suladi_alankaram title="Dushkara"
+S R G M P | G M | P D ||
+R G M P D | M P | D N ||
+G M P D N | P D | N S' ||
+S' N D P M | D P | M G ||
+N D P M G | P M | G R ||
+D P M G R | M G | R S ||
+
+@piece ALANKARA35-24-LEELA pdf=77 raga=MAYAMALAVAGOWLA tala=TRIPUTA_MISRA kind=suladi_alankaram title="Leela"
+S R G M P D N | M P | D N ||
+R G M P D N S' | P D | N S' ||
+S' N D P M G R | P M | G R ||
+N D P M G R S | M G | R S ||
+
+@piece ALANKARA35-25-BOGA pdf=77 raga=MAYAMALAVAGOWLA tala=TRIPUTA_SANKEERNA kind=suladi_alankaram title="Boga"
+S , R , G , M P D | M P | D N ||
+R , G , M , P D N | P D | N S' ||
+S' , N , D , P M G | P M | G R ||
+N , D , P , M G R | M G | R S ||
+
+@piece ALANKARA35-26-GUPTHA pdf=77 raga=MAYAMALAVAGOWLA tala=ATA_TISRA kind=suladi_alankaram title="Guptha"
+S R G | R G M | P , | P , ||
+R G M | G M P | D , | D , ||
+G M P | M P D | N , | N , ||
+M P D | P D N | S' , | S' , ||
+S' N D | N D P | M , | M , ||
+N D P | D P M | G , | G , ||
+D P M | P M G | R , | R , ||
+P M G | M G R | S , | S , ||
+
+@piece ALANKARA35-27-LEKA pdf=78 raga=MAYAMALAVAGOWLA tala=ATA_CHATHURASRA kind=suladi_alankaram title="Leka"
+S R G M | S R G M | P , | P , ||
+R G M P | R G M P | D , | D , ||
+G M P D | G M P D | N , | N , ||
+M P D N | M P D N | S' , | S' , ||
+S' N D P | S' N D P | M , | M , ||
+N D P M | N D P M | G , | G , ||
+D P M G | D P M G | R , | R , ||
+P M G R | P M G R | S , | S , ||
+
+@piece ALANKARA35-28-VITHALA pdf=78 raga=MAYAMALAVAGOWLA tala=ATA_KHANDA kind=suladi_alankaram title="Vithala"
+S R , G , | S , R G , | M , | M , ||
+R G , M , | R , G M , | P , | P , ||
+G M , P , | G , M P , | D , | D , ||
+M P , D , | M , P D , | N , | N , ||
+P D , N , | P , D N , | S' , | S , ||
+S' N , D , | S' , N D , | P , | P , ||
+N D , P , | N , D P , | M , | M , ||
+D P , M , | D , P M , | G , | G , ||
+P M , G , | P , M G , | R , | R , ||
+M G , R , | M , G R , | S , | S , ||
+
+@piece ALANKARA35-29-LOYA pdf=78 raga=MAYAMALAVAGOWLA tala=ATA_MISRA kind=suladi_alankaram title="Loya"
+S , R , G M P D | S , R G M P D | N , | N , ||
+R , G , M P D N | R , G M P D N | S' , | S' , ||
+S' , N , D P M G | S' N , D P M G | R , | R , ||
+N , D , P M G R | N D , P M G R | S , | S , ||
+
+@piece ALANKARA35-30-DHEERA pdf=78-79 raga=MAYAMALAVAGOWLA tala=ATA_SANKEERNA kind=suladi_alankaram title="Dheera"
+S R , G , M , P D | S , R G , M , P D | N , | N , ||
+R G , M , P , D N | R , G M , P , D N | S' , | S' , ||
+S' N , D , P , M G | S' , N , D , P M G | R , | R , ||
+N D , P , M , G R | N , D , P , M G R | S , | S , ||
+
+@piece ALANKARA35-31-TISRA pdf=79 raga=MAYAMALAVAGOWLA tala=EKA_TISRA kind=suladi_alankaram title="Tisra"
+S R G || R G M || G M P || M P D || P D N || D N S' ||
+S' N D || N D P || D P M || P M G || M G R || G R S ||
+
+@piece ALANKARA35-32-MANA pdf=79 raga=MAYAMALAVAGOWLA tala=EKA_CHATHURASRA kind=suladi_alankaram title="Mana"
+S R G M || R G M P || G M P D || M P D N || P D N S' ||
+S' N D P || N D P M || D P M G || P M G R || M G R S ||
+
+@piece ALANKARA35-33-RATHA pdf=79 raga=MAYAMALAVAGOWLA tala=EKA_KHANDA kind=suladi_alankaram title="Ratha"
+S R G M P || R G M P D || G M P D N || M P D N S' ||
+S' N D P M || N D P M G || D P M G R || P M G R S ||
+
+@piece ALANKARA35-34-RAGA pdf=79 raga=MAYAMALAVAGOWLA tala=EKA_MISRA kind=suladi_alankaram title="Raga"
+S R G M P D N || R G M P D N S' || S' N D P M G R || N D P M G R S ||
+
+@piece ALANKARA35-35-VASU pdf=79 raga=MAYAMALAVAGOWLA tala=EKA_SANKEERNA kind=suladi_alankaram title="Vasu"
+S , R , G , M P D || R , G , M , P D N || G , M , P , D N S' ||
+S' , N , D , P M G || N , D , P , M G R || D , P , M , G R S ||

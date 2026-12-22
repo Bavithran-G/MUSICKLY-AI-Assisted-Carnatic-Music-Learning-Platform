@@ -1,0 +1,146 @@
+{
+ "lesson_id": "LSN-L1-M05-001",
+ "title": "Posture, breath and akāram",
+ "level": 1,
+ "level_key": "absolute_beginner",
+ "level_name": "Absolute Beginner",
+ "module_id": "M05",
+ "module_title": "Voice and listening",
+ "sequence_number": 16,
+ "sequence_in_module": 1,
+ "learning_objectives": [
+  "Adopt a relaxed singing posture",
+  "Sing an open 'aa' vowel"
+ ],
+ "prerequisites": [
+  "LSN-L1-M04-004"
+ ],
+ "estimated_duration_minutes": 20,
+ "concepts": [
+  {
+   "concept_id": "CON-AKARAM",
+   "term": "Akāram",
+   "definition": "Singing on the open vowel 'a' instead of swara names or words."
+  }
+ ],
+ "concepts_reviewed": [],
+ "theory": [
+  {
+   "heading": "Posture",
+   "body": "Sit upright with relaxed shoulders. Breathe low into the abdomen, not the chest.",
+   "source_references": [
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": null,
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ]
+  },
+  {
+   "heading": "Akāram",
+   "body": "Singing on 'a' builds an open, even tone. The book prescribes akāram for its bruga exercises.",
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      63
+     ],
+     "printed_pages": [
+      55
+     ],
+     "locator": "Bruga instruction",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ]
+  }
+ ],
+ "practical_exercises": [
+  {
+   "exercise_id": "EX-L1-M05-001-01",
+   "lesson_id": "LSN-L1-M05-001",
+   "title": "Akāram long tones",
+   "exercise_type": "voice_practice",
+   "difficulty": "easy",
+   "instructions": [
+    "Switch on a tambura or shruti app at your chosen Sa.",
+    "Sing 'aa' on S, P, Ṡ for 6 counts each, keeping volume even."
+   ],
+   "composition_ids": [],
+   "expected_outcome": "Even tone without pushing.",
+   "answer": null,
+   "source_references": [
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Teaching method",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    }
+   ],
+   "verification_status": "requires_review"
+  }
+ ],
+ "composition_ids": [],
+ "common_mistakes": [],
+ "revision_points": [
+  "Singing on the open vowel 'a' instead of swara names or words."
+ ],
+ "assessment": {
+  "question_ids": [
+   "Q-L1-M05-001-01",
+   "Q-L1-M05-001-02"
+  ],
+  "pass_mark_percent": 70
+ },
+ "audio_resource_placeholders": [],
+ "previous_lesson_id": "LSN-L1-M04-004",
+ "next_lesson_id": "LSN-L1-M05-002",
+ "content_basis": "mixed",
+ "source_references": [
+  {
+   "source_id": "SRC-EK-001",
+   "source_type": "established_knowledge",
+   "locator": null,
+   "verification_status": "requires_review",
+   "evidence": "established_knowledge"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    63
+   ],
+   "printed_pages": [
+    55
+   ],
+   "locator": "Bruga instruction",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-PED-001",
+   "source_type": "pedagogical_design",
+   "locator": "Teaching method",
+   "verification_status": "requires_review",
+   "evidence": "pedagogy"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    63
+   ],
+   "printed_pages": [
+    55
+   ],
+   "locator": "'sung ... in Akara'",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  }
+ ],
+ "verification_status": "partially_verified"
+}

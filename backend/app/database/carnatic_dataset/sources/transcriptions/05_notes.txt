@@ -1,0 +1,78 @@
+# Lesson 10 Notes (nottuswaram), Sankarabharanam. Token = one printed swara group.
+
+@piece NOTE-01 pdf=56 raga=SANKARABHARANAM tala=ADI kind=nottuswaram title="Shyamale Meenakshi" nadai=4
+S,,R G,M, P,,, P,,, | D,,N S',S'N | D,P, M,G, ||
+> Śyā_-_-_ma lē_-_mee_- nā_-_-_- kshi_-_-_- | Sun_-_-_da rē_-_śwa_ra | Sā_-_-_- kshi_-_-_- ||
+M,D, M,R, G,P, G,S, | R,M, R,N., | S,,, S,,, ||
+> Śan_-_ka_- ri_-_gu_- ru_-_gu_- ha_-_sa_- | mudh_-_bha_- vē_-_si_- | vē_-_-_- va_-_-_- ||
+P,,, P,P, M,,, M,M, | G,,, G,G, | R,,, R,R, ||
+> Pā_-_-_- ma_-_ra_- mō_-_-_- cha_-_ni_- | Pan_-_-_- ka_-_ja_- | lō_-_-_- cha_-_ni_- ||
+P,,, P,DP M,,, M,PM | G,,, G,MG | R,,, R,GR ||
+> Pa_-_-_- dmā_-_sa_na vā_-_-_- ni_-_ha_ri | La_-_-_- kshmi_-_vi_nu | thē_-_-_- śām_-_bha_vi ||
+@ret Śyā
+
+@piece NOTE-02 pdf=56-57 raga=SANKARABHARANAM tala=RUPAKA_CHATHURASRA kind=nottuswaram title="Santatam Pahimam" nadai=4 aksharas_per_token=2
+S,,, S,,, R,,, ||
+> San_-_-_- tha_-_-_- tham_-_-_- ||
+N.,,, ,,S, R,,, ||
+> Pā_-_-_- -_-_hi_- mām_-_-_- ||
+G,,, G,,, M,,, ||
+> San_-_-_- gee_-_-_- tha_-_-_- ||
+G,,, ,,R, S,,, ||
+> Śyā_-_-_- -_-_ma_- lē_-_-_- ||
+R,,, S,,, N.,,, ||
+> Sar_-_-_- vā_-_-_- dā_-_-_- ||
+S,,, ,,P., D.,N., ||
+> rē_-_-_- -_-_ja_- na_-_ni_- ||
+P,,, P,,, P,,, ||
+> Chin_-_-_- thi_-_-_- thā_-_-_- ||
+P,,, ,,M, G,,, ||
+> rtha_-_-_- -_-_pra_- dē_-_-_- ||
+M,,, M,,, M,,, ||
+> Chith_-_-_- rū_-_-_- pi_-_-_- ||
+M,,, ,,G, R,,, ||
+> ni_-_-_- -_-_si_- vē_-_-_- ||
+G,,, M,G, R,S, ||
+> Śree_-_-_- gu_-_ru_- gu_-_ha_- ||
+G,,, ,,M, P,,, ||
+> sē_-_-_- -_-_vi_- thē_-_-_- ||
+D,P, M,,, G,,, ||
+> Śi_-_va_- mō_-_-_- hā_-_-_- ||
+R,,, S,,, ,,,, ||
+> kā_-_-_- rē_-_-_- -_-_-_- ||
+
+@piece NOTE-03 pdf=58 raga=SANKARABHARANAM tala=ADI kind=nottuswaram title="Shakti Sahita Ganapatim" nadai=3
+G,G GMG RSR S,, | N.,S R,N. | S,R G,-S ||
+> Śak_-_thi sa_hi_tha Ga_na_pa thim_-_- | Śan_-_ka rā_-_di | sē_-_vi tham_-_vi ||
+G,G GMG RSR SRG | M,G RGS | P.SN. S,, ||
+> rak_-_tha sa_ka_la mu_ni_va ra_su_ra | Rā_-_ja vi_nu_tha | gu_ru_gu ham_-_- ||
+R,, N.,P. S,G R,, | RGR N.,P. | S,G R,, ||
+> Bha_-_- kthā_-_ni pō_-_sha kam_-_- | Bha_va_su tham_-_vi | nā_-_ya kam_-_- ||
+PDP MPM GMG R,, | SRS N.SN. | P.D.N. S,, ||
+> Bhak_thi_mu kthi_pra_dam bhū_shi_thā ngam_-_- | rak_thā_pa dām_bhu_jam | bhā_va_yā mi_-_- ||
+@ret Shak
+
+@piece NOTE-04 pdf=58-59 raga=SANKARABHARANAM tala=EKA_CHATHURASRA kind=nottuswaram title="Vara Shiva Balam" nadai=4
+GMGM D,P, G,P, M,R, ||
+> Va_ra_śi_va bā_-_lam_- val_-_lee_- lō_-_lam_- ||
+M,G, S,S, GMGM D,P, ||
+> van_-_dē_- nan_-_dam_- ha_ri_ha_ra mō_-_dam_- ||
+G,P, M,R, SGSG S,,, ||
+> ham_-_sā_- nan_-_dam_- ha_sa_sa_mu kam_-_-_- ||
+NS'NS' G',R', N,R', S',D, ||
+> Gu_ru_gu_ha rū_-_pam_- gup_-_thā_- kā_-_ram_- ||
+S',N, P,P, NS'NS G',R', ||
+> ghō_-_ra_- kshan_-_tham_- su_ra_pa_thi sē_-_nam_- ||
+N,R', S',D, PDPD S',,, ||
+> Su_-_brah_- ma_-_yam_- śu_ra_vi_nu tham_-_-_- ||
+@end To stop with Hasasamukam
+
+@piece NOTE-05 pdf=59 raga=SANKARABHARANAM tala=ADI kind=nottuswaram title="Rama Janardhana" nadai=3
+PPG PMR MGM PDN | S'PD PMG | RGR R,, ||
+> Rā_ma_ja nār_dha_na Rā_va_na mar_dha_na | Rā_mā_nu jā_gra_ja | rā_ja_vi bhō_-_- ||
+PPG PMR MGM PDN | S'PD PMG | RGS S,, ||
+> Pā_ma_ra mō_cha_na Pan_ka_ja lō_cha_na | bhak_tha_ja na_pri_ya | pā_la_ya mām_-_- ||
+GGS GGS MMR MMR | MPD PMG | RGR R,, ||
+> Bhū_mi_jā nā_ya_ka bhuk_thi_pra dā_ya_ka | bhū_su_ra pā_la_na | bhū_mi_pa thē_-_- ||
+GGS GGS MMR MMR | MPD PMG | RGS S,, ||
+> Śyā_ma_la vig_ra_ha śān_tha_gu ru_gu_ha | san_nu_tha śree_Rā_ma | chan_dra_pra bhō_-_- ||

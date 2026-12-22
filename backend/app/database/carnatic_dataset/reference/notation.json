@@ -1,0 +1,138 @@
+{
+ "sthayis": [
+  {
+   "name": "Anumandra sthāyi",
+   "octave": -2,
+   "marking": "two dots below",
+   "example": "S̤"
+  },
+  {
+   "name": "Mandra sthāyi",
+   "octave": -1,
+   "marking": "one dot below",
+   "example": "Ṣ"
+  },
+  {
+   "name": "Madhya sthāyi",
+   "octave": 0,
+   "marking": "no dot",
+   "example": "S"
+  },
+  {
+   "name": "Thāra sthāyi",
+   "octave": 1,
+   "marking": "one dot above",
+   "example": "Ṡ"
+  },
+  {
+   "name": "Athi Thāra sthāyi",
+   "octave": 2,
+   "marking": "two dots above",
+   "example": "S̈"
+  }
+ ],
+ "symbols": [
+  {
+   "symbol": ",",
+   "meaning": "one extra akshara kāla"
+  },
+  {
+   "symbol": ",, or ;",
+   "meaning": "two extra akshara kālas"
+  },
+  {
+   "symbol": "|",
+   "meaning": "division between laghu and drutam (anga boundary)"
+  },
+  {
+   "symbol": "||",
+   "meaning": "end of the tala āvartanam"
+  },
+  {
+   "symbol": "-",
+   "meaning": "near swaras: splits a group of swaras; under sahityam: the syllable continues"
+  }
+ ],
+ "duration_examples": [
+  {
+   "notation": "S",
+   "aksharas": 1
+  },
+  {
+   "notation": "S ,",
+   "aksharas": 2
+  },
+  {
+   "notation": "S , ,",
+   "aksharas": 3
+  },
+  {
+   "notation": "S , , ,",
+   "aksharas": 4
+  }
+ ],
+ "rule": "Swaras are written as capital letters; each takes one akshara kāla unless grouped (higher kāla) or extended by commas.",
+ "pronunciation_key_book": [
+  {
+   "roman": "ṣ (s with dot below)",
+   "sanskrit": "स",
+   "tamil": "ஸ"
+  },
+  {
+   "roman": "ś",
+   "sanskrit": "श",
+   "tamil": "ச / ஶ"
+  },
+  {
+   "roman": "ḍ",
+   "sanskrit": "ड",
+   "tamil": "ட"
+  },
+  {
+   "roman": "d with accent",
+   "sanskrit": "द",
+   "tamil": "த"
+  },
+  {
+   "roman": "l",
+   "sanskrit": "ल",
+   "tamil": "ல"
+  },
+  {
+   "roman": "ḷ",
+   "sanskrit": "ळ",
+   "tamil": "ள"
+  },
+  {
+   "roman": "n",
+   "sanskrit": "न",
+   "tamil": "ந or ன"
+  },
+  {
+   "roman": "ṇ",
+   "sanskrit": "ण",
+   "tamil": "ண"
+  }
+ ],
+ "pronunciation_key_note": "Read from the scan (PDF p.31) at full resolution; diacritic forms approximated. requires_review.",
+ "dataset_encoding": {
+  "ascii": "S' = tāra, S. = mandra, ',' = karvai, '-' = split mark, '?' = unreadable slot",
+  "unicode": "combining dot above U+0307 (tāra), dot below U+0323 (mandra)"
+ },
+ "source_references": [
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    31
+   ],
+   "printed_pages": [
+    23
+   ],
+   "locator": "Sthāyis; common symbols; NOTE; pronunciation",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  }
+ ],
+ "verification_status": "partially_verified"
+}

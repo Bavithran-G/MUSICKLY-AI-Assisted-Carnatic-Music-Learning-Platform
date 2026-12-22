@@ -1,0 +1,6851 @@
+{
+ "level": 3,
+ "name": "Intermediate",
+ "question_count": 186,
+ "module_quizzes": [
+  {
+   "quiz_id": "QUIZ-M11",
+   "module_id": "M11",
+   "title": "Ragas and the melakarta system — module quiz",
+   "question_ids": [
+    "Q-L3-M11-001-01",
+    "Q-L3-M11-001-02",
+    "Q-L3-M11-001-03",
+    "Q-L3-M11-002-01",
+    "Q-L3-M11-002-02",
+    "Q-L3-M11-002-03",
+    "Q-L3-M11-002-04",
+    "Q-L3-M11-002-05",
+    "Q-L3-M11-003-01",
+    "Q-L3-M11-003-02",
+    "Q-L3-M11-003-03",
+    "Q-L3-M11-003-04",
+    "Q-L3-M11-003-05",
+    "Q-L3-M11-004-01",
+    "Q-L3-M11-004-02",
+    "Q-L3-M11-004-03",
+    "Q-L3-M11-004-04",
+    "Q-L3-M11-004-05",
+    "Q-L3-M11-004-06",
+    "Q-L3-M11-004-07",
+    "Q-L3-M11-005-01",
+    "Q-L3-M11-005-02",
+    "Q-L3-M11-005-03",
+    "Q-L3-M11-006-01",
+    "Q-L3-M11-006-02",
+    "Q-L3-M11-006-03",
+    "Q-L3-M11-006-04",
+    "Q-L3-M11-006-05",
+    "Q-L3-M11-007-01",
+    "Q-L3-M11-007-02",
+    "Q-L3-M11-007-03",
+    "Q-L3-M11-007-04",
+    "Q-L3-M11-007-05",
+    "Q-L3-M11-007-06",
+    "Q-L3-M11-007-07",
+    "Q-L3-M11-007-08"
+   ],
+   "pass_mark_percent": 70
+  },
+  {
+   "quiz_id": "QUIZ-M12",
+   "module_id": "M12",
+   "title": "Geethams — module quiz",
+   "question_ids": [
+    "Q-L3-M12-001-01",
+    "Q-L3-M12-001-02",
+    "Q-L3-M12-001-03",
+    "Q-L3-M12-002-01",
+    "Q-L3-M12-002-02",
+    "Q-L3-M12-002-03",
+    "Q-L3-M12-002-04",
+    "Q-L3-M12-002-05",
+    "Q-L3-M12-002-06",
+    "Q-L3-M12-003-01",
+    "Q-L3-M12-003-02",
+    "Q-L3-M12-003-03",
+    "Q-L3-M12-003-04",
+    "Q-L3-M12-003-05",
+    "Q-L3-M12-003-06",
+    "Q-L3-M12-004-01",
+    "Q-L3-M12-004-02",
+    "Q-L3-M12-004-03",
+    "Q-L3-M12-004-04",
+    "Q-L3-M12-004-05",
+    "Q-L3-M12-005-01",
+    "Q-L3-M12-005-02",
+    "Q-L3-M12-005-03",
+    "Q-L3-M12-005-04",
+    "Q-L3-M12-005-05",
+    "Q-L3-M12-005-06",
+    "Q-L3-M12-006-01",
+    "Q-L3-M12-006-02",
+    "Q-L3-M12-006-03",
+    "Q-L3-M12-006-04",
+    "Q-L3-M12-006-05",
+    "Q-L3-M12-007-01",
+    "Q-L3-M12-007-02",
+    "Q-L3-M12-007-03",
+    "Q-L3-M12-007-04",
+    "Q-L3-M12-007-05",
+    "Q-L3-M12-008-01",
+    "Q-L3-M12-008-02",
+    "Q-L3-M12-008-03",
+    "Q-L3-M12-008-04",
+    "Q-L3-M12-008-05",
+    "Q-L3-M12-009-01",
+    "Q-L3-M12-009-02",
+    "Q-L3-M12-009-03",
+    "Q-L3-M12-009-04",
+    "Q-L3-M12-009-05",
+    "Q-L3-M12-010-01",
+    "Q-L3-M12-010-02",
+    "Q-L3-M12-010-03",
+    "Q-L3-M12-010-04",
+    "Q-L3-M12-010-05",
+    "Q-L3-M12-011-01",
+    "Q-L3-M12-011-02",
+    "Q-L3-M12-011-03",
+    "Q-L3-M12-011-04",
+    "Q-L3-M12-011-05",
+    "Q-L3-M12-012-01",
+    "Q-L3-M12-012-02",
+    "Q-L3-M12-012-03",
+    "Q-L3-M12-012-04",
+    "Q-L3-M12-012-05",
+    "Q-L3-M12-013-01",
+    "Q-L3-M12-013-02",
+    "Q-L3-M12-013-03",
+    "Q-L3-M12-013-04",
+    "Q-L3-M12-013-05",
+    "Q-L3-M12-013-06",
+    "Q-L3-M12-014-01",
+    "Q-L3-M12-014-02",
+    "Q-L3-M12-014-03",
+    "Q-L3-M12-014-04",
+    "Q-L3-M12-014-05",
+    "Q-L3-M12-015-01",
+    "Q-L3-M12-015-02",
+    "Q-L3-M12-015-03",
+    "Q-L3-M12-015-04",
+    "Q-L3-M12-015-05"
+   ],
+   "pass_mark_percent": 70
+  },
+  {
+   "quiz_id": "QUIZ-M13",
+   "module_id": "M13",
+   "title": "Swarajathis, jathiswaram and notes — module quiz",
+   "question_ids": [
+    "Q-L3-M13-001-01",
+    "Q-L3-M13-001-02",
+    "Q-L3-M13-001-03",
+    "Q-L3-M13-002-01",
+    "Q-L3-M13-002-02",
+    "Q-L3-M13-002-03",
+    "Q-L3-M13-002-04",
+    "Q-L3-M13-002-05",
+    "Q-L3-M13-002-06",
+    "Q-L3-M13-003-01",
+    "Q-L3-M13-003-02",
+    "Q-L3-M13-003-03",
+    "Q-L3-M13-003-04",
+    "Q-L3-M13-003-05",
+    "Q-L3-M13-003-06",
+    "Q-L3-M13-004-01",
+    "Q-L3-M13-004-02",
+    "Q-L3-M13-004-03",
+    "Q-L3-M13-004-04",
+    "Q-L3-M13-004-05",
+    "Q-L3-M13-004-06",
+    "Q-L3-M13-005-01",
+    "Q-L3-M13-005-02",
+    "Q-L3-M13-006-01",
+    "Q-L3-M13-006-02",
+    "Q-L3-M13-007-01",
+    "Q-L3-M13-007-02",
+    "Q-L3-M13-007-03",
+    "Q-L3-M13-007-04",
+    "Q-L3-M13-007-05",
+    "Q-L3-M13-007-06",
+    "Q-L3-M13-007-07",
+    "Q-L3-M13-007-08",
+    "Q-L3-M13-007-09",
+    "Q-L3-M13-007-10",
+    "Q-L3-M13-008-01",
+    "Q-L3-M13-008-02",
+    "Q-L3-M13-008-03",
+    "Q-L3-M13-008-04",
+    "Q-L3-M13-008-05",
+    "Q-L3-M13-008-06",
+    "Q-L3-M13-008-07",
+    "Q-L3-M13-008-08",
+    "Q-L3-M13-008-09",
+    "Q-L3-M13-008-10",
+    "Q-L3-M13-009-01",
+    "Q-L3-M13-009-02",
+    "Q-L3-M13-009-03",
+    "Q-L3-M13-009-04",
+    "Q-L3-M13-009-05"
+   ],
+   "pass_mark_percent": 70
+  },
+  {
+   "quiz_id": "QUIZ-M14",
+   "module_id": "M14",
+   "title": "Gamaka foundations — module quiz",
+   "question_ids": [
+    "Q-L3-M14-001-01",
+    "Q-L3-M14-001-02",
+    "Q-L3-M14-002-01",
+    "Q-L3-M14-003-01",
+    "Q-L3-M14-003-02",
+    "Q-L3-M14-003-03",
+    "Q-L3-M14-003-04",
+    "Q-L3-M14-003-05",
+    "Q-L3-M14-003-06",
+    "Q-L3-M14-004-01",
+    "Q-L3-M14-004-02",
+    "Q-L3-M14-004-03",
+    "Q-L3-M14-004-04",
+    "Q-L3-M14-004-05",
+    "Q-L3-M14-004-06",
+    "Q-L3-M14-004-07",
+    "Q-L3-M14-004-08"
+   ],
+   "pass_mark_percent": 70
+  },
+  {
+   "quiz_id": "QUIZ-M15",
+   "module_id": "M15",
+   "title": "Varnam — module quiz",
+   "question_ids": [
+    "Q-L3-M15-001-01",
+    "Q-L3-M15-001-02",
+    "Q-L3-M15-001-03",
+    "Q-L3-M15-002-01",
+    "Q-L3-M15-003-01",
+    "Q-L3-M15-004-01"
+   ],
+   "pass_mark_percent": 70
+  }
+ ],
+ "questions": [
+  {
+   "question_id": "Q-L3-M11-001-01",
+   "lesson_id": "LSN-L3-M11-001",
+   "module_id": "M11",
+   "level": 3,
+   "question_type": "conceptual",
+   "difficulty": "medium",
+   "prompt": "The book defines a raga as a combination of swaras in ārōhanam and avarōhanam. What else distinguishes ragas that share a scale?",
+   "options": null,
+   "match_pairs": null,
+   "answer": "Characteristic phrases, gamakas and emphasis on particular swaras",
+   "explanation": "Two ragas with the same scale can differ in phrases and ornamentation.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      30
+     ],
+     "printed_pages": [
+      22
+     ],
+     "locator": "Raga definition",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": null,
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M11-001-02",
+   "lesson_id": "LSN-L3-M11-001",
+   "module_id": "M11",
+   "level": 3,
+   "question_type": "true_false",
+   "difficulty": "medium",
+   "prompt": "Two ragas with identical ārōhanam and avarōhanam are always the same raga.",
+   "options": [
+    "true",
+    "false"
+   ],
+   "match_pairs": null,
+   "answer": "false",
+   "explanation": "Phrases and gamakas can distinguish them.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": null,
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "requires_review"
+  },
+  {
+   "question_id": "Q-L3-M11-001-03",
+   "lesson_id": "LSN-L3-M11-001",
+   "module_id": "M11",
+   "level": 3,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "Which statement best describes 'Raga'?",
+   "options": [
+    "A melodic framework: a set of swaras with characteristic ascent, descent, phrases, ornaments and mood.",
+    "Names used in ancient Tamil music for the seven notes: Kural, Thuttham, Kaikilai, Uzhai, Ili, Vilari, Thāram (assignment varies by source).",
+    "Short pieces by Muthuswami Dikshitar set to Western-style tunes, in Sankarābharanam with Sanskrit lyrics.",
+    "The words (lyrics) of a composition, sung to the notated swaras."
+   ],
+   "match_pairs": null,
+   "answer": "A melodic framework: a set of swaras with characteristic ascent, descent, phrases, ornaments and mood.",
+   "explanation": "The book defines raga as 'the combination of appropriate swaras in the Arohana and Avarohana' (PDF p.30). That is the starting point, not the whole definition: two ragas can share a scale and still differ in their typical phrases and gamakas. Learn a raga through its compositions as well as its scale.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      30
+     ],
+     "printed_pages": [
+      22
+     ],
+     "locator": "Raga definition",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": "Phrases, gamaka and mood as raga identity",
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M11-002-01",
+   "lesson_id": "LSN-L3-M11-002",
+   "module_id": "M11",
+   "level": 3,
+   "question_type": "mcq",
+   "difficulty": "medium",
+   "prompt": "Which swara(s) are omitted in the ārōhanam of Malahari (S R1 M1 P D1 Ṡ)?",
+   "options": [
+    "G, N",
+    "None",
+    "P",
+    "S"
+   ],
+   "match_pairs": null,
+   "answer": "G, N",
+   "explanation": "The ārōhanam uses D, M, P, R, S.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      32
+     ],
+     "printed_pages": [
+      24
+     ],
+     "locator": "Malahari header",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M11-002-02",
+   "lesson_id": "LSN-L3-M11-002",
+   "module_id": "M11",
+   "level": 3,
+   "question_type": "mcq",
+   "difficulty": "medium",
+   "prompt": "Which swara(s) are omitted in the ārōhanam of Mōhana (S R2 G2 P D2 Ṡ)?",
+   "options": [
+    "M, N",
+    "None",
+    "P",
+    "S"
+   ],
+   "match_pairs": null,
+   "answer": "M, N",
+   "explanation": "The ārōhanam uses D, G, P, R, S.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      37
+     ],
+     "printed_pages": [
+      29
+     ],
+     "locator": "Mōhana header",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M11-002-03",
+   "lesson_id": "LSN-L3-M11-002",
+   "module_id": "M11",
+   "level": 3,
+   "question_type": "mcq",
+   "difficulty": "medium",
+   "prompt": "Which swara(s) are omitted in the ārōhanam of Suddha Sāvēri (S R2 M1 P D2 Ṡ)?",
+   "options": [
+    "G, N",
+    "None",
+    "P",
+    "S"
+   ],
+   "match_pairs": null,
+   "answer": "G, N",
+   "explanation": "The ārōhanam uses D, M, P, R, S.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      36
+     ],
+     "printed_pages": [
+      28
+     ],
+     "locator": "Suddha Sāvēri header",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M11-002-04",
+   "lesson_id": "LSN-L3-M11-002",
+   "module_id": "M11",
+   "level": 3,
+   "question_type": "mcq",
+   "difficulty": "medium",
+   "prompt": "Which swara(s) are omitted in the ārōhanam of Shree (S R2 M1 P N1 Ṡ)?",
+   "options": [
+    "G, D",
+    "None",
+    "P",
+    "S"
+   ],
+   "match_pairs": null,
+   "answer": "G, D",
+   "explanation": "The ārōhanam uses M, N, P, R, S.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      44
+     ],
+     "printed_pages": [
+      36
+     ],
+     "locator": "Shree header",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M11-002-05",
+   "lesson_id": "LSN-L3-M11-002",
+   "module_id": "M11",
+   "level": 3,
+   "question_type": "mcq",
+   "difficulty": "medium",
+   "prompt": "Which swara(s) are omitted in the ārōhanam of Kāmās (S M1 G2 M1 P D2 N1 Ṡ)?",
+   "options": [
+    "None",
+    "P",
+    "R",
+    "S"
+   ],
+   "match_pairs": null,
+   "answer": "R",
+   "explanation": "The ārōhanam uses D, G, M, N, P, S.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      51
+     ],
+     "printed_pages": [
+      43
+     ],
+     "locator": "Kāmās header",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M11-003-01",
+   "lesson_id": "LSN-L3-M11-003",
+   "module_id": "M11",
+   "level": 3,
+   "question_type": "mcq",
+   "difficulty": "medium",
+   "prompt": "Malahari is listed in the book under which melakarta number?",
+   "options": [
+    "15",
+    "20",
+    "28",
+    "29"
+   ],
+   "match_pairs": null,
+   "answer": "15",
+   "explanation": "Book header: 15 Mēla Janyam (Māyāmālavagoula).",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      32
+     ],
+     "printed_pages": [
+      24
+     ],
+     "locator": "Malahari header",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M11-003-02",
+   "lesson_id": "LSN-L3-M11-003",
+   "module_id": "M11",
+   "level": 3,
+   "question_type": "mcq",
+   "difficulty": "medium",
+   "prompt": "Mōhana is listed in the book under which melakarta number?",
+   "options": [
+    "15",
+    "20",
+    "28",
+    "29"
+   ],
+   "match_pairs": null,
+   "answer": "28",
+   "explanation": "Book header: 28 Mēla Janyam (Harikāmbōji).",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      37
+     ],
+     "printed_pages": [
+      29
+     ],
+     "locator": "Mōhana header",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M11-003-03",
+   "lesson_id": "LSN-L3-M11-003",
+   "module_id": "M11",
+   "level": 3,
+   "question_type": "mcq",
+   "difficulty": "medium",
+   "prompt": "Suddha Sāvēri is listed in the book under which melakarta number?",
+   "options": [
+    "15",
+    "20",
+    "28",
+    "29"
+   ],
+   "match_pairs": null,
+   "answer": "29",
+   "explanation": "Book header: 29 Mēla Janyam (Dheerasankarābaranam).",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      36
+     ],
+     "printed_pages": [
+      28
+     ],
+     "locator": "Suddha Sāvēri header",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M11-003-04",
+   "lesson_id": "LSN-L3-M11-003",
+   "module_id": "M11",
+   "level": 3,
+   "question_type": "mcq",
+   "difficulty": "medium",
+   "prompt": "Shree is listed in the book under which melakarta number?",
+   "options": [
+    "15",
+    "20",
+    "22",
+    "28"
+   ],
+   "match_pairs": null,
+   "answer": "22",
+   "explanation": "Book header: 22 Mēla Janyam (Kharaharapriya).",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      44
+     ],
+     "printed_pages": [
+      36
+     ],
+     "locator": "Shree header",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M11-003-05",
+   "lesson_id": "LSN-L3-M11-003",
+   "module_id": "M11",
+   "level": 3,
+   "question_type": "mcq",
+   "difficulty": "medium",
+   "prompt": "Kāmās is listed in the book under which melakarta number?",
+   "options": [
+    "15",
+    "20",
+    "28",
+    "29"
+   ],
+   "match_pairs": null,
+   "answer": "28",
+   "explanation": "Book header: 28 Mēla Janyam (Harikāmbōji).",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      51
+     ],
+     "printed_pages": [
+      43
+     ],
+     "locator": "Kāmās header",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M11-004-01",
+   "lesson_id": "LSN-L3-M11-004",
+   "module_id": "M11",
+   "level": 3,
+   "question_type": "fill_blank",
+   "difficulty": "medium",
+   "prompt": "Mela 15 (Māyāmālavagoula): which Ri, Ga, Ma, Da, Ni (modern labels) does it use?",
+   "options": null,
+   "match_pairs": null,
+   "answer": "R1 G3 M1 D1 N3",
+   "explanation": "Index rule: chakra Agni (3), suddha madhyamam.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      8
+     ],
+     "printed_pages": [],
+     "locator": "Melakartha list no. 15",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "melakarta rule",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M11-004-02",
+   "lesson_id": "LSN-L3-M11-004",
+   "module_id": "M11",
+   "level": 3,
+   "question_type": "fill_blank",
+   "difficulty": "medium",
+   "prompt": "Mela 22 (Kharaharapriya): which Ri, Ga, Ma, Da, Ni (modern labels) does it use?",
+   "options": null,
+   "match_pairs": null,
+   "answer": "R2 G2 M1 D2 N2",
+   "explanation": "Index rule: chakra Vēda (4), suddha madhyamam.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      8
+     ],
+     "printed_pages": [],
+     "locator": "Melakartha list no. 22",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "melakarta rule",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M11-004-03",
+   "lesson_id": "LSN-L3-M11-004",
+   "module_id": "M11",
+   "level": 3,
+   "question_type": "fill_blank",
+   "difficulty": "medium",
+   "prompt": "Mela 29 (Dheerasankarābaranam): which Ri, Ga, Ma, Da, Ni (modern labels) does it use?",
+   "options": null,
+   "match_pairs": null,
+   "answer": "R2 G3 M1 D2 N3",
+   "explanation": "Index rule: chakra Bāna (5), suddha madhyamam.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      8
+     ],
+     "printed_pages": [],
+     "locator": "Melakartha list no. 29",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "melakarta rule",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M11-004-04",
+   "lesson_id": "LSN-L3-M11-004",
+   "module_id": "M11",
+   "level": 3,
+   "question_type": "fill_blank",
+   "difficulty": "medium",
+   "prompt": "Mela 65 (Mēchakalyāni): which Ri, Ga, Ma, Da, Ni (modern labels) does it use?",
+   "options": null,
+   "match_pairs": null,
+   "answer": "R2 G3 M2 D2 N3",
+   "explanation": "Index rule: chakra Rudra (11), prati madhyamam.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      8
+     ],
+     "printed_pages": [],
+     "locator": "Melakartha list no. 65",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "melakarta rule",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M11-004-05",
+   "lesson_id": "LSN-L3-M11-004",
+   "module_id": "M11",
+   "level": 3,
+   "question_type": "fill_blank",
+   "difficulty": "medium",
+   "prompt": "Mela 36 (Chalanātai): which Ri, Ga, Ma, Da, Ni (modern labels) does it use?",
+   "options": null,
+   "match_pairs": null,
+   "answer": "R3 G3 M1 D3 N3",
+   "explanation": "Index rule: chakra Rutu (6), suddha madhyamam.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      8
+     ],
+     "printed_pages": [],
+     "locator": "Melakartha list no. 36",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "melakarta rule",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M11-004-06",
+   "lesson_id": "LSN-L3-M11-004",
+   "module_id": "M11",
+   "level": 3,
+   "question_type": "fill_blank",
+   "difficulty": "medium",
+   "prompt": "Mela 57 (Simhēndramadhyamam): which Ri, Ga, Ma, Da, Ni (modern labels) does it use?",
+   "options": null,
+   "match_pairs": null,
+   "answer": "R2 G2 M2 D1 N3",
+   "explanation": "Index rule: chakra Disi (10), prati madhyamam.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      8
+     ],
+     "printed_pages": [],
+     "locator": "Melakartha list no. 57",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "melakarta rule",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M11-004-07",
+   "lesson_id": "LSN-L3-M11-004",
+   "module_id": "M11",
+   "level": 3,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "How many melakartas use Prati Madhyamam?",
+   "options": [
+    "12",
+    "36",
+    "48",
+    "72"
+   ],
+   "match_pairs": null,
+   "answer": "36",
+   "explanation": "Melas 37-72 (book's 'Prathi Madhyamam' column, PDF p.8).",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      8
+     ],
+     "printed_pages": [],
+     "locator": "Two columns",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M11-005-01",
+   "lesson_id": "LSN-L3-M11-005",
+   "module_id": "M11",
+   "level": 3,
+   "question_type": "mcq",
+   "difficulty": "medium",
+   "prompt": "Using the katapayādi rule, 'Mā-yā' gives which mela number?",
+   "options": [
+    "51",
+    "15",
+    "29",
+    "22"
+   ],
+   "match_pairs": null,
+   "answer": "15",
+   "explanation": "ma = 5, ya = 1; read in reverse = 15.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": null,
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "requires_review"
+  },
+  {
+   "question_id": "Q-L3-M11-005-02",
+   "lesson_id": "LSN-L3-M11-005",
+   "module_id": "M11",
+   "level": 3,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "Which statement best describes 'Chakra'?",
+   "options": [
+    "A group of six consecutive melakartas sharing the same Ri-Ga and Ma. There are 12 chakras.",
+    "A traditional code in which the first two syllables of a melakarta name give its number.",
+    "A two-akshara anga: a beat and a wave of the hand. Symbol O (written 0₂).",
+    "Swara exercises set to each of the Saptha talas, sung in three speeds and in different ragas."
+   ],
+   "match_pairs": null,
+   "answer": "A group of six consecutive melakartas sharing the same Ri-Ga and Ma. There are 12 chakras.",
+   "explanation": "Chakra names (Indu, Nētra, Agni, Vēda, Bāna, Rutu, Rishi, Vasu, Brahma, Disi, Rudra, Āditya) relate to the numbers 1-12. Within a chakra the six melas differ only in Da-Ni.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": "Not in the book.",
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "requires_review"
+  },
+  {
+   "question_id": "Q-L3-M11-005-03",
+   "lesson_id": "LSN-L3-M11-005",
+   "module_id": "M11",
+   "level": 3,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "Which statement best describes 'Katapayādi rule'?",
+   "options": [
+    "A traditional code in which the first two syllables of a melakarta name give its number.",
+    "The book marks swaras 1 (komal, lower) and 2 (teevra, higher). Modern texts number by name: R1 R2 R3, G1 G2 G3, D1 D2 D3, N1 N2 N3.",
+    "The opening section of a composition, which returns after each later section.",
+    "The words (lyrics) of a composition, sung to the notated swaras."
+   ],
+   "match_pairs": null,
+   "answer": "A traditional code in which the first two syllables of a melakarta name give its number.",
+   "explanation": "Consonants map to digits; the first two are read in reverse. Example: Mā-yā → ma = 5, ya = 1 → reversed 15. It works for the Govindāchārya names used in the book's list.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": "Not in the book.",
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "requires_review"
+  },
+  {
+   "question_id": "Q-L3-M11-006-01",
+   "lesson_id": "LSN-L3-M11-006",
+   "module_id": "M11",
+   "level": 3,
+   "question_type": "fill_blank",
+   "difficulty": "medium",
+   "prompt": "Malahari uses how many distinct swaras in ārōhanam and in avarōhanam? (format: aro-ava)",
+   "options": null,
+   "match_pairs": null,
+   "answer": "5-6",
+   "explanation": "Ārōhanam S R1 M1 P D1 Ṡ (audava); avarōhanam Ṡ D1 P M1 G2 R1 S (shādava).",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      32
+     ],
+     "printed_pages": [
+      24
+     ],
+     "locator": "Malahari header",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "distinct swara count",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M11-006-02",
+   "lesson_id": "LSN-L3-M11-006",
+   "module_id": "M11",
+   "level": 3,
+   "question_type": "fill_blank",
+   "difficulty": "medium",
+   "prompt": "Mōhana uses how many distinct swaras in ārōhanam and in avarōhanam? (format: aro-ava)",
+   "options": null,
+   "match_pairs": null,
+   "answer": "5-5",
+   "explanation": "Ārōhanam S R2 G2 P D2 Ṡ (audava); avarōhanam Ṡ D2 P G2 R2 S (audava).",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      37
+     ],
+     "printed_pages": [
+      29
+     ],
+     "locator": "Mōhana header",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "distinct swara count",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M11-006-03",
+   "lesson_id": "LSN-L3-M11-006",
+   "module_id": "M11",
+   "level": 3,
+   "question_type": "fill_blank",
+   "difficulty": "medium",
+   "prompt": "Suddha Sāvēri uses how many distinct swaras in ārōhanam and in avarōhanam? (format: aro-ava)",
+   "options": null,
+   "match_pairs": null,
+   "answer": "5-5",
+   "explanation": "Ārōhanam S R2 M1 P D2 Ṡ (audava); avarōhanam Ṡ D2 P M1 R2 S (audava).",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      36
+     ],
+     "printed_pages": [
+      28
+     ],
+     "locator": "Suddha Sāvēri header",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "distinct swara count",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M11-006-04",
+   "lesson_id": "LSN-L3-M11-006",
+   "module_id": "M11",
+   "level": 3,
+   "question_type": "fill_blank",
+   "difficulty": "medium",
+   "prompt": "Shree uses how many distinct swaras in ārōhanam and in avarōhanam? (format: aro-ava)",
+   "options": null,
+   "match_pairs": null,
+   "answer": "5-6",
+   "explanation": "Ārōhanam S R2 M1 P N1 Ṡ (audava); avarōhanam Ṡ N1 P M1 R2 G1 R2 S (shādava).",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      44
+     ],
+     "printed_pages": [
+      36
+     ],
+     "locator": "Shree header",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "distinct swara count",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M11-006-05",
+   "lesson_id": "LSN-L3-M11-006",
+   "module_id": "M11",
+   "level": 3,
+   "question_type": "fill_blank",
+   "difficulty": "medium",
+   "prompt": "Kāmās uses how many distinct swaras in ārōhanam and in avarōhanam? (format: aro-ava)",
+   "options": null,
+   "match_pairs": null,
+   "answer": "6-7",
+   "explanation": "Ārōhanam S M1 G2 M1 P D2 N1 Ṡ (shādava); avarōhanam Ṡ N1 D2 P M1 G2 R2 S (sampoorna).",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      51
+     ],
+     "printed_pages": [
+      43
+     ],
+     "locator": "Kāmās header",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "distinct swara count",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M11-007-01",
+   "lesson_id": "LSN-L3-M11-007",
+   "module_id": "M11",
+   "level": 3,
+   "question_type": "identify_raga",
+   "difficulty": "medium",
+   "prompt": "Identify the raga from its ārōhanam and avarōhanam (book labels): S R1 M1 P D1 Ṡ / Ṡ D1 P M1 G2 R1 S",
+   "options": [
+    "Malahari",
+    "Mōhana",
+    "Shree",
+    "Suddha Sāvēri"
+   ],
+   "match_pairs": null,
+   "answer": "Malahari",
+   "explanation": "As printed in the book's raga header.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      32
+     ],
+     "printed_pages": [
+      24
+     ],
+     "locator": "Malahari header",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M11-007-02",
+   "lesson_id": "LSN-L3-M11-007",
+   "module_id": "M11",
+   "level": 3,
+   "question_type": "identify_raga",
+   "difficulty": "medium",
+   "prompt": "Identify the raga from its ārōhanam and avarōhanam (book labels): S R2 G2 P D2 Ṡ / Ṡ D2 P G2 R2 S",
+   "options": [
+    "Malahari",
+    "Mōhana",
+    "Shree",
+    "Suddha Sāvēri"
+   ],
+   "match_pairs": null,
+   "answer": "Mōhana",
+   "explanation": "As printed in the book's raga header.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      37
+     ],
+     "printed_pages": [
+      29
+     ],
+     "locator": "Mōhana header",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M11-007-03",
+   "lesson_id": "LSN-L3-M11-007",
+   "module_id": "M11",
+   "level": 3,
+   "question_type": "identify_raga",
+   "difficulty": "medium",
+   "prompt": "Identify the raga from its ārōhanam and avarōhanam (book labels): S R2 M1 P D2 Ṡ / Ṡ D2 P M1 R2 S",
+   "options": [
+    "Malahari",
+    "Mōhana",
+    "Shree",
+    "Suddha Sāvēri"
+   ],
+   "match_pairs": null,
+   "answer": "Suddha Sāvēri",
+   "explanation": "As printed in the book's raga header.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      36
+     ],
+     "printed_pages": [
+      28
+     ],
+     "locator": "Suddha Sāvēri header",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M11-007-04",
+   "lesson_id": "LSN-L3-M11-007",
+   "module_id": "M11",
+   "level": 3,
+   "question_type": "identify_raga",
+   "difficulty": "medium",
+   "prompt": "Identify the raga from its ārōhanam and avarōhanam (book labels): S R2 M1 P N1 Ṡ / Ṡ N1 P M1 R2 G1 R2 S",
+   "options": [
+    "Malahari",
+    "Mōhana",
+    "Shree",
+    "Suddha Sāvēri"
+   ],
+   "match_pairs": null,
+   "answer": "Shree",
+   "explanation": "As printed in the book's raga header.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      44
+     ],
+     "printed_pages": [
+      36
+     ],
+     "locator": "Shree header",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M11-007-05",
+   "lesson_id": "LSN-L3-M11-007",
+   "module_id": "M11",
+   "level": 3,
+   "question_type": "identify_raga",
+   "difficulty": "medium",
+   "prompt": "Identify the raga from its ārōhanam and avarōhanam (book labels): S M1 G2 M1 P D2 N1 Ṡ / Ṡ N1 D2 P M1 G2 R2 S",
+   "options": [
+    "Kāmās",
+    "Malahari",
+    "Mōhana",
+    "Suddha Sāvēri"
+   ],
+   "match_pairs": null,
+   "answer": "Kāmās",
+   "explanation": "As printed in the book's raga header.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      51
+     ],
+     "printed_pages": [
+      43
+     ],
+     "locator": "Kāmās header",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M11-007-06",
+   "lesson_id": "LSN-L3-M11-007",
+   "module_id": "M11",
+   "level": 3,
+   "question_type": "identify_raga",
+   "difficulty": "medium",
+   "prompt": "Identify the raga from its ārōhanam and avarōhanam (book labels): S R2 M1 P D2 Ṡ / Ṡ N2 D2 P M1 G2 R2 S",
+   "options": [
+    "Malahari",
+    "Mōhana",
+    "Suddha Sāvēri",
+    "Ārabhi"
+   ],
+   "match_pairs": null,
+   "answer": "Ārabhi",
+   "explanation": "As printed in the book's raga header.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      41
+     ],
+     "printed_pages": [
+      33
+     ],
+     "locator": "Ārabhi header",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M11-007-07",
+   "lesson_id": "LSN-L3-M11-007",
+   "module_id": "M11",
+   "level": 3,
+   "question_type": "identify_raga",
+   "difficulty": "medium",
+   "prompt": "Identify the raga from its ārōhanam and avarōhanam (book labels): S R2 G2 P D2 Ṡ / Ṡ N2 D2 P M1 G2 R2 S",
+   "options": [
+    "Bilahari",
+    "Malahari",
+    "Mōhana",
+    "Suddha Sāvēri"
+   ],
+   "match_pairs": null,
+   "answer": "Bilahari",
+   "explanation": "As printed in the book's raga header.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      49
+     ],
+     "printed_pages": [
+      41
+     ],
+     "locator": "Bilahari header",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M11-007-08",
+   "lesson_id": "LSN-L3-M11-007",
+   "module_id": "M11",
+   "level": 3,
+   "question_type": "identify_raga",
+   "difficulty": "medium",
+   "prompt": "Identify the raga from its ārōhanam and avarōhanam (book labels): S R2 M1 P N1 Ṡ / Ṡ N1 D2 P M1 G2 R2 S",
+   "options": [
+    "Hari Kēdāragowla",
+    "Malahari",
+    "Mōhana",
+    "Suddha Sāvēri"
+   ],
+   "match_pairs": null,
+   "answer": "Hari Kēdāragowla",
+   "explanation": "As printed in the book's raga header.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      47
+     ],
+     "printed_pages": [
+      39
+     ],
+     "locator": "Hari Kēdāragowla header",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M12-001-01",
+   "lesson_id": "LSN-L3-M12-001",
+   "module_id": "M12",
+   "level": 3,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "In the book, what does '(Lam)' after Geetham 1's second section mean?",
+   "options": [
+    "Repeat the last line",
+    "Return to the line beginning 'Lambōdhara'",
+    "Stop here",
+    "Sing in tāra sthāyi"
+   ],
+   "match_pairs": null,
+   "answer": "Return to the line beginning 'Lambōdhara'",
+   "explanation": "Bracketed syllables are return markers.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      32
+     ],
+     "printed_pages": [
+      24
+     ],
+     "locator": "Geetham 1",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M12-001-02",
+   "lesson_id": "LSN-L3-M12-001",
+   "module_id": "M12",
+   "level": 3,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "Which statement best describes 'Geetham'?",
+   "options": [
+    "A composed variation of a line in a kriti, each repetition adding ornaments or new phrases.",
+    "A short, simple song in a raga and tala, usually sung straight through with one syllable per swara and few ornaments.",
+    "The point in the tala cycle where a line or composition starts: on the beat (samam), before it (atīta) or after it (anāgata).",
+    "The seven basic talas: Dhruva (1 0 1 1), Matya (1 0 1), Rūpaka (0 1), Jhampa (1 ◡ 0), Triputa (1 0 0), Ata (1 1 0 0), Eka (1)."
+   ],
+   "match_pairs": null,
+   "answer": "A short, simple song in a raga and tala, usually sung straight through with one syllable per swara and few ornaments.",
+   "explanation": "Geethams are the first songs with lyrics (sahityam) a student learns. They introduce raga phrases. The book gives 13 geethams and one lakshana geetham.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      32,
+      49
+     ],
+     "printed_pages": [
+      24,
+      41
+     ],
+     "locator": "Lesson 8",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M12-001-03",
+   "lesson_id": "LSN-L3-M12-001",
+   "module_id": "M12",
+   "level": 3,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "Which statement best describes 'Sahityam'?",
+   "options": [
+    "A part of a tala. The book lists six: anudrutam, drutam, laghu, guru, plutam, kākapādam.",
+    "Janaka = parent (melakarta) raga; janya = raga derived from a parent, usually by omitting or reordering swaras.",
+    "Komal = the lower variety of a vikriti swara; teevra = the higher variety (terms the book borrows from Hindustani usage).",
+    "The words (lyrics) of a composition, sung to the notated swaras."
+   ],
+   "match_pairs": null,
+   "answer": "The words (lyrics) of a composition, sung to the notated swaras.",
+   "explanation": "In notation, sahityam is printed under the swaras, one syllable per swara or akshara. A '-' under a swara means the previous syllable continues.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      31
+     ],
+     "printed_pages": [
+      23
+     ],
+     "locator": "Hyphen with sahithyas indicates continuation",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M12-002-01",
+   "lesson_id": "LSN-L3-M12-002",
+   "module_id": "M12",
+   "level": 3,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "In which raga is 'Sree Gananatha' set in the book?",
+   "options": [
+    "Bhairavi",
+    "Kalyāni",
+    "Mōhana",
+    "Malahari"
+   ],
+   "match_pairs": null,
+   "answer": "Malahari",
+   "explanation": "From the book's heading.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      32
+     ],
+     "printed_pages": [
+      24
+     ],
+     "locator": "Sree Gananatha",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M12-002-02",
+   "lesson_id": "LSN-L3-M12-002",
+   "module_id": "M12",
+   "level": 3,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "In which tala is 'Sree Gananatha' set in the book?",
+   "options": [
+    "Chatusra jathi Dhruva",
+    "Chatusra jathi Rūpaka",
+    "Tisra jathi Triputa",
+    "Ādi"
+   ],
+   "match_pairs": null,
+   "answer": "Chatusra jathi Rūpaka",
+   "explanation": "From the book's heading.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      32
+     ],
+     "printed_pages": [
+      24
+     ],
+     "locator": "Sree Gananatha",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M12-002-03",
+   "lesson_id": "LSN-L3-M12-002",
+   "module_id": "M12",
+   "level": 3,
+   "question_type": "fill_blank",
+   "difficulty": "medium",
+   "prompt": "Write the swaras of the first āvartanam of 'Sree Gananatha' (sahityam: Sree - | Ga na nā tha ||)",
+   "options": null,
+   "match_pairs": null,
+   "answer": "M P | D Ṡ Ṡ Ṙ ||",
+   "explanation": "As printed in the book.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      32
+     ],
+     "printed_pages": [
+      24
+     ],
+     "locator": "Sree Gananatha",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M12-002-04",
+   "lesson_id": "LSN-L3-M12-002",
+   "module_id": "M12",
+   "level": 3,
+   "question_type": "conceptual",
+   "difficulty": "easy",
+   "prompt": "After section 2 of 'Sree Gananatha' the book prints '(Lam)'. What should you do?",
+   "options": null,
+   "match_pairs": null,
+   "answer": "Return to the line beginning 'Lam' and sing on from there.",
+   "explanation": "A bracketed syllable is a return marker to the opening line.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      32
+     ],
+     "printed_pages": [
+      24
+     ],
+     "locator": "Sree Gananatha",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M12-002-05",
+   "lesson_id": "LSN-L3-M12-002",
+   "module_id": "M12",
+   "level": 3,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Sree Gananatha: M ___ | D Ṡ Ṡ Ṙ ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "P",
+   "explanation": "As printed in the book: M P | D Ṡ Ṡ Ṙ ||",
+   "composition_id": "COMP-GEETHAM-01",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      32
+     ],
+     "printed_pages": [
+      24
+     ],
+     "locator": "Sree Gananatha, āvartanam 1",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M12-002-06",
+   "lesson_id": "LSN-L3-M12-002",
+   "module_id": "M12",
+   "level": 3,
+   "question_type": "singing",
+   "difficulty": "medium",
+   "prompt": "Performance check: sing Geetham 1 swaras for a teacher or record yourself.",
+   "options": null,
+   "match_pairs": null,
+   "answer": "Pass if (1) swaras match the notation, (2) pitch matches the drone, (3) tala is kept with the hand without drifting, (4) sahityam (if any) is aligned.",
+   "explanation": "Rubric for practical assessment; a human assessor or a pitch-tracking tool judges the recording.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Performance rubric",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      32
+     ],
+     "printed_pages": [
+      24
+     ],
+     "locator": "Geetham 1 swaras",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M12-003-01",
+   "lesson_id": "LSN-L3-M12-003",
+   "module_id": "M12",
+   "level": 3,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "In which raga is 'Kunda Goura' set in the book?",
+   "options": [
+    "Bhairavi",
+    "Kalyāni",
+    "Mōhana",
+    "Malahari"
+   ],
+   "match_pairs": null,
+   "answer": "Malahari",
+   "explanation": "From the book's heading.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      33
+     ],
+     "printed_pages": [
+      25
+     ],
+     "locator": "Kunda Goura",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M12-003-02",
+   "lesson_id": "LSN-L3-M12-003",
+   "module_id": "M12",
+   "level": 3,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "In which tala is 'Kunda Goura' set in the book?",
+   "options": [
+    "Chatusra jathi Dhruva",
+    "Chatusra jathi Rūpaka",
+    "Tisra jathi Triputa",
+    "Ādi"
+   ],
+   "match_pairs": null,
+   "answer": "Chatusra jathi Rūpaka",
+   "explanation": "From the book's heading.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      33
+     ],
+     "printed_pages": [
+      25
+     ],
+     "locator": "Kunda Goura",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M12-003-03",
+   "lesson_id": "LSN-L3-M12-003",
+   "module_id": "M12",
+   "level": 3,
+   "question_type": "fill_blank",
+   "difficulty": "medium",
+   "prompt": "Write the swaras of the first āvartanam of 'Kunda Goura' (sahityam: Kun da | Gou - - ra ||)",
+   "options": null,
+   "match_pairs": null,
+   "answer": "D P | M G R S ||",
+   "explanation": "As printed in the book.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      33
+     ],
+     "printed_pages": [
+      25
+     ],
+     "locator": "Kunda Goura",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M12-003-04",
+   "lesson_id": "LSN-L3-M12-003",
+   "module_id": "M12",
+   "level": 3,
+   "question_type": "conceptual",
+   "difficulty": "easy",
+   "prompt": "After section 2 of 'Kunda Goura' the book prints '(Man)'. What should you do?",
+   "options": null,
+   "match_pairs": null,
+   "answer": "Return to the line beginning 'Man' and sing on from there.",
+   "explanation": "A bracketed syllable is a return marker to the opening line.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      33
+     ],
+     "printed_pages": [
+      25
+     ],
+     "locator": "Kunda Goura",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M12-003-05",
+   "lesson_id": "LSN-L3-M12-003",
+   "module_id": "M12",
+   "level": 3,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Kunda Goura: D P | ___ G R S ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "M",
+   "explanation": "As printed in the book: D P | M G R S ||",
+   "composition_id": "COMP-GEETHAM-02",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      33
+     ],
+     "printed_pages": [
+      25
+     ],
+     "locator": "Kunda Goura, āvartanam 1",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M12-003-06",
+   "lesson_id": "LSN-L3-M12-003",
+   "module_id": "M12",
+   "level": 3,
+   "question_type": "singing",
+   "difficulty": "medium",
+   "prompt": "Performance check: sing Geetham 2 swaras for a teacher or record yourself.",
+   "options": null,
+   "match_pairs": null,
+   "answer": "Pass if (1) swaras match the notation, (2) pitch matches the drone, (3) tala is kept with the hand without drifting, (4) sahityam (if any) is aligned.",
+   "explanation": "Rubric for practical assessment; a human assessor or a pitch-tracking tool judges the recording.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Performance rubric",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      33
+     ],
+     "printed_pages": [
+      25
+     ],
+     "locator": "Geetham 2 swaras",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M12-004-01",
+   "lesson_id": "LSN-L3-M12-004",
+   "module_id": "M12",
+   "level": 3,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "In which raga is 'Kereya Neeranu' set in the book?",
+   "options": [
+    "Bhairavi",
+    "Kalyāni",
+    "Mōhana",
+    "Malahari"
+   ],
+   "match_pairs": null,
+   "answer": "Malahari",
+   "explanation": "From the book's heading.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      34
+     ],
+     "printed_pages": [
+      26
+     ],
+     "locator": "Kereya Neeranu",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M12-004-02",
+   "lesson_id": "LSN-L3-M12-004",
+   "module_id": "M12",
+   "level": 3,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "In which tala is 'Kereya Neeranu' set in the book?",
+   "options": [
+    "Chatusra jathi Dhruva",
+    "Chatusra jathi Rūpaka",
+    "Tisra jathi Triputa",
+    "Ādi"
+   ],
+   "match_pairs": null,
+   "answer": "Tisra jathi Triputa",
+   "explanation": "From the book's heading.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      34
+     ],
+     "printed_pages": [
+      26
+     ],
+     "locator": "Kereya Neeranu",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M12-004-03",
+   "lesson_id": "LSN-L3-M12-004",
+   "module_id": "M12",
+   "level": 3,
+   "question_type": "fill_blank",
+   "difficulty": "medium",
+   "prompt": "Write the swaras of the first āvartanam of 'Kereya Neeranu' (sahityam: Ke re ya | nee - | ra nu ||)",
+   "options": null,
+   "match_pairs": null,
+   "answer": "D Ṡ Ṡ | D P | M P ||",
+   "explanation": "As printed in the book.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      34
+     ],
+     "printed_pages": [
+      26
+     ],
+     "locator": "Kereya Neeranu",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M12-004-04",
+   "lesson_id": "LSN-L3-M12-004",
+   "module_id": "M12",
+   "level": 3,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Kereya Neeranu: D Ṡ Ṡ | D P | M ___ ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "P",
+   "explanation": "As printed in the book: D Ṡ Ṡ | D P | M P ||",
+   "composition_id": "COMP-GEETHAM-03",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      34
+     ],
+     "printed_pages": [
+      26
+     ],
+     "locator": "Kereya Neeranu, āvartanam 1",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M12-004-05",
+   "lesson_id": "LSN-L3-M12-004",
+   "module_id": "M12",
+   "level": 3,
+   "question_type": "singing",
+   "difficulty": "medium",
+   "prompt": "Performance check: sing Geetham 3 swaras for a teacher or record yourself.",
+   "options": null,
+   "match_pairs": null,
+   "answer": "Pass if (1) swaras match the notation, (2) pitch matches the drone, (3) tala is kept with the hand without drifting, (4) sahityam (if any) is aligned.",
+   "explanation": "Rubric for practical assessment; a human assessor or a pitch-tracking tool judges the recording.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Performance rubric",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      34
+     ],
+     "printed_pages": [
+      26
+     ],
+     "locator": "Geetham 3 swaras",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M12-005-01",
+   "lesson_id": "LSN-L3-M12-005",
+   "module_id": "M12",
+   "level": 3,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "In which raga is 'Padumanabha' set in the book?",
+   "options": [
+    "Bhairavi",
+    "Kalyāni",
+    "Mōhana",
+    "Malahari"
+   ],
+   "match_pairs": null,
+   "answer": "Malahari",
+   "explanation": "From the book's heading.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      35,
+      36
+     ],
+     "printed_pages": [
+      27,
+      28
+     ],
+     "locator": "Padumanabha",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M12-005-02",
+   "lesson_id": "LSN-L3-M12-005",
+   "module_id": "M12",
+   "level": 3,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "In which tala is 'Padumanabha' set in the book?",
+   "options": [
+    "Chatusra jathi Dhruva",
+    "Chatusra jathi Rūpaka",
+    "Tisra jathi Triputa",
+    "Ādi"
+   ],
+   "match_pairs": null,
+   "answer": "Tisra jathi Triputa",
+   "explanation": "From the book's heading.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      35,
+      36
+     ],
+     "printed_pages": [
+      27,
+      28
+     ],
+     "locator": "Padumanabha",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M12-005-03",
+   "lesson_id": "LSN-L3-M12-005",
+   "module_id": "M12",
+   "level": 3,
+   "question_type": "fill_blank",
+   "difficulty": "medium",
+   "prompt": "Write the swaras of the first āvartanam of 'Padumanabha' (sahityam: Pa du ma | nā - | bhā - ||)",
+   "options": null,
+   "match_pairs": null,
+   "answer": "R S Ḍ | S , | S , ||",
+   "explanation": "As printed in the book.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      35,
+      36
+     ],
+     "printed_pages": [
+      27,
+      28
+     ],
+     "locator": "Padumanabha",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M12-005-04",
+   "lesson_id": "LSN-L3-M12-005",
+   "module_id": "M12",
+   "level": 3,
+   "question_type": "conceptual",
+   "difficulty": "easy",
+   "prompt": "After section 1 of 'Padumanabha' the book prints '(Paduma)'. What should you do?",
+   "options": null,
+   "match_pairs": null,
+   "answer": "Return to the line beginning 'Paduma' and sing on from there.",
+   "explanation": "A bracketed syllable is a return marker to the opening line.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      35,
+      36
+     ],
+     "printed_pages": [
+      27,
+      28
+     ],
+     "locator": "Padumanabha",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M12-005-05",
+   "lesson_id": "LSN-L3-M12-005",
+   "module_id": "M12",
+   "level": 3,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Padumanabha: ___ S Ḍ | S , | S , ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "R",
+   "explanation": "As printed in the book: R S Ḍ | S , | S , ||",
+   "composition_id": "COMP-GEETHAM-04",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      35,
+      36
+     ],
+     "printed_pages": [
+      27,
+      28
+     ],
+     "locator": "Padumanabha, āvartanam 1",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M12-005-06",
+   "lesson_id": "LSN-L3-M12-005",
+   "module_id": "M12",
+   "level": 3,
+   "question_type": "singing",
+   "difficulty": "medium",
+   "prompt": "Performance check: sing Geetham 4 swaras for a teacher or record yourself.",
+   "options": null,
+   "match_pairs": null,
+   "answer": "Pass if (1) swaras match the notation, (2) pitch matches the drone, (3) tala is kept with the hand without drifting, (4) sahityam (if any) is aligned.",
+   "explanation": "Rubric for practical assessment; a human assessor or a pitch-tracking tool judges the recording.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Performance rubric",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      35,
+      36
+     ],
+     "printed_pages": [
+      27,
+      28
+     ],
+     "locator": "Geetham 4 swaras",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M12-006-01",
+   "lesson_id": "LSN-L3-M12-006",
+   "module_id": "M12",
+   "level": 3,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "In which raga is 'Analekara' set in the book?",
+   "options": [
+    "Bhairavi",
+    "Kalyāni",
+    "Malahari",
+    "Suddha Sāvēri"
+   ],
+   "match_pairs": null,
+   "answer": "Suddha Sāvēri",
+   "explanation": "From the book's heading.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      36,
+      37
+     ],
+     "printed_pages": [
+      28,
+      29
+     ],
+     "locator": "Analekara",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M12-006-02",
+   "lesson_id": "LSN-L3-M12-006",
+   "module_id": "M12",
+   "level": 3,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "In which tala is 'Analekara' set in the book?",
+   "options": [
+    "Chatusra jathi Dhruva",
+    "Chatusra jathi Rūpaka",
+    "Tisra jathi Triputa",
+    "Ādi"
+   ],
+   "match_pairs": null,
+   "answer": "Tisra jathi Triputa",
+   "explanation": "From the book's heading.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      36,
+      37
+     ],
+     "printed_pages": [
+      28,
+      29
+     ],
+     "locator": "Analekara",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M12-006-03",
+   "lesson_id": "LSN-L3-M12-006",
+   "module_id": "M12",
+   "level": 3,
+   "question_type": "fill_blank",
+   "difficulty": "medium",
+   "prompt": "Write the swaras of the first āvartanam of 'Analekara' (sahityam: A - na | lē - | ka rā ||)",
+   "options": null,
+   "match_pairs": null,
+   "answer": "Ṙ Ṁ Ṙ | Ṙ Ṡ | D Ṡ ||",
+   "explanation": "As printed in the book.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      36,
+      37
+     ],
+     "printed_pages": [
+      28,
+      29
+     ],
+     "locator": "Analekara",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M12-006-04",
+   "lesson_id": "LSN-L3-M12-006",
+   "module_id": "M12",
+   "level": 3,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Analekara: Ṙ Ṁ Ṙ | Ṙ ___ | D Ṡ ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "Ṡ",
+   "explanation": "As printed in the book: Ṙ Ṁ Ṙ | Ṙ Ṡ | D Ṡ ||",
+   "composition_id": "COMP-GEETHAM-05",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      36,
+      37
+     ],
+     "printed_pages": [
+      28,
+      29
+     ],
+     "locator": "Analekara, āvartanam 1",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M12-006-05",
+   "lesson_id": "LSN-L3-M12-006",
+   "module_id": "M12",
+   "level": 3,
+   "question_type": "singing",
+   "difficulty": "medium",
+   "prompt": "Performance check: sing Geetham 5 swaras for a teacher or record yourself.",
+   "options": null,
+   "match_pairs": null,
+   "answer": "Pass if (1) swaras match the notation, (2) pitch matches the drone, (3) tala is kept with the hand without drifting, (4) sahityam (if any) is aligned.",
+   "explanation": "Rubric for practical assessment; a human assessor or a pitch-tracking tool judges the recording.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Performance rubric",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      36,
+      37
+     ],
+     "printed_pages": [
+      28,
+      29
+     ],
+     "locator": "Geetham 5 swaras",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M12-007-01",
+   "lesson_id": "LSN-L3-M12-007",
+   "module_id": "M12",
+   "level": 3,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "In which raga is 'Varaveena' set in the book?",
+   "options": [
+    "Bhairavi",
+    "Kalyāni",
+    "Malahari",
+    "Mōhana"
+   ],
+   "match_pairs": null,
+   "answer": "Mōhana",
+   "explanation": "From the book's heading.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      37,
+      38
+     ],
+     "printed_pages": [
+      29,
+      30
+     ],
+     "locator": "Varaveena",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M12-007-02",
+   "lesson_id": "LSN-L3-M12-007",
+   "module_id": "M12",
+   "level": 3,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "In which tala is 'Varaveena' set in the book?",
+   "options": [
+    "Chatusra jathi Dhruva",
+    "Chatusra jathi Rūpaka",
+    "Tisra jathi Triputa",
+    "Ādi"
+   ],
+   "match_pairs": null,
+   "answer": "Chatusra jathi Rūpaka",
+   "explanation": "From the book's heading.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      37,
+      38
+     ],
+     "printed_pages": [
+      29,
+      30
+     ],
+     "locator": "Varaveena",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M12-007-03",
+   "lesson_id": "LSN-L3-M12-007",
+   "module_id": "M12",
+   "level": 3,
+   "question_type": "fill_blank",
+   "difficulty": "medium",
+   "prompt": "Write the swaras of the first āvartanam of 'Varaveena' (sahityam: Va ra | vee - nā - ||)",
+   "options": null,
+   "match_pairs": null,
+   "answer": "G G | P , P , ||",
+   "explanation": "As printed in the book.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      37,
+      38
+     ],
+     "printed_pages": [
+      29,
+      30
+     ],
+     "locator": "Varaveena",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M12-007-04",
+   "lesson_id": "LSN-L3-M12-007",
+   "module_id": "M12",
+   "level": 3,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Varaveena: G G | P , ___ , ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "P",
+   "explanation": "As printed in the book: G G | P , P , ||",
+   "composition_id": "COMP-GEETHAM-06",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      37,
+      38
+     ],
+     "printed_pages": [
+      29,
+      30
+     ],
+     "locator": "Varaveena, āvartanam 1",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M12-007-05",
+   "lesson_id": "LSN-L3-M12-007",
+   "module_id": "M12",
+   "level": 3,
+   "question_type": "singing",
+   "difficulty": "medium",
+   "prompt": "Performance check: sing Geetham 6 swaras for a teacher or record yourself.",
+   "options": null,
+   "match_pairs": null,
+   "answer": "Pass if (1) swaras match the notation, (2) pitch matches the drone, (3) tala is kept with the hand without drifting, (4) sahityam (if any) is aligned.",
+   "explanation": "Rubric for practical assessment; a human assessor or a pitch-tracking tool judges the recording.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Performance rubric",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      37,
+      38
+     ],
+     "printed_pages": [
+      29,
+      30
+     ],
+     "locator": "Geetham 6 swaras",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M12-008-01",
+   "lesson_id": "LSN-L3-M12-008",
+   "module_id": "M12",
+   "level": 3,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "In which raga is 'Kamalajadala' set in the book?",
+   "options": [
+    "Bhairavi",
+    "Malahari",
+    "Mōhana",
+    "Kalyāni"
+   ],
+   "match_pairs": null,
+   "answer": "Kalyāni",
+   "explanation": "From the book's heading.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      38,
+      39
+     ],
+     "printed_pages": [
+      30,
+      31
+     ],
+     "locator": "Kamalajadala",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M12-008-02",
+   "lesson_id": "LSN-L3-M12-008",
+   "module_id": "M12",
+   "level": 3,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "In which tala is 'Kamalajadala' set in the book?",
+   "options": [
+    "Chatusra jathi Dhruva",
+    "Chatusra jathi Rūpaka",
+    "Tisra jathi Triputa",
+    "Ādi"
+   ],
+   "match_pairs": null,
+   "answer": "Tisra jathi Triputa",
+   "explanation": "From the book's heading.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      38,
+      39
+     ],
+     "printed_pages": [
+      30,
+      31
+     ],
+     "locator": "Kamalajadala",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M12-008-03",
+   "lesson_id": "LSN-L3-M12-008",
+   "module_id": "M12",
+   "level": 3,
+   "question_type": "fill_blank",
+   "difficulty": "medium",
+   "prompt": "Write the swaras of the first āvartanam of 'Kamalajadala' (sahityam: Ka ma la | ja - | da la ||)",
+   "options": null,
+   "match_pairs": null,
+   "answer": "Ṡ Ṡ Ṡ | N D | N Ṡ ||",
+   "explanation": "As printed in the book.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      38,
+      39
+     ],
+     "printed_pages": [
+      30,
+      31
+     ],
+     "locator": "Kamalajadala",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M12-008-04",
+   "lesson_id": "LSN-L3-M12-008",
+   "module_id": "M12",
+   "level": 3,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Kamalajadala: Ṡ Ṡ Ṡ | ___ D | N Ṡ ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "N",
+   "explanation": "As printed in the book: Ṡ Ṡ Ṡ | N D | N Ṡ ||",
+   "composition_id": "COMP-GEETHAM-07",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      38,
+      39
+     ],
+     "printed_pages": [
+      30,
+      31
+     ],
+     "locator": "Kamalajadala, āvartanam 1",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M12-008-05",
+   "lesson_id": "LSN-L3-M12-008",
+   "module_id": "M12",
+   "level": 3,
+   "question_type": "singing",
+   "difficulty": "medium",
+   "prompt": "Performance check: sing Geetham 7 swaras for a teacher or record yourself.",
+   "options": null,
+   "match_pairs": null,
+   "answer": "Pass if (1) swaras match the notation, (2) pitch matches the drone, (3) tala is kept with the hand without drifting, (4) sahityam (if any) is aligned.",
+   "explanation": "Rubric for practical assessment; a human assessor or a pitch-tracking tool judges the recording.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Performance rubric",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      38,
+      39
+     ],
+     "printed_pages": [
+      30,
+      31
+     ],
+     "locator": "Geetham 7 swaras",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M12-009-01",
+   "lesson_id": "LSN-L3-M12-009",
+   "module_id": "M12",
+   "level": 3,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "In which raga is 'Janakasutha' set in the book?",
+   "options": [
+    "Bhairavi",
+    "Kalyāni",
+    "Malahari",
+    "Sāvēri"
+   ],
+   "match_pairs": null,
+   "answer": "Sāvēri",
+   "explanation": "From the book's heading.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      39,
+      40
+     ],
+     "printed_pages": [
+      31,
+      32
+     ],
+     "locator": "Janakasutha",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M12-009-02",
+   "lesson_id": "LSN-L3-M12-009",
+   "module_id": "M12",
+   "level": 3,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "In which tala is 'Janakasutha' set in the book?",
+   "options": [
+    "Chatusra jathi Dhruva",
+    "Chatusra jathi Rūpaka",
+    "Tisra jathi Triputa",
+    "Ādi"
+   ],
+   "match_pairs": null,
+   "answer": "Chatusra jathi Rūpaka",
+   "explanation": "From the book's heading.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      39,
+      40
+     ],
+     "printed_pages": [
+      31,
+      32
+     ],
+     "locator": "Janakasutha",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M12-009-03",
+   "lesson_id": "LSN-L3-M12-009",
+   "module_id": "M12",
+   "level": 3,
+   "question_type": "fill_blank",
+   "difficulty": "medium",
+   "prompt": "Write the swaras of the first āvartanam of 'Janakasutha' (sahityam: Ja na | ka su thā - ||)",
+   "options": null,
+   "match_pairs": null,
+   "answer": "Ḍ S | R M M , ||",
+   "explanation": "As printed in the book.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      39,
+      40
+     ],
+     "printed_pages": [
+      31,
+      32
+     ],
+     "locator": "Janakasutha",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M12-009-04",
+   "lesson_id": "LSN-L3-M12-009",
+   "module_id": "M12",
+   "level": 3,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Janakasutha: Ḍ S | ___ M M , ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "R",
+   "explanation": "As printed in the book: Ḍ S | R M M , ||",
+   "composition_id": "COMP-GEETHAM-08",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      39,
+      40
+     ],
+     "printed_pages": [
+      31,
+      32
+     ],
+     "locator": "Janakasutha, āvartanam 1",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M12-009-05",
+   "lesson_id": "LSN-L3-M12-009",
+   "module_id": "M12",
+   "level": 3,
+   "question_type": "singing",
+   "difficulty": "medium",
+   "prompt": "Performance check: sing Geetham 8 swaras for a teacher or record yourself.",
+   "options": null,
+   "match_pairs": null,
+   "answer": "Pass if (1) swaras match the notation, (2) pitch matches the drone, (3) tala is kept with the hand without drifting, (4) sahityam (if any) is aligned.",
+   "explanation": "Rubric for practical assessment; a human assessor or a pitch-tracking tool judges the recording.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Performance rubric",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      39,
+      40
+     ],
+     "printed_pages": [
+      31,
+      32
+     ],
+     "locator": "Geetham 8 swaras",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M12-010-01",
+   "lesson_id": "LSN-L3-M12-010",
+   "module_id": "M12",
+   "level": 3,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "In which raga is 'Mandaradhara' set in the book?",
+   "options": [
+    "Bhairavi",
+    "Kalyāni",
+    "Malahari",
+    "Kāmbōji"
+   ],
+   "match_pairs": null,
+   "answer": "Kāmbōji",
+   "explanation": "From the book's heading.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      40,
+      41
+     ],
+     "printed_pages": [
+      32,
+      33
+     ],
+     "locator": "Mandaradhara",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M12-010-02",
+   "lesson_id": "LSN-L3-M12-010",
+   "module_id": "M12",
+   "level": 3,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "In which tala is 'Mandaradhara' set in the book?",
+   "options": [
+    "Chatusra jathi Dhruva",
+    "Chatusra jathi Rūpaka",
+    "Tisra jathi Triputa",
+    "Ādi"
+   ],
+   "match_pairs": null,
+   "answer": "Ādi",
+   "explanation": "From the book's heading.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      40,
+      41
+     ],
+     "printed_pages": [
+      32,
+      33
+     ],
+     "locator": "Mandaradhara",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M12-010-03",
+   "lesson_id": "LSN-L3-M12-010",
+   "module_id": "M12",
+   "level": 3,
+   "question_type": "fill_blank",
+   "difficulty": "medium",
+   "prompt": "Write the swaras of the first āvartanam of 'Mandaradhara' (sahityam: Man - da ra | dha ra | rē - ||)",
+   "options": null,
+   "match_pairs": null,
+   "answer": "Ṡ , N P | D D | Ṡ , ||",
+   "explanation": "As printed in the book.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      40,
+      41
+     ],
+     "printed_pages": [
+      32,
+      33
+     ],
+     "locator": "Mandaradhara",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M12-010-04",
+   "lesson_id": "LSN-L3-M12-010",
+   "module_id": "M12",
+   "level": 3,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Mandaradhara: Ṡ , N P | ___ D | Ṡ , ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "D",
+   "explanation": "As printed in the book: Ṡ , N P | D D | Ṡ , ||",
+   "composition_id": "COMP-GEETHAM-09",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      40,
+      41
+     ],
+     "printed_pages": [
+      32,
+      33
+     ],
+     "locator": "Mandaradhara, āvartanam 1",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M12-010-05",
+   "lesson_id": "LSN-L3-M12-010",
+   "module_id": "M12",
+   "level": 3,
+   "question_type": "singing",
+   "difficulty": "medium",
+   "prompt": "Performance check: sing Geetham 9 swaras for a teacher or record yourself.",
+   "options": null,
+   "match_pairs": null,
+   "answer": "Pass if (1) swaras match the notation, (2) pitch matches the drone, (3) tala is kept with the hand without drifting, (4) sahityam (if any) is aligned.",
+   "explanation": "Rubric for practical assessment; a human assessor or a pitch-tracking tool judges the recording.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Performance rubric",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      40,
+      41
+     ],
+     "printed_pages": [
+      32,
+      33
+     ],
+     "locator": "Geetham 9 swaras",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M12-011-01",
+   "lesson_id": "LSN-L3-M12-011",
+   "module_id": "M12",
+   "level": 3,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "In which raga is 'Rere Sri Ramachandra' set in the book?",
+   "options": [
+    "Bhairavi",
+    "Kalyāni",
+    "Malahari",
+    "Ārabhi"
+   ],
+   "match_pairs": null,
+   "answer": "Ārabhi",
+   "explanation": "From the book's heading.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      41,
+      42
+     ],
+     "printed_pages": [
+      33,
+      34
+     ],
+     "locator": "Rere Sri Ramachandra",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M12-011-02",
+   "lesson_id": "LSN-L3-M12-011",
+   "module_id": "M12",
+   "level": 3,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "In which tala is 'Rere Sri Ramachandra' set in the book?",
+   "options": [
+    "Chatusra jathi Dhruva",
+    "Chatusra jathi Rūpaka",
+    "Tisra jathi Triputa",
+    "Ādi"
+   ],
+   "match_pairs": null,
+   "answer": "Tisra jathi Triputa",
+   "explanation": "From the book's heading.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      41,
+      42
+     ],
+     "printed_pages": [
+      33,
+      34
+     ],
+     "locator": "Rere Sri Ramachandra",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M12-011-03",
+   "lesson_id": "LSN-L3-M12-011",
+   "module_id": "M12",
+   "level": 3,
+   "question_type": "fill_blank",
+   "difficulty": "medium",
+   "prompt": "Write the swaras of the first āvartanam of 'Rere Sri Ramachandra' (sahityam: Rē - rē | sree - | Rā - ||)",
+   "options": null,
+   "match_pairs": null,
+   "answer": "P , P | M M | P , ||",
+   "explanation": "As printed in the book.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      41,
+      42
+     ],
+     "printed_pages": [
+      33,
+      34
+     ],
+     "locator": "Rere Sri Ramachandra",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M12-011-04",
+   "lesson_id": "LSN-L3-M12-011",
+   "module_id": "M12",
+   "level": 3,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Rere Sri Ramachandra: P , P | M M | ___ , ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "P",
+   "explanation": "As printed in the book: P , P | M M | P , ||",
+   "composition_id": "COMP-GEETHAM-10",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      41,
+      42
+     ],
+     "printed_pages": [
+      33,
+      34
+     ],
+     "locator": "Rere Sri Ramachandra, āvartanam 1",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M12-011-05",
+   "lesson_id": "LSN-L3-M12-011",
+   "module_id": "M12",
+   "level": 3,
+   "question_type": "singing",
+   "difficulty": "medium",
+   "prompt": "Performance check: sing Geetham 10 swaras for a teacher or record yourself.",
+   "options": null,
+   "match_pairs": null,
+   "answer": "Pass if (1) swaras match the notation, (2) pitch matches the drone, (3) tala is kept with the hand without drifting, (4) sahityam (if any) is aligned.",
+   "explanation": "Rubric for practical assessment; a human assessor or a pitch-tracking tool judges the recording.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Performance rubric",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      41,
+      42
+     ],
+     "printed_pages": [
+      33,
+      34
+     ],
+     "locator": "Geetham 10 swaras",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M12-012-01",
+   "lesson_id": "LSN-L3-M12-012",
+   "module_id": "M12",
+   "level": 3,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "In which raga is 'Kamalasulochana' set in the book?",
+   "options": [
+    "Bhairavi",
+    "Kalyāni",
+    "Malahari",
+    "Ānanda Bhairavi"
+   ],
+   "match_pairs": null,
+   "answer": "Ānanda Bhairavi",
+   "explanation": "From the book's heading.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      42,
+      43,
+      44
+     ],
+     "printed_pages": [
+      34,
+      35,
+      36
+     ],
+     "locator": "Kamalasulochana",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M12-012-02",
+   "lesson_id": "LSN-L3-M12-012",
+   "module_id": "M12",
+   "level": 3,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "In which tala is 'Kamalasulochana' set in the book?",
+   "options": [
+    "Chatusra jathi Dhruva",
+    "Chatusra jathi Rūpaka",
+    "Tisra jathi Triputa",
+    "Ādi"
+   ],
+   "match_pairs": null,
+   "answer": "Ādi",
+   "explanation": "From the book's heading.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      42,
+      43,
+      44
+     ],
+     "printed_pages": [
+      34,
+      35,
+      36
+     ],
+     "locator": "Kamalasulochana",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M12-012-03",
+   "lesson_id": "LSN-L3-M12-012",
+   "module_id": "M12",
+   "level": 3,
+   "question_type": "fill_blank",
+   "difficulty": "medium",
+   "prompt": "Write the swaras of the first āvartanam of 'Kamalasulochana' (sahityam: Ka ma la su | lō - | cha na ||)",
+   "options": null,
+   "match_pairs": null,
+   "answer": "N D N Ṡ | Ṡ , | N Ṡ ||",
+   "explanation": "As printed in the book.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      42,
+      43,
+      44
+     ],
+     "printed_pages": [
+      34,
+      35,
+      36
+     ],
+     "locator": "Kamalasulochana",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M12-012-04",
+   "lesson_id": "LSN-L3-M12-012",
+   "module_id": "M12",
+   "level": 3,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Kamalasulochana: N D N ___ | Ṡ , | N Ṡ ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "Ṡ",
+   "explanation": "As printed in the book: N D N Ṡ | Ṡ , | N Ṡ ||",
+   "composition_id": "COMP-GEETHAM-11",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      42,
+      43,
+      44
+     ],
+     "printed_pages": [
+      34,
+      35,
+      36
+     ],
+     "locator": "Kamalasulochana, āvartanam 1",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M12-012-05",
+   "lesson_id": "LSN-L3-M12-012",
+   "module_id": "M12",
+   "level": 3,
+   "question_type": "singing",
+   "difficulty": "medium",
+   "prompt": "Performance check: sing Geetham 11 swaras for a teacher or record yourself.",
+   "options": null,
+   "match_pairs": null,
+   "answer": "Pass if (1) swaras match the notation, (2) pitch matches the drone, (3) tala is kept with the hand without drifting, (4) sahityam (if any) is aligned.",
+   "explanation": "Rubric for practical assessment; a human assessor or a pitch-tracking tool judges the recording.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Performance rubric",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      42,
+      43,
+      44
+     ],
+     "printed_pages": [
+      34,
+      35,
+      36
+     ],
+     "locator": "Geetham 11 swaras",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M12-013-01",
+   "lesson_id": "LSN-L3-M12-013",
+   "module_id": "M12",
+   "level": 3,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "In which raga is 'Meenakshi Jaya Kamakshi' set in the book?",
+   "options": [
+    "Bhairavi",
+    "Kalyāni",
+    "Malahari",
+    "Shree"
+   ],
+   "match_pairs": null,
+   "answer": "Shree",
+   "explanation": "From the book's heading.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      44,
+      45
+     ],
+     "printed_pages": [
+      36,
+      37
+     ],
+     "locator": "Meenakshi Jaya Kamakshi",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M12-013-02",
+   "lesson_id": "LSN-L3-M12-013",
+   "module_id": "M12",
+   "level": 3,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "In which tala is 'Meenakshi Jaya Kamakshi' set in the book?",
+   "options": [
+    "Chatusra jathi Dhruva",
+    "Chatusra jathi Rūpaka",
+    "Tisra jathi Triputa",
+    "Ādi"
+   ],
+   "match_pairs": null,
+   "answer": "Chatusra jathi Dhruva",
+   "explanation": "From the book's heading.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      44,
+      45
+     ],
+     "printed_pages": [
+      36,
+      37
+     ],
+     "locator": "Meenakshi Jaya Kamakshi",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M12-013-03",
+   "lesson_id": "LSN-L3-M12-013",
+   "module_id": "M12",
+   "level": 3,
+   "question_type": "fill_blank",
+   "difficulty": "medium",
+   "prompt": "Write the swaras of the first āvartanam of 'Meenakshi Jaya Kamakshi' (sahityam: Mee - nā - | kshi - | ja ya kā - | mā - kshi - ||)",
+   "options": null,
+   "match_pairs": null,
+   "answer": "M M P , | P , | N P N N | Ṡ , Ṡ , ||",
+   "explanation": "As printed in the book.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      44,
+      45
+     ],
+     "printed_pages": [
+      36,
+      37
+     ],
+     "locator": "Meenakshi Jaya Kamakshi",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M12-013-04",
+   "lesson_id": "LSN-L3-M12-013",
+   "module_id": "M12",
+   "level": 3,
+   "question_type": "conceptual",
+   "difficulty": "easy",
+   "prompt": "After section 1 of 'Meenakshi Jaya Kamakshi' the book prints '(Meenakshi jaya)'. What should you do?",
+   "options": null,
+   "match_pairs": null,
+   "answer": "Return to the line beginning 'Meenakshi jaya' and sing on from there.",
+   "explanation": "A bracketed syllable is a return marker to the opening line.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      44,
+      45
+     ],
+     "printed_pages": [
+      36,
+      37
+     ],
+     "locator": "Meenakshi Jaya Kamakshi",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M12-013-05",
+   "lesson_id": "LSN-L3-M12-013",
+   "module_id": "M12",
+   "level": 3,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Meenakshi Jaya Kamakshi: M M ___ , | P , | N P N N | Ṡ , Ṡ , ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "P",
+   "explanation": "As printed in the book: M M P , | P , | N P N N | Ṡ , Ṡ , ||",
+   "composition_id": "COMP-GEETHAM-12",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      44,
+      45
+     ],
+     "printed_pages": [
+      36,
+      37
+     ],
+     "locator": "Meenakshi Jaya Kamakshi, āvartanam 1",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M12-013-06",
+   "lesson_id": "LSN-L3-M12-013",
+   "module_id": "M12",
+   "level": 3,
+   "question_type": "singing",
+   "difficulty": "medium",
+   "prompt": "Performance check: sing Geetham 12 swaras for a teacher or record yourself.",
+   "options": null,
+   "match_pairs": null,
+   "answer": "Pass if (1) swaras match the notation, (2) pitch matches the drone, (3) tala is kept with the hand without drifting, (4) sahityam (if any) is aligned.",
+   "explanation": "Rubric for practical assessment; a human assessor or a pitch-tracking tool judges the recording.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Performance rubric",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      44,
+      45
+     ],
+     "printed_pages": [
+      36,
+      37
+     ],
+     "locator": "Geetham 12 swaras",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M12-014-01",
+   "lesson_id": "LSN-L3-M12-014",
+   "module_id": "M12",
+   "level": 3,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "In which raga is 'Shree Rama Chandra' set in the book?",
+   "options": [
+    "Kalyāni",
+    "Malahari",
+    "Mōhana",
+    "Bhairavi"
+   ],
+   "match_pairs": null,
+   "answer": "Bhairavi",
+   "explanation": "From the book's heading.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      46
+     ],
+     "printed_pages": [
+      38
+     ],
+     "locator": "Shree Rama Chandra",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M12-014-02",
+   "lesson_id": "LSN-L3-M12-014",
+   "module_id": "M12",
+   "level": 3,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "In which tala is 'Shree Rama Chandra' set in the book?",
+   "options": [
+    "Chatusra jathi Dhruva",
+    "Chatusra jathi Rūpaka",
+    "Tisra jathi Triputa",
+    "Ādi"
+   ],
+   "match_pairs": null,
+   "answer": "Chatusra jathi Dhruva",
+   "explanation": "From the book's heading.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      46
+     ],
+     "printed_pages": [
+      38
+     ],
+     "locator": "Shree Rama Chandra",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M12-014-03",
+   "lesson_id": "LSN-L3-M12-014",
+   "module_id": "M12",
+   "level": 3,
+   "question_type": "fill_blank",
+   "difficulty": "medium",
+   "prompt": "Write the swaras of the first āvartanam of 'Shree Rama Chandra' (sahityam: Shree - Rā - | ma - | chan - dra - | sri tha pā - ||)",
+   "options": null,
+   "match_pairs": null,
+   "answer": "G R G M | P , | M G R G | M P M , ||",
+   "explanation": "As printed in the book.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      46
+     ],
+     "printed_pages": [
+      38
+     ],
+     "locator": "Shree Rama Chandra",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M12-014-04",
+   "lesson_id": "LSN-L3-M12-014",
+   "module_id": "M12",
+   "level": 3,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Shree Rama Chandra: G R G M | P , | M G R ___ | M P M , ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "G",
+   "explanation": "As printed in the book: G R G M | P , | M G R G | M P M , ||",
+   "composition_id": "COMP-GEETHAM-13",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      46
+     ],
+     "printed_pages": [
+      38
+     ],
+     "locator": "Shree Rama Chandra, āvartanam 1",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M12-014-05",
+   "lesson_id": "LSN-L3-M12-014",
+   "module_id": "M12",
+   "level": 3,
+   "question_type": "singing",
+   "difficulty": "medium",
+   "prompt": "Performance check: sing Geetham 13 swaras for a teacher or record yourself.",
+   "options": null,
+   "match_pairs": null,
+   "answer": "Pass if (1) swaras match the notation, (2) pitch matches the drone, (3) tala is kept with the hand without drifting, (4) sahityam (if any) is aligned.",
+   "explanation": "Rubric for practical assessment; a human assessor or a pitch-tracking tool judges the recording.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Performance rubric",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      46
+     ],
+     "printed_pages": [
+      38
+     ],
+     "locator": "Geetham 13 swaras",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M12-015-01",
+   "lesson_id": "LSN-L3-M12-015",
+   "module_id": "M12",
+   "level": 3,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "In which raga is 'Sree Natha Guruche' set in the book?",
+   "options": [
+    "Bhairavi",
+    "Kalyāni",
+    "Malahari",
+    "Hari Kēdāragowla"
+   ],
+   "match_pairs": null,
+   "answer": "Hari Kēdāragowla",
+   "explanation": "From the book's heading.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      47,
+      48,
+      49
+     ],
+     "printed_pages": [
+      39,
+      40,
+      41
+     ],
+     "locator": "Sree Natha Guruche",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M12-015-02",
+   "lesson_id": "LSN-L3-M12-015",
+   "module_id": "M12",
+   "level": 3,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "In which tala is 'Sree Natha Guruche' set in the book?",
+   "options": [
+    "Chatusra jathi Dhruva",
+    "Chatusra jathi Rūpaka",
+    "Tisra jathi Triputa",
+    "Ādi"
+   ],
+   "match_pairs": null,
+   "answer": "Tisra jathi Triputa",
+   "explanation": "From the book's heading.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      47,
+      48,
+      49
+     ],
+     "printed_pages": [
+      39,
+      40,
+      41
+     ],
+     "locator": "Sree Natha Guruche",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M12-015-03",
+   "lesson_id": "LSN-L3-M12-015",
+   "module_id": "M12",
+   "level": 3,
+   "question_type": "fill_blank",
+   "difficulty": "medium",
+   "prompt": "Write the swaras of the first āvartanam of 'Sree Natha Guruche' (sahityam: Shree - - | nā - | - tha ||)",
+   "options": null,
+   "match_pairs": null,
+   "answer": "S Ṇ S | R M | M G ||",
+   "explanation": "As printed in the book.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      47,
+      48,
+      49
+     ],
+     "printed_pages": [
+      39,
+      40,
+      41
+     ],
+     "locator": "Sree Natha Guruche",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M12-015-04",
+   "lesson_id": "LSN-L3-M12-015",
+   "module_id": "M12",
+   "level": 3,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Sree Natha Guruche: S ___ S | R M | M G ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "Ṇ",
+   "explanation": "As printed in the book: S Ṇ S | R M | M G ||",
+   "composition_id": "COMP-LAKSHANA-GEETHAM-01",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      47,
+      48,
+      49
+     ],
+     "printed_pages": [
+      39,
+      40,
+      41
+     ],
+     "locator": "Sree Natha Guruche, āvartanam 1",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M12-015-05",
+   "lesson_id": "LSN-L3-M12-015",
+   "module_id": "M12",
+   "level": 3,
+   "question_type": "singing",
+   "difficulty": "hard",
+   "prompt": "Performance check: sing Lakshana geetham for a teacher or record yourself.",
+   "options": null,
+   "match_pairs": null,
+   "answer": "Pass if (1) swaras match the notation, (2) pitch matches the drone, (3) tala is kept with the hand without drifting, (4) sahityam (if any) is aligned.",
+   "explanation": "Rubric for practical assessment; a human assessor or a pitch-tracking tool judges the recording.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Performance rubric",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      47,
+      48,
+      49
+     ],
+     "printed_pages": [
+      39,
+      40,
+      41
+     ],
+     "locator": "Lakshana geetham",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M13-001-01",
+   "lesson_id": "LSN-L3-M13-001",
+   "module_id": "M13",
+   "level": 3,
+   "question_type": "arrange",
+   "difficulty": "easy",
+   "prompt": "Arrange the sections of the book's Ānanda Bhairavi swarajathi.",
+   "options": null,
+   "match_pairs": null,
+   "answer": [
+    "Pallavi",
+    "Anupallavi",
+    "Charanam-1",
+    "Charanam-2"
+   ],
+   "explanation": "PDF pp.54-55.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      54,
+      55
+     ],
+     "printed_pages": [
+      46,
+      47
+     ],
+     "locator": "Swarajathi 3",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M13-001-02",
+   "lesson_id": "LSN-L3-M13-001",
+   "module_id": "M13",
+   "level": 3,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "Which statement best describes 'Swarajathi'?",
+   "options": [
+    "A composed variation of a line in a kriti, each repetition adding ornaments or new phrases.",
+    "A composition with pallavi (and sometimes anupallavi) and several charanams, each charanam sung first in swaras and then with sahityam.",
+    "A pre-composed passage of swaras attached to a kriti or varnam, usually sung after the anupallavi or charanam.",
+    "The exact position (pitch slot) of a swara within the octave. There are 12 sthānas."
+   ],
+   "match_pairs": null,
+   "answer": "A composition with pallavi (and sometimes anupallavi) and several charanams, each charanam sung first in swaras and then with sahityam.",
+   "explanation": "Swarajathis come after geethams and are longer and more varied in rhythm. The book gives three, in Bilahari, Kāmās and Ānanda Bhairavi.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      49,
+      55
+     ],
+     "printed_pages": [
+      41,
+      47
+     ],
+     "locator": "Lesson 9",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": "Performance practice of singing swara then sahitya",
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M13-001-03",
+   "lesson_id": "LSN-L3-M13-001",
+   "module_id": "M13",
+   "level": 3,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "Which statement best describes 'Pallavi'?",
+   "options": [
+    "A melodic framework: a set of swaras with characteristic ascent, descent, phrases, ornaments and mood.",
+    "A short, simple song in a raga and tala, usually sung straight through with one syllable per swara and few ornaments.",
+    "Improvised swara passages sung in tala, each ending by landing on a chosen point (eduppu) of the composition's line.",
+    "The opening section of a composition, which returns after each later section."
+   ],
+   "match_pairs": null,
+   "answer": "The opening section of a composition, which returns after each later section.",
+   "explanation": "In the book, a return is printed as the first syllable in brackets, e.g. '(Rā)' after a charanam means: go back to the pallavi beginning 'Rā'.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      49,
+      50
+     ],
+     "printed_pages": [
+      41,
+      42
+     ],
+     "locator": "Swarajathi 1 Pallavi and (Rā) markers",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M13-002-01",
+   "lesson_id": "LSN-L3-M13-002",
+   "module_id": "M13",
+   "level": 3,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "In which raga is 'Rara Venugopabala' set in the book?",
+   "options": [
+    "Bhairavi",
+    "Kalyāni",
+    "Malahari",
+    "Bilahari"
+   ],
+   "match_pairs": null,
+   "answer": "Bilahari",
+   "explanation": "From the book's heading.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      49,
+      50,
+      51
+     ],
+     "printed_pages": [
+      41,
+      42,
+      43
+     ],
+     "locator": "Rara Venugopabala",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M13-002-02",
+   "lesson_id": "LSN-L3-M13-002",
+   "module_id": "M13",
+   "level": 3,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "In which tala is 'Rara Venugopabala' set in the book?",
+   "options": [
+    "Chatusra jathi Dhruva",
+    "Chatusra jathi Rūpaka",
+    "Tisra jathi Triputa",
+    "Ādi"
+   ],
+   "match_pairs": null,
+   "answer": "Ādi",
+   "explanation": "From the book's heading.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      49,
+      50,
+      51
+     ],
+     "printed_pages": [
+      41,
+      42,
+      43
+     ],
+     "locator": "Rara Venugopabala",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M13-002-03",
+   "lesson_id": "LSN-L3-M13-002",
+   "module_id": "M13",
+   "level": 3,
+   "question_type": "fill_blank",
+   "difficulty": "medium",
+   "prompt": "Write the swaras of the first āvartanam of 'Rara Venugopabala' (sahityam: Rā - - ra vē - nu - gō - pa - pā - lā - | Rā - ji tha sath - gu na | ja ya shee - lā - - - ||)",
+   "options": null,
+   "match_pairs": null,
+   "answer": "S,,R G,P, D,Ṡ, N,D, | P,DP MGRS | RSṆḌ S,,, ||",
+   "explanation": "As printed in the book.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      49,
+      50,
+      51
+     ],
+     "printed_pages": [
+      41,
+      42,
+      43
+     ],
+     "locator": "Rara Venugopabala",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M13-002-04",
+   "lesson_id": "LSN-L3-M13-002",
+   "module_id": "M13",
+   "level": 3,
+   "question_type": "conceptual",
+   "difficulty": "easy",
+   "prompt": "After section 1 of 'Rara Venugopabala' the book prints '(Rā)'. What should you do?",
+   "options": null,
+   "match_pairs": null,
+   "answer": "Return to the line beginning 'Rā' and sing on from there.",
+   "explanation": "A bracketed syllable is a return marker to the opening line.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      49,
+      50,
+      51
+     ],
+     "printed_pages": [
+      41,
+      42,
+      43
+     ],
+     "locator": "Rara Venugopabala",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M13-002-05",
+   "lesson_id": "LSN-L3-M13-002",
+   "module_id": "M13",
+   "level": 3,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Rara Venugopabala: S,,R G,P, D,Ṡ, N,D, | P,DP MGRS | ___ S,,, ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "RSṆḌ",
+   "explanation": "As printed in the book: S,,R G,P, D,Ṡ, N,D, | P,DP MGRS | RSṆḌ S,,, ||",
+   "composition_id": "COMP-SWARAJATHI-01",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      49,
+      50,
+      51
+     ],
+     "printed_pages": [
+      41,
+      42,
+      43
+     ],
+     "locator": "Rara Venugopabala, āvartanam 1",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M13-002-06",
+   "lesson_id": "LSN-L3-M13-002",
+   "module_id": "M13",
+   "level": 3,
+   "question_type": "singing",
+   "difficulty": "hard",
+   "prompt": "Performance check: sing Swarajathi 1 for a teacher or record yourself.",
+   "options": null,
+   "match_pairs": null,
+   "answer": "Pass if (1) swaras match the notation, (2) pitch matches the drone, (3) tala is kept with the hand without drifting, (4) sahityam (if any) is aligned.",
+   "explanation": "Rubric for practical assessment; a human assessor or a pitch-tracking tool judges the recording.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Performance rubric",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      49,
+      50,
+      51
+     ],
+     "printed_pages": [
+      41,
+      42,
+      43
+     ],
+     "locator": "Swarajathi 1",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M13-003-01",
+   "lesson_id": "LSN-L3-M13-003",
+   "module_id": "M13",
+   "level": 3,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "In which raga is 'Sambasivayanave' set in the book?",
+   "options": [
+    "Bhairavi",
+    "Kalyāni",
+    "Malahari",
+    "Kāmās"
+   ],
+   "match_pairs": null,
+   "answer": "Kāmās",
+   "explanation": "From the book's heading.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      51,
+      52,
+      53,
+      54
+     ],
+     "printed_pages": [
+      43,
+      44,
+      45,
+      46
+     ],
+     "locator": "Sambasivayanave",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M13-003-02",
+   "lesson_id": "LSN-L3-M13-003",
+   "module_id": "M13",
+   "level": 3,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "In which tala is 'Sambasivayanave' set in the book?",
+   "options": [
+    "Chatusra jathi Dhruva",
+    "Chatusra jathi Rūpaka",
+    "Tisra jathi Triputa",
+    "Ādi"
+   ],
+   "match_pairs": null,
+   "answer": "Ādi",
+   "explanation": "From the book's heading.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      51,
+      52,
+      53,
+      54
+     ],
+     "printed_pages": [
+      43,
+      44,
+      45,
+      46
+     ],
+     "locator": "Sambasivayanave",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M13-003-03",
+   "lesson_id": "LSN-L3-M13-003",
+   "module_id": "M13",
+   "level": 3,
+   "question_type": "fill_blank",
+   "difficulty": "medium",
+   "prompt": "Write the swaras of the first āvartanam of 'Sambasivayanave' (sahityam: Śā - - - - - mba - śi - vā - - ya na - | vē - - - - - ra - | ji - tha - gi - ri - ||)",
+   "options": null,
+   "match_pairs": null,
+   "answer": "Ṡ,,, Ṡ,N, D,P, ,MG, | M,,, ,,G, | M,P, D,N, ||",
+   "explanation": "As printed in the book.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      51,
+      52,
+      53,
+      54
+     ],
+     "printed_pages": [
+      43,
+      44,
+      45,
+      46
+     ],
+     "locator": "Sambasivayanave",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M13-003-04",
+   "lesson_id": "LSN-L3-M13-003",
+   "module_id": "M13",
+   "level": 3,
+   "question_type": "conceptual",
+   "difficulty": "easy",
+   "prompt": "After section 1 of 'Sambasivayanave' the book prints '(Śām)'. What should you do?",
+   "options": null,
+   "match_pairs": null,
+   "answer": "Return to the line beginning 'Śām' and sing on from there.",
+   "explanation": "A bracketed syllable is a return marker to the opening line.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      51,
+      52,
+      53,
+      54
+     ],
+     "printed_pages": [
+      43,
+      44,
+      45,
+      46
+     ],
+     "locator": "Sambasivayanave",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M13-003-05",
+   "lesson_id": "LSN-L3-M13-003",
+   "module_id": "M13",
+   "level": 3,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Sambasivayanave: Ṡ,,, Ṡ,N, D,P, ,MG, | ___ ,,G, | M,P, D,N, ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "M,,,",
+   "explanation": "As printed in the book: Ṡ,,, Ṡ,N, D,P, ,MG, | M,,, ,,G, | M,P, D,N, ||",
+   "composition_id": "COMP-SWARAJATHI-02",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      51,
+      52,
+      53,
+      54
+     ],
+     "printed_pages": [
+      43,
+      44,
+      45,
+      46
+     ],
+     "locator": "Sambasivayanave, āvartanam 1",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M13-003-06",
+   "lesson_id": "LSN-L3-M13-003",
+   "module_id": "M13",
+   "level": 3,
+   "question_type": "singing",
+   "difficulty": "hard",
+   "prompt": "Performance check: sing Swarajathi 2 for a teacher or record yourself.",
+   "options": null,
+   "match_pairs": null,
+   "answer": "Pass if (1) swaras match the notation, (2) pitch matches the drone, (3) tala is kept with the hand without drifting, (4) sahityam (if any) is aligned.",
+   "explanation": "Rubric for practical assessment; a human assessor or a pitch-tracking tool judges the recording.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Performance rubric",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      51,
+      52,
+      53,
+      54
+     ],
+     "printed_pages": [
+      43,
+      44,
+      45,
+      46
+     ],
+     "locator": "Swarajathi 2",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M13-004-01",
+   "lesson_id": "LSN-L3-M13-004",
+   "module_id": "M13",
+   "level": 3,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "In which raga is 'Rave Memaguva' set in the book?",
+   "options": [
+    "Bhairavi",
+    "Kalyāni",
+    "Malahari",
+    "Ānanda Bhairavi"
+   ],
+   "match_pairs": null,
+   "answer": "Ānanda Bhairavi",
+   "explanation": "From the book's heading.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      54,
+      55
+     ],
+     "printed_pages": [
+      46,
+      47
+     ],
+     "locator": "Rave Memaguva",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M13-004-02",
+   "lesson_id": "LSN-L3-M13-004",
+   "module_id": "M13",
+   "level": 3,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "In which tala is 'Rave Memaguva' set in the book?",
+   "options": [
+    "Chatusra jathi Dhruva",
+    "Chatusra jathi Rūpaka",
+    "Tisra jathi Triputa",
+    "Ādi"
+   ],
+   "match_pairs": null,
+   "answer": "Ādi",
+   "explanation": "From the book's heading.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      54,
+      55
+     ],
+     "printed_pages": [
+      46,
+      47
+     ],
+     "locator": "Rave Memaguva",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M13-004-03",
+   "lesson_id": "LSN-L3-M13-004",
+   "module_id": "M13",
+   "level": 3,
+   "question_type": "fill_blank",
+   "difficulty": "medium",
+   "prompt": "Write the swaras of the first āvartanam of 'Rave Memaguva' (sahityam: Rā - - - - - vē - - - mē - ma - gu - | va - - - - - vi - | na - - vu da - ka - ||)",
+   "options": null,
+   "match_pairs": null,
+   "answer": "P,,, PMGM P,M, PMGR | S,,, ,,-M, | G,,R S,Ṇ, ||",
+   "explanation": "As printed in the book.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      54,
+      55
+     ],
+     "printed_pages": [
+      46,
+      47
+     ],
+     "locator": "Rave Memaguva",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M13-004-04",
+   "lesson_id": "LSN-L3-M13-004",
+   "module_id": "M13",
+   "level": 3,
+   "question_type": "conceptual",
+   "difficulty": "easy",
+   "prompt": "After section 1 of 'Rave Memaguva' the book prints '(Rā)'. What should you do?",
+   "options": null,
+   "match_pairs": null,
+   "answer": "Return to the line beginning 'Rā' and sing on from there.",
+   "explanation": "A bracketed syllable is a return marker to the opening line.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      54,
+      55
+     ],
+     "printed_pages": [
+      46,
+      47
+     ],
+     "locator": "Rave Memaguva",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M13-004-05",
+   "lesson_id": "LSN-L3-M13-004",
+   "module_id": "M13",
+   "level": 3,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Rave Memaguva: P,,, PMGM P,M, PMGR | ___ ,,M, | G,,R S,Ṇ, ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "S,,,",
+   "explanation": "As printed in the book: P,,, PMGM P,M, PMGR | S,,, ,,-M, | G,,R S,Ṇ, ||",
+   "composition_id": "COMP-SWARAJATHI-03",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      54,
+      55
+     ],
+     "printed_pages": [
+      46,
+      47
+     ],
+     "locator": "Rave Memaguva, āvartanam 1",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M13-004-06",
+   "lesson_id": "LSN-L3-M13-004",
+   "module_id": "M13",
+   "level": 3,
+   "question_type": "singing",
+   "difficulty": "hard",
+   "prompt": "Performance check: sing Swarajathi 3 for a teacher or record yourself.",
+   "options": null,
+   "match_pairs": null,
+   "answer": "Pass if (1) swaras match the notation, (2) pitch matches the drone, (3) tala is kept with the hand without drifting, (4) sahityam (if any) is aligned.",
+   "explanation": "Rubric for practical assessment; a human assessor or a pitch-tracking tool judges the recording.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Performance rubric",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      54,
+      55
+     ],
+     "printed_pages": [
+      46,
+      47
+     ],
+     "locator": "Swarajathi 3",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M13-005-01",
+   "lesson_id": "LSN-L3-M13-005",
+   "module_id": "M13",
+   "level": 3,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "What distinguishes a jathiswaram from a swarajathi?",
+   "options": [
+    "A jathiswaram has no tala",
+    "A jathiswaram has no lyrics; it is sung in swaras only",
+    "A jathiswaram is improvised",
+    "A jathiswaram uses only one swara"
+   ],
+   "match_pairs": null,
+   "answer": "A jathiswaram has no lyrics; it is sung in swaras only",
+   "explanation": "Swarajathis have sahityam for their sections.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": null,
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "requires_review"
+  },
+  {
+   "question_id": "Q-L3-M13-005-02",
+   "lesson_id": "LSN-L3-M13-005",
+   "module_id": "M13",
+   "level": 3,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "Which statement best describes 'Jathiswaram'?",
+   "options": [
+    "A composition sung entirely in swaras (no lyrics), with pallavi and charanams; widely used in Bharatanatyam.",
+    "A geetham whose words describe the features (lakshana) of a raga or of music theory.",
+    "Exercises that extend into the upper (tāra) octave.",
+    "Komal = the lower variety of a vikriti swara; teevra = the higher variety (terms the book borrows from Hindustani usage)."
+   ],
+   "match_pairs": null,
+   "answer": "A composition sung entirely in swaras (no lyrics), with pallavi and charanams; widely used in Bharatanatyam.",
+   "explanation": "The book has no jathiswaram. It is listed so the curriculum is complete; notation must come from another source.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": "Not in the book.",
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "requires_review"
+  },
+  {
+   "question_id": "Q-L3-M13-006-01",
+   "lesson_id": "LSN-L3-M13-006",
+   "module_id": "M13",
+   "level": 3,
+   "question_type": "mcq",
+   "difficulty": "medium",
+   "prompt": "Which signature word appears in all five Notes in the book?",
+   "options": [
+    "Purandara Vitala",
+    "Guruguha",
+    "Tyāgarāja",
+    "Chinnikrishna"
+   ],
+   "match_pairs": null,
+   "answer": "Guruguha",
+   "explanation": "PDF pp.56-59.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      56,
+      59
+     ],
+     "printed_pages": [
+      48,
+      51
+     ],
+     "locator": "Sahityam",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M13-006-02",
+   "lesson_id": "LSN-L3-M13-006",
+   "module_id": "M13",
+   "level": 3,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "Which statement best describes 'Nottuswaram (Note)'?",
+   "options": [
+    "A composed variation of a line in a kriti, each repetition adding ornaments or new phrases.",
+    "A composition with pallavi (and sometimes anupallavi) and several charanams, each charanam sung first in swaras and then with sahityam.",
+    "Concert music: compositions and improvisation presented to an audience, such as kritis, varnams, ālāpana and kalpanaswaram.",
+    "Short pieces by Muthuswami Dikshitar set to Western-style tunes, in Sankarābharanam with Sanskrit lyrics."
+   ],
+   "match_pairs": null,
+   "answer": "Short pieces by Muthuswami Dikshitar set to Western-style tunes, in Sankarābharanam with Sanskrit lyrics.",
+   "explanation": "The book calls them 'Notes' and gives five, all in Sankarābharanam. Each carries the composer's 'Guruguha' signature in its text. Their straightforward melodies make them good early songs.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      56,
+      59
+     ],
+     "printed_pages": [
+      48,
+      51
+     ],
+     "locator": "Lesson 10; Guruguha mudra in sahityam",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": "Western-tune origin",
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M13-007-01",
+   "lesson_id": "LSN-L3-M13-007",
+   "module_id": "M13",
+   "level": 3,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "In which raga is 'Shyamale Meenakshi' set in the book?",
+   "options": [
+    "Bhairavi",
+    "Kalyāni",
+    "Malahari",
+    "Sankarābharanam (Dheerasankarābharanam)"
+   ],
+   "match_pairs": null,
+   "answer": "Sankarābharanam (Dheerasankarābharanam)",
+   "explanation": "From the book's heading.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      56
+     ],
+     "printed_pages": [
+      48
+     ],
+     "locator": "Shyamale Meenakshi",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M13-007-02",
+   "lesson_id": "LSN-L3-M13-007",
+   "module_id": "M13",
+   "level": 3,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "In which tala is 'Shyamale Meenakshi' set in the book?",
+   "options": [
+    "Chatusra jathi Dhruva",
+    "Chatusra jathi Rūpaka",
+    "Tisra jathi Triputa",
+    "Ādi"
+   ],
+   "match_pairs": null,
+   "answer": "Ādi",
+   "explanation": "From the book's heading.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      56
+     ],
+     "printed_pages": [
+      48
+     ],
+     "locator": "Shyamale Meenakshi",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M13-007-03",
+   "lesson_id": "LSN-L3-M13-007",
+   "module_id": "M13",
+   "level": 3,
+   "question_type": "fill_blank",
+   "difficulty": "medium",
+   "prompt": "Write the swaras of the first āvartanam of 'Shyamale Meenakshi' (sahityam: Śyā - - ma lē - mee - nā - - - kshi - - - | Sun - - da rē - śwa ra | Sā - - - kshi - - - ||)",
+   "options": null,
+   "match_pairs": null,
+   "answer": "S,,R G,M, P,,, P,,, | D,,N Ṡ,ṠN | D,P, M,G, ||",
+   "explanation": "As printed in the book.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      56
+     ],
+     "printed_pages": [
+      48
+     ],
+     "locator": "Shyamale Meenakshi",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M13-007-04",
+   "lesson_id": "LSN-L3-M13-007",
+   "module_id": "M13",
+   "level": 3,
+   "question_type": "conceptual",
+   "difficulty": "easy",
+   "prompt": "After section 1 of 'Shyamale Meenakshi' the book prints '(Śyā)'. What should you do?",
+   "options": null,
+   "match_pairs": null,
+   "answer": "Return to the line beginning 'Śyā' and sing on from there.",
+   "explanation": "A bracketed syllable is a return marker to the opening line.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      56
+     ],
+     "printed_pages": [
+      48
+     ],
+     "locator": "Shyamale Meenakshi",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M13-007-05",
+   "lesson_id": "LSN-L3-M13-007",
+   "module_id": "M13",
+   "level": 3,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Shyamale Meenakshi: S,,R ___ P,,, P,,, | D,,N Ṡ,ṠN | D,P, M,G, ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "G,M,",
+   "explanation": "As printed in the book: S,,R G,M, P,,, P,,, | D,,N Ṡ,ṠN | D,P, M,G, ||",
+   "composition_id": "COMP-NOTE-01",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      56
+     ],
+     "printed_pages": [
+      48
+     ],
+     "locator": "Shyamale Meenakshi, āvartanam 1",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M13-007-06",
+   "lesson_id": "LSN-L3-M13-007",
+   "module_id": "M13",
+   "level": 3,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "In which raga is 'Santatam Pahimam' set in the book?",
+   "options": [
+    "Bhairavi",
+    "Kalyāni",
+    "Malahari",
+    "Sankarābharanam (Dheerasankarābharanam)"
+   ],
+   "match_pairs": null,
+   "answer": "Sankarābharanam (Dheerasankarābharanam)",
+   "explanation": "From the book's heading.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      56,
+      57
+     ],
+     "printed_pages": [
+      48,
+      49
+     ],
+     "locator": "Santatam Pahimam",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M13-007-07",
+   "lesson_id": "LSN-L3-M13-007",
+   "module_id": "M13",
+   "level": 3,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "In which tala is 'Santatam Pahimam' set in the book?",
+   "options": [
+    "Chatusra jathi Dhruva",
+    "Chatusra jathi Rūpaka",
+    "Tisra jathi Triputa",
+    "Ādi"
+   ],
+   "match_pairs": null,
+   "answer": "Chatusra jathi Rūpaka",
+   "explanation": "From the book's heading.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      56,
+      57
+     ],
+     "printed_pages": [
+      48,
+      49
+     ],
+     "locator": "Santatam Pahimam",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M13-007-08",
+   "lesson_id": "LSN-L3-M13-007",
+   "module_id": "M13",
+   "level": 3,
+   "question_type": "fill_blank",
+   "difficulty": "medium",
+   "prompt": "Write the swaras of the first āvartanam of 'Santatam Pahimam' (sahityam: San - - - tha - - - tham - - - ||)",
+   "options": null,
+   "match_pairs": null,
+   "answer": "S,,, S,,, R,,, ||",
+   "explanation": "As printed in the book.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      56,
+      57
+     ],
+     "printed_pages": [
+      48,
+      49
+     ],
+     "locator": "Santatam Pahimam",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M13-007-09",
+   "lesson_id": "LSN-L3-M13-007",
+   "module_id": "M13",
+   "level": 3,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Santatam Pahimam: S,,, ___ R,,, ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "S,,,",
+   "explanation": "As printed in the book: S,,, S,,, R,,, ||",
+   "composition_id": "COMP-NOTE-02",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      56,
+      57
+     ],
+     "printed_pages": [
+      48,
+      49
+     ],
+     "locator": "Santatam Pahimam, āvartanam 1",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M13-007-10",
+   "lesson_id": "LSN-L3-M13-007",
+   "module_id": "M13",
+   "level": 3,
+   "question_type": "singing",
+   "difficulty": "medium",
+   "prompt": "Performance check: sing Note 01 for a teacher or record yourself.",
+   "options": null,
+   "match_pairs": null,
+   "answer": "Pass if (1) swaras match the notation, (2) pitch matches the drone, (3) tala is kept with the hand without drifting, (4) sahityam (if any) is aligned.",
+   "explanation": "Rubric for practical assessment; a human assessor or a pitch-tracking tool judges the recording.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Performance rubric",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      56
+     ],
+     "printed_pages": [
+      48
+     ],
+     "locator": "Note 01",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M13-008-01",
+   "lesson_id": "LSN-L3-M13-008",
+   "module_id": "M13",
+   "level": 3,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "In which raga is 'Shakti Sahita Ganapatim' set in the book?",
+   "options": [
+    "Bhairavi",
+    "Kalyāni",
+    "Malahari",
+    "Sankarābharanam (Dheerasankarābharanam)"
+   ],
+   "match_pairs": null,
+   "answer": "Sankarābharanam (Dheerasankarābharanam)",
+   "explanation": "From the book's heading.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      58
+     ],
+     "printed_pages": [
+      50
+     ],
+     "locator": "Shakti Sahita Ganapatim",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M13-008-02",
+   "lesson_id": "LSN-L3-M13-008",
+   "module_id": "M13",
+   "level": 3,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "In which tala is 'Shakti Sahita Ganapatim' set in the book?",
+   "options": [
+    "Chatusra jathi Dhruva",
+    "Chatusra jathi Rūpaka",
+    "Tisra jathi Triputa",
+    "Ādi"
+   ],
+   "match_pairs": null,
+   "answer": "Ādi",
+   "explanation": "From the book's heading.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      58
+     ],
+     "printed_pages": [
+      50
+     ],
+     "locator": "Shakti Sahita Ganapatim",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M13-008-03",
+   "lesson_id": "LSN-L3-M13-008",
+   "module_id": "M13",
+   "level": 3,
+   "question_type": "fill_blank",
+   "difficulty": "medium",
+   "prompt": "Write the swaras of the first āvartanam of 'Shakti Sahita Ganapatim' (sahityam: Śak - thi sa hi tha Ga na pa thim - - | Śan - ka rā - di | sē - vi tham - vi ||)",
+   "options": null,
+   "match_pairs": null,
+   "answer": "G,G GMG RSR S,, | Ṇ,S R,Ṇ | S,R G,-S ||",
+   "explanation": "As printed in the book.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      58
+     ],
+     "printed_pages": [
+      50
+     ],
+     "locator": "Shakti Sahita Ganapatim",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M13-008-04",
+   "lesson_id": "LSN-L3-M13-008",
+   "module_id": "M13",
+   "level": 3,
+   "question_type": "conceptual",
+   "difficulty": "easy",
+   "prompt": "After section 1 of 'Shakti Sahita Ganapatim' the book prints '(Shak)'. What should you do?",
+   "options": null,
+   "match_pairs": null,
+   "answer": "Return to the line beginning 'Shak' and sing on from there.",
+   "explanation": "A bracketed syllable is a return marker to the opening line.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      58
+     ],
+     "printed_pages": [
+      50
+     ],
+     "locator": "Shakti Sahita Ganapatim",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M13-008-05",
+   "lesson_id": "LSN-L3-M13-008",
+   "module_id": "M13",
+   "level": 3,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Shakti Sahita Ganapatim: G,G GMG RSR S,, | Ṇ,S R,Ṇ | ___ G,S ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "S,R",
+   "explanation": "As printed in the book: G,G GMG RSR S,, | Ṇ,S R,Ṇ | S,R G,-S ||",
+   "composition_id": "COMP-NOTE-03",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      58
+     ],
+     "printed_pages": [
+      50
+     ],
+     "locator": "Shakti Sahita Ganapatim, āvartanam 1",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M13-008-06",
+   "lesson_id": "LSN-L3-M13-008",
+   "module_id": "M13",
+   "level": 3,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "In which raga is 'Vara Shiva Balam' set in the book?",
+   "options": [
+    "Bhairavi",
+    "Kalyāni",
+    "Malahari",
+    "Sankarābharanam (Dheerasankarābharanam)"
+   ],
+   "match_pairs": null,
+   "answer": "Sankarābharanam (Dheerasankarābharanam)",
+   "explanation": "From the book's heading.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      58,
+      59
+     ],
+     "printed_pages": [
+      50,
+      51
+     ],
+     "locator": "Vara Shiva Balam",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M13-008-07",
+   "lesson_id": "LSN-L3-M13-008",
+   "module_id": "M13",
+   "level": 3,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "In which tala is 'Vara Shiva Balam' set in the book?",
+   "options": [
+    "Chatusra jathi Dhruva",
+    "Chatusra jathi Eka",
+    "Chatusra jathi Rūpaka",
+    "Tisra jathi Triputa"
+   ],
+   "match_pairs": null,
+   "answer": "Chatusra jathi Eka",
+   "explanation": "From the book's heading.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      58,
+      59
+     ],
+     "printed_pages": [
+      50,
+      51
+     ],
+     "locator": "Vara Shiva Balam",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M13-008-08",
+   "lesson_id": "LSN-L3-M13-008",
+   "module_id": "M13",
+   "level": 3,
+   "question_type": "fill_blank",
+   "difficulty": "medium",
+   "prompt": "Write the swaras of the first āvartanam of 'Vara Shiva Balam' (sahityam: Va ra śi va bā - lam - val - lee - lō - lam - ||)",
+   "options": null,
+   "match_pairs": null,
+   "answer": "GMGM D,P, G,P, M,R, ||",
+   "explanation": "As printed in the book.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      58,
+      59
+     ],
+     "printed_pages": [
+      50,
+      51
+     ],
+     "locator": "Vara Shiva Balam",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M13-008-09",
+   "lesson_id": "LSN-L3-M13-008",
+   "module_id": "M13",
+   "level": 3,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Vara Shiva Balam: ___ D,P, G,P, M,R, ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "GMGM",
+   "explanation": "As printed in the book: GMGM D,P, G,P, M,R, ||",
+   "composition_id": "COMP-NOTE-04",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      58,
+      59
+     ],
+     "printed_pages": [
+      50,
+      51
+     ],
+     "locator": "Vara Shiva Balam, āvartanam 1",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M13-008-10",
+   "lesson_id": "LSN-L3-M13-008",
+   "module_id": "M13",
+   "level": 3,
+   "question_type": "singing",
+   "difficulty": "medium",
+   "prompt": "Performance check: sing Note 03 for a teacher or record yourself.",
+   "options": null,
+   "match_pairs": null,
+   "answer": "Pass if (1) swaras match the notation, (2) pitch matches the drone, (3) tala is kept with the hand without drifting, (4) sahityam (if any) is aligned.",
+   "explanation": "Rubric for practical assessment; a human assessor or a pitch-tracking tool judges the recording.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Performance rubric",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      58
+     ],
+     "printed_pages": [
+      50
+     ],
+     "locator": "Note 03",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M13-009-01",
+   "lesson_id": "LSN-L3-M13-009",
+   "module_id": "M13",
+   "level": 3,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "In which raga is 'Rama Janardhana' set in the book?",
+   "options": [
+    "Bhairavi",
+    "Kalyāni",
+    "Malahari",
+    "Sankarābharanam (Dheerasankarābharanam)"
+   ],
+   "match_pairs": null,
+   "answer": "Sankarābharanam (Dheerasankarābharanam)",
+   "explanation": "From the book's heading.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      59
+     ],
+     "printed_pages": [
+      51
+     ],
+     "locator": "Rama Janardhana",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M13-009-02",
+   "lesson_id": "LSN-L3-M13-009",
+   "module_id": "M13",
+   "level": 3,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "In which tala is 'Rama Janardhana' set in the book?",
+   "options": [
+    "Chatusra jathi Dhruva",
+    "Chatusra jathi Rūpaka",
+    "Tisra jathi Triputa",
+    "Ādi"
+   ],
+   "match_pairs": null,
+   "answer": "Ādi",
+   "explanation": "From the book's heading.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      59
+     ],
+     "printed_pages": [
+      51
+     ],
+     "locator": "Rama Janardhana",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M13-009-03",
+   "lesson_id": "LSN-L3-M13-009",
+   "module_id": "M13",
+   "level": 3,
+   "question_type": "fill_blank",
+   "difficulty": "medium",
+   "prompt": "Write the swaras of the first āvartanam of 'Rama Janardhana' (sahityam: Rā ma ja nār dha na Rā va na mar dha na | Rā mā nu jā gra ja | rā ja vi bhō - - ||)",
+   "options": null,
+   "match_pairs": null,
+   "answer": "PPG PMR MGM PDN | ṠPD PMG | RGR R,, ||",
+   "explanation": "As printed in the book.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      59
+     ],
+     "printed_pages": [
+      51
+     ],
+     "locator": "Rama Janardhana",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M13-009-04",
+   "lesson_id": "LSN-L3-M13-009",
+   "module_id": "M13",
+   "level": 3,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Rama Janardhana: PPG ___ MGM PDN | ṠPD PMG | RGR R,, ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "PMR",
+   "explanation": "As printed in the book: PPG PMR MGM PDN | ṠPD PMG | RGR R,, ||",
+   "composition_id": "COMP-NOTE-05",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      59
+     ],
+     "printed_pages": [
+      51
+     ],
+     "locator": "Rama Janardhana, āvartanam 1",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M13-009-05",
+   "lesson_id": "LSN-L3-M13-009",
+   "module_id": "M13",
+   "level": 3,
+   "question_type": "singing",
+   "difficulty": "medium",
+   "prompt": "Performance check: sing Note 05 for a teacher or record yourself.",
+   "options": null,
+   "match_pairs": null,
+   "answer": "Pass if (1) swaras match the notation, (2) pitch matches the drone, (3) tala is kept with the hand without drifting, (4) sahityam (if any) is aligned.",
+   "explanation": "Rubric for practical assessment; a human assessor or a pitch-tracking tool judges the recording.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Performance rubric",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      59
+     ],
+     "printed_pages": [
+      51
+     ],
+     "locator": "Note 05",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M14-001-01",
+   "lesson_id": "LSN-L3-M14-001",
+   "module_id": "M14",
+   "level": 3,
+   "question_type": "true_false",
+   "difficulty": "easy",
+   "prompt": "The book's notation marks every gamaka.",
+   "options": [
+    "true",
+    "false"
+   ],
+   "match_pairs": null,
+   "answer": "false",
+   "explanation": "Gamakas are not marked; they are learnt by ear.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      32
+     ],
+     "printed_pages": [
+      24
+     ],
+     "locator": "Geetham notation",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": null,
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M14-001-02",
+   "lesson_id": "LSN-L3-M14-001",
+   "module_id": "M14",
+   "level": 3,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "Which statement best describes 'Gamaka'?",
+   "options": [
+    "A one-akshara anga: a single beat. Symbol ◡ (written U₁ in the 35-tala headings).",
+    "Names used in ancient Tamil music for the seven notes: Kural, Thuttham, Kaikilai, Uzhai, Ili, Vilari, Thāram (assignment varies by source).",
+    "Ornamentation of a swara: oscillation, slide or inflection that gives a raga its character.",
+    "The subdivision of each beat: tisra (3), chatusra (4), khanda (5), misra (7) or sankeerna (9) units per beat."
+   ],
+   "match_pairs": null,
+   "answer": "Ornamentation of a swara: oscillation, slide or inflection that gives a raga its character.",
+   "explanation": "Written notation in the book does not mark gamakas. The Bruga sādhaka varisais (PDF pp.60-63) train the fast, agile movements that underlie many gamakas. Ten classical types (dasavidha gamakas) are named in theory texts; teachers today often emphasise kampita (oscillation), jāru (slide), sphurita and nokku.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      60,
+      63
+     ],
+     "printed_pages": [
+      52,
+      55
+     ],
+     "locator": "Bruga varisai purpose",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": "Gamaka taxonomy",
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M14-002-01",
+   "lesson_id": "LSN-L3-M14-002",
+   "module_id": "M14",
+   "level": 3,
+   "question_type": "match",
+   "difficulty": "medium",
+   "prompt": "Match the gamaka to its description.",
+   "options": null,
+   "match_pairs": [
+    [
+     "Kampita",
+     "oscillation"
+    ],
+    [
+     "Jāru",
+     "slide"
+    ],
+    [
+     "Sphurita",
+     "stress on a repeated swara"
+    ]
+   ],
+   "answer": {
+    "Kampita": "oscillation",
+    "Jāru": "slide",
+    "Sphurita": "stress on a repeated swara"
+   },
+   "explanation": "Common modern descriptions.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": null,
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "requires_review"
+  },
+  {
+   "question_id": "Q-L3-M14-003-01",
+   "lesson_id": "LSN-L3-M14-003",
+   "module_id": "M14",
+   "level": 3,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Bruga Sadhaka Varisai 01: ___ GRR, MGG, PMM, | DPP, NDD, | ṠNN, ṘṠṠ, ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "RSS,",
+   "explanation": "As printed in the book: RSS, GRR, MGG, PMM, | DPP, NDD, | ṠNN, ṘṠṠ, ||",
+   "composition_id": "COMP-BRUGA-01",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      60
+     ],
+     "printed_pages": [
+      52
+     ],
+     "locator": "Bruga Sadhaka Varisai 01, āvartanam 1",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M14-003-02",
+   "lesson_id": "LSN-L3-M14-003",
+   "module_id": "M14",
+   "level": 3,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Bruga Sadhaka Varisai 01: ṘṠṠ, ĠṘṘ, ṀĠĠ, ṖṀṀ, | ṖṀṀ, ṀĠĠ, | ĠṘṘ, ___ ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "ṘṠṠ,",
+   "explanation": "As printed in the book: ṘṠṠ, ĠṘṘ, ṀĠĠ, ṖṀṀ, | ṖṀṀ, ṀĠĠ, | ĠṘṘ, ṘṠṠ, ||",
+   "composition_id": "COMP-BRUGA-01",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      60
+     ],
+     "printed_pages": [
+      52
+     ],
+     "locator": "Bruga Sadhaka Varisai 01, āvartanam 2",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M14-003-03",
+   "lesson_id": "LSN-L3-M14-003",
+   "module_id": "M14",
+   "level": 3,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "How many aksharas are in one āvartanam of Bruga Sadhaka Varisai 01?",
+   "options": [
+    "6",
+    "8",
+    "10",
+    "16"
+   ],
+   "match_pairs": null,
+   "answer": "8",
+   "explanation": "It is in Ādi tala (1₄ 0₂ 0₂).",
+   "composition_id": "COMP-BRUGA-01",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "tala akshara total",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M14-003-04",
+   "lesson_id": "LSN-L3-M14-003",
+   "module_id": "M14",
+   "level": 3,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Bruga Sadhaka Varisai 02: S,RS S,,, R,GR R,,, | ___ G,,, | M,PM M,,, ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "G,MG",
+   "explanation": "As printed in the book: S,RS S,,, R,GR R,,, | G,MG G,,, | M,PM M,,, ||",
+   "composition_id": "COMP-BRUGA-02",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      60
+     ],
+     "printed_pages": [
+      52
+     ],
+     "locator": "Bruga Sadhaka Varisai 02, āvartanam 1",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M14-003-05",
+   "lesson_id": "LSN-L3-M14-003",
+   "module_id": "M14",
+   "level": 3,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Bruga Sadhaka Varisai 02: Ṁ,ṖṀ Ṁ,,, Ġ,ṀĠ Ġ,,, | ___ Ṙ,,, | Ṡ,ṘṠ Ṡ,,, ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "Ṙ,ĠṘ",
+   "explanation": "As printed in the book: Ṁ,ṖṀ Ṁ,,, Ġ,ṀĠ Ġ,,, | Ṙ,ĠṘ Ṙ,,, | Ṡ,ṘṠ Ṡ,,, ||",
+   "composition_id": "COMP-BRUGA-02",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      60
+     ],
+     "printed_pages": [
+      52
+     ],
+     "locator": "Bruga Sadhaka Varisai 02, āvartanam 4",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M14-003-06",
+   "lesson_id": "LSN-L3-M14-003",
+   "module_id": "M14",
+   "level": 3,
+   "question_type": "singing",
+   "difficulty": "hard",
+   "prompt": "Performance check: sing Bruga 1-2 for a teacher or record yourself.",
+   "options": null,
+   "match_pairs": null,
+   "answer": "Pass if (1) swaras match the notation, (2) pitch matches the drone, (3) tala is kept with the hand without drifting, (4) sahityam (if any) is aligned.",
+   "explanation": "Rubric for practical assessment; a human assessor or a pitch-tracking tool judges the recording.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Performance rubric",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      60
+     ],
+     "printed_pages": [
+      52
+     ],
+     "locator": "Bruga 1-2",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M14-004-01",
+   "lesson_id": "LSN-L3-M14-004",
+   "module_id": "M14",
+   "level": 3,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Bruga Sadhaka Varisai 03: S,RS ___ S,,, R,GR | R,GR R,,, | G,MG G,MG ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "S,RS",
+   "explanation": "As printed in the book: S,RS S,RS S,,, -R,GR | R,GR R,,, | G,MG G,MG ||",
+   "composition_id": "COMP-BRUGA-03",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      60,
+      61
+     ],
+     "printed_pages": [
+      52,
+      53
+     ],
+     "locator": "Bruga Sadhaka Varisai 03, āvartanam 1",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M14-004-02",
+   "lesson_id": "LSN-L3-M14-004",
+   "module_id": "M14",
+   "level": 3,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Bruga Sadhaka Varisai 03: Ġ,,, Ṁ,ṖṀ Ṁ,ṖṀ Ṁ,,, | Ṁ,ṖṀ Ṁ,ṖṀ | Ṁ,,, ___ ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "Ġ,ṀĠ",
+   "explanation": "As printed in the book: Ġ,,, -Ṁ,ṖṀ Ṁ,ṖṀ Ṁ,,, | Ṁ,ṖṀ Ṁ,ṖṀ | Ṁ,,, -Ġ,ṀĠ ||",
+   "composition_id": "COMP-BRUGA-03",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      60,
+      61
+     ],
+     "printed_pages": [
+      52,
+      53
+     ],
+     "locator": "Bruga Sadhaka Varisai 03, āvartanam 5",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M14-004-03",
+   "lesson_id": "LSN-L3-M14-004",
+   "module_id": "M14",
+   "level": 3,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "How many aksharas are in one āvartanam of Bruga Sadhaka Varisai 03?",
+   "options": [
+    "6",
+    "8",
+    "10",
+    "16"
+   ],
+   "match_pairs": null,
+   "answer": "8",
+   "explanation": "It is in Ādi tala (1₄ 0₂ 0₂).",
+   "composition_id": "COMP-BRUGA-03",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "tala akshara total",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M14-004-04",
+   "lesson_id": "LSN-L3-M14-004",
+   "module_id": "M14",
+   "level": 3,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Bruga Sadhaka Varisai 04: ___ S,RS S,RS S,,, | R,GR R,GR | R,GR R,,, ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "S,RS",
+   "explanation": "As printed in the book: S,RS S,RS S,RS S,,, | R,GR R,GR | R,GR R,,, ||",
+   "composition_id": "COMP-BRUGA-04",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      61,
+      62
+     ],
+     "printed_pages": [
+      53,
+      54
+     ],
+     "locator": "Bruga Sadhaka Varisai 04, āvartanam 1",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M14-004-05",
+   "lesson_id": "LSN-L3-M14-004",
+   "module_id": "M14",
+   "level": 3,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Bruga Sadhaka Varisai 04: Ṁ,ṖṀ Ṁ,ṖṀ Ṁ,ṖṀ Ṁ,,, | ___ Ġ,ṀĠ | Ġ,ṀĠ Ġ,,, ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "Ġ,ṀĠ",
+   "explanation": "As printed in the book: Ṁ,ṖṀ Ṁ,ṖṀ Ṁ,ṖṀ Ṁ,,, | Ġ,ṀĠ Ġ,ṀĠ | Ġ,ṀĠ Ġ,,, ||",
+   "composition_id": "COMP-BRUGA-04",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      61,
+      62
+     ],
+     "printed_pages": [
+      53,
+      54
+     ],
+     "locator": "Bruga Sadhaka Varisai 04, āvartanam 7",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M14-004-06",
+   "lesson_id": "LSN-L3-M14-004",
+   "module_id": "M14",
+   "level": 3,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Bruga Sadhaka Varisai 05: SRGR RSS, RGMG ___ | GMPM MGG, | MPDP PMM, ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "GRR,",
+   "explanation": "As printed in the book: SRGR RSS, RGMG GRR, | GMPM MGG, | MPDP PMM, ||",
+   "composition_id": "COMP-BRUGA-05",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      63
+     ],
+     "printed_pages": [
+      55
+     ],
+     "locator": "Bruga Sadhaka Varisai 05, āvartanam 1",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M14-004-07",
+   "lesson_id": "LSN-L3-M14-004",
+   "module_id": "M14",
+   "level": 3,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Bruga Sadhaka Varisai 05: ___ ĠṘṘ, ṠṘĠṘ ṘṠṠ, | ṠṘĠṘ ṘṠṠ, | NṠṘṠ ṠNN, ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "ṘĠṀĠ",
+   "explanation": "As printed in the book: ṘĠṀĠ ĠṘṘ, ṠṘĠṘ ṘṠṠ, | ṠṘĠṘ ṘṠṠ, | NṠṘṠ ṠNN, ||",
+   "composition_id": "COMP-BRUGA-05",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      63
+     ],
+     "printed_pages": [
+      55
+     ],
+     "locator": "Bruga Sadhaka Varisai 05, āvartanam 4",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M14-004-08",
+   "lesson_id": "LSN-L3-M14-004",
+   "module_id": "M14",
+   "level": 3,
+   "question_type": "singing",
+   "difficulty": "hard",
+   "prompt": "Performance check: sing Bruga 3-5 for a teacher or record yourself.",
+   "options": null,
+   "match_pairs": null,
+   "answer": "Pass if (1) swaras match the notation, (2) pitch matches the drone, (3) tala is kept with the hand without drifting, (4) sahityam (if any) is aligned.",
+   "explanation": "Rubric for practical assessment; a human assessor or a pitch-tracking tool judges the recording.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Performance rubric",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    },
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      60,
+      61
+     ],
+     "printed_pages": [
+      52,
+      53
+     ],
+     "locator": "Bruga 3-5",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M15-001-01",
+   "lesson_id": "LSN-L3-M15-001",
+   "module_id": "M15",
+   "level": 3,
+   "question_type": "mcq",
+   "difficulty": "medium",
+   "prompt": "Which section of a tāna varnam comes after the anupallavi in the pūrvāngam?",
+   "options": [
+    "Charanam",
+    "Muktāyi swaram",
+    "Ālāpana",
+    "Tānam"
+   ],
+   "match_pairs": null,
+   "answer": "Muktāyi swaram",
+   "explanation": "Pūrvāngam = pallavi, anupallavi, muktāyi swaram.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": null,
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "requires_review"
+  },
+  {
+   "question_id": "Q-L3-M15-001-02",
+   "lesson_id": "LSN-L3-M15-001",
+   "module_id": "M15",
+   "level": 3,
+   "question_type": "true_false",
+   "difficulty": "easy",
+   "prompt": "The book includes varnam notation.",
+   "options": [
+    "true",
+    "false"
+   ],
+   "match_pairs": null,
+   "answer": "false",
+   "explanation": "The book stops before varnams (Sambamoorthy: 'upto the stage of Varnas').",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      4
+     ],
+     "printed_pages": [],
+     "locator": "Appreciation",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L3-M15-001-03",
+   "lesson_id": "LSN-L3-M15-001",
+   "module_id": "M15",
+   "level": 3,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "Which statement best describes 'Varnam'?",
+   "options": [
+    "A composition bridging exercises and concert music, with pūrvāngam (pallavi, anupallavi, muktāyi swaram) and uttarāngam (charanam and chittaswarams).",
+    "Improvised swara passages sung in tala, each ending by landing on a chosen point (eduppu) of the composition's line.",
+    "The class of laghu that fixes its count: Tisra 3, Chatusra 4, Khanda 5, Misra 7, Sankeerna 9.",
+    "The exact position (pitch slot) of a swara within the octave. There are 12 sthānas."
+   ],
+   "match_pairs": null,
+   "answer": "A composition bridging exercises and concert music, with pūrvāngam (pallavi, anupallavi, muktāyi swaram) and uttarāngam (charanam and chittaswarams).",
+   "explanation": "Tāna varnams are sung with swaras and sahityam and are usually in Ādi or Ata tala. They train raga phrases at two speeds and are commonly sung at the start of concerts. The book stops before varnams.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": "Not in the book.",
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "requires_review"
+  },
+  {
+   "question_id": "Q-L3-M15-002-01",
+   "lesson_id": "LSN-L3-M15-002",
+   "module_id": "M15",
+   "level": 3,
+   "question_type": "conceptual",
+   "difficulty": "medium",
+   "prompt": "Why are varnams practised in two speeds?",
+   "options": null,
+   "match_pairs": null,
+   "answer": "To make raga phrases fluent and controlled at different tempos",
+   "explanation": "Two-speed practice builds fluency.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": null,
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "requires_review"
+  },
+  {
+   "question_id": "Q-L3-M15-003-01",
+   "lesson_id": "LSN-L3-M15-003",
+   "module_id": "M15",
+   "level": 3,
+   "question_type": "arrange",
+   "difficulty": "medium",
+   "prompt": "Arrange the order for learning a tāna varnam.",
+   "options": null,
+   "match_pairs": null,
+   "answer": [
+    "Pallavi and anupallavi",
+    "Muktāyi swaram",
+    "Charanam",
+    "Chittaswarams"
+   ],
+   "explanation": "Pūrvāngam before uttarāngam.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": null,
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "requires_review"
+  },
+  {
+   "question_id": "Q-L3-M15-004-01",
+   "lesson_id": "LSN-L3-M15-004",
+   "module_id": "M15",
+   "level": 3,
+   "question_type": "conceptual",
+   "difficulty": "medium",
+   "prompt": "Why compare a varnam's phrases with those in a geetham of the same raga?",
+   "options": null,
+   "match_pairs": null,
+   "answer": "Shared phrases reveal the raga's characteristic movements",
+   "explanation": "Raga identity lies in phrases, not only the scale.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": null,
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "requires_review"
+  }
+ ]
+}

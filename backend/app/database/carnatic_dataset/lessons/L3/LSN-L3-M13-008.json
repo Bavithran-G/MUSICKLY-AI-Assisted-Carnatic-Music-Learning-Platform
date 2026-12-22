@@ -1,0 +1,203 @@
+{
+ "lesson_id": "LSN-L3-M13-008",
+ "title": "Notes 3-4: Shakti Sahita Ganapatim; Vara Shiva Bālam",
+ "level": 3,
+ "level_key": "intermediate",
+ "level_name": "Intermediate",
+ "module_id": "M13",
+ "module_title": "Swarajathis, jathiswaram and notes",
+ "sequence_number": 79,
+ "sequence_in_module": 8,
+ "learning_objectives": [
+  "Sing the notes with sahityam and tala"
+ ],
+ "prerequisites": [
+  "LSN-L3-M13-007"
+ ],
+ "estimated_duration_minutes": 35,
+ "concepts": [],
+ "concepts_reviewed": [],
+ "theory": [],
+ "practical_exercises": [
+  {
+   "exercise_id": "EX-L3-M13-008-01",
+   "lesson_id": "LSN-L3-M13-008",
+   "title": "Note 03",
+   "exercise_type": "singing_practice",
+   "difficulty": "medium",
+   "instructions": [
+    "Switch on a tambura or shruti app at your chosen Sa.",
+    "Notes 3 and 5 are in tisra gati: three swaras per akshara.",
+    "Sing swaras first, then sahityam."
+   ],
+   "composition_ids": [
+    "COMP-NOTE-03"
+   ],
+   "expected_outcome": "NOTE-03 sung with tala.",
+   "answer": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      58,
+      59
+     ],
+     "printed_pages": [
+      50,
+      51
+     ],
+     "locator": "Notes 3-4: Shakti Sahita Ganapatim; Vara Shiva Bālam",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "audio_resource_placeholder": {
+    "placeholder_id": "AUD-L3-M13-008-01",
+    "description": "NOTE-03 in Sankarābharanam",
+    "status": "not_available",
+    "required_for": "EX-L3-M13-008-01"
+   },
+   "verification_status": "partially_verified"
+  },
+  {
+   "exercise_id": "EX-L3-M13-008-02",
+   "lesson_id": "LSN-L3-M13-008",
+   "title": "Note 04",
+   "exercise_type": "singing_practice",
+   "difficulty": "medium",
+   "instructions": [
+    "Switch on a tambura or shruti app at your chosen Sa.",
+    "Notes 3 and 5 are in tisra gati: three swaras per akshara.",
+    "Sing swaras first, then sahityam."
+   ],
+   "composition_ids": [
+    "COMP-NOTE-04"
+   ],
+   "expected_outcome": "NOTE-04 sung with tala.",
+   "answer": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      58,
+      59
+     ],
+     "printed_pages": [
+      50,
+      51
+     ],
+     "locator": "Notes 3-4: Shakti Sahita Ganapatim; Vara Shiva Bālam",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "audio_resource_placeholder": {
+    "placeholder_id": "AUD-L3-M13-008-02",
+    "description": "NOTE-04 in Sankarābharanam",
+    "status": "not_available",
+    "required_for": "EX-L3-M13-008-02"
+   },
+   "verification_status": "partially_verified"
+  }
+ ],
+ "composition_ids": [
+  "COMP-NOTE-03",
+  "COMP-NOTE-04"
+ ],
+ "common_mistakes": [
+  "Learning sahityam before the swaras are secure.",
+  "Dropping held syllables marked '-' (each still takes its akshara).",
+  "Forgetting to return to the opening line at a bracketed marker.",
+  "Rushing groups of 3-5 swaras inside one akshara; keep the tala steady and fit the group to it."
+ ],
+ "revision_points": [
+  "Shakti Sahita Ganapatim: Sankarābharanam (Dheerasankarābharanam), ārōhanam S R2 G2 M1 P D2 N2 Ṡ / avarōhanam Ṡ N2 D2 P M1 G2 R2 S (book labels; modern: S R2 G3 M1 P D2 N3 Ṡ / Ṡ N3 D2 P M1 G3 R2 S).",
+  "Tala: Ādi = 8 aksharas per āvartanam.",
+  "Return marker(s) printed: (Shak) = go back to the line beginning with that syllable.",
+  "Sahityam contains the 'Guruguha' mudra used by Muthuswami Dikshitar (PDF pp.56-59).",
+  "Vara Shiva Balam: Sankarābharanam (Dheerasankarābharanam), ārōhanam S R2 G2 M1 P D2 N2 Ṡ / avarōhanam Ṡ N2 D2 P M1 G2 R2 S (book labels; modern: S R2 G3 M1 P D2 N3 Ṡ / Ṡ N3 D2 P M1 G3 R2 S).",
+  "Tala: Chatusra jathi Eka = 4 aksharas per āvartanam.",
+  "The book says: 'To stop with Hasasamukam'.",
+  "Sahityam contains the 'Guruguha' mudra used by Muthuswami Dikshitar (PDF pp.56-59)."
+ ],
+ "assessment": {
+  "question_ids": [
+   "Q-L3-M13-008-01",
+   "Q-L3-M13-008-02",
+   "Q-L3-M13-008-03",
+   "Q-L3-M13-008-04",
+   "Q-L3-M13-008-05",
+   "Q-L3-M13-008-06",
+   "Q-L3-M13-008-07",
+   "Q-L3-M13-008-08",
+   "Q-L3-M13-008-09",
+   "Q-L3-M13-008-10"
+  ],
+  "pass_mark_percent": 70
+ },
+ "audio_resource_placeholders": [
+  {
+   "placeholder_id": "AUD-L3-M13-008-01",
+   "description": "NOTE-03 in Sankarābharanam",
+   "status": "not_available",
+   "required_for": "EX-L3-M13-008-01"
+  },
+  {
+   "placeholder_id": "AUD-L3-M13-008-02",
+   "description": "NOTE-04 in Sankarābharanam",
+   "status": "not_available",
+   "required_for": "EX-L3-M13-008-02"
+  }
+ ],
+ "previous_lesson_id": "LSN-L3-M13-007",
+ "next_lesson_id": "LSN-L3-M13-009",
+ "content_basis": "book",
+ "source_references": [
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    58,
+    59
+   ],
+   "printed_pages": [
+    50,
+    51
+   ],
+   "locator": "Notes 3-4: Shakti Sahita Ganapatim; Vara Shiva Bālam",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    58
+   ],
+   "printed_pages": [
+    50
+   ],
+   "locator": "Shakti Sahita Ganapatim",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    58,
+    59
+   ],
+   "printed_pages": [
+    50,
+    51
+   ],
+   "locator": "Vara Shiva Balam",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  }
+ ],
+ "verification_status": "partially_verified"
+}

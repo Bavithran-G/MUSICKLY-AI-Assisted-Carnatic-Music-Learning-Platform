@@ -1,0 +1,216 @@
+{
+ "lesson_id": "LSN-L2-M07-010",
+ "title": "Dhāttu varisai 1-2",
+ "level": 2,
+ "level_key": "beginner",
+ "level_name": "Beginner",
+ "module_id": "M07",
+ "module_title": "Varisai in Māyāmālavagowla",
+ "sequence_number": 32,
+ "sequence_in_module": 10,
+ "learning_objectives": [
+  "Sing Dhattu 01, Dhattu 02 accurately with tala",
+  "Keep pitch steady in all three kālas"
+ ],
+ "prerequisites": [
+  "LSN-L2-M07-009"
+ ],
+ "estimated_duration_minutes": 35,
+ "concepts": [],
+ "concepts_reviewed": [
+  "CON-VARISAI"
+ ],
+ "theory": [],
+ "practical_exercises": [
+  {
+   "exercise_id": "EX-L2-M07-010-01",
+   "lesson_id": "LSN-L2-M07-010",
+   "title": "Dhattu 01",
+   "exercise_type": "singing_practice",
+   "difficulty": "easy",
+   "instructions": [
+    "Switch on a tambura or shruti app at your chosen Sa.",
+    "Keep Ādi tala with your right hand: beat + 3 finger counts, beat + wave, beat + wave (8 aksharas).",
+    "Sing slowly in first kāla until there are no mistakes.",
+    "Then sing in second kāla (2 swaras per akshara) and third kāla (4 per akshara) as in the book's kāla tables.",
+    "Focus: hit each leap cleanly without sliding."
+   ],
+   "composition_ids": [
+    "COMP-DHATTU-01"
+   ],
+   "expected_outcome": "DHATTU-01 sung accurately in three kālas with tala.",
+   "answer": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      17,
+      18
+     ],
+     "printed_pages": [
+      9,
+      10
+     ],
+     "locator": "Dhāttu varisai 1-2",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Teaching method",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    }
+   ],
+   "audio_resource_placeholder": {
+    "placeholder_id": "AUD-L2-M07-010-01",
+    "description": "DHATTU-01 in three kālas, Māyāmālavagowla, Ādi tala",
+    "status": "not_available",
+    "required_for": "EX-L2-M07-010-01"
+   },
+   "verification_status": "partially_verified"
+  },
+  {
+   "exercise_id": "EX-L2-M07-010-02",
+   "lesson_id": "LSN-L2-M07-010",
+   "title": "Dhattu 02",
+   "exercise_type": "singing_practice",
+   "difficulty": "easy",
+   "instructions": [
+    "Switch on a tambura or shruti app at your chosen Sa.",
+    "Keep Ādi tala with your right hand: beat + 3 finger counts, beat + wave, beat + wave (8 aksharas).",
+    "Sing slowly in first kāla until there are no mistakes.",
+    "Then sing in second kāla (2 swaras per akshara) and third kāla (4 per akshara) as in the book's kāla tables.",
+    "Focus: hit each leap cleanly without sliding."
+   ],
+   "composition_ids": [
+    "COMP-DHATTU-02"
+   ],
+   "expected_outcome": "DHATTU-02 sung accurately in three kālas with tala.",
+   "answer": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      17,
+      18
+     ],
+     "printed_pages": [
+      9,
+      10
+     ],
+     "locator": "Dhāttu varisai 1-2",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Teaching method",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    }
+   ],
+   "audio_resource_placeholder": {
+    "placeholder_id": "AUD-L2-M07-010-02",
+    "description": "DHATTU-02 in three kālas, Māyāmālavagowla, Ādi tala",
+    "status": "not_available",
+    "required_for": "EX-L2-M07-010-02"
+   },
+   "verification_status": "partially_verified"
+  }
+ ],
+ "composition_ids": [
+  "COMP-DHATTU-01",
+  "COMP-DHATTU-02"
+ ],
+ "common_mistakes": [
+  "Rushing the karvai (commas).",
+  "Letting the hand tala drift when the swara pattern changes."
+ ],
+ "revision_points": [
+  "Practise slowly first; speed only when clean."
+ ],
+ "assessment": {
+  "question_ids": [
+   "Q-L2-M07-010-01",
+   "Q-L2-M07-010-02",
+   "Q-L2-M07-010-03",
+   "Q-L2-M07-010-04",
+   "Q-L2-M07-010-05",
+   "Q-L2-M07-010-06"
+  ],
+  "pass_mark_percent": 70
+ },
+ "audio_resource_placeholders": [
+  {
+   "placeholder_id": "AUD-L2-M07-010-01",
+   "description": "DHATTU-01 in three kālas, Māyāmālavagowla, Ādi tala",
+   "status": "not_available",
+   "required_for": "EX-L2-M07-010-01"
+  },
+  {
+   "placeholder_id": "AUD-L2-M07-010-02",
+   "description": "DHATTU-02 in three kālas, Māyāmālavagowla, Ādi tala",
+   "status": "not_available",
+   "required_for": "EX-L2-M07-010-02"
+  }
+ ],
+ "previous_lesson_id": "LSN-L2-M07-009",
+ "next_lesson_id": "LSN-L2-M07-011",
+ "content_basis": "book",
+ "source_references": [
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    17,
+    18
+   ],
+   "printed_pages": [
+    9,
+    10
+   ],
+   "locator": "Dhāttu varisai 1-2",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-PED-001",
+   "source_type": "pedagogical_design",
+   "locator": "Teaching method",
+   "verification_status": "requires_review",
+   "evidence": "pedagogy"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    17
+   ],
+   "printed_pages": [
+    9
+   ],
+   "locator": "Dhattu Varisai 01",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    18
+   ],
+   "printed_pages": [
+    10
+   ],
+   "locator": "Dhattu Varisai 02",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  }
+ ],
+ "verification_status": "partially_verified"
+}

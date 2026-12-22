@@ -1,0 +1,2164 @@
+{
+ "level": 5,
+ "name": "Advanced",
+ "question_count": 57,
+ "module_quizzes": [
+  {
+   "quiz_id": "QUIZ-M18",
+   "module_id": "M18",
+   "title": "Advanced tala and laya — module quiz",
+   "question_ids": [
+    "Q-L5-M18-001-01",
+    "Q-L5-M18-001-02",
+    "Q-L5-M18-001-03",
+    "Q-L5-M18-001-04",
+    "Q-L5-M18-001-05",
+    "Q-L5-M18-001-06",
+    "Q-L5-M18-001-07",
+    "Q-L5-M18-001-08",
+    "Q-L5-M18-001-09",
+    "Q-L5-M18-001-10",
+    "Q-L5-M18-002-01",
+    "Q-L5-M18-002-02",
+    "Q-L5-M18-002-03",
+    "Q-L5-M18-002-04",
+    "Q-L5-M18-002-05",
+    "Q-L5-M18-002-06",
+    "Q-L5-M18-002-07",
+    "Q-L5-M18-002-08",
+    "Q-L5-M18-002-09",
+    "Q-L5-M18-002-10",
+    "Q-L5-M18-002-11",
+    "Q-L5-M18-003-01",
+    "Q-L5-M18-003-02",
+    "Q-L5-M18-003-03",
+    "Q-L5-M18-003-04",
+    "Q-L5-M18-003-05",
+    "Q-L5-M18-003-06",
+    "Q-L5-M18-003-07",
+    "Q-L5-M18-003-08",
+    "Q-L5-M18-003-09",
+    "Q-L5-M18-003-10",
+    "Q-L5-M18-003-11",
+    "Q-L5-M18-004-01",
+    "Q-L5-M18-004-02",
+    "Q-L5-M18-004-03",
+    "Q-L5-M18-004-04",
+    "Q-L5-M18-004-05",
+    "Q-L5-M18-004-06",
+    "Q-L5-M18-004-07",
+    "Q-L5-M18-004-08",
+    "Q-L5-M18-004-09",
+    "Q-L5-M18-004-10",
+    "Q-L5-M18-004-11",
+    "Q-L5-M18-005-01",
+    "Q-L5-M18-005-02",
+    "Q-L5-M18-005-03"
+   ],
+   "pass_mark_percent": 70
+  },
+  {
+   "quiz_id": "QUIZ-M19",
+   "module_id": "M19",
+   "title": "Advanced manodharma and concert preparation — module quiz",
+   "question_ids": [
+    "Q-L5-M19-001-01",
+    "Q-L5-M19-001-02",
+    "Q-L5-M19-002-01",
+    "Q-L5-M19-002-02",
+    "Q-L5-M19-003-01",
+    "Q-L5-M19-003-02",
+    "Q-L5-M19-004-01",
+    "Q-L5-M19-004-02",
+    "Q-L5-M19-005-01",
+    "Q-L5-M19-005-02",
+    "Q-L5-M19-006-01"
+   ],
+   "pass_mark_percent": 70
+  }
+ ],
+ "questions": [
+  {
+   "question_id": "Q-L5-M18-001-01",
+   "lesson_id": "LSN-L5-M18-001",
+   "module_id": "M18",
+   "level": 5,
+   "question_type": "mcq",
+   "difficulty": "medium",
+   "prompt": "The book names the Tisra jathi Dhruva tala 'Mani'. How many aksharas does it have?",
+   "options": [
+    "10",
+    "11",
+    "12",
+    "13"
+   ],
+   "match_pairs": null,
+   "answer": "11",
+   "explanation": "1₃ + 0₂ + 1₃ + 1₃ = 11 (book PDF pp.70-79).",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      70
+     ],
+     "printed_pages": [
+      62
+     ],
+     "locator": "35 Alankaras: Mani",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "akshara total",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L5-M18-001-02",
+   "lesson_id": "LSN-L5-M18-001",
+   "module_id": "M18",
+   "level": 5,
+   "question_type": "mcq",
+   "difficulty": "medium",
+   "prompt": "The book names the Chatusra jathi Dhruva tala 'Sama'. How many aksharas does it have?",
+   "options": [
+    "13",
+    "14",
+    "15",
+    "16"
+   ],
+   "match_pairs": null,
+   "answer": "14",
+   "explanation": "1₄ + 0₂ + 1₄ + 1₄ = 14 (book PDF pp.70-79).",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      70,
+      71
+     ],
+     "printed_pages": [
+      62,
+      63
+     ],
+     "locator": "35 Alankaras: Sama",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "akshara total",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L5-M18-001-03",
+   "lesson_id": "LSN-L5-M18-001",
+   "module_id": "M18",
+   "level": 5,
+   "question_type": "mcq",
+   "difficulty": "medium",
+   "prompt": "The book names the Khanda jathi Dhruva tala 'Pramāna'. How many aksharas does it have?",
+   "options": [
+    "16",
+    "17",
+    "18",
+    "19"
+   ],
+   "match_pairs": null,
+   "answer": "17",
+   "explanation": "1₅ + 0₂ + 1₅ + 1₅ = 17 (book PDF pp.70-79).",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      71
+     ],
+     "printed_pages": [
+      63
+     ],
+     "locator": "35 Alankaras: Pramāna",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "akshara total",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L5-M18-001-04",
+   "lesson_id": "LSN-L5-M18-001",
+   "module_id": "M18",
+   "level": 5,
+   "question_type": "mcq",
+   "difficulty": "medium",
+   "prompt": "The book names the Misra jathi Dhruva tala 'Poorna'. How many aksharas does it have?",
+   "options": [
+    "22",
+    "23",
+    "24",
+    "25"
+   ],
+   "match_pairs": null,
+   "answer": "23",
+   "explanation": "1₇ + 0₂ + 1₇ + 1₇ = 23 (book PDF pp.70-79).",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      71
+     ],
+     "printed_pages": [
+      63
+     ],
+     "locator": "35 Alankaras: Poorna",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "akshara total",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L5-M18-001-05",
+   "lesson_id": "LSN-L5-M18-001",
+   "module_id": "M18",
+   "level": 5,
+   "question_type": "mcq",
+   "difficulty": "medium",
+   "prompt": "The book names the Sankeerna jathi Dhruva tala 'Bhuvana'. How many aksharas does it have?",
+   "options": [
+    "28",
+    "29",
+    "30",
+    "31"
+   ],
+   "match_pairs": null,
+   "answer": "29",
+   "explanation": "1₉ + 0₂ + 1₉ + 1₉ = 29 (book PDF pp.70-79).",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      71,
+      72
+     ],
+     "printed_pages": [
+      63,
+      64
+     ],
+     "locator": "35 Alankaras: Bhuvana",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "akshara total",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L5-M18-001-06",
+   "lesson_id": "LSN-L5-M18-001",
+   "module_id": "M18",
+   "level": 5,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Mani: S R G | S G | R ___ M | G M P ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "G",
+   "explanation": "As printed in the book: S R G | S G | R G M | G M P ||",
+   "composition_id": "COMP-ALANKARA35-01-MANI",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      70
+     ],
+     "printed_pages": [
+      62
+     ],
+     "locator": "Mani, āvartanam 1",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L5-M18-001-07",
+   "lesson_id": "LSN-L5-M18-001",
+   "module_id": "M18",
+   "level": 5,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Mani: Ṡ N D | Ṡ ___ | N D P | D P M ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "D",
+   "explanation": "As printed in the book: Ṡ N D | Ṡ D | N D P | D P M ||",
+   "composition_id": "COMP-ALANKARA35-01-MANI",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      70
+     ],
+     "printed_pages": [
+      62
+     ],
+     "locator": "Mani, āvartanam 5",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L5-M18-001-08",
+   "lesson_id": "LSN-L5-M18-001",
+   "module_id": "M18",
+   "level": 5,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "How many aksharas are in one āvartanam of Mani?",
+   "options": [
+    "9",
+    "11",
+    "13",
+    "22"
+   ],
+   "match_pairs": null,
+   "answer": "11",
+   "explanation": "It is in Tisra jathi Dhruva tala (1₃ + 0₂ + 1₃ + 1₃ = 11).",
+   "composition_id": "COMP-ALANKARA35-01-MANI",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "tala akshara total",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L5-M18-001-09",
+   "lesson_id": "LSN-L5-M18-001",
+   "module_id": "M18",
+   "level": 5,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Sama: S R G M | G R | S R G R | S R G ___ ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "M",
+   "explanation": "As printed in the book: S R G M | G R | S R G R | S R G M ||",
+   "composition_id": "COMP-ALANKARA35-02-SAMA",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      70,
+      71
+     ],
+     "printed_pages": [
+      62,
+      63
+     ],
+     "locator": "Sama, āvartanam 1",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L5-M18-001-10",
+   "lesson_id": "LSN-L5-M18-001",
+   "module_id": "M18",
+   "level": 5,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Sama: Ṡ N ___ P | D N | Ṡ N D N | Ṡ N D P ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "D",
+   "explanation": "As printed in the book: Ṡ N D P | D N | Ṡ N D N | Ṡ N D P ||",
+   "composition_id": "COMP-ALANKARA35-02-SAMA",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      70,
+      71
+     ],
+     "printed_pages": [
+      62,
+      63
+     ],
+     "locator": "Sama, āvartanam 6",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L5-M18-002-01",
+   "lesson_id": "LSN-L5-M18-002",
+   "module_id": "M18",
+   "level": 5,
+   "question_type": "mcq",
+   "difficulty": "medium",
+   "prompt": "The book names the Tisra jathi Matya tala 'Sara'. How many aksharas does it have?",
+   "options": [
+    "7",
+    "8",
+    "9",
+    "10"
+   ],
+   "match_pairs": null,
+   "answer": "8",
+   "explanation": "1₃ + 0₂ + 1₃ = 8 (book PDF pp.70-79).",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      72
+     ],
+     "printed_pages": [
+      64
+     ],
+     "locator": "35 Alankaras: Sara",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "akshara total",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L5-M18-002-02",
+   "lesson_id": "LSN-L5-M18-002",
+   "module_id": "M18",
+   "level": 5,
+   "question_type": "mcq",
+   "difficulty": "medium",
+   "prompt": "The book names the Chatusra jathi Matya tala 'Sama'. How many aksharas does it have?",
+   "options": [
+    "9",
+    "10",
+    "11",
+    "12"
+   ],
+   "match_pairs": null,
+   "answer": "10",
+   "explanation": "1₄ + 0₂ + 1₄ = 10 (book PDF pp.70-79).",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      72
+     ],
+     "printed_pages": [
+      64
+     ],
+     "locator": "35 Alankaras: Sama",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "akshara total",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L5-M18-002-03",
+   "lesson_id": "LSN-L5-M18-002",
+   "module_id": "M18",
+   "level": 5,
+   "question_type": "mcq",
+   "difficulty": "medium",
+   "prompt": "The book names the Khanda jathi Matya tala 'Udaya'. How many aksharas does it have?",
+   "options": [
+    "11",
+    "12",
+    "13",
+    "14"
+   ],
+   "match_pairs": null,
+   "answer": "12",
+   "explanation": "1₅ + 0₂ + 1₅ = 12 (book PDF pp.70-79).",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      72,
+      73
+     ],
+     "printed_pages": [
+      64,
+      65
+     ],
+     "locator": "35 Alankaras: Udaya",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "akshara total",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L5-M18-002-04",
+   "lesson_id": "LSN-L5-M18-002",
+   "module_id": "M18",
+   "level": 5,
+   "question_type": "mcq",
+   "difficulty": "medium",
+   "prompt": "The book names the Misra jathi Matya tala 'Udheena'. How many aksharas does it have?",
+   "options": [
+    "15",
+    "16",
+    "17",
+    "18"
+   ],
+   "match_pairs": null,
+   "answer": "16",
+   "explanation": "1₇ + 0₂ + 1₇ = 16 (book PDF pp.70-79).",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      73
+     ],
+     "printed_pages": [
+      65
+     ],
+     "locator": "35 Alankaras: Udheena",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "akshara total",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L5-M18-002-05",
+   "lesson_id": "LSN-L5-M18-002",
+   "module_id": "M18",
+   "level": 5,
+   "question_type": "mcq",
+   "difficulty": "medium",
+   "prompt": "The book names the Sankeerna jathi Matya tala 'Rava'. How many aksharas does it have?",
+   "options": [
+    "19",
+    "20",
+    "21",
+    "22"
+   ],
+   "match_pairs": null,
+   "answer": "20",
+   "explanation": "1₉ + 0₂ + 1₉ = 20 (book PDF pp.70-79).",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      73
+     ],
+     "printed_pages": [
+      65
+     ],
+     "locator": "35 Alankaras: Rava",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "akshara total",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L5-M18-002-06",
+   "lesson_id": "LSN-L5-M18-002",
+   "module_id": "M18",
+   "level": 5,
+   "question_type": "mcq",
+   "difficulty": "medium",
+   "prompt": "The book names the Tisra jathi Rūpaka tala 'Chakra'. How many aksharas does it have?",
+   "options": [
+    "4",
+    "5",
+    "6",
+    "7"
+   ],
+   "match_pairs": null,
+   "answer": "5",
+   "explanation": "0₂ + 1₃ = 5 (book PDF pp.70-79).",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      73
+     ],
+     "printed_pages": [
+      65
+     ],
+     "locator": "35 Alankaras: Chakra",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "akshara total",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L5-M18-002-07",
+   "lesson_id": "LSN-L5-M18-002",
+   "module_id": "M18",
+   "level": 5,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Sara: S ___ G | S R | G M P ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "R",
+   "explanation": "As printed in the book: S R G | S R | G M P ||",
+   "composition_id": "COMP-ALANKARA35-06-SARA",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      72
+     ],
+     "printed_pages": [
+      64
+     ],
+     "locator": "Sara, āvartanam 1",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L5-M18-002-08",
+   "lesson_id": "LSN-L5-M18-002",
+   "module_id": "M18",
+   "level": 5,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Sara: ___ N D | Ṡ N | D P M ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "Ṡ",
+   "explanation": "As printed in the book: Ṡ N D | Ṡ N | D P M ||",
+   "composition_id": "COMP-ALANKARA35-06-SARA",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      72
+     ],
+     "printed_pages": [
+      64
+     ],
+     "locator": "Sara, āvartanam 5",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L5-M18-002-09",
+   "lesson_id": "LSN-L5-M18-002",
+   "module_id": "M18",
+   "level": 5,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "How many aksharas are in one āvartanam of Sara?",
+   "options": [
+    "6",
+    "8",
+    "10",
+    "16"
+   ],
+   "match_pairs": null,
+   "answer": "8",
+   "explanation": "It is in Tisra jathi Matya tala (1₃ + 0₂ + 1₃ = 8).",
+   "composition_id": "COMP-ALANKARA35-06-SARA",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "tala akshara total",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L5-M18-002-10",
+   "lesson_id": "LSN-L5-M18-002",
+   "module_id": "M18",
+   "level": 5,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Sama: S R G R | S R | ___ R G M ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "S",
+   "explanation": "As printed in the book: S R G R | S R | S R G M ||",
+   "composition_id": "COMP-ALANKARA35-07-SAMA",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      72
+     ],
+     "printed_pages": [
+      64
+     ],
+     "locator": "Sama, āvartanam 1",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L5-M18-002-11",
+   "lesson_id": "LSN-L5-M18-002",
+   "module_id": "M18",
+   "level": 5,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Sama: Ṡ N D N | Ṡ N | Ṡ ___ D P ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "N",
+   "explanation": "As printed in the book: Ṡ N D N | Ṡ N | Ṡ N D P ||",
+   "composition_id": "COMP-ALANKARA35-07-SAMA",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      72
+     ],
+     "printed_pages": [
+      64
+     ],
+     "locator": "Sama, āvartanam 6",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L5-M18-003-01",
+   "lesson_id": "LSN-L5-M18-003",
+   "module_id": "M18",
+   "level": 5,
+   "question_type": "mcq",
+   "difficulty": "medium",
+   "prompt": "The book names the Tisra jathi Jhampa tala 'Kadamba'. How many aksharas does it have?",
+   "options": [
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "match_pairs": null,
+   "answer": "6",
+   "explanation": "1₃ + U₁ + 0₂ = 6 (book PDF pp.70-79).",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      75
+     ],
+     "printed_pages": [
+      67
+     ],
+     "locator": "35 Alankaras: Kadamba",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "akshara total",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L5-M18-003-02",
+   "lesson_id": "LSN-L5-M18-003",
+   "module_id": "M18",
+   "level": 5,
+   "question_type": "mcq",
+   "difficulty": "medium",
+   "prompt": "The book names the Chatusra jathi Jhampa tala 'Makara'. How many aksharas does it have?",
+   "options": [
+    "6",
+    "7",
+    "8",
+    "9"
+   ],
+   "match_pairs": null,
+   "answer": "7",
+   "explanation": "1₄ + U₁ + 0₂ = 7 (book PDF pp.70-79).",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      75
+     ],
+     "printed_pages": [
+      67
+     ],
+     "locator": "35 Alankaras: Makara",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "akshara total",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L5-M18-003-03",
+   "lesson_id": "LSN-L5-M18-003",
+   "module_id": "M18",
+   "level": 5,
+   "question_type": "mcq",
+   "difficulty": "medium",
+   "prompt": "The book names the Khanda jathi Jhampa tala 'Chana'. How many aksharas does it have?",
+   "options": [
+    "7",
+    "8",
+    "9",
+    "10"
+   ],
+   "match_pairs": null,
+   "answer": "8",
+   "explanation": "1₅ + U₁ + 0₂ = 8 (book PDF pp.70-79).",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      75
+     ],
+     "printed_pages": [
+      67
+     ],
+     "locator": "35 Alankaras: Chana",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "akshara total",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L5-M18-003-04",
+   "lesson_id": "LSN-L5-M18-003",
+   "module_id": "M18",
+   "level": 5,
+   "question_type": "mcq",
+   "difficulty": "medium",
+   "prompt": "The book names the Misra jathi Jhampa tala 'Sura'. How many aksharas does it have?",
+   "options": [
+    "9",
+    "10",
+    "11",
+    "12"
+   ],
+   "match_pairs": null,
+   "answer": "10",
+   "explanation": "1₇ + U₁ + 0₂ = 10 (book PDF pp.70-79).",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      75,
+      76
+     ],
+     "printed_pages": [
+      67,
+      68
+     ],
+     "locator": "35 Alankaras: Sura",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "akshara total",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L5-M18-003-05",
+   "lesson_id": "LSN-L5-M18-003",
+   "module_id": "M18",
+   "level": 5,
+   "question_type": "mcq",
+   "difficulty": "medium",
+   "prompt": "The book names the Sankeerna jathi Jhampa tala 'Kara'. How many aksharas does it have?",
+   "options": [
+    "11",
+    "12",
+    "13",
+    "14"
+   ],
+   "match_pairs": null,
+   "answer": "12",
+   "explanation": "1₉ + U₁ + 0₂ = 12 (book PDF pp.70-79).",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      76
+     ],
+     "printed_pages": [
+      68
+     ],
+     "locator": "35 Alankaras: Kara",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "akshara total",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L5-M18-003-06",
+   "lesson_id": "LSN-L5-M18-003",
+   "module_id": "M18",
+   "level": 5,
+   "question_type": "mcq",
+   "difficulty": "medium",
+   "prompt": "The book names the Tisra jathi Triputa tala 'Sanka'. How many aksharas does it have?",
+   "options": [
+    "6",
+    "7",
+    "8",
+    "9"
+   ],
+   "match_pairs": null,
+   "answer": "7",
+   "explanation": "1₃ + 0₂ + 0₂ = 7 (book PDF pp.70-79).",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      76
+     ],
+     "printed_pages": [
+      68
+     ],
+     "locator": "35 Alankaras: Sanka",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "akshara total",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L5-M18-003-07",
+   "lesson_id": "LSN-L5-M18-003",
+   "module_id": "M18",
+   "level": 5,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Kadamba: S ___ G | M | P , ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "R",
+   "explanation": "As printed in the book: S R G | M | P , ||",
+   "composition_id": "COMP-ALANKARA35-16-KADAMBA",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      75
+     ],
+     "printed_pages": [
+      67
+     ],
+     "locator": "Kadamba, āvartanam 1",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L5-M18-003-08",
+   "lesson_id": "LSN-L5-M18-003",
+   "module_id": "M18",
+   "level": 5,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Kadamba: ___ N D | P | M , ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "Ṡ",
+   "explanation": "As printed in the book: Ṡ N D | P | M , ||",
+   "composition_id": "COMP-ALANKARA35-16-KADAMBA",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      75
+     ],
+     "printed_pages": [
+      67
+     ],
+     "locator": "Kadamba, āvartanam 5",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L5-M18-003-09",
+   "lesson_id": "LSN-L5-M18-003",
+   "module_id": "M18",
+   "level": 5,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "How many aksharas are in one āvartanam of Kadamba?",
+   "options": [
+    "4",
+    "6",
+    "8",
+    "12"
+   ],
+   "match_pairs": null,
+   "answer": "6",
+   "explanation": "It is in Tisra jathi Jhampa tala (1₃ + U₁ + 0₂ = 6).",
+   "composition_id": "COMP-ALANKARA35-16-KADAMBA",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "tala akshara total",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L5-M18-003-10",
+   "lesson_id": "LSN-L5-M18-003",
+   "module_id": "M18",
+   "level": 5,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Makara: S M G R | ___ | M , ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "G",
+   "explanation": "As printed in the book: S M G R | G | M , ||",
+   "composition_id": "COMP-ALANKARA35-17-MAKARA",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      75
+     ],
+     "printed_pages": [
+      67
+     ],
+     "locator": "Makara, āvartanam 1",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L5-M18-003-11",
+   "lesson_id": "LSN-L5-M18-003",
+   "module_id": "M18",
+   "level": 5,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Makara: Ṡ P D N | D | ___ , ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "P",
+   "explanation": "As printed in the book: Ṡ P D N | D | P , ||",
+   "composition_id": "COMP-ALANKARA35-17-MAKARA",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      75
+     ],
+     "printed_pages": [
+      67
+     ],
+     "locator": "Makara, āvartanam 6",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L5-M18-004-01",
+   "lesson_id": "LSN-L5-M18-004",
+   "module_id": "M18",
+   "level": 5,
+   "question_type": "mcq",
+   "difficulty": "medium",
+   "prompt": "The book names the Tisra jathi Ata tala 'Guptha'. How many aksharas does it have?",
+   "options": [
+    "9",
+    "10",
+    "11",
+    "12"
+   ],
+   "match_pairs": null,
+   "answer": "10",
+   "explanation": "1₃ + 1₃ + 0₂ + 0₂ = 10 (book PDF pp.70-79).",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      77
+     ],
+     "printed_pages": [
+      69
+     ],
+     "locator": "35 Alankaras: Guptha",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "akshara total",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L5-M18-004-02",
+   "lesson_id": "LSN-L5-M18-004",
+   "module_id": "M18",
+   "level": 5,
+   "question_type": "mcq",
+   "difficulty": "medium",
+   "prompt": "The book names the Chatusra jathi Ata tala 'Lēka'. How many aksharas does it have?",
+   "options": [
+    "11",
+    "12",
+    "13",
+    "14"
+   ],
+   "match_pairs": null,
+   "answer": "12",
+   "explanation": "1₄ + 1₄ + 0₂ + 0₂ = 12 (book PDF pp.70-79).",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      78
+     ],
+     "printed_pages": [
+      70
+     ],
+     "locator": "35 Alankaras: Lēka",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "akshara total",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L5-M18-004-03",
+   "lesson_id": "LSN-L5-M18-004",
+   "module_id": "M18",
+   "level": 5,
+   "question_type": "mcq",
+   "difficulty": "medium",
+   "prompt": "The book names the Khanda jathi Ata tala 'Vithala'. How many aksharas does it have?",
+   "options": [
+    "13",
+    "14",
+    "15",
+    "16"
+   ],
+   "match_pairs": null,
+   "answer": "14",
+   "explanation": "1₅ + 1₅ + 0₂ + 0₂ = 14 (book PDF pp.70-79).",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      78
+     ],
+     "printed_pages": [
+      70
+     ],
+     "locator": "35 Alankaras: Vithala",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "akshara total",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L5-M18-004-04",
+   "lesson_id": "LSN-L5-M18-004",
+   "module_id": "M18",
+   "level": 5,
+   "question_type": "mcq",
+   "difficulty": "medium",
+   "prompt": "The book names the Misra jathi Ata tala 'Loya'. How many aksharas does it have?",
+   "options": [
+    "17",
+    "18",
+    "19",
+    "20"
+   ],
+   "match_pairs": null,
+   "answer": "18",
+   "explanation": "1₇ + 1₇ + 0₂ + 0₂ = 18 (book PDF pp.70-79).",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      78
+     ],
+     "printed_pages": [
+      70
+     ],
+     "locator": "35 Alankaras: Loya",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "akshara total",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L5-M18-004-05",
+   "lesson_id": "LSN-L5-M18-004",
+   "module_id": "M18",
+   "level": 5,
+   "question_type": "mcq",
+   "difficulty": "medium",
+   "prompt": "The book names the Sankeerna jathi Ata tala 'Dheera'. How many aksharas does it have?",
+   "options": [
+    "21",
+    "22",
+    "23",
+    "24"
+   ],
+   "match_pairs": null,
+   "answer": "22",
+   "explanation": "1₉ + 1₉ + 0₂ + 0₂ = 22 (book PDF pp.70-79).",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      78,
+      79
+     ],
+     "printed_pages": [
+      70,
+      71
+     ],
+     "locator": "35 Alankaras: Dheera",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "akshara total",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L5-M18-004-06",
+   "lesson_id": "LSN-L5-M18-004",
+   "module_id": "M18",
+   "level": 5,
+   "question_type": "mcq",
+   "difficulty": "medium",
+   "prompt": "The book names the Tisra jathi Eka tala 'None'. How many aksharas does it have?",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "match_pairs": null,
+   "answer": "3",
+   "explanation": "1₃ = 3 (book PDF pp.70-79).",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      79
+     ],
+     "printed_pages": [
+      71
+     ],
+     "locator": "35 Alankaras: None",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "akshara total",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L5-M18-004-07",
+   "lesson_id": "LSN-L5-M18-004",
+   "module_id": "M18",
+   "level": 5,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Guptha: ___ R G | R G M | P , | P , ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "S",
+   "explanation": "As printed in the book: S R G | R G M | P , | P , ||",
+   "composition_id": "COMP-ALANKARA35-26-GUPTHA",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      77
+     ],
+     "printed_pages": [
+      69
+     ],
+     "locator": "Guptha, āvartanam 1",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L5-M18-004-08",
+   "lesson_id": "LSN-L5-M18-004",
+   "module_id": "M18",
+   "level": 5,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Guptha: Ṡ N ___ | N D P | M , | M , ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "D",
+   "explanation": "As printed in the book: Ṡ N D | N D P | M , | M , ||",
+   "composition_id": "COMP-ALANKARA35-26-GUPTHA",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      77
+     ],
+     "printed_pages": [
+      69
+     ],
+     "locator": "Guptha, āvartanam 5",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L5-M18-004-09",
+   "lesson_id": "LSN-L5-M18-004",
+   "module_id": "M18",
+   "level": 5,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "How many aksharas are in one āvartanam of Guptha?",
+   "options": [
+    "8",
+    "10",
+    "12",
+    "20"
+   ],
+   "match_pairs": null,
+   "answer": "10",
+   "explanation": "It is in Tisra jathi Ata tala (1₃ + 1₃ + 0₂ + 0₂ = 10).",
+   "composition_id": "COMP-ALANKARA35-26-GUPTHA",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "tala akshara total",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L5-M18-004-10",
+   "lesson_id": "LSN-L5-M18-004",
+   "module_id": "M18",
+   "level": 5,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Leka: S R G M | ___ R G M | P , | P , ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "S",
+   "explanation": "As printed in the book: S R G M | S R G M | P , | P , ||",
+   "composition_id": "COMP-ALANKARA35-27-LEKA",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      78
+     ],
+     "printed_pages": [
+      70
+     ],
+     "locator": "Leka, āvartanam 1",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L5-M18-004-11",
+   "lesson_id": "LSN-L5-M18-004",
+   "module_id": "M18",
+   "level": 5,
+   "question_type": "fill_blank",
+   "difficulty": "easy",
+   "prompt": "Complete this āvartanam of Leka: Ṡ N D P | Ṡ N D P | ___ , | M , ||",
+   "options": null,
+   "match_pairs": null,
+   "answer": "M",
+   "explanation": "As printed in the book: Ṡ N D P | Ṡ N D P | M , | M , ||",
+   "composition_id": "COMP-ALANKARA35-27-LEKA",
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      78
+     ],
+     "printed_pages": [
+      70
+     ],
+     "locator": "Leka, āvartanam 5",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L5-M18-005-01",
+   "lesson_id": "LSN-L5-M18-005",
+   "module_id": "M18",
+   "level": 5,
+   "question_type": "mcq",
+   "difficulty": "medium",
+   "prompt": "How many swaras per akshara are sung in the book's 'Thisragathi' Notes?",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "match_pairs": null,
+   "answer": "3",
+   "explanation": "Notes 3 and 5 group three swaras per akshara.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      58,
+      59
+     ],
+     "printed_pages": [
+      50,
+      51
+     ],
+     "locator": "Notes 3, 5",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L5-M18-005-02",
+   "lesson_id": "LSN-L5-M18-005",
+   "module_id": "M18",
+   "level": 5,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "Which statement best describes 'Gati (nadai)'?",
+   "options": [
+    "Exercises that extend into the upper (tāra) octave.",
+    "Ornamentation of a swara: oscillation, slide or inflection that gives a raga its character.",
+    "The seven basic talas: Dhruva (1 0 1 1), Matya (1 0 1), Rūpaka (0 1), Jhampa (1 ◡ 0), Triputa (1 0 0), Ata (1 1 0 0), Eka (1).",
+    "The subdivision of each beat: tisra (3), chatusra (4), khanda (5), misra (7) or sankeerna (9) units per beat."
+   ],
+   "match_pairs": null,
+   "answer": "The subdivision of each beat: tisra (3), chatusra (4), khanda (5), misra (7) or sankeerna (9) units per beat.",
+   "explanation": "The book marks 'Ādi Thālam Thisragathi' for Notes 3 and 5 (three swaras per akshara) and 'Kanda Gathi' for the fifth charanam of the Kāmās swarajathi (five per akshara).",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      58,
+      59,
+      53
+     ],
+     "printed_pages": [
+      50,
+      51,
+      45
+     ],
+     "locator": "Thisragathi, Kanda Gathi headings",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L5-M18-005-03",
+   "lesson_id": "LSN-L5-M18-005",
+   "module_id": "M18",
+   "level": 5,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "Which statement best describes 'Eduppu'?",
+   "options": [
+    "A parent scale using all seven swaras, one form of each, in strict ascending and descending order. There are 72.",
+    "A short, simple song in a raga and tala, usually sung straight through with one syllable per swara and few ornaments.",
+    "Ornamentation of a swara: oscillation, slide or inflection that gives a raga its character.",
+    "The point in the tala cycle where a line or composition starts: on the beat (samam), before it (atīta) or after it (anāgata)."
+   ],
+   "match_pairs": null,
+   "answer": "The point in the tala cycle where a line or composition starts: on the beat (samam), before it (atīta) or after it (anāgata).",
+   "explanation": "The point in the tala cycle where a line or composition starts: on the beat (samam), before it (atīta) or after it (anāgata).",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": null,
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "requires_review"
+  },
+  {
+   "question_id": "Q-L5-M19-001-01",
+   "lesson_id": "LSN-L5-M19-001",
+   "module_id": "M19",
+   "level": 5,
+   "question_type": "mcq",
+   "difficulty": "medium",
+   "prompt": "Which statement describes tānam?",
+   "options": [
+    "A composed song",
+    "Rhythmic improvisation on syllables like ta-nam, with pulse but no tala",
+    "Improvisation on lyrics",
+    "A percussion solo"
+   ],
+   "match_pairs": null,
+   "answer": "Rhythmic improvisation on syllables like ta-nam, with pulse but no tala",
+   "explanation": "Standard description.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": null,
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "requires_review"
+  },
+  {
+   "question_id": "Q-L5-M19-001-02",
+   "lesson_id": "LSN-L5-M19-001",
+   "module_id": "M19",
+   "level": 5,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "Which statement best describes 'Tānam'?",
+   "options": [
+    "A composed variation of a line in a kriti, each repetition adding ornaments or new phrases.",
+    "Improvised melodic variations on one line of a composition's lyrics, keeping the words in place in the tala.",
+    "Rhythmic improvisation of a raga on syllables such as 'ta', 'nam', 'tom', with pulse but without tala.",
+    "The extended concert centrepiece: ālāpana, then tānam, then a single-line pallavi developed with niraval, tri-speed and kalpanaswaram."
+   ],
+   "match_pairs": null,
+   "answer": "Rhythmic improvisation of a raga on syllables such as 'ta', 'nam', 'tom', with pulse but without tala.",
+   "explanation": "Rhythmic improvisation of a raga on syllables such as 'ta', 'nam', 'tom', with pulse but without tala.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": null,
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "requires_review"
+  },
+  {
+   "question_id": "Q-L5-M19-002-01",
+   "lesson_id": "LSN-L5-M19-002",
+   "module_id": "M19",
+   "level": 5,
+   "question_type": "arrange",
+   "difficulty": "medium",
+   "prompt": "Arrange the parts of an RTP.",
+   "options": null,
+   "match_pairs": null,
+   "answer": [
+    "Ālāpana",
+    "Tānam",
+    "Pallavi (with niraval and swaras)"
+   ],
+   "explanation": "Standard order.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": null,
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "requires_review"
+  },
+  {
+   "question_id": "Q-L5-M19-002-02",
+   "lesson_id": "LSN-L5-M19-002",
+   "module_id": "M19",
+   "level": 5,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "Which statement best describes 'Ragam-tānam-pallavi'?",
+   "options": [
+    "A pre-composed passage of swaras attached to a kriti or varnam, usually sung after the anupallavi or charanam.",
+    "Improvised swara passages sung in tala, each ending by landing on a chosen point (eduppu) of the composition's line.",
+    "The 7 Saptha talas × 5 jathis. Each has a traditional name (e.g. Dhruva: Mani, Sama, Pramāna, Poorna, Bhuvana).",
+    "The extended concert centrepiece: ālāpana, then tānam, then a single-line pallavi developed with niraval, tri-speed and kalpanaswaram."
+   ],
+   "match_pairs": null,
+   "answer": "The extended concert centrepiece: ālāpana, then tānam, then a single-line pallavi developed with niraval, tri-speed and kalpanaswaram.",
+   "explanation": "The extended concert centrepiece: ālāpana, then tānam, then a single-line pallavi developed with niraval, tri-speed and kalpanaswaram.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": null,
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "requires_review"
+  },
+  {
+   "question_id": "Q-L5-M19-003-01",
+   "lesson_id": "LSN-L5-M19-003",
+   "module_id": "M19",
+   "level": 5,
+   "question_type": "mcq",
+   "difficulty": "hard",
+   "prompt": "A korvai is usually repeated how many times to land on the target?",
+   "options": [
+    "Once",
+    "Twice",
+    "Three",
+    "Five"
+   ],
+   "match_pairs": null,
+   "answer": "Three",
+   "explanation": "Common practice is a threefold repetition.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": null,
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "requires_review"
+  },
+  {
+   "question_id": "Q-L5-M19-003-02",
+   "lesson_id": "LSN-L5-M19-003",
+   "module_id": "M19",
+   "level": 5,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "Which statement best describes 'Korvai'?",
+   "options": [
+    "A rhythmic-melodic pattern repeated (often three times) to end a passage exactly on a target point in the tala.",
+    "Concert music: compositions and improvisation presented to an audience, such as kritis, varnams, ālāpana and kalpanaswaram.",
+    "Rhythmic improvisation of a raga on syllables such as 'ta', 'nam', 'tom', with pulse but without tala.",
+    "The main concert composition form, usually in pallavi, anupallavi and charanam(s), emphasising both melody and lyrics."
+   ],
+   "match_pairs": null,
+   "answer": "A rhythmic-melodic pattern repeated (often three times) to end a passage exactly on a target point in the tala.",
+   "explanation": "A rhythmic-melodic pattern repeated (often three times) to end a passage exactly on a target point in the tala.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": null,
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "requires_review"
+  },
+  {
+   "question_id": "Q-L5-M19-004-01",
+   "lesson_id": "LSN-L5-M19-004",
+   "module_id": "M19",
+   "level": 5,
+   "question_type": "mcq",
+   "difficulty": "medium",
+   "prompt": "Which swara does Sāvēri's avarōhanam include that Malahari's does not (as printed in the book)?",
+   "options": [
+    "Ga",
+    "Ni (book N2 = Kākali Nishādam)",
+    "Ma",
+    "Pa"
+   ],
+   "match_pairs": null,
+   "answer": "Ni (book N2 = Kākali Nishādam)",
+   "explanation": "Malahari: Ṡ D1 P M1 G2 R1 S; Sāvēri: Ṡ N2 D1 P M1 G2 R1 S.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      32,
+      39
+     ],
+     "printed_pages": [
+      24,
+      31
+     ],
+     "locator": "Headers",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L5-M19-004-02",
+   "lesson_id": "LSN-L5-M19-004",
+   "module_id": "M19",
+   "level": 5,
+   "question_type": "mcq",
+   "difficulty": "medium",
+   "prompt": "Malahari and Sāvēri both belong to which mela in the book?",
+   "options": [
+    "15 (Māyāmālavagowla)",
+    "28 (Harikāmbōji)",
+    "29 (Dheerasankarābharanam)",
+    "20 (Natabhairavi)"
+   ],
+   "match_pairs": null,
+   "answer": "15 (Māyāmālavagowla)",
+   "explanation": "Both headers say 15th Mēla Janyam.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      32,
+      39
+     ],
+     "printed_pages": [
+      24,
+      31
+     ],
+     "locator": "Headers",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "question_id": "Q-L5-M19-005-01",
+   "lesson_id": "LSN-L5-M19-005",
+   "module_id": "M19",
+   "level": 5,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "Which piece commonly opens a Carnatic concert?",
+   "options": [
+    "An RTP",
+    "A varnam",
+    "A tillana",
+    "A lullaby"
+   ],
+   "match_pairs": null,
+   "answer": "A varnam",
+   "explanation": "Customary practice.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": null,
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "requires_review"
+  },
+  {
+   "question_id": "Q-L5-M19-005-02",
+   "lesson_id": "LSN-L5-M19-005",
+   "module_id": "M19",
+   "level": 5,
+   "question_type": "mcq",
+   "difficulty": "easy",
+   "prompt": "Which statement best describes 'Carnatic concert format'?",
+   "options": [
+    "A rhythmic-melodic pattern repeated (often three times) to end a passage exactly on a target point in the tala.",
+    "Ragas that share most swaras but differ in phrases or one swara, which must be kept distinct.",
+    "The 7 Saptha talas × 5 jathis. Each has a traditional name (e.g. Dhruva: Mani, Sama, Pramāna, Poorna, Bhuvana).",
+    "The customary order of a concert: varnam, short pieces, a main kriti with ālāpana, niraval and swaras, often an RTP, then lighter pieces."
+   ],
+   "match_pairs": null,
+   "answer": "The customary order of a concert: varnam, short pieces, a main kriti with ālāpana, niraval and swaras, often an RTP, then lighter pieces.",
+   "explanation": "Order and items vary by artist and occasion.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": null,
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "requires_review"
+  },
+  {
+   "question_id": "Q-L5-M19-006-01",
+   "lesson_id": "LSN-L5-M19-006",
+   "module_id": "M19",
+   "level": 5,
+   "question_type": "conceptual",
+   "difficulty": "easy",
+   "prompt": "Name one measurable tala goal you could set after this course.",
+   "options": null,
+   "match_pairs": null,
+   "answer": "e.g. sing all 35 talas' alankaras in two speeds",
+   "explanation": "Goals should be specific and checkable.",
+   "composition_id": null,
+   "audio_resource_placeholder": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      70,
+      79
+     ],
+     "printed_pages": [
+      62,
+      71
+     ],
+     "locator": "35 Alankaras",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Teaching method",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    }
+   ],
+   "verification_status": "partially_verified"
+  }
+ ]
+}

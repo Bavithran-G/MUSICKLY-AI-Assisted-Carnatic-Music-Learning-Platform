@@ -1,0 +1,132 @@
+{
+ "lesson_id": "LSN-L2-M06-002",
+ "title": "Sixteen names and shared notes",
+ "level": 2,
+ "level_key": "beginner",
+ "level_name": "Beginner",
+ "module_id": "M06",
+ "module_title": "Swara sthānas",
+ "sequence_number": 20,
+ "sequence_in_module": 2,
+ "learning_objectives": [
+  "Explain why 12 positions have 16 names"
+ ],
+ "prerequisites": [
+  "LSN-L2-M06-001"
+ ],
+ "estimated_duration_minutes": 20,
+ "concepts": [
+  {
+   "concept_id": "CON-16-SWARA-NAMES",
+   "term": "Sixteen swara names",
+   "definition": "Twelve sthānas carry 16 names because four positions have two names each."
+  }
+ ],
+ "concepts_reviewed": [],
+ "theory": [
+  {
+   "heading": "Shared positions",
+   "body": "Four positions have two names: Chatusruti Ri = Suddha Ga; Sādhārana Ga = Shatsruti Ri; Chatusruti Da = Suddha Ni; Kaisiki Ni = Shatsruti Da. Both names of one position never occur together in a raga.",
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      29,
+      30
+     ],
+     "printed_pages": [
+      21,
+      22
+     ],
+     "locator": "Same Note pairs; rule",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ]
+  }
+ ],
+ "practical_exercises": [
+  {
+   "exercise_id": "EX-L2-M06-002-01",
+   "lesson_id": "LSN-L2-M06-002",
+   "title": "Explain it back",
+   "exercise_type": "conceptual",
+   "difficulty": "easy",
+   "instructions": [
+    "In 3-4 sentences, explain Sixteen swara names to a friend who has never learnt music.",
+    "Give one example from the book or this lesson."
+   ],
+   "composition_ids": [],
+   "expected_outcome": "A correct plain-language explanation with an example.",
+   "answer": null,
+   "source_references": [
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Review exercise",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    }
+   ],
+   "verification_status": "requires_review"
+  }
+ ],
+ "composition_ids": [],
+ "common_mistakes": [],
+ "revision_points": [
+  "Twelve sthānas carry 16 names because four positions have two names each."
+ ],
+ "assessment": {
+  "question_ids": [
+   "Q-L2-M06-002-01",
+   "Q-L2-M06-002-02",
+   "Q-L2-M06-002-03"
+  ],
+  "pass_mark_percent": 70
+ },
+ "audio_resource_placeholders": [],
+ "previous_lesson_id": "LSN-L2-M06-001",
+ "next_lesson_id": "LSN-L2-M06-003",
+ "content_basis": "book",
+ "source_references": [
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    29,
+    30
+   ],
+   "printed_pages": [
+    21,
+    22
+   ],
+   "locator": "Same Note pairs; rule",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-PED-001",
+   "source_type": "pedagogical_design",
+   "locator": "Review exercise",
+   "verification_status": "requires_review",
+   "evidence": "pedagogy"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    29,
+    30
+   ],
+   "printed_pages": [
+    21,
+    22
+   ],
+   "locator": "Same-note pairs; '16 swaras'",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  }
+ ],
+ "verification_status": "partially_verified"
+}

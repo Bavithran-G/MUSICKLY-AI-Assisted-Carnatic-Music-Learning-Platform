@@ -1,0 +1,130 @@
+{
+ "lesson_id": "LSN-L2-M07-011",
+ "title": "Mel sthāyi varisai: technique",
+ "level": 2,
+ "level_key": "beginner",
+ "level_name": "Beginner",
+ "module_id": "M07",
+ "module_title": "Varisai in Māyāmālavagowla",
+ "sequence_number": 33,
+ "sequence_in_module": 11,
+ "learning_objectives": [
+  "Sing into the upper octave without strain"
+ ],
+ "prerequisites": [
+  "LSN-L2-M07-010"
+ ],
+ "estimated_duration_minutes": 15,
+ "concepts": [
+  {
+   "concept_id": "CON-MEL-STHAYI",
+   "term": "Mel sthāyi varisai",
+   "definition": "Exercises that extend into the upper (tāra) octave."
+  }
+ ],
+ "concepts_reviewed": [],
+ "theory": [
+  {
+   "heading": "Upper range",
+   "body": "These exercises reach tāra Ri, Ga, Ma and Pa (Ṙ Ġ Ṁ Ṗ). Keep the throat relaxed and support with breath.",
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      19,
+      20
+     ],
+     "printed_pages": [
+      11,
+      12
+     ],
+     "locator": "Lesson 4",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": "Vocal technique",
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ]
+  }
+ ],
+ "practical_exercises": [
+  {
+   "exercise_id": "EX-L2-M07-011-01",
+   "lesson_id": "LSN-L2-M07-011",
+   "title": "Explain it back",
+   "exercise_type": "conceptual",
+   "difficulty": "easy",
+   "instructions": [
+    "In 3-4 sentences, explain Mel sthāyi varisai to a friend who has never learnt music.",
+    "Give one example from the book or this lesson."
+   ],
+   "composition_ids": [],
+   "expected_outcome": "A correct plain-language explanation with an example.",
+   "answer": null,
+   "source_references": [
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Review exercise",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    }
+   ],
+   "verification_status": "requires_review"
+  }
+ ],
+ "composition_ids": [],
+ "common_mistakes": [],
+ "revision_points": [
+  "Exercises that extend into the upper (tāra) octave."
+ ],
+ "assessment": {
+  "question_ids": [
+   "Q-L2-M07-011-01",
+   "Q-L2-M07-011-02"
+  ],
+  "pass_mark_percent": 70
+ },
+ "audio_resource_placeholders": [],
+ "previous_lesson_id": "LSN-L2-M07-010",
+ "next_lesson_id": "LSN-L2-M07-012",
+ "content_basis": "book",
+ "source_references": [
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    19,
+    20
+   ],
+   "printed_pages": [
+    11,
+    12
+   ],
+   "locator": "Lesson 4",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-EK-001",
+   "source_type": "established_knowledge",
+   "locator": "Vocal technique",
+   "verification_status": "requires_review",
+   "evidence": "established_knowledge"
+  },
+  {
+   "source_id": "SRC-PED-001",
+   "source_type": "pedagogical_design",
+   "locator": "Review exercise",
+   "verification_status": "requires_review",
+   "evidence": "pedagogy"
+  }
+ ],
+ "verification_status": "partially_verified"
+}

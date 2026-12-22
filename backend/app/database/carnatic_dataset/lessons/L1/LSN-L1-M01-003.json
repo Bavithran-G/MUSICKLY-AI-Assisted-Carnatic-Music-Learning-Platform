@@ -1,0 +1,138 @@
+{
+ "lesson_id": "LSN-L1-M01-003",
+ "title": "Instruments of Carnatic music",
+ "level": 1,
+ "level_key": "absolute_beginner",
+ "level_name": "Absolute Beginner",
+ "module_id": "M01",
+ "module_title": "Orientation to Carnatic music",
+ "sequence_number": 3,
+ "sequence_in_module": 3,
+ "learning_objectives": [
+  "Name the eight instruments pictured in the book",
+  "Say which give melody, drone or rhythm"
+ ],
+ "prerequisites": [
+  "LSN-L1-M01-002"
+ ],
+ "estimated_duration_minutes": 15,
+ "concepts": [],
+ "concepts_reviewed": [],
+ "theory": [
+  {
+   "heading": "The book's instruments",
+   "body": "The book closes with drawings of the Veena, Thambura, Harmonium, Flute, Nāgaswaram, Violin, Tavil and Mridangam.",
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      80
+     ],
+     "printed_pages": [],
+     "locator": "Carnatic Musical Instruments",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ]
+  },
+  {
+   "heading": "Roles",
+   "body": "Melody: veena, flute, violin, nāgaswaram (and harmonium, mostly in teaching). Drone: thambura. Rhythm: mridangam (concerts) and tavil (with nāgaswaram).",
+   "source_references": [
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": null,
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ]
+  }
+ ],
+ "practical_exercises": [
+  {
+   "exercise_id": "EX-L1-M01-003-01",
+   "lesson_id": "LSN-L1-M01-003",
+   "title": "Instrument spotting",
+   "exercise_type": "listening",
+   "difficulty": "easy",
+   "instructions": [
+    "Listen to three short recordings: veena solo, violin accompaniment, mridangam solo.",
+    "Name each instrument."
+   ],
+   "composition_ids": [],
+   "expected_outcome": "Learner identifies instruments by sound.",
+   "answer": null,
+   "source_references": [
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Teaching method",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    }
+   ],
+   "audio_resource_placeholder": {
+    "placeholder_id": "AUD-L1-M01-003-01",
+    "description": "Three short recordings (veena, violin, mridangam)",
+    "status": "not_available",
+    "required_for": "EX-L1-M01-003-01"
+   },
+   "verification_status": "requires_review"
+  }
+ ],
+ "composition_ids": [],
+ "common_mistakes": [],
+ "revision_points": [
+  "Thambura gives the drone.",
+  "Mridangam is the main concert percussion."
+ ],
+ "assessment": {
+  "question_ids": [
+   "Q-L1-M01-003-01",
+   "Q-L1-M01-003-02",
+   "Q-L1-M01-003-03"
+  ],
+  "pass_mark_percent": 70
+ },
+ "audio_resource_placeholders": [
+  {
+   "placeholder_id": "AUD-L1-M01-003-01",
+   "description": "Three short recordings (veena, violin, mridangam)",
+   "status": "not_available",
+   "required_for": "EX-L1-M01-003-01"
+  }
+ ],
+ "previous_lesson_id": "LSN-L1-M01-002",
+ "next_lesson_id": "LSN-L1-M02-001",
+ "content_basis": "mixed",
+ "source_references": [
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    80
+   ],
+   "printed_pages": [],
+   "locator": "Carnatic Musical Instruments",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-EK-001",
+   "source_type": "established_knowledge",
+   "locator": null,
+   "verification_status": "requires_review",
+   "evidence": "established_knowledge"
+  },
+  {
+   "source_id": "SRC-PED-001",
+   "source_type": "pedagogical_design",
+   "locator": "Teaching method",
+   "verification_status": "requires_review",
+   "evidence": "pedagogy"
+  }
+ ],
+ "verification_status": "partially_verified"
+}

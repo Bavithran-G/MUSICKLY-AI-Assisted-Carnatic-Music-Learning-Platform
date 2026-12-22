@@ -1,0 +1,143 @@
+{
+ "lesson_id": "LSN-L2-M08-001",
+ "title": "Three kālas",
+ "level": 2,
+ "level_key": "beginner",
+ "level_name": "Beginner",
+ "module_id": "M08",
+ "module_title": "Kāla (speed)",
+ "sequence_number": 37,
+ "sequence_in_module": 1,
+ "learning_objectives": [
+  "Explain first, second and third kāla"
+ ],
+ "prerequisites": [
+  "LSN-L2-M07-014"
+ ],
+ "estimated_duration_minutes": 20,
+ "concepts": [
+  {
+   "concept_id": "CON-KALA",
+   "term": "Kāla (speed)",
+   "definition": "Speed level: how many swaras are sung in one akshara. First kāla = 1, second = 2, third = 4 for Sarali varisai."
+  }
+ ],
+ "concepts_reviewed": [],
+ "theory": [
+  {
+   "heading": "Doubling",
+   "body": "First kāla: one swara per akshara (Sarali). Second: two. Third: four. For Jantai the book counts 2, 4 and 8 per akshara. The tala speed does not change.",
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      12,
+      16
+     ],
+     "printed_pages": [
+      4,
+      8
+     ],
+     "locator": "Kāla tables",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ]
+  }
+ ],
+ "practical_exercises": [
+  {
+   "exercise_id": "EX-L2-M08-001-01",
+   "lesson_id": "LSN-L2-M08-001",
+   "title": "Explain it back",
+   "exercise_type": "conceptual",
+   "difficulty": "easy",
+   "instructions": [
+    "In 3-4 sentences, explain Kāla (speed) to a friend who has never learnt music.",
+    "Give one example from the book or this lesson."
+   ],
+   "composition_ids": [],
+   "expected_outcome": "A correct plain-language explanation with an example.",
+   "answer": null,
+   "source_references": [
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Review exercise",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    }
+   ],
+   "verification_status": "requires_review"
+  }
+ ],
+ "composition_ids": [],
+ "common_mistakes": [],
+ "revision_points": [
+  "Speed level: how many swaras are sung in one akshara. First kāla = 1, second = 2, third = 4 for Sarali varisai."
+ ],
+ "assessment": {
+  "question_ids": [
+   "Q-L2-M08-001-01",
+   "Q-L2-M08-001-02",
+   "Q-L2-M08-001-03"
+  ],
+  "pass_mark_percent": 70
+ },
+ "audio_resource_placeholders": [],
+ "previous_lesson_id": "LSN-L2-M07-014",
+ "next_lesson_id": "LSN-L2-M08-002",
+ "content_basis": "book",
+ "source_references": [
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    12,
+    16
+   ],
+   "printed_pages": [
+    4,
+    8
+   ],
+   "locator": "Kāla tables",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-PED-001",
+   "source_type": "pedagogical_design",
+   "locator": "Review exercise",
+   "verification_status": "requires_review",
+   "evidence": "pedagogy"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    12
+   ],
+   "printed_pages": [
+    4
+   ],
+   "locator": "Sarali in three kalas",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    16
+   ],
+   "printed_pages": [
+    8
+   ],
+   "locator": "Jantai in three kalas",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  }
+ ],
+ "verification_status": "partially_verified"
+}

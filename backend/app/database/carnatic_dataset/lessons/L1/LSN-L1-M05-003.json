@@ -1,0 +1,72 @@
+{
+ "lesson_id": "LSN-L1-M05-003",
+ "title": "Listening habits",
+ "level": 1,
+ "level_key": "absolute_beginner",
+ "level_name": "Absolute Beginner",
+ "module_id": "M05",
+ "module_title": "Voice and listening",
+ "sequence_number": 18,
+ "sequence_in_module": 3,
+ "learning_objectives": [
+  "Build a weekly listening routine"
+ ],
+ "prerequisites": [
+  "LSN-L1-M05-002"
+ ],
+ "estimated_duration_minutes": 15,
+ "concepts": [],
+ "concepts_reviewed": [],
+ "theory": [],
+ "practical_exercises": [
+  {
+   "exercise_id": "EX-L1-M05-003-01",
+   "lesson_id": "LSN-L1-M05-003",
+   "title": "Weekly listening",
+   "exercise_type": "listening",
+   "difficulty": "easy",
+   "instructions": [
+    "Listen to one Carnatic concert recording each week.",
+    "Write down the ragas announced and one thing you noticed about each."
+   ],
+   "composition_ids": [],
+   "expected_outcome": "A listening log.",
+   "answer": null,
+   "source_references": [
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Teaching method",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    }
+   ],
+   "verification_status": "requires_review"
+  }
+ ],
+ "composition_ids": [],
+ "common_mistakes": [],
+ "revision_points": [
+  "Build a weekly listening routine"
+ ],
+ "assessment": {
+  "question_ids": [
+   "Q-L1-M05-003-01"
+  ],
+  "pass_mark_percent": 70
+ },
+ "audio_resource_placeholders": [],
+ "previous_lesson_id": "LSN-L1-M05-002",
+ "next_lesson_id": "LSN-L2-M06-001",
+ "content_basis": "pedagogy",
+ "source_references": [
+  {
+   "source_id": "SRC-PED-001",
+   "source_type": "pedagogical_design",
+   "locator": "Teaching method",
+   "verification_status": "requires_review",
+   "evidence": "pedagogy"
+  }
+ ],
+ "verification_status": "requires_review"
+}

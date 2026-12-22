@@ -2,6 +2,8 @@
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
+from app.api.routes.learning import router as learning_router
+
 app = FastAPI(
     title="Musickly API",
     description="Real-time Carnatic Music Learning Platform",
@@ -19,6 +21,8 @@ app.add_middleware(
     allow_methods=["*"],
     allow_headers=["*"],
 )
+
+app.include_router(learning_router)
 
 
 @app.get("/")

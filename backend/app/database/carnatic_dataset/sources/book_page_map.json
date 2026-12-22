@@ -1,0 +1,573 @@
+{
+ "source_id": "SRC-BOOK-001",
+ "note": "Verified by viewing every page image.",
+ "pages": [
+  {
+   "pdf_page": 1,
+   "printed_page": null,
+   "section": "Front matter",
+   "lesson": null,
+   "content": "Title page"
+  },
+  {
+   "pdf_page": 2,
+   "printed_page": null,
+   "section": "Front matter",
+   "lesson": null,
+   "content": "Copyright notice (August 2015) and printer"
+  },
+  {
+   "pdf_page": 3,
+   "printed_page": null,
+   "section": "Front matter",
+   "lesson": null,
+   "content": "Foreword, T. L. Venkatarama Iyer, 13 Dec 1953"
+  },
+  {
+   "pdf_page": 4,
+   "printed_page": null,
+   "section": "Front matter",
+   "lesson": null,
+   "content": "Appreciation, P. Sambamoorthy, University of Madras, 17 Dec 1953"
+  },
+  {
+   "pdf_page": 5,
+   "printed_page": null,
+   "section": "Front matter",
+   "lesson": null,
+   "content": "Appreciation, N. Natesan, Rasika Ranjani Sabha, 15 Dec 1953"
+  },
+  {
+   "pdf_page": 6,
+   "printed_page": null,
+   "section": "Front matter",
+   "lesson": null,
+   "content": "Appreciation, Alathur V. Venkatesa Iyer, 7 Dec 1952"
+  },
+  {
+   "pdf_page": 7,
+   "printed_page": null,
+   "section": "Front matter",
+   "lesson": null,
+   "content": "Preface by the author"
+  },
+  {
+   "pdf_page": 8,
+   "printed_page": null,
+   "section": "Melakartha Rāgās",
+   "lesson": null,
+   "content": "Names of the 72 melakartas"
+  },
+  {
+   "pdf_page": 9,
+   "printed_page": 1,
+   "section": "Lesson 1",
+   "lesson": 1,
+   "content": "Swarāvali (Sarali) Varisai 1-14"
+  },
+  {
+   "pdf_page": 10,
+   "printed_page": 2,
+   "section": "Lesson 1",
+   "lesson": 1,
+   "content": "Swarāvali (Sarali) Varisai 1-14"
+  },
+  {
+   "pdf_page": 11,
+   "printed_page": 3,
+   "section": "Lesson 1",
+   "lesson": 1,
+   "content": "Swarāvali (Sarali) Varisai 1-14"
+  },
+  {
+   "pdf_page": 12,
+   "printed_page": 4,
+   "section": "Lesson 1 / Lesson 2",
+   "lesson": 1,
+   "content": "Sarali in three kālas; Jantai 1-2"
+  },
+  {
+   "pdf_page": 13,
+   "printed_page": 5,
+   "section": "Lesson 2",
+   "lesson": 2,
+   "content": "Jantai Varisai 3-9; Jantai in three kālas"
+  },
+  {
+   "pdf_page": 14,
+   "printed_page": 6,
+   "section": "Lesson 2",
+   "lesson": 2,
+   "content": "Jantai Varisai 3-9; Jantai in three kālas"
+  },
+  {
+   "pdf_page": 15,
+   "printed_page": 7,
+   "section": "Lesson 2",
+   "lesson": 2,
+   "content": "Jantai Varisai 3-9; Jantai in three kālas"
+  },
+  {
+   "pdf_page": 16,
+   "printed_page": 8,
+   "section": "Lesson 2",
+   "lesson": 2,
+   "content": "Jantai Varisai 3-9; Jantai in three kālas"
+  },
+  {
+   "pdf_page": 17,
+   "printed_page": 9,
+   "section": "Lesson 3",
+   "lesson": 3,
+   "content": "Dhāttu Varisai 1-2"
+  },
+  {
+   "pdf_page": 18,
+   "printed_page": 10,
+   "section": "Lesson 3",
+   "lesson": 3,
+   "content": "Dhāttu Varisai 1-2"
+  },
+  {
+   "pdf_page": 19,
+   "printed_page": 11,
+   "section": "Lesson 4",
+   "lesson": 4,
+   "content": "Upper Sthāyi Varisai 1-5"
+  },
+  {
+   "pdf_page": 20,
+   "printed_page": 12,
+   "section": "Lesson 4",
+   "lesson": 4,
+   "content": "Upper Sthāyi Varisai 1-5"
+  },
+  {
+   "pdf_page": 21,
+   "printed_page": 13,
+   "section": "Lesson 5",
+   "lesson": 5,
+   "content": "Six angas; Saptha talas; jathis"
+  },
+  {
+   "pdf_page": 22,
+   "printed_page": 14,
+   "section": "Lesson 5 / Lesson 6",
+   "lesson": 5,
+   "content": "Jathis (cont.), akshara example; Dhruva alankaram"
+  },
+  {
+   "pdf_page": 23,
+   "printed_page": 15,
+   "section": "Lesson 6",
+   "lesson": 6,
+   "content": "Saptha Tala Alankaras"
+  },
+  {
+   "pdf_page": 24,
+   "printed_page": 16,
+   "section": "Lesson 6",
+   "lesson": 6,
+   "content": "Saptha Tala Alankaras"
+  },
+  {
+   "pdf_page": 25,
+   "printed_page": 17,
+   "section": "Lesson 6",
+   "lesson": 6,
+   "content": "Saptha Tala Alankaras"
+  },
+  {
+   "pdf_page": 26,
+   "printed_page": 18,
+   "section": "Lesson 6",
+   "lesson": 6,
+   "content": "Saptha Tala Alankaras"
+  },
+  {
+   "pdf_page": 27,
+   "printed_page": 19,
+   "section": "Lesson 6",
+   "lesson": 6,
+   "content": "Saptha Tala Alankaras"
+  },
+  {
+   "pdf_page": 28,
+   "printed_page": 20,
+   "section": "Lesson 7",
+   "lesson": 7,
+   "content": "Saptha swaras; Tamil and European names; 12 sthānas; 16 names; raga, ārōhanam, avarōhanam; diagram"
+  },
+  {
+   "pdf_page": 29,
+   "printed_page": 21,
+   "section": "Lesson 7",
+   "lesson": 7,
+   "content": "Saptha swaras; Tamil and European names; 12 sthānas; 16 names; raga, ārōhanam, avarōhanam; diagram"
+  },
+  {
+   "pdf_page": 30,
+   "printed_page": 22,
+   "section": "Lesson 7",
+   "lesson": 7,
+   "content": "Saptha swaras; Tamil and European names; 12 sthānas; 16 names; raga, ārōhanam, avarōhanam; diagram"
+  },
+  {
+   "pdf_page": 31,
+   "printed_page": 23,
+   "section": "Lesson 7 (cont.)",
+   "lesson": 7,
+   "content": "Sthāyis; common symbols; comma durations; pronunciation key"
+  },
+  {
+   "pdf_page": 32,
+   "printed_page": 24,
+   "section": "Lesson 8",
+   "lesson": 8,
+   "content": "Geethams 1-13"
+  },
+  {
+   "pdf_page": 33,
+   "printed_page": 25,
+   "section": "Lesson 8",
+   "lesson": 8,
+   "content": "Geethams 1-13"
+  },
+  {
+   "pdf_page": 34,
+   "printed_page": 26,
+   "section": "Lesson 8",
+   "lesson": 8,
+   "content": "Geethams 1-13"
+  },
+  {
+   "pdf_page": 35,
+   "printed_page": 27,
+   "section": "Lesson 8",
+   "lesson": 8,
+   "content": "Geethams 1-13"
+  },
+  {
+   "pdf_page": 36,
+   "printed_page": 28,
+   "section": "Lesson 8",
+   "lesson": 8,
+   "content": "Geethams 1-13"
+  },
+  {
+   "pdf_page": 37,
+   "printed_page": 29,
+   "section": "Lesson 8",
+   "lesson": 8,
+   "content": "Geethams 1-13"
+  },
+  {
+   "pdf_page": 38,
+   "printed_page": 30,
+   "section": "Lesson 8",
+   "lesson": 8,
+   "content": "Geethams 1-13"
+  },
+  {
+   "pdf_page": 39,
+   "printed_page": 31,
+   "section": "Lesson 8",
+   "lesson": 8,
+   "content": "Geethams 1-13"
+  },
+  {
+   "pdf_page": 40,
+   "printed_page": 32,
+   "section": "Lesson 8",
+   "lesson": 8,
+   "content": "Geethams 1-13"
+  },
+  {
+   "pdf_page": 41,
+   "printed_page": 33,
+   "section": "Lesson 8",
+   "lesson": 8,
+   "content": "Geethams 1-13"
+  },
+  {
+   "pdf_page": 42,
+   "printed_page": 34,
+   "section": "Lesson 8",
+   "lesson": 8,
+   "content": "Geethams 1-13"
+  },
+  {
+   "pdf_page": 43,
+   "printed_page": 35,
+   "section": "Lesson 8",
+   "lesson": 8,
+   "content": "Geethams 1-13"
+  },
+  {
+   "pdf_page": 44,
+   "printed_page": 36,
+   "section": "Lesson 8",
+   "lesson": 8,
+   "content": "Geethams 1-13"
+  },
+  {
+   "pdf_page": 45,
+   "printed_page": 37,
+   "section": "Lesson 8",
+   "lesson": 8,
+   "content": "Geethams 1-13"
+  },
+  {
+   "pdf_page": 46,
+   "printed_page": 38,
+   "section": "Lesson 8",
+   "lesson": 8,
+   "content": "Geethams 1-13"
+  },
+  {
+   "pdf_page": 47,
+   "printed_page": 39,
+   "section": "Lesson 8",
+   "lesson": 8,
+   "content": "Lakshana Geetham 'Sree Nātha Guruchē'"
+  },
+  {
+   "pdf_page": 48,
+   "printed_page": 40,
+   "section": "Lesson 8",
+   "lesson": 8,
+   "content": "Lakshana Geetham 'Sree Nātha Guruchē'"
+  },
+  {
+   "pdf_page": 49,
+   "printed_page": 41,
+   "section": "Lesson 8",
+   "lesson": 8,
+   "content": "Lakshana Geetham 'Sree Nātha Guruchē'"
+  },
+  {
+   "pdf_page": 49,
+   "printed_page": 41,
+   "section": "Lesson 9",
+   "lesson": 9,
+   "content": "Swarajathis 1-3"
+  },
+  {
+   "pdf_page": 50,
+   "printed_page": 42,
+   "section": "Lesson 9",
+   "lesson": 9,
+   "content": "Swarajathis 1-3"
+  },
+  {
+   "pdf_page": 51,
+   "printed_page": 43,
+   "section": "Lesson 9",
+   "lesson": 9,
+   "content": "Swarajathis 1-3"
+  },
+  {
+   "pdf_page": 52,
+   "printed_page": 44,
+   "section": "Lesson 9",
+   "lesson": 9,
+   "content": "Swarajathis 1-3"
+  },
+  {
+   "pdf_page": 53,
+   "printed_page": 45,
+   "section": "Lesson 9",
+   "lesson": 9,
+   "content": "Swarajathis 1-3"
+  },
+  {
+   "pdf_page": 54,
+   "printed_page": 46,
+   "section": "Lesson 9",
+   "lesson": 9,
+   "content": "Swarajathis 1-3"
+  },
+  {
+   "pdf_page": 55,
+   "printed_page": 47,
+   "section": "Lesson 9",
+   "lesson": 9,
+   "content": "Swarajathis 1-3"
+  },
+  {
+   "pdf_page": 56,
+   "printed_page": 48,
+   "section": "Lesson 10",
+   "lesson": 10,
+   "content": "Notes (nottuswaram) 1-5"
+  },
+  {
+   "pdf_page": 57,
+   "printed_page": 49,
+   "section": "Lesson 10",
+   "lesson": 10,
+   "content": "Notes (nottuswaram) 1-5"
+  },
+  {
+   "pdf_page": 58,
+   "printed_page": 50,
+   "section": "Lesson 10",
+   "lesson": 10,
+   "content": "Notes (nottuswaram) 1-5"
+  },
+  {
+   "pdf_page": 59,
+   "printed_page": 51,
+   "section": "Lesson 10",
+   "lesson": 10,
+   "content": "Notes (nottuswaram) 1-5"
+  },
+  {
+   "pdf_page": 60,
+   "printed_page": 52,
+   "section": "Lesson 11",
+   "lesson": 11,
+   "content": "Bruga Sādhaka Varisai 1-5"
+  },
+  {
+   "pdf_page": 61,
+   "printed_page": 53,
+   "section": "Lesson 11",
+   "lesson": 11,
+   "content": "Bruga Sādhaka Varisai 1-5"
+  },
+  {
+   "pdf_page": 62,
+   "printed_page": 54,
+   "section": "Lesson 11",
+   "lesson": 11,
+   "content": "Bruga Sādhaka Varisai 1-5"
+  },
+  {
+   "pdf_page": 63,
+   "printed_page": 55,
+   "section": "Lesson 11",
+   "lesson": 11,
+   "content": "Bruga Sādhaka Varisai 1-5"
+  },
+  {
+   "pdf_page": 64,
+   "printed_page": 56,
+   "section": "Meanings of Geethas",
+   "lesson": null,
+   "content": "Sahityam and English meaning of Geethams 1-13"
+  },
+  {
+   "pdf_page": 65,
+   "printed_page": 57,
+   "section": "Meanings of Geethas",
+   "lesson": null,
+   "content": "Sahityam and English meaning of Geethams 1-13"
+  },
+  {
+   "pdf_page": 66,
+   "printed_page": 58,
+   "section": "Meanings of Geethas",
+   "lesson": null,
+   "content": "Sahityam and English meaning of Geethams 1-13"
+  },
+  {
+   "pdf_page": 67,
+   "printed_page": 59,
+   "section": "Meanings of Geethas",
+   "lesson": null,
+   "content": "Sahityam and English meaning of Geethams 1-13"
+  },
+  {
+   "pdf_page": 68,
+   "printed_page": 60,
+   "section": "Meanings of Geethas",
+   "lesson": null,
+   "content": "Sahityam and English meaning of Geethams 1-13"
+  },
+  {
+   "pdf_page": 69,
+   "printed_page": 61,
+   "section": "Note",
+   "lesson": null,
+   "content": "On the Lakshana Geetham's register; Telugu sahityam of 'Anālēkara'; acknowledgement"
+  },
+  {
+   "pdf_page": 70,
+   "printed_page": 62,
+   "section": "35 Alankārās",
+   "lesson": null,
+   "content": "Alankaram in each of the 35 talas"
+  },
+  {
+   "pdf_page": 71,
+   "printed_page": 63,
+   "section": "35 Alankārās",
+   "lesson": null,
+   "content": "Alankaram in each of the 35 talas"
+  },
+  {
+   "pdf_page": 72,
+   "printed_page": 64,
+   "section": "35 Alankārās",
+   "lesson": null,
+   "content": "Alankaram in each of the 35 talas"
+  },
+  {
+   "pdf_page": 73,
+   "printed_page": 65,
+   "section": "35 Alankārās",
+   "lesson": null,
+   "content": "Alankaram in each of the 35 talas"
+  },
+  {
+   "pdf_page": 74,
+   "printed_page": 66,
+   "section": "35 Alankārās",
+   "lesson": null,
+   "content": "Alankaram in each of the 35 talas"
+  },
+  {
+   "pdf_page": 75,
+   "printed_page": 67,
+   "section": "35 Alankārās",
+   "lesson": null,
+   "content": "Alankaram in each of the 35 talas"
+  },
+  {
+   "pdf_page": 76,
+   "printed_page": 68,
+   "section": "35 Alankārās",
+   "lesson": null,
+   "content": "Alankaram in each of the 35 talas"
+  },
+  {
+   "pdf_page": 77,
+   "printed_page": 69,
+   "section": "35 Alankārās",
+   "lesson": null,
+   "content": "Alankaram in each of the 35 talas"
+  },
+  {
+   "pdf_page": 78,
+   "printed_page": 70,
+   "section": "35 Alankārās",
+   "lesson": null,
+   "content": "Alankaram in each of the 35 talas"
+  },
+  {
+   "pdf_page": 79,
+   "printed_page": 71,
+   "section": "35 Alankārās",
+   "lesson": null,
+   "content": "Alankaram in each of the 35 talas"
+  },
+  {
+   "pdf_page": 80,
+   "printed_page": null,
+   "section": "Carnatic Musical Instruments",
+   "lesson": null,
+   "content": "Drawings: Veena, Thambura, Harmonium, Flute, Nāgaswaram, Violin, Tavil, Mridangam"
+  }
+ ]
+}

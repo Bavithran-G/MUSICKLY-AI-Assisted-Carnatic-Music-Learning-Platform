@@ -1,0 +1,989 @@
+{
+ "encoding": "'^' marks tāra sthāyi. 'book' uses the book's 1/2 labels; 'modern' uses the 16-name labels.",
+ "ragas": [
+  {
+   "id": "RAGA-MAYAMALAVAGOWLA",
+   "name": "Māyāmālavagowla",
+   "type": "melakarta",
+   "parent_mela_id": "MELA-15",
+   "parent_mela_number": 15,
+   "parent_mela_name_book": "Māyāmālavagoula",
+   "arohanam": {
+    "book": "S R1 G2 M1 P D1 N2 S^",
+    "modern": "S R1 G3 M1 P D1 N3 S^",
+    "display_book": "S R1 G2 M1 P D1 N2 Ṡ",
+    "display_modern": "S R1 G3 M1 P D1 N3 Ṡ"
+   },
+   "avarohanam": {
+    "book": "S^ N2 D1 P M1 G2 R1 S",
+    "modern": "S^ N3 D1 P M1 G3 R1 S",
+    "display_book": "Ṡ N2 D1 P M1 G2 R1 S",
+    "display_modern": "Ṡ N3 D1 P M1 G3 R1 S"
+   },
+   "arohanam_printed_in_book": false,
+   "swara_letters_to_sthanas": {
+    "S": [
+     0
+    ],
+    "R": [
+     1
+    ],
+    "G": [
+     4
+    ],
+    "M": [
+     5
+    ],
+    "P": [
+     7
+    ],
+    "D": [
+     8
+    ],
+    "N": [
+     11
+    ]
+   },
+   "varjya": null,
+   "notes": "Book gives only 'Mēlam 15' (PDF p.9); scale taken from the book's melakarta list (p.8) and the mela's standard swaras. Used for all first lessons (varisai, alankaram) in the book.",
+   "variations": [],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      9,
+      8
+     ],
+     "printed_pages": [
+      1
+     ],
+     "locator": "Mela number in lesson header",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "id": "RAGA-MALAHARI",
+   "name": "Malahari",
+   "type": "janya",
+   "parent_mela_id": "MELA-15",
+   "parent_mela_number": 15,
+   "parent_mela_name_book": "Māyāmālavagoula",
+   "arohanam": {
+    "book": "S R1 M1 P D1 S^",
+    "modern": "S R1 M1 P D1 S^",
+    "display_book": "S R1 M1 P D1 Ṡ",
+    "display_modern": "S R1 M1 P D1 Ṡ"
+   },
+   "avarohanam": {
+    "book": "S^ D1 P M1 G2 R1 S",
+    "modern": "S^ D1 P M1 G3 R1 S",
+    "display_book": "Ṡ D1 P M1 G2 R1 S",
+    "display_modern": "Ṡ D1 P M1 G3 R1 S"
+   },
+   "arohanam_printed_in_book": true,
+   "swara_letters_to_sthanas": {
+    "S": [
+     0
+    ],
+    "R": [
+     1
+    ],
+    "M": [
+     5
+    ],
+    "P": [
+     7
+    ],
+    "D": [
+     8
+    ],
+    "G": [
+     4
+    ]
+   },
+   "varjya": "audava-shādava (5 swaras ascending, 6 descending)",
+   "notes": "First geetham raga; morning raga by tradition (EK).",
+   "variations": [],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      32
+     ],
+     "printed_pages": [
+      24
+     ],
+     "locator": "Raga header (ārōhanam/avarōhanam)",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": "Raga practice notes and variants",
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "id": "RAGA-SUDDHA-SAVERI",
+   "name": "Suddha Sāvēri",
+   "type": "janya",
+   "parent_mela_id": "MELA-29",
+   "parent_mela_number": 29,
+   "parent_mela_name_book": "Dheerasankarābaranam",
+   "arohanam": {
+    "book": "S R2 M1 P D2 S^",
+    "modern": "S R2 M1 P D2 S^",
+    "display_book": "S R2 M1 P D2 Ṡ",
+    "display_modern": "S R2 M1 P D2 Ṡ"
+   },
+   "avarohanam": {
+    "book": "S^ D2 P M1 R2 S",
+    "modern": "S^ D2 P M1 R2 S",
+    "display_book": "Ṡ D2 P M1 R2 S",
+    "display_modern": "Ṡ D2 P M1 R2 S"
+   },
+   "arohanam_printed_in_book": true,
+   "swara_letters_to_sthanas": {
+    "S": [
+     0
+    ],
+    "R": [
+     2
+    ],
+    "M": [
+     5
+    ],
+    "P": [
+     7
+    ],
+    "D": [
+     9
+    ]
+   },
+   "varjya": "audava (5 swaras both ways)",
+   "notes": "Avarohanam first symbol printed unclearly (reads like Ṙ); recorded as Ṡ. See unresolved items.",
+   "variations": [],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      36
+     ],
+     "printed_pages": [
+      28
+     ],
+     "locator": "Raga header (ārōhanam/avarōhanam)",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "id": "RAGA-MOHANA",
+   "name": "Mōhana",
+   "type": "janya",
+   "parent_mela_id": "MELA-28",
+   "parent_mela_number": 28,
+   "parent_mela_name_book": "Harikāmbōji",
+   "arohanam": {
+    "book": "S R2 G2 P D2 S^",
+    "modern": "S R2 G3 P D2 S^",
+    "display_book": "S R2 G2 P D2 Ṡ",
+    "display_modern": "S R2 G3 P D2 Ṡ"
+   },
+   "avarohanam": {
+    "book": "S^ D2 P G2 R2 S",
+    "modern": "S^ D2 P G3 R2 S",
+    "display_book": "Ṡ D2 P G2 R2 S",
+    "display_modern": "Ṡ D2 P G3 R2 S"
+   },
+   "arohanam_printed_in_book": true,
+   "swara_letters_to_sthanas": {
+    "S": [
+     0
+    ],
+    "R": [
+     2
+    ],
+    "G": [
+     4
+    ],
+    "P": [
+     7
+    ],
+    "D": [
+     9
+    ]
+   },
+   "varjya": "audava (5 swaras both ways)",
+   "notes": null,
+   "variations": [
+    "Assigned to mela 28 in the book; some texts assign it to other melas because it omits Ma and Ni."
+   ],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      37
+     ],
+     "printed_pages": [
+      29
+     ],
+     "locator": "Raga header (ārōhanam/avarōhanam)",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": "Raga practice notes and variants",
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "id": "RAGA-KALYANI",
+   "name": "Kalyāni",
+   "type": "melakarta",
+   "parent_mela_id": "MELA-65",
+   "parent_mela_number": 65,
+   "parent_mela_name_book": "Mēchakalyāni",
+   "arohanam": {
+    "book": "S R2 G2 M2 P D2 N2 S^",
+    "modern": "S R2 G3 M2 P D2 N3 S^",
+    "display_book": "S R2 G2 M2 P D2 N2 Ṡ",
+    "display_modern": "S R2 G3 M2 P D2 N3 Ṡ"
+   },
+   "avarohanam": {
+    "book": "S^ N2 D2 P M2 G2 R2 S",
+    "modern": "S^ N3 D2 P M2 G3 R2 S",
+    "display_book": "Ṡ N2 D2 P M2 G2 R2 S",
+    "display_modern": "Ṡ N3 D2 P M2 G3 R2 S"
+   },
+   "arohanam_printed_in_book": true,
+   "swara_letters_to_sthanas": {
+    "S": [
+     0
+    ],
+    "R": [
+     2
+    ],
+    "G": [
+     4
+    ],
+    "M": [
+     6
+    ],
+    "P": [
+     7
+    ],
+    "D": [
+     9
+    ],
+    "N": [
+     11
+    ]
+   },
+   "varjya": null,
+   "notes": "The book uses the popular name Kalyāni for mela 65 (listed as Mēchakalyāni on PDF p.8).",
+   "variations": [],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      38
+     ],
+     "printed_pages": [
+      30
+     ],
+     "locator": "Raga header (ārōhanam/avarōhanam)",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "id": "RAGA-SAVERI",
+   "name": "Sāvēri",
+   "type": "janya",
+   "parent_mela_id": "MELA-15",
+   "parent_mela_number": 15,
+   "parent_mela_name_book": "Māyāmālavagoula",
+   "arohanam": {
+    "book": "S R1 M1 P D1 S^",
+    "modern": "S R1 M1 P D1 S^",
+    "display_book": "S R1 M1 P D1 Ṡ",
+    "display_modern": "S R1 M1 P D1 Ṡ"
+   },
+   "avarohanam": {
+    "book": "S^ N2 D1 P M1 G2 R1 S",
+    "modern": "S^ N3 D1 P M1 G3 R1 S",
+    "display_book": "Ṡ N2 D1 P M1 G2 R1 S",
+    "display_modern": "Ṡ N3 D1 P M1 G3 R1 S"
+   },
+   "arohanam_printed_in_book": true,
+   "swara_letters_to_sthanas": {
+    "S": [
+     0
+    ],
+    "R": [
+     1
+    ],
+    "M": [
+     5
+    ],
+    "P": [
+     7
+    ],
+    "D": [
+     8
+    ],
+    "N": [
+     11
+    ],
+    "G": [
+     4
+    ]
+   },
+   "varjya": "audava-shādava",
+   "notes": "Allied to Malahari in ārōhanam.",
+   "variations": [],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      39
+     ],
+     "printed_pages": [
+      31
+     ],
+     "locator": "Raga header (ārōhanam/avarōhanam)",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "id": "RAGA-KAMBOJI",
+   "name": "Kāmbōji",
+   "type": "janya",
+   "parent_mela_id": "MELA-28",
+   "parent_mela_number": 28,
+   "parent_mela_name_book": "Harikāmbōji",
+   "arohanam": {
+    "book": "S R2 G2 M1 P D2 S^",
+    "modern": "S R2 G3 M1 P D2 S^",
+    "display_book": "S R2 G2 M1 P D2 Ṡ",
+    "display_modern": "S R2 G3 M1 P D2 Ṡ"
+   },
+   "avarohanam": {
+    "book": "S^ N1 D2 P M1 G2 R2 S",
+    "modern": "S^ N2 D2 P M1 G3 R2 S",
+    "display_book": "Ṡ N1 D2 P M1 G2 R2 S",
+    "display_modern": "Ṡ N2 D2 P M1 G3 R2 S"
+   },
+   "arohanam_printed_in_book": true,
+   "swara_letters_to_sthanas": {
+    "S": [
+     0
+    ],
+    "R": [
+     2
+    ],
+    "G": [
+     4
+    ],
+    "M": [
+     5
+    ],
+    "P": [
+     7
+    ],
+    "D": [
+     9
+    ],
+    "N": [
+     10
+    ]
+   },
+   "varjya": "shādava-sampoorna",
+   "notes": "Uses N1 (book) = Kaisiki Nishādam in descent; practice also uses Kākali Ni as an anya swara (EK).",
+   "variations": [],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      40
+     ],
+     "printed_pages": [
+      32
+     ],
+     "locator": "Raga header (ārōhanam/avarōhanam)",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": "Raga practice notes and variants",
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "id": "RAGA-ARABHI",
+   "name": "Ārabhi",
+   "type": "janya",
+   "parent_mela_id": "MELA-29",
+   "parent_mela_number": 29,
+   "parent_mela_name_book": "Dheerasankarābaranam",
+   "arohanam": {
+    "book": "S R2 M1 P D2 S^",
+    "modern": "S R2 M1 P D2 S^",
+    "display_book": "S R2 M1 P D2 Ṡ",
+    "display_modern": "S R2 M1 P D2 Ṡ"
+   },
+   "avarohanam": {
+    "book": "S^ N2 D2 P M1 G2 R2 S",
+    "modern": "S^ N3 D2 P M1 G3 R2 S",
+    "display_book": "Ṡ N2 D2 P M1 G2 R2 S",
+    "display_modern": "Ṡ N3 D2 P M1 G3 R2 S"
+   },
+   "arohanam_printed_in_book": true,
+   "swara_letters_to_sthanas": {
+    "S": [
+     0
+    ],
+    "R": [
+     2
+    ],
+    "M": [
+     5
+    ],
+    "P": [
+     7
+    ],
+    "D": [
+     9
+    ],
+    "N": [
+     11
+    ],
+    "G": [
+     4
+    ]
+   },
+   "varjya": "audava-sampoorna",
+   "notes": null,
+   "variations": [],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      41
+     ],
+     "printed_pages": [
+      33
+     ],
+     "locator": "Raga header (ārōhanam/avarōhanam)",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "id": "RAGA-ANANDA-BHAIRAVI",
+   "name": "Ānanda Bhairavi",
+   "type": "janya",
+   "parent_mela_id": "MELA-20",
+   "parent_mela_number": 20,
+   "parent_mela_name_book": "Natabhairavi",
+   "arohanam": {
+    "book": "S G1 R2 G1 M1 P D2 P S^",
+    "modern": "S G2 R2 G2 M1 P D2 P S^",
+    "display_book": "S G1 R2 G1 M1 P D2 P Ṡ",
+    "display_modern": "S G2 R2 G2 M1 P D2 P Ṡ"
+   },
+   "avarohanam": {
+    "book": "S^ N1 D2 P M1 G1 R2 S",
+    "modern": "S^ N2 D2 P M1 G2 R2 S",
+    "display_book": "Ṡ N1 D2 P M1 G1 R2 S",
+    "display_modern": "Ṡ N2 D2 P M1 G2 R2 S"
+   },
+   "arohanam_printed_in_book": true,
+   "swara_letters_to_sthanas": {
+    "S": [
+     0
+    ],
+    "G": [
+     3
+    ],
+    "R": [
+     2
+    ],
+    "M": [
+     5
+    ],
+    "P": [
+     7
+    ],
+    "D": [
+     9
+    ],
+    "N": [
+     10
+    ]
+   },
+   "varjya": "vakra (ārōhanam), bhāshānga in practice",
+   "notes": "Practice adds Chatusruti D2 in some phrases and outside swaras (EK); book prints only the scale.",
+   "variations": [],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      42,
+      54
+     ],
+     "printed_pages": [
+      34,
+      46
+     ],
+     "locator": "Raga header (ārōhanam/avarōhanam)",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": "Raga practice notes and variants",
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "id": "RAGA-SHREE",
+   "name": "Shree",
+   "type": "janya",
+   "parent_mela_id": "MELA-22",
+   "parent_mela_number": 22,
+   "parent_mela_name_book": "Kharaharapriya",
+   "arohanam": {
+    "book": "S R2 M1 P N1 S^",
+    "modern": "S R2 M1 P N2 S^",
+    "display_book": "S R2 M1 P N1 Ṡ",
+    "display_modern": "S R2 M1 P N2 Ṡ"
+   },
+   "avarohanam": {
+    "book": "S^ N1 P M1 R2 G1 R2 S",
+    "modern": "S^ N2 P M1 R2 G2 R2 S",
+    "display_book": "Ṡ N1 P M1 R2 G1 R2 S",
+    "display_modern": "Ṡ N2 P M1 R2 G2 R2 S"
+   },
+   "arohanam_printed_in_book": true,
+   "swara_letters_to_sthanas": {
+    "S": [
+     0
+    ],
+    "R": [
+     2
+    ],
+    "M": [
+     5
+    ],
+    "P": [
+     7
+    ],
+    "N": [
+     10
+    ],
+    "G": [
+     3
+    ]
+   },
+   "varjya": "audava ārōhanam, vakra avarōhanam",
+   "notes": null,
+   "variations": [
+    "Book: Ṡ N P M R G R S. Some sources include Dha: Ṡ N P D N P M R G R S."
+   ],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      44
+     ],
+     "printed_pages": [
+      36
+     ],
+     "locator": "Raga header (ārōhanam/avarōhanam)",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": "Raga practice notes and variants",
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "id": "RAGA-BHAIRAVI",
+   "name": "Bhairavi",
+   "type": "janya",
+   "parent_mela_id": "MELA-20",
+   "parent_mela_number": 20,
+   "parent_mela_name_book": "Natabhairavi",
+   "arohanam": {
+    "book": "S G1 R2 G1 M1 P D2 N1 S^",
+    "modern": "S G2 R2 G2 M1 P D2 N2 S^",
+    "display_book": "S G1 R2 G1 M1 P D2 N1 Ṡ",
+    "display_modern": "S G2 R2 G2 M1 P D2 N2 Ṡ"
+   },
+   "avarohanam": {
+    "book": "S^ N1 D1 P M1 G1 R2 S",
+    "modern": "S^ N2 D1 P M1 G2 R2 S",
+    "display_book": "Ṡ N1 D1 P M1 G1 R2 S",
+    "display_modern": "Ṡ N2 D1 P M1 G2 R2 S"
+   },
+   "arohanam_printed_in_book": true,
+   "swara_letters_to_sthanas": {
+    "S": [
+     0
+    ],
+    "G": [
+     3
+    ],
+    "R": [
+     2
+    ],
+    "M": [
+     5
+    ],
+    "P": [
+     7
+    ],
+    "D": [
+     8,
+     9
+    ],
+    "N": [
+     10
+    ]
+   },
+   "varjya": null,
+   "notes": "Uses D2 in ārōhanam and D1 in avarōhanam (book header); notation letter D is ambiguous without context.",
+   "variations": [],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      46
+     ],
+     "printed_pages": [
+      38
+     ],
+     "locator": "Raga header (ārōhanam/avarōhanam)",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "id": "RAGA-HARI-KEDARAGOWLA",
+   "name": "Hari Kēdāragowla",
+   "type": "janya",
+   "parent_mela_id": "MELA-28",
+   "parent_mela_number": 28,
+   "parent_mela_name_book": "Harikāmbōji",
+   "arohanam": {
+    "book": "S R2 M1 P N1 S^",
+    "modern": "S R2 M1 P N2 S^",
+    "display_book": "S R2 M1 P N1 Ṡ",
+    "display_modern": "S R2 M1 P N2 Ṡ"
+   },
+   "avarohanam": {
+    "book": "S^ N1 D2 P M1 G2 R2 S",
+    "modern": "S^ N2 D2 P M1 G3 R2 S",
+    "display_book": "Ṡ N1 D2 P M1 G2 R2 S",
+    "display_modern": "Ṡ N2 D2 P M1 G3 R2 S"
+   },
+   "arohanam_printed_in_book": true,
+   "swara_letters_to_sthanas": {
+    "S": [
+     0
+    ],
+    "R": [
+     2
+    ],
+    "M": [
+     5
+    ],
+    "P": [
+     7
+    ],
+    "N": [
+     10
+    ],
+    "D": [
+     9
+    ],
+    "G": [
+     4
+    ]
+   },
+   "varjya": "audava-sampoorna",
+   "notes": null,
+   "variations": [],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      47
+     ],
+     "printed_pages": [
+      39
+     ],
+     "locator": "Raga header (ārōhanam/avarōhanam)",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "id": "RAGA-BILAHARI",
+   "name": "Bilahari",
+   "type": "janya",
+   "parent_mela_id": "MELA-29",
+   "parent_mela_number": 29,
+   "parent_mela_name_book": "Dheerasankarābaranam",
+   "arohanam": {
+    "book": "S R2 G2 P D2 S^",
+    "modern": "S R2 G3 P D2 S^",
+    "display_book": "S R2 G2 P D2 Ṡ",
+    "display_modern": "S R2 G3 P D2 Ṡ"
+   },
+   "avarohanam": {
+    "book": "S^ N2 D2 P M1 G2 R2 S",
+    "modern": "S^ N3 D2 P M1 G3 R2 S",
+    "display_book": "Ṡ N2 D2 P M1 G2 R2 S",
+    "display_modern": "Ṡ N3 D2 P M1 G3 R2 S"
+   },
+   "arohanam_printed_in_book": true,
+   "swara_letters_to_sthanas": {
+    "S": [
+     0
+    ],
+    "R": [
+     2
+    ],
+    "G": [
+     4
+    ],
+    "P": [
+     7
+    ],
+    "D": [
+     9
+    ],
+    "N": [
+     11
+    ],
+    "M": [
+     5
+    ]
+   },
+   "varjya": "audava-sampoorna",
+   "notes": "Practice also uses Kaisiki Ni as an anya swara (EK).",
+   "variations": [],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      49
+     ],
+     "printed_pages": [
+      41
+     ],
+     "locator": "Raga header (ārōhanam/avarōhanam)",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": "Raga practice notes and variants",
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "id": "RAGA-KAMAS",
+   "name": "Kāmās",
+   "type": "janya",
+   "parent_mela_id": "MELA-28",
+   "parent_mela_number": 28,
+   "parent_mela_name_book": "Harikāmbōji",
+   "arohanam": {
+    "book": "S M1 G2 M1 P D2 N1 S^",
+    "modern": "S M1 G3 M1 P D2 N2 S^",
+    "display_book": "S M1 G2 M1 P D2 N1 Ṡ",
+    "display_modern": "S M1 G3 M1 P D2 N2 Ṡ"
+   },
+   "avarohanam": {
+    "book": "S^ N1 D2 P M1 G2 R2 S",
+    "modern": "S^ N2 D2 P M1 G3 R2 S",
+    "display_book": "Ṡ N1 D2 P M1 G2 R2 S",
+    "display_modern": "Ṡ N2 D2 P M1 G3 R2 S"
+   },
+   "arohanam_printed_in_book": true,
+   "swara_letters_to_sthanas": {
+    "S": [
+     0
+    ],
+    "M": [
+     5
+    ],
+    "G": [
+     4
+    ],
+    "P": [
+     7
+    ],
+    "D": [
+     9
+    ],
+    "N": [
+     10
+    ],
+    "R": [
+     2
+    ]
+   },
+   "varjya": "vakra ārōhanam",
+   "notes": "Practice uses Kākali Ni as an anya swara in some phrases (EK).",
+   "variations": [],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      51
+     ],
+     "printed_pages": [
+      43
+     ],
+     "locator": "Raga header (ārōhanam/avarōhanam)",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-EK-001",
+     "source_type": "established_knowledge",
+     "locator": "Raga practice notes and variants",
+     "verification_status": "requires_review",
+     "evidence": "established_knowledge"
+    }
+   ],
+   "verification_status": "partially_verified"
+  },
+  {
+   "id": "RAGA-SANKARABHARANAM",
+   "name": "Sankarābharanam (Dheerasankarābharanam)",
+   "type": "melakarta",
+   "parent_mela_id": "MELA-29",
+   "parent_mela_number": 29,
+   "parent_mela_name_book": "Dheerasankarābaranam",
+   "arohanam": {
+    "book": "S R2 G2 M1 P D2 N2 S^",
+    "modern": "S R2 G3 M1 P D2 N3 S^",
+    "display_book": "S R2 G2 M1 P D2 N2 Ṡ",
+    "display_modern": "S R2 G3 M1 P D2 N3 Ṡ"
+   },
+   "avarohanam": {
+    "book": "S^ N2 D2 P M1 G2 R2 S",
+    "modern": "S^ N3 D2 P M1 G3 R2 S",
+    "display_book": "Ṡ N2 D2 P M1 G2 R2 S",
+    "display_modern": "Ṡ N3 D2 P M1 G3 R2 S"
+   },
+   "arohanam_printed_in_book": true,
+   "swara_letters_to_sthanas": {
+    "S": [
+     0
+    ],
+    "R": [
+     2
+    ],
+    "G": [
+     4
+    ],
+    "M": [
+     5
+    ],
+    "P": [
+     7
+    ],
+    "D": [
+     9
+    ],
+    "N": [
+     11
+    ]
+   },
+   "varjya": null,
+   "notes": "Book calls it Sankarābharanam; listed as Dheerasankarābaranam (mela 29) on PDF p.8.",
+   "variations": [],
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      56
+     ],
+     "printed_pages": [
+      48
+     ],
+     "locator": "Raga header (ārōhanam/avarōhanam)",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  }
+ ]
+}

@@ -1,0 +1,163 @@
+{
+ "lesson_id": "LSN-L3-M13-003",
+ "title": "Swarajathi 2: Sāmbasivāyanavē (Kāmās)",
+ "level": 3,
+ "level_key": "intermediate",
+ "level_name": "Intermediate",
+ "module_id": "M13",
+ "module_title": "Swarajathis, jathiswaram and notes",
+ "sequence_number": 74,
+ "sequence_in_module": 3,
+ "learning_objectives": [
+  "Sing Swarajathi 2 with all sections",
+  "Return correctly to the pallavi"
+ ],
+ "prerequisites": [
+  "LSN-L3-M13-002"
+ ],
+ "estimated_duration_minutes": 50,
+ "concepts": [
+  {
+   "concept_id": "CON-GATI",
+   "term": "Gati (nadai)",
+   "definition": "The subdivision of each beat: tisra (3), chatusra (4), khanda (5), misra (7) or sankeerna (9) units per beat."
+  }
+ ],
+ "concepts_reviewed": [],
+ "theory": [],
+ "practical_exercises": [
+  {
+   "exercise_id": "EX-L3-M13-003-01",
+   "lesson_id": "LSN-L3-M13-003",
+   "title": "Swarajathi 2",
+   "exercise_type": "singing_practice",
+   "difficulty": "hard",
+   "instructions": [
+    "Switch on a tambura or shruti app at your chosen Sa.",
+    "Each akshara holds a group of swaras; keep Ādi tala steady.",
+    "Learn the pallavi first, then one charanam at a time, singing swaras then sahityam.",
+    "After each charanam return to the pallavi as marked."
+   ],
+   "composition_ids": [
+    "COMP-SWARAJATHI-02"
+   ],
+   "expected_outcome": "Full swarajathi with tala.",
+   "answer": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      51,
+      54
+     ],
+     "printed_pages": [
+      43,
+      46
+     ],
+     "locator": "Swarajathi 2",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "audio_resource_placeholder": {
+    "placeholder_id": "AUD-L3-M13-003-01",
+    "description": "Swarajathi 2 (Kāmās)",
+    "status": "not_available",
+    "required_for": "EX-L3-M13-003-01"
+   },
+   "verification_status": "partially_verified"
+  }
+ ],
+ "composition_ids": [
+  "COMP-SWARAJATHI-02"
+ ],
+ "common_mistakes": [
+  "Learning sahityam before the swaras are secure.",
+  "Dropping held syllables marked '-' (each still takes its akshara).",
+  "Forgetting to return to the opening line at a bracketed marker.",
+  "Rushing groups of 3-5 swaras inside one akshara; keep the tala steady and fit the group to it."
+ ],
+ "revision_points": [
+  "Sambasivayanave: Kāmās, ārōhanam S M1 G2 M1 P D2 N1 Ṡ / avarōhanam Ṡ N1 D2 P M1 G2 R2 S (book labels; modern: S M1 G3 M1 P D2 N2 Ṡ / Ṡ N2 D2 P M1 G3 R2 S).",
+  "Tala: Ādi = 8 aksharas per āvartanam.",
+  "Return marker(s) printed: (Śām) = go back to the line beginning with that syllable.",
+  "Charanam-5 sahityam contains 'chinnikrishnu' (PDF p.54), read as the mudra of Chinnikrishna Dasar. Requires external confirmation."
+ ],
+ "assessment": {
+  "question_ids": [
+   "Q-L3-M13-003-01",
+   "Q-L3-M13-003-02",
+   "Q-L3-M13-003-03",
+   "Q-L3-M13-003-04",
+   "Q-L3-M13-003-05",
+   "Q-L3-M13-003-06"
+  ],
+  "pass_mark_percent": 70
+ },
+ "audio_resource_placeholders": [
+  {
+   "placeholder_id": "AUD-L3-M13-003-01",
+   "description": "Swarajathi 2 (Kāmās)",
+   "status": "not_available",
+   "required_for": "EX-L3-M13-003-01"
+  }
+ ],
+ "previous_lesson_id": "LSN-L3-M13-002",
+ "next_lesson_id": "LSN-L3-M13-004",
+ "content_basis": "book",
+ "source_references": [
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    51,
+    54
+   ],
+   "printed_pages": [
+    43,
+    46
+   ],
+   "locator": "Swarajathi 2",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    58,
+    59,
+    53
+   ],
+   "printed_pages": [
+    50,
+    51,
+    45
+   ],
+   "locator": "Thisragathi, Kanda Gathi headings",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    51,
+    52,
+    53,
+    54
+   ],
+   "printed_pages": [
+    43,
+    44,
+    45,
+    46
+   ],
+   "locator": "Sambasivayanave",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  }
+ ],
+ "verification_status": "partially_verified"
+}

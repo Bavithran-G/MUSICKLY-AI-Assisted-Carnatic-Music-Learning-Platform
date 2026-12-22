@@ -1,0 +1,120 @@
+{
+ "lesson_id": "LSN-L4-M17-002",
+ "title": "Ālāpana basics",
+ "level": 4,
+ "level_key": "upper_intermediate",
+ "level_name": "Upper Intermediate",
+ "module_id": "M17",
+ "module_title": "Manodharma foundations",
+ "sequence_number": 95,
+ "sequence_in_module": 2,
+ "learning_objectives": [
+  "Sing a short ālāpana in Mōhana"
+ ],
+ "prerequisites": [
+  "LSN-L4-M17-001"
+ ],
+ "estimated_duration_minutes": 30,
+ "concepts": [
+  {
+   "concept_id": "CON-ALAPANA",
+   "term": "Ālāpana",
+   "definition": "Unmetred improvisation that unfolds a raga, sung on vowels and syllables without tala."
+  }
+ ],
+ "concepts_reviewed": [],
+ "theory": [],
+ "practical_exercises": [
+  {
+   "exercise_id": "EX-L4-M17-002-01",
+   "lesson_id": "LSN-L4-M17-002",
+   "title": "Mōhana ālāpana",
+   "exercise_type": "improvisation",
+   "difficulty": "hard",
+   "instructions": [
+    "Switch on a tambura or shruti app at your chosen Sa.",
+    "Use only S R2 G3 P D2 (modern labels).",
+    "Sing short phrases around Ga and Pa, then rise to Ṡ and return.",
+    "Keep phrases within those found in Geetham 6."
+   ],
+   "composition_ids": [
+    "COMP-GEETHAM-06"
+   ],
+   "expected_outcome": "A 1-2 minute ālāpana.",
+   "answer": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      37,
+      38
+     ],
+     "printed_pages": [
+      29,
+      30
+     ],
+     "locator": "Geetham 6",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Teaching method",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    }
+   ],
+   "verification_status": "partially_verified"
+  }
+ ],
+ "composition_ids": [],
+ "common_mistakes": [],
+ "revision_points": [
+  "Unmetred improvisation that unfolds a raga, sung on vowels and syllables without tala."
+ ],
+ "assessment": {
+  "question_ids": [
+   "Q-L4-M17-002-01",
+   "Q-L4-M17-002-02"
+  ],
+  "pass_mark_percent": 70
+ },
+ "audio_resource_placeholders": [],
+ "previous_lesson_id": "LSN-L4-M17-001",
+ "next_lesson_id": "LSN-L4-M17-003",
+ "content_basis": "external",
+ "source_references": [
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    37,
+    38
+   ],
+   "printed_pages": [
+    29,
+    30
+   ],
+   "locator": "Geetham 6",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-PED-001",
+   "source_type": "pedagogical_design",
+   "locator": "Teaching method",
+   "verification_status": "requires_review",
+   "evidence": "pedagogy"
+  },
+  {
+   "source_id": "SRC-EK-001",
+   "source_type": "established_knowledge",
+   "locator": null,
+   "verification_status": "requires_review",
+   "evidence": "established_knowledge"
+  }
+ ],
+ "verification_status": "requires_review"
+}

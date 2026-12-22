@@ -1,0 +1,97 @@
+{
+ "lesson_id": "LSN-L3-M11-003",
+ "title": "Janaka and janya ragas",
+ "level": 3,
+ "level_key": "intermediate",
+ "level_name": "Intermediate",
+ "module_id": "M11",
+ "module_title": "Ragas and the melakarta system",
+ "sequence_number": 52,
+ "sequence_in_module": 3,
+ "learning_objectives": [
+  "Distinguish parent and derived ragas"
+ ],
+ "prerequisites": [
+  "LSN-L3-M11-002"
+ ],
+ "estimated_duration_minutes": 20,
+ "concepts": [
+  {
+   "concept_id": "CON-JANAKA-JANYA",
+   "term": "Janaka and janya ragas",
+   "definition": "Janaka = parent (melakarta) raga; janya = raga derived from a parent, usually by omitting or reordering swaras."
+  }
+ ],
+ "concepts_reviewed": [],
+ "theory": [],
+ "practical_exercises": [
+  {
+   "exercise_id": "EX-L3-M11-003-01",
+   "lesson_id": "LSN-L3-M11-003",
+   "title": "Explain it back",
+   "exercise_type": "conceptual",
+   "difficulty": "easy",
+   "instructions": [
+    "In 3-4 sentences, explain Janaka and janya ragas to a friend who has never learnt music.",
+    "Give one example from the book or this lesson."
+   ],
+   "composition_ids": [],
+   "expected_outcome": "A correct plain-language explanation with an example.",
+   "answer": null,
+   "source_references": [
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Review exercise",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    }
+   ],
+   "verification_status": "requires_review"
+  }
+ ],
+ "composition_ids": [],
+ "common_mistakes": [],
+ "revision_points": [
+  "Janaka = parent (melakarta) raga; janya = raga derived from a parent, usually by omitting or reordering swaras."
+ ],
+ "assessment": {
+  "question_ids": [
+   "Q-L3-M11-003-01",
+   "Q-L3-M11-003-02",
+   "Q-L3-M11-003-03",
+   "Q-L3-M11-003-04",
+   "Q-L3-M11-003-05"
+  ],
+  "pass_mark_percent": 70
+ },
+ "audio_resource_placeholders": [],
+ "previous_lesson_id": "LSN-L3-M11-002",
+ "next_lesson_id": "LSN-L3-M11-004",
+ "content_basis": "book",
+ "source_references": [
+  {
+   "source_id": "SRC-PED-001",
+   "source_type": "pedagogical_design",
+   "locator": "Review exercise",
+   "verification_status": "requires_review",
+   "evidence": "pedagogy"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    32,
+    38
+   ],
+   "printed_pages": [
+    24,
+    30
+   ],
+   "locator": "Geetham headers",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  }
+ ],
+ "verification_status": "partially_verified"
+}

@@ -1,0 +1,97 @@
+# Lesson 9 Swarajathis. Adi tala. Each token = one akshara holding 4 swara slots (5 in Khanda gathi). Sahitya subslots joined with _.
+# Two printed rows = one avartanam (laghu row, then drutam|drutam row). '-' inside a token is the book's split mark, not a slot.
+
+@piece SWARAJATHI-01 pdf=49-51 raga=BILAHARI tala=ADI kind=swarajathi title="Rara Venugopabala" nadai=4
+@sec Pallavi
+S,,R G,P, D,S', N,D, | P,DP MGRS | RSN.D. S,,, ||
+> Rā_-_-_ra vē_-_nu_- gō_-_pa_- pā_-_lā_- | Rā_-_ji_tha sath_-_gu_na | ja_ya_shee_- lā_-_-_- ||
+S,,R G,P, M,,G P,D, | R',,S' N,D, | P,,M G,R, ||
+> Sā_-_-_ra sā_-_kshā_- nē_-_-_ra mē_-_mi_- | Mā_-_-_ru bā_-_da_- | kō_-_-_rva lē_-_rā_- ||
+@ret Rā
+@sec Charanam-1
+S,,R G,G, G,,, ,,RG | P,,P P,P, | P,,, ,,DP ||
+> Nan_-_-_da gō_-_pā_- lā_-_-_- -_-_nē_- | nen_-_-_du pō_-_jā_- | lā_-_-_- -_-_nee_- ||
+S',,S' S',S', G'R'S'N NDP, | PDPM GRR, | GPMG RSRG ||
+> vin_-_-_du rā_-_rā_- sa_tha_ma_la ma_di_lō_- | Mu_da_ma_la ra_ka_nā_- | ke_thu_ru_ga ga_thi_ya_ra ||
+@ret Rā
+@sec Charanam-2
+PPP, RRR, GPMG G,,, | GPMG MGRS | RGRS S,,, ||
+> Pa_lu_mā_- ru_nu_gā_- ra_va_mu_na nin_-_-_- | Pi_la_chi_na pa_lu_ka_vu | na_lu_ka_gu rā_-_-_- ||
+RSN.D. S,,, MGRG P,,, | DPDR' S',,, | R'S'ND PMGR ||
+> Ka_ri_va_ra dā_-_-_- ma_ri_mā_ri nā_-_-_- | ya_da_ra_mu krō_-_-_- | la_ra_ka_ni ka_ra_mu_ga ||
+@ret Rā
+@sec Charanam-3
+P,,, MGRG D,,, MGRG | P,,, MGRG | P,P, P,,, ||
+> Rā_-_-_- na_ga_dha_ra rā_-_-_- Mu_ra_ha_ra | rā_-_-_- bha_va_ha_ra | rā_-_vē_- rā_-_-_- ||
+G',,, R'S'ND R',,, R'S'ND | S',,, R'S'ND | S',S', S',,, ||
+> ee_-_-_- ma_gu_va_nu ee_-_-_- la_la_la_nu | ee_-_-_- so_ga_si_ni | chē_-_kō_- rā_-_-_- ||
+G',R'S' R',R', R',,, R',S'N | D,D, D,,, | P,MG G,G, ||
+> kō_-_ri_ka lim_-_bon_- dā_-_-_- den_-_da_mu | nee_-_yā_- nā_-_-_- | jē_-_ra_nu nin_-_jen_- ||
+G,,, SRGD P,,, R'S'R'G' | S',,, G'R'S'N | DPMG RSRG ||
+> thā_-_-_- ma_ru_va_gu rā_-_-_- ka_ra_mu_la | chō_-_-_- ma_ri_ma_ri | ni_nu_cha_ra na_ne_da_ra ||
+@ret Rā
+
+@piece SWARAJATHI-02 pdf=51-54 raga=KAMAS tala=ADI kind=swarajathi title="Sambasivayanave" nadai=4
+@sec Pallavi
+S',,, S',N, D,P, ,MG, | M,,, ,,G, | M,P, D,N, ||
+> Śā_-_-_- -_-_mba_- śi_-_vā_- -_ya_na_- | vē_-_-_- -_-_ra_- | ji_-_tha_- gi_-_ri_- ||
+S',,R' N,,S' D,,N P,,D | M,,P M,,G | M,,P D,,N ||
+> Śā_-_-_mbha vi_-_-_ma nō_-_-_ha rā_-_-_pa | rā_-_-_thpa rā_-_-_kru | pā_-_-_ka rā_-_-_shree ||
+@ret Śām
+@sec Charanam-1
+S',R', S'N-N, S',ND D,N, | DP-P, D,MG | SM,-G MPDN ||
+> Nee_-_vē_- gu_ru_dai_- vam_-_ba_ni yē_-_vē_- | la_nu_sē_- vim_-_pu_su | sa_dā_-_ma di_ni_śi_va ||
+@ret Śām
+@sec Charanam-2
+S'R'S'N S',,, NS'ND N,,, | DNDP D,,, | PDPM P,,, ||
+> Pa_ra_ma_da yā_-_-_- ni_dhi_va_nu su_-_-_- | ma_ru_va_ka nā_-_-_- | hru_da_ya_mu na_-_-_- ||
+SSSS MMMM PPPP DDDD | NS'NS' N,DP | DPMG MPDN ||
+> Ma_hā_dē_va ma_hā_pra_bhō sun_-_da_ra nā_-_ya_ka | su_ra_va_ra dā_-_ya_ka | bha_va_bha_ya ha_ra_śi_va ||
+@ret Śām
+@sec Charanam-3
+DS'ND PMGM P,,, PDND | PMGG M,,, | PNDN DPDN ||
+> Sthi_ra_ma_du ra_pu_ra_mu na_-_-_- va_ra_mu_lo | sa_gu_ha_ru ni_-_-_- | ni_ra_tha_mu nu_da_la_chi ||
+@ret Śām
+@sec Charanam-4
+S',,, ,,-S'N NDDP PMGG | M,,, ,,-PD | NDM-G MPDN ||
+> Shree_-_-_- -_-_śu_bha ka_ra_śa_śi ma_ku_ta_dha | rā_-_-_- -_-_ja_ya | vi_ja_ya_thri pu_ra_ha_ra ||
+S'M'G'S' S',S', S'R'S'S' N,N, | NS'ND D,D, | PDPM P,P, ||
+> Śri_tha_ja_na lō_-_lā_- thbhu_tha_gu_na śee_-_lā_- | kru_tha_nu_tha bā_-_lā_- | pa_thi_thu_ni lō_-_lā_- ||
+SM,M GP,P MD,D PN,N | DR',R' NS',S' | NS'ND P,,, ||
+> Mu_dam_-_ba la_ran_-_ga pa_dā_-_bja mu_lan_-_du | Pa_dam_-_bu lu_jēr_-_chu | pa_śu_pa_thi ni_-_-_- ||
+M,PM P,DP D,ND N,S'N | S',R'S' R',S'N | S'R'S', NDPM ||
+> Gnā_-_na_mu dhiā_na_mu snā_-_na_mu pā_-_na_mu | dā_-_na_mu mā_-_na_mu | a_bhi_mā_- na_ma_nu_su ||
+GMPD NS'NR' S',,, S'R'NS' | DNPD M,,, | DPM-G MPDN ||
+> ka_ni_ka_ra mu_na_chā_ra nam_-_-_- bu_lu_ka_nu | ko_nu_sru_thu lan_-_-_- | nu_thu_la_cha ra_na_nu_su ||
+@ret Śām
+@sec Charanam-5 nadai=5
+S',R'S', N,DN, S',ND, P,,,, | P,DN, D,PM, | P,MG, M,,,, ||
+> Sā_-_ra_sā_- rē_-_ku_ni_- nā_-_ma_man_- thram_-_-_-_- | kō_-_ri_nā_- nu_-_ni_pa_- | dā_-_bja_man_- thram_-_-_-_- ||
+M,GM, P,MP, D,PD, N,DN, | S',R'S', N,DN, | S',ND, M,PD, ||
+> dā_-_su_dow_- chi_nni_kris_-_- shnu_ni_ki_-_- dhik_-_ku_ni_- | vē_-_ya_ni_- śok_-_ka_nā_- | du_-_ni_nam_- mu_-_ko_ni_- ||
+@ret Śām
+
+@piece SWARAJATHI-03 pdf=54-55 raga=ANANDA_BHAIRAVI tala=ADI kind=swarajathi title="Rave Memaguva" nadai=4
+@sec Pallavi
+P,,, PMGM P,M, PMGR | S,,, ,,-M, | G,,R S,N., ||
+> Rā_-_-_- -_-_vē_- -_-_mē_- ma_-_gu_- | va_-_-_- -_-_vi_- | na_-_-_vu da_-_ka_- ||
+S,,, ,,-S, ,,N., G,R, | SGRG ,-MGM | PDP-P ,MGM ||
+> va_-_-_- -_-_vē_- -_-_du_- ka_-_nu_- | ka_ru_na_nē -_du_va_ka | ku_lu_ka_thō -_du_ko_ni ||
+@ret Rā
+@sec Anupallavi
+P,,P ,,P, N,N, S',S', | S',,M' ,,G', | R',N, S',S', ||
+> Vē_-_-_vē -_-_ga_- mu_-_ka_- ja_-_ni_- | nā_-_-_vim -_-_pu_- | ka_-_nu_- ko_-_ni_- ||
+P,,S' ,,S', N,D, P,M, | M,,P ,,M, | G,R, G,M, ||
+> ee_-_-_vā -_-_du_- va_-_la_- da_-_ni_- | ee_-_-_mā -_-_ta_- | vi_-_nu_- ma_-_ni_- ||
+@ret Rā
+@sec Charanam-1
+P,P, DPMG M,M, PMGR | G,G, MGRS | N,SG R-MGR ||
+> Ā_-_mā_- ni_ni_va_ka lē_-_mō_- cha_lu_vu_ni | kē_-_mō_- ga_na_mu_ka | thō_-_chi_na nu_ma_ra_che ||
+RSN., SGRS PMGR N.S,-G | R,-MG ,-PM, | PDP-P ,MGM ||
+> na_ta_nē_- ma_nu_ko_nu ya_tha_ni_ka ma_nam_bu | nan_-_du_nē -_mi_thō_- | cha_g_nu_nun -_di_ga_da ||
+@ret Rā
+@sec Charanam-2
+P,DP MGM, M,,, M,PM | GRG, G,,, | MP,M GRSN. ||
+> Shree_ga_ru da_-_sho ba_-_-_- nā_-_thri_vi | Pu_du_nē_- dā_-_-_- | che_lin_-_ga la_che_na_ta ||
+SM,G RS-MP ,MGR PS',N | DP-MP ,MGM | N.,SG ,RGM ||
+> na_nun_ga lu_va_lu_rā -_ju_ga_la nu_dhel_-_su | na_ta_u_pā -_ya_mu_nu | thel_-_pi_thō -_du_ko_ni ||

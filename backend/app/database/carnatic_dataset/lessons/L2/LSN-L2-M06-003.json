@@ -1,0 +1,185 @@
+{
+ "lesson_id": "LSN-L2-M06-003",
+ "title": "Book labels and modern labels",
+ "level": 2,
+ "level_key": "beginner",
+ "level_name": "Beginner",
+ "module_id": "M06",
+ "module_title": "Swara sthānas",
+ "sequence_number": 21,
+ "sequence_in_module": 3,
+ "learning_objectives": [
+  "Convert book labels (1/2) to modern labels (R1-N3)"
+ ],
+ "prerequisites": [
+  "LSN-L2-M06-002"
+ ],
+ "estimated_duration_minutes": 25,
+ "concepts": [
+  {
+   "concept_id": "CON-NOTATION-SCHEMES",
+   "term": "Book numbering vs modern numbering of swaras",
+   "definition": "The book marks swaras 1 (komal, lower) and 2 (teevra, higher). Modern texts number by name: R1 R2 R3, G1 G2 G3, D1 D2 D3, N1 N2 N3."
+  },
+  {
+   "concept_id": "CON-KOMAL-TEEVRA",
+   "term": "Komal and teevra",
+   "definition": "Komal = the lower variety of a vikriti swara; teevra = the higher variety (terms the book borrows from Hindustani usage)."
+  }
+ ],
+ "concepts_reviewed": [],
+ "theory": [
+  {
+   "heading": "Two systems",
+   "body": "Book: 1 = komal (lower), 2 = teevra (higher). Modern: numbered by name. Ga and Ni differ: book G1 = modern G2, book G2 = modern G3, book N1 = modern N2, book N2 = modern N3.",
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      29,
+      30
+     ],
+     "printed_pages": [
+      21,
+      22
+     ],
+     "locator": "Komal/teevra table",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    },
+    {
+     "source_id": "SRC-DERIVED-001",
+     "source_type": "derived_computation",
+     "locator": "label mapping",
+     "verification_status": "partially_verified",
+     "evidence": "computed"
+    }
+   ]
+  }
+ ],
+ "practical_exercises": [
+  {
+   "exercise_id": "EX-L2-M06-003-01",
+   "lesson_id": "LSN-L2-M06-003",
+   "title": "Convert Malahari",
+   "exercise_type": "writing",
+   "difficulty": "medium",
+   "instructions": [
+    "Convert the book's Malahari avarōhanam Ṡ D1 P M1 G2 R1 S to modern labels."
+   ],
+   "composition_ids": [],
+   "expected_outcome": "Ṡ D1 P M1 G3 R1 S",
+   "answer": "Ṡ D1 P M1 G3 R1 S",
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      32
+     ],
+     "printed_pages": [
+      24
+     ],
+     "locator": "Malahari header",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  }
+ ],
+ "composition_ids": [],
+ "common_mistakes": [],
+ "revision_points": [
+  "The book marks swaras 1 (komal, lower) and 2 (teevra, higher). Modern texts number by name: R1 R2 R3, G1 G2 G3, D1 D2 D3, N1 N2 N3.",
+  "Komal = the lower variety of a vikriti swara; teevra = the higher variety (terms the book borrows from Hindustani usage)."
+ ],
+ "assessment": {
+  "question_ids": [
+   "Q-L2-M06-003-01",
+   "Q-L2-M06-003-02",
+   "Q-L2-M06-003-03"
+  ],
+  "pass_mark_percent": 70
+ },
+ "audio_resource_placeholders": [],
+ "previous_lesson_id": "LSN-L2-M06-002",
+ "next_lesson_id": "LSN-L2-M06-004",
+ "content_basis": "book",
+ "source_references": [
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    29,
+    30
+   ],
+   "printed_pages": [
+    21,
+    22
+   ],
+   "locator": "Komal/teevra table",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-DERIVED-001",
+   "source_type": "derived_computation",
+   "locator": "label mapping",
+   "verification_status": "partially_verified",
+   "evidence": "computed"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    32
+   ],
+   "printed_pages": [
+    24
+   ],
+   "locator": "Malahari header",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    29,
+    30
+   ],
+   "printed_pages": [
+    21,
+    22
+   ],
+   "locator": "Komal/teevra table and note on numbers 1 and 2",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-DERIVED-001",
+   "source_type": "derived_computation",
+   "locator": "Mapping table in reference/swaras.json",
+   "verification_status": "partially_verified",
+   "evidence": "computed"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    28,
+    29
+   ],
+   "printed_pages": [
+    20,
+    21
+   ],
+   "locator": "Komal or Theevra column",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  }
+ ],
+ "verification_status": "partially_verified"
+}

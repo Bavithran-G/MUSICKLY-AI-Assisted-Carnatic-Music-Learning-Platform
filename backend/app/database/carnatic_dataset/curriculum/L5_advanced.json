@@ -1,0 +1,44 @@
+{
+ "level": 5,
+ "name": "Advanced",
+ "modules": [
+  {
+   "module_id": "M18",
+   "level": 5,
+   "title": "Advanced tala and laya",
+   "goal": "Sing in all 35 talas and work with gati and eduppu.",
+   "lesson_ids": [
+    "LSN-L5-M18-001",
+    "LSN-L5-M18-002",
+    "LSN-L5-M18-003",
+    "LSN-L5-M18-004",
+    "LSN-L5-M18-005"
+   ],
+   "estimated_duration_minutes": 215,
+   "content_basis": [
+    "book",
+    "mixed"
+   ]
+  },
+  {
+   "module_id": "M19",
+   "level": 5,
+   "title": "Advanced manodharma and concert preparation",
+   "goal": "Tānam, ragam-tānam-pallavi, allied ragas and concert planning.",
+   "lesson_ids": [
+    "LSN-L5-M19-001",
+    "LSN-L5-M19-002",
+    "LSN-L5-M19-003",
+    "LSN-L5-M19-004",
+    "LSN-L5-M19-005",
+    "LSN-L5-M19-006"
+   ],
+   "estimated_duration_minutes": 185,
+   "content_basis": [
+    "external",
+    "mixed",
+    "pedagogy"
+   ]
+  }
+ ]
+}

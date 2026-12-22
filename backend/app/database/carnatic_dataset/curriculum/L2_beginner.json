@@ -1,0 +1,98 @@
+{
+ "level": 2,
+ "name": "Beginner",
+ "modules": [
+  {
+   "module_id": "M06",
+   "level": 2,
+   "title": "Swara sthānas",
+   "goal": "Name the 12 sthānas and 16 swara names; convert book labels to modern labels.",
+   "lesson_ids": [
+    "LSN-L2-M06-001",
+    "LSN-L2-M06-002",
+    "LSN-L2-M06-003",
+    "LSN-L2-M06-004"
+   ],
+   "estimated_duration_minutes": 90,
+   "content_basis": [
+    "book"
+   ]
+  },
+  {
+   "module_id": "M07",
+   "level": 2,
+   "title": "Varisai in Māyāmālavagowla",
+   "goal": "Sing all Sarali, Jantai, Dhāttu and Mel Sthāyi varisais from the book accurately with tala.",
+   "lesson_ids": [
+    "LSN-L2-M07-001",
+    "LSN-L2-M07-002",
+    "LSN-L2-M07-003",
+    "LSN-L2-M07-004",
+    "LSN-L2-M07-005",
+    "LSN-L2-M07-006",
+    "LSN-L2-M07-007",
+    "LSN-L2-M07-008",
+    "LSN-L2-M07-009",
+    "LSN-L2-M07-010",
+    "LSN-L2-M07-011",
+    "LSN-L2-M07-012",
+    "LSN-L2-M07-013",
+    "LSN-L2-M07-014"
+   ],
+   "estimated_duration_minutes": 360,
+   "content_basis": [
+    "book",
+    "external"
+   ]
+  },
+  {
+   "module_id": "M08",
+   "level": 2,
+   "title": "Kāla (speed)",
+   "goal": "Sing exercises in three speeds with a steady tala.",
+   "lesson_ids": [
+    "LSN-L2-M08-001",
+    "LSN-L2-M08-002"
+   ],
+   "estimated_duration_minutes": 45,
+   "content_basis": [
+    "book"
+   ]
+  },
+  {
+   "module_id": "M09",
+   "level": 2,
+   "title": "The tala system",
+   "goal": "Use the six angas, Saptha talas and five jathis; compute akshara counts.",
+   "lesson_ids": [
+    "LSN-L2-M09-001",
+    "LSN-L2-M09-002",
+    "LSN-L2-M09-003",
+    "LSN-L2-M09-004"
+   ],
+   "estimated_duration_minutes": 85,
+   "content_basis": [
+    "book"
+   ]
+  },
+  {
+   "module_id": "M10",
+   "level": 2,
+   "title": "Saptha tala alankāras",
+   "goal": "Sing the seven alankāras of the book in three speeds.",
+   "lesson_ids": [
+    "LSN-L2-M10-001",
+    "LSN-L2-M10-002",
+    "LSN-L2-M10-003",
+    "LSN-L2-M10-004",
+    "LSN-L2-M10-005",
+    "LSN-L2-M10-006",
+    "LSN-L2-M10-007"
+   ],
+   "estimated_duration_minutes": 210,
+   "content_basis": [
+    "book"
+   ]
+  }
+ ]
+}

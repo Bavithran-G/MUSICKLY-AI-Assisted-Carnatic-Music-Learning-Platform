@@ -1,0 +1,74 @@
+{
+ "instruments": [
+  {
+   "id": "INST-VEENA",
+   "name": "Veena",
+   "family": "plucked string",
+   "role": "melodic solo and accompaniment"
+  },
+  {
+   "id": "INST-THAMBURA",
+   "name": "Thambura",
+   "family": "plucked string drone",
+   "role": "drone / shruti reference"
+  },
+  {
+   "id": "INST-HARMONIUM",
+   "name": "Harmonium",
+   "family": "free-reed keyboard",
+   "role": "melodic (rare in Carnatic concerts; used in teaching)"
+  },
+  {
+   "id": "INST-FLUTE",
+   "name": "Flute",
+   "family": "wind",
+   "role": "melodic solo"
+  },
+  {
+   "id": "INST-NĀGASWARAM",
+   "name": "Nāgaswaram",
+   "family": "double-reed wind",
+   "role": "melodic; temple and festival music"
+  },
+  {
+   "id": "INST-VIOLIN",
+   "name": "Violin",
+   "family": "bowed string",
+   "role": "melodic accompaniment and solo"
+  },
+  {
+   "id": "INST-TAVIL",
+   "name": "Tavil",
+   "family": "barrel drum",
+   "role": "percussion with nāgaswaram"
+  },
+  {
+   "id": "INST-MRIDANGAM",
+   "name": "Mridangam",
+   "family": "double-headed barrel drum",
+   "role": "main percussion"
+  }
+ ],
+ "note": "Names and drawings from the book; families and roles from established knowledge.",
+ "source_references": [
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    80
+   ],
+   "printed_pages": [],
+   "locator": "Carnatic Musical Instruments",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-EK-001",
+   "source_type": "established_knowledge",
+   "locator": "Families and roles",
+   "verification_status": "requires_review",
+   "evidence": "established_knowledge"
+  }
+ ],
+ "verification_status": "partially_verified"
+}

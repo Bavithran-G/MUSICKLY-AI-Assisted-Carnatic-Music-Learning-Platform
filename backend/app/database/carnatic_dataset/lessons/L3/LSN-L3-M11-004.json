@@ -1,0 +1,103 @@
+{
+ "lesson_id": "LSN-L3-M11-004",
+ "title": "The 72 melakartas",
+ "level": 3,
+ "level_key": "intermediate",
+ "level_name": "Intermediate",
+ "module_id": "M11",
+ "module_title": "Ragas and the melakarta system",
+ "sequence_number": 53,
+ "sequence_in_module": 4,
+ "learning_objectives": [
+  "Explain how 72 melas are formed",
+  "Find any mela's swaras"
+ ],
+ "prerequisites": [
+  "LSN-L3-M11-003"
+ ],
+ "estimated_duration_minutes": 30,
+ "concepts": [
+  {
+   "concept_id": "CON-MELAKARTA",
+   "term": "Melakarta",
+   "definition": "A parent scale using all seven swaras, one form of each, in strict ascending and descending order. There are 72."
+  }
+ ],
+ "concepts_reviewed": [],
+ "theory": [],
+ "practical_exercises": [
+  {
+   "exercise_id": "EX-L3-M11-004-01",
+   "lesson_id": "LSN-L3-M11-004",
+   "title": "Explain it back",
+   "exercise_type": "conceptual",
+   "difficulty": "easy",
+   "instructions": [
+    "In 3-4 sentences, explain Melakarta to a friend who has never learnt music.",
+    "Give one example from the book or this lesson."
+   ],
+   "composition_ids": [],
+   "expected_outcome": "A correct plain-language explanation with an example.",
+   "answer": null,
+   "source_references": [
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Review exercise",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    }
+   ],
+   "verification_status": "requires_review"
+  }
+ ],
+ "composition_ids": [],
+ "common_mistakes": [],
+ "revision_points": [
+  "A parent scale using all seven swaras, one form of each, in strict ascending and descending order. There are 72."
+ ],
+ "assessment": {
+  "question_ids": [
+   "Q-L3-M11-004-01",
+   "Q-L3-M11-004-02",
+   "Q-L3-M11-004-03",
+   "Q-L3-M11-004-04",
+   "Q-L3-M11-004-05",
+   "Q-L3-M11-004-06",
+   "Q-L3-M11-004-07"
+  ],
+  "pass_mark_percent": 70
+ },
+ "audio_resource_placeholders": [],
+ "previous_lesson_id": "LSN-L3-M11-003",
+ "next_lesson_id": "LSN-L3-M11-005",
+ "content_basis": "mixed",
+ "source_references": [
+  {
+   "source_id": "SRC-PED-001",
+   "source_type": "pedagogical_design",
+   "locator": "Review exercise",
+   "verification_status": "requires_review",
+   "evidence": "pedagogy"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    8
+   ],
+   "printed_pages": [],
+   "locator": "Melakartha Ragas list",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-DERIVED-001",
+   "source_type": "derived_computation",
+   "locator": "Swaras computed with the standard 6x6x2 rule",
+   "verification_status": "partially_verified",
+   "evidence": "computed"
+  }
+ ],
+ "verification_status": "partially_verified"
+}

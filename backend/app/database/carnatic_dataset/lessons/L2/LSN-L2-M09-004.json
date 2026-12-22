@@ -1,0 +1,113 @@
+{
+ "lesson_id": "LSN-L2-M09-004",
+ "title": "Counting aksharas",
+ "level": 2,
+ "level_key": "beginner",
+ "level_name": "Beginner",
+ "module_id": "M09",
+ "module_title": "The tala system",
+ "sequence_number": 42,
+ "sequence_in_module": 4,
+ "learning_objectives": [
+  "Compute the aksharas of any tala"
+ ],
+ "prerequisites": [
+  "LSN-L2-M09-003"
+ ],
+ "estimated_duration_minutes": 25,
+ "concepts": [],
+ "concepts_reviewed": [
+  "CON-JATHI",
+  "CON-SAPTA-TALAS"
+ ],
+ "theory": [
+  {
+   "heading": "Worked example",
+   "body": "Chatusra jathi Dhruva = laghu 4 + drutam 2 + laghu 4 + laghu 4 = 14 aksharas.",
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      22
+     ],
+     "printed_pages": [
+      14
+     ],
+     "locator": "Q&A example",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ]
+  }
+ ],
+ "practical_exercises": [
+  {
+   "exercise_id": "EX-L2-M09-004-01",
+   "lesson_id": "LSN-L2-M09-004",
+   "title": "Explain it back",
+   "exercise_type": "conceptual",
+   "difficulty": "easy",
+   "instructions": [
+    "In 3-4 sentences, explain Jathi (laghu class), Saptha talas to a friend who has never learnt music.",
+    "Give one example from the book or this lesson."
+   ],
+   "composition_ids": [],
+   "expected_outcome": "A correct plain-language explanation with an example.",
+   "answer": null,
+   "source_references": [
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Review exercise",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    }
+   ],
+   "verification_status": "requires_review"
+  }
+ ],
+ "composition_ids": [],
+ "common_mistakes": [],
+ "revision_points": [
+  "Compute the aksharas of any tala"
+ ],
+ "assessment": {
+  "question_ids": [
+   "Q-L2-M09-004-01",
+   "Q-L2-M09-004-02",
+   "Q-L2-M09-004-03",
+   "Q-L2-M09-004-04",
+   "Q-L2-M09-004-05",
+   "Q-L2-M09-004-06"
+  ],
+  "pass_mark_percent": 70
+ },
+ "audio_resource_placeholders": [],
+ "previous_lesson_id": "LSN-L2-M09-003",
+ "next_lesson_id": "LSN-L2-M10-001",
+ "content_basis": "book",
+ "source_references": [
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    22
+   ],
+   "printed_pages": [
+    14
+   ],
+   "locator": "Q&A example",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-PED-001",
+   "source_type": "pedagogical_design",
+   "locator": "Review exercise",
+   "verification_status": "requires_review",
+   "evidence": "pedagogy"
+  }
+ ],
+ "verification_status": "partially_verified"
+}

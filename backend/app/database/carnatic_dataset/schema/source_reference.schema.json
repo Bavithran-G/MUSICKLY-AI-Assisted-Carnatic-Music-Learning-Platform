@@ -1,0 +1,79 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://musickly.example/schema/source_reference.schema.json",
+ "title": "Source reference",
+ "type": "object",
+ "required": [
+  "source_id",
+  "source_type",
+  "verification_status",
+  "evidence"
+ ],
+ "properties": {
+  "source_id": {
+   "type": "string",
+   "pattern": "^SRC-[A-Z0-9-]+$"
+  },
+  "source_type": {
+   "enum": [
+    "uploaded_book",
+    "ocr_text",
+    "uploaded_ppt",
+    "uploaded_report",
+    "established_knowledge",
+    "derived_computation",
+    "pedagogical_design",
+    "internet"
+   ]
+  },
+  "pdf_pages": {
+   "type": "array",
+   "items": {
+    "type": "integer",
+    "minimum": 1,
+    "maximum": 80
+   }
+  },
+  "printed_pages": {
+   "type": "array",
+   "items": {
+    "type": "integer",
+    "minimum": 1,
+    "maximum": 71
+   }
+  },
+  "locator": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "url": {
+   "type": "string"
+  },
+  "access_date": {
+   "type": "string"
+  },
+  "verification_status": {
+   "enum": [
+    "verified_primary",
+    "verified_secondary",
+    "cross_verified",
+    "partially_verified",
+    "requires_review",
+    "unverified"
+   ]
+  },
+  "evidence": {
+   "enum": [
+    "book_page",
+    "book_sahitya_mudra",
+    "established_knowledge",
+    "computed",
+    "pedagogy",
+    "internet_source"
+   ]
+  }
+ },
+ "additionalProperties": false
+}

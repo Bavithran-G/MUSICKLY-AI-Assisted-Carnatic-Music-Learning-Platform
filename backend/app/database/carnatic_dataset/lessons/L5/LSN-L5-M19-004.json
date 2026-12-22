@@ -1,0 +1,94 @@
+{
+ "lesson_id": "LSN-L5-M19-004",
+ "title": "Allied ragas: Malahari and Sāvēri",
+ "level": 5,
+ "level_key": "advanced",
+ "level_name": "Advanced",
+ "module_id": "M19",
+ "module_title": "Advanced manodharma and concert preparation",
+ "sequence_number": 107,
+ "sequence_in_module": 4,
+ "learning_objectives": [
+  "Distinguish allied ragas"
+ ],
+ "prerequisites": [
+  "LSN-L5-M19-003"
+ ],
+ "estimated_duration_minutes": 30,
+ "concepts": [],
+ "concepts_reviewed": [
+  "CON-ALLIED-RAGAS"
+ ],
+ "theory": [],
+ "practical_exercises": [
+  {
+   "exercise_id": "EX-L5-M19-004-01",
+   "lesson_id": "LSN-L5-M19-004",
+   "title": "Compare scales",
+   "exercise_type": "analysis",
+   "difficulty": "medium",
+   "instructions": [
+    "Compare the ārōhanam and avarōhanam of Malahari (Geetham 1) and Sāvēri (Geetham 8) from reference/ragas.json.",
+    "Sing the first line of each geetham back to back."
+   ],
+   "composition_ids": [
+    "COMP-GEETHAM-01",
+    "COMP-GEETHAM-08"
+   ],
+   "expected_outcome": "Learner states that Sāvēri's avarōhanam adds Ni (Kākali) and contrasts the phrases.",
+   "answer": "Same ārōhanam S R1 M1 P D1 Ṡ; Sāvēri's avarōhanam adds N (book N2 = Kākali).",
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      32,
+      39
+     ],
+     "printed_pages": [
+      24,
+      31
+     ],
+     "locator": "Raga headers",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  }
+ ],
+ "composition_ids": [],
+ "common_mistakes": [],
+ "revision_points": [
+  "Distinguish allied ragas"
+ ],
+ "assessment": {
+  "question_ids": [
+   "Q-L5-M19-004-01",
+   "Q-L5-M19-004-02"
+  ],
+  "pass_mark_percent": 70
+ },
+ "audio_resource_placeholders": [],
+ "previous_lesson_id": "LSN-L5-M19-003",
+ "next_lesson_id": "LSN-L5-M19-005",
+ "content_basis": "mixed",
+ "source_references": [
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    32,
+    39
+   ],
+   "printed_pages": [
+    24,
+    31
+   ],
+   "locator": "Raga headers",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  }
+ ],
+ "verification_status": "partially_verified"
+}

@@ -1,0 +1,101 @@
+{
+ "lesson_id": "LSN-L3-M14-001",
+ "title": "What is gamaka?",
+ "level": 3,
+ "level_key": "intermediate",
+ "level_name": "Intermediate",
+ "module_id": "M14",
+ "module_title": "Gamaka foundations",
+ "sequence_number": 81,
+ "sequence_in_module": 1,
+ "learning_objectives": [
+  "Explain gamaka and why notation omits it"
+ ],
+ "prerequisites": [
+  "LSN-L3-M13-009"
+ ],
+ "estimated_duration_minutes": 25,
+ "concepts": [
+  {
+   "concept_id": "CON-GAMAKA",
+   "term": "Gamaka",
+   "definition": "Ornamentation of a swara: oscillation, slide or inflection that gives a raga its character."
+  }
+ ],
+ "concepts_reviewed": [],
+ "theory": [],
+ "practical_exercises": [
+  {
+   "exercise_id": "EX-L3-M14-001-01",
+   "lesson_id": "LSN-L3-M14-001",
+   "title": "Explain it back",
+   "exercise_type": "conceptual",
+   "difficulty": "easy",
+   "instructions": [
+    "In 3-4 sentences, explain Gamaka to a friend who has never learnt music.",
+    "Give one example from the book or this lesson."
+   ],
+   "composition_ids": [],
+   "expected_outcome": "A correct plain-language explanation with an example.",
+   "answer": null,
+   "source_references": [
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Review exercise",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    }
+   ],
+   "verification_status": "requires_review"
+  }
+ ],
+ "composition_ids": [],
+ "common_mistakes": [],
+ "revision_points": [
+  "Ornamentation of a swara: oscillation, slide or inflection that gives a raga its character."
+ ],
+ "assessment": {
+  "question_ids": [
+   "Q-L3-M14-001-01",
+   "Q-L3-M14-001-02"
+  ],
+  "pass_mark_percent": 70
+ },
+ "audio_resource_placeholders": [],
+ "previous_lesson_id": "LSN-L3-M13-009",
+ "next_lesson_id": "LSN-L3-M14-002",
+ "content_basis": "external",
+ "source_references": [
+  {
+   "source_id": "SRC-PED-001",
+   "source_type": "pedagogical_design",
+   "locator": "Review exercise",
+   "verification_status": "requires_review",
+   "evidence": "pedagogy"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    60,
+    63
+   ],
+   "printed_pages": [
+    52,
+    55
+   ],
+   "locator": "Bruga varisai purpose",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-EK-001",
+   "source_type": "established_knowledge",
+   "locator": "Gamaka taxonomy",
+   "verification_status": "requires_review",
+   "evidence": "established_knowledge"
+  }
+ ],
+ "verification_status": "requires_review"
+}

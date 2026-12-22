@@ -1,0 +1,26 @@
+{
+ "dataset_root": "/home/claude/work/ds",
+ "errors": [],
+ "warnings": [
+  "COMP-ALANKARA35-29-LOYA av1: 19 aksharas, tala expects 18 (listed in review_items)",
+  "COMP-ALANKARA35-29-LOYA av2: 19 aksharas, tala expects 18 (listed in review_items)",
+  "COMP-ALANKARA35-29-LOYA av3: 19 aksharas, tala expects 18 (listed in review_items)",
+  "COMP-ALANKARA35-29-LOYA av4: 19 aksharas, tala expects 18 (listed in review_items)"
+ ],
+ "error_count": 0,
+ "warning_count": 4,
+ "stats": {
+  "json_files": 248,
+  "compositions": 100,
+  "lessons": 109,
+  "questions": 464,
+  "unique_ids": 1028,
+  "avartanams": 924,
+  "slots": 10503,
+  "ambiguous_swara_slots": 10,
+  "status_counts": {
+   "partially_verified": 594,
+   "requires_review": 79
+  }
+ }
+}

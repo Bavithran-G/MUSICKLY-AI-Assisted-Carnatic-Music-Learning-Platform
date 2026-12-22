@@ -1,0 +1,127 @@
+{
+ "lesson_id": "LSN-L2-M06-001",
+ "title": "The 12 swara sthānas",
+ "level": 2,
+ "level_key": "beginner",
+ "level_name": "Beginner",
+ "module_id": "M06",
+ "module_title": "Swara sthānas",
+ "sequence_number": 19,
+ "sequence_in_module": 1,
+ "learning_objectives": [
+  "List the 12 sthānas in order",
+  "Name each position"
+ ],
+ "prerequisites": [
+  "LSN-L1-M05-003"
+ ],
+ "estimated_duration_minutes": 25,
+ "concepts": [
+  {
+   "concept_id": "CON-SWARA-STHANA",
+   "term": "Swara sthāna",
+   "definition": "The exact position (pitch slot) of a swara within the octave. There are 12 sthānas."
+  }
+ ],
+ "concepts_reviewed": [],
+ "theory": [
+  {
+   "heading": "The table",
+   "body": "Shadjam; Suddha Rishabham; Chatusruti Rishabham / Suddha Gāndhāram; Sādhārana Gāndhāram / Shatsruti Rishabham; Antara Gāndhāram; Suddha Madhyamam; Prati Madhyamam; Panchamam; Suddha Dhaivatam; Chatusruti Dhaivatam / Suddha Nishādam; Kaisiki Nishādam / Shatsruti Dhaivatam; Kākali Nishādam.",
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      29
+     ],
+     "printed_pages": [
+      21
+     ],
+     "locator": "Swara table",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ]
+  }
+ ],
+ "practical_exercises": [
+  {
+   "exercise_id": "EX-L2-M06-001-01",
+   "lesson_id": "LSN-L2-M06-001",
+   "title": "Explain it back",
+   "exercise_type": "conceptual",
+   "difficulty": "easy",
+   "instructions": [
+    "In 3-4 sentences, explain Swara sthāna to a friend who has never learnt music.",
+    "Give one example from the book or this lesson."
+   ],
+   "composition_ids": [],
+   "expected_outcome": "A correct plain-language explanation with an example.",
+   "answer": null,
+   "source_references": [
+    {
+     "source_id": "SRC-PED-001",
+     "source_type": "pedagogical_design",
+     "locator": "Review exercise",
+     "verification_status": "requires_review",
+     "evidence": "pedagogy"
+    }
+   ],
+   "verification_status": "requires_review"
+  }
+ ],
+ "composition_ids": [],
+ "common_mistakes": [],
+ "revision_points": [
+  "The exact position (pitch slot) of a swara within the octave. There are 12 sthānas."
+ ],
+ "assessment": {
+  "question_ids": [
+   "Q-L2-M06-001-01",
+   "Q-L2-M06-001-02",
+   "Q-L2-M06-001-03"
+  ],
+  "pass_mark_percent": 70
+ },
+ "audio_resource_placeholders": [],
+ "previous_lesson_id": "LSN-L1-M05-003",
+ "next_lesson_id": "LSN-L2-M06-002",
+ "content_basis": "book",
+ "source_references": [
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    29
+   ],
+   "printed_pages": [
+    21
+   ],
+   "locator": "Swara table",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-PED-001",
+   "source_type": "pedagogical_design",
+   "locator": "Review exercise",
+   "verification_status": "requires_review",
+   "evidence": "pedagogy"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    29
+   ],
+   "printed_pages": [
+    21
+   ],
+   "locator": "12-sthana table",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  }
+ ],
+ "verification_status": "partially_verified"
+}

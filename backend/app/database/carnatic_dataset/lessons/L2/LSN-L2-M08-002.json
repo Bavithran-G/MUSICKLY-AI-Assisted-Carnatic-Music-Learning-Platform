@@ -1,0 +1,146 @@
+{
+ "lesson_id": "LSN-L2-M08-002",
+ "title": "Speed practice",
+ "level": 2,
+ "level_key": "beginner",
+ "level_name": "Beginner",
+ "module_id": "M08",
+ "module_title": "Kāla (speed)",
+ "sequence_number": 38,
+ "sequence_in_module": 2,
+ "learning_objectives": [
+  "Switch speeds without changing tala tempo"
+ ],
+ "prerequisites": [
+  "LSN-L2-M08-001"
+ ],
+ "estimated_duration_minutes": 25,
+ "concepts": [],
+ "concepts_reviewed": [],
+ "theory": [],
+ "practical_exercises": [
+  {
+   "exercise_id": "EX-L2-M08-002-01",
+   "lesson_id": "LSN-L2-M08-002",
+   "title": "Sarali 1 in three kālas",
+   "exercise_type": "singing_practice",
+   "difficulty": "medium",
+   "instructions": [
+    "Switch on a tambura or shruti app at your chosen Sa.",
+    "Keep Ādi tala with your right hand: beat + 3 finger counts, beat + wave, beat + wave (8 aksharas).",
+    "Sing Sarali 1 once in first kāla, twice in second, four times in third, without stopping the tala."
+   ],
+   "composition_ids": [
+    "COMP-SARALI-01"
+   ],
+   "expected_outcome": "Seamless speed changes.",
+   "answer": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      12
+     ],
+     "printed_pages": [
+      4
+     ],
+     "locator": "Three kalas",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "audio_resource_placeholder": {
+    "placeholder_id": "AUD-L2-M08-002-01",
+    "description": "Sarali 1 in three kālas",
+    "status": "not_available",
+    "required_for": "EX-L2-M08-002-01"
+   },
+   "verification_status": "partially_verified"
+  },
+  {
+   "exercise_id": "EX-L2-M08-002-02",
+   "lesson_id": "LSN-L2-M08-002",
+   "title": "Jantai 1 in three kālas",
+   "exercise_type": "singing_practice",
+   "difficulty": "medium",
+   "instructions": [
+    "Switch on a tambura or shruti app at your chosen Sa.",
+    "Keep Ādi tala with your right hand: beat + 3 finger counts, beat + wave, beat + wave (8 aksharas).",
+    "Sing Jantai 1 in the book's three kālas (2, 4, 8 swaras per akshara)."
+   ],
+   "composition_ids": [
+    "COMP-JANTAI-01"
+   ],
+   "expected_outcome": "Clean jantai at speed.",
+   "answer": null,
+   "source_references": [
+    {
+     "source_id": "SRC-BOOK-001",
+     "source_type": "uploaded_book",
+     "pdf_pages": [
+      16
+     ],
+     "printed_pages": [
+      8
+     ],
+     "locator": "Three kalas",
+     "verification_status": "partially_verified",
+     "evidence": "book_page"
+    }
+   ],
+   "verification_status": "partially_verified"
+  }
+ ],
+ "composition_ids": [],
+ "common_mistakes": [],
+ "revision_points": [
+  "Switch speeds without changing tala tempo"
+ ],
+ "assessment": {
+  "question_ids": [
+   "Q-L2-M08-002-01"
+  ],
+  "pass_mark_percent": 70
+ },
+ "audio_resource_placeholders": [
+  {
+   "placeholder_id": "AUD-L2-M08-002-01",
+   "description": "Sarali 1 in three kālas",
+   "status": "not_available",
+   "required_for": "EX-L2-M08-002-01"
+  }
+ ],
+ "previous_lesson_id": "LSN-L2-M08-001",
+ "next_lesson_id": "LSN-L2-M09-001",
+ "content_basis": "book",
+ "source_references": [
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    12
+   ],
+   "printed_pages": [
+    4
+   ],
+   "locator": "Three kalas",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  },
+  {
+   "source_id": "SRC-BOOK-001",
+   "source_type": "uploaded_book",
+   "pdf_pages": [
+    16
+   ],
+   "printed_pages": [
+    8
+   ],
+   "locator": "Three kalas",
+   "verification_status": "partially_verified",
+   "evidence": "book_page"
+  }
+ ],
+ "verification_status": "partially_verified"
+}
