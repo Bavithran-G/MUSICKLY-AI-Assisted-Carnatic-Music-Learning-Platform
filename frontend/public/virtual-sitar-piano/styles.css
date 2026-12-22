@@ -54,6 +54,7 @@ body {
 
 /* Minimal, unobtrusive top controls */
 .top-controls {
+  display: none;
   position: fixed;
   top: 20px;
   left: 24px;
@@ -197,6 +198,7 @@ body {
 
 @media (max-width: 720px) {
   .top-controls {
+  display: none;
     top: 14px;
     left: 16px;
     right: 16px;

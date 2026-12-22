@@ -28,6 +28,11 @@ import {
 } from '../../services/api'
 import LearningPath from './LearningPath'
 import LessonLoop from './LessonLoop'
+import {
+  LearnSwaras,
+  RagaComparison,
+  RagaLibrary,
+} from '../../components/AcademyLearning/AcademyLearning'
 import './Academy.css'
 
 const STORAGE_KEY = 'musickly_completed_lessons_v1'
@@ -103,7 +108,8 @@ export default function Academy() {
 
         const rMap = {}
         ;(ragasRes.ragas || ragasRes || []).forEach((r) => {
-          if (r.raga_id) rMap[r.raga_id] = r
+          const key = r.id || r.raga_id
+          if (key) rMap[key] = r
         })
         setRagasMap(rMap)
 
@@ -308,6 +314,12 @@ export default function Academy() {
         >
           <Target size={16} /> Quests &amp; Badges
         </button>
+        <button
+          className={activeTab === 'library' ? 'tab-btn active' : 'tab-btn'}
+          onClick={() => setActiveTab('library')}
+        >
+          <Music size={16} /> Raga Library &amp; Lab
+        </button>
       </div>
 
       {activeTab === 'path' && (
@@ -329,6 +341,7 @@ export default function Academy() {
           ) : activeLesson ? (
             <LessonLoop
               lesson={activeLesson}
+              ragasList={Object.values(ragasMap)}
               isCompleted={completedLessons.includes(activeLesson.lesson_id)}
               onToggleComplete={toggleLessonComplete}
               onBackToPath={() => setActiveTab('path')}
@@ -616,6 +629,14 @@ export default function Academy() {
               ))}
             </div>
           </div>
+        </div>
+      )}
+
+      {activeTab === 'library' && (
+        <div className="academy-library-tab">
+          <LearnSwaras />
+          <RagaLibrary ragas={Object.values(ragasMap)} />
+          <RagaComparison ragas={Object.values(ragasMap)} />
         </div>
       )}
     </div>

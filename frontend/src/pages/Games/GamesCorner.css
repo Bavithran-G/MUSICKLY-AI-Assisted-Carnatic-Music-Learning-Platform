@@ -1,0 +1,116 @@
+.games-corner-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 28px;
+}
+
+.games-corner-header {
+  text-align: center;
+  max-width: 640px;
+}
+
+.games-corner-header h1 {
+  margin: 6px 0 8px;
+  font-size: 32px;
+  color: #1F1F1F;
+}
+
+.games-corner-header p {
+  margin: 0;
+  font-size: 15px;
+  color: #57534E;
+}
+
+.games-grid {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 20px;
+}
+
+.game-hub-card {
+  background: var(--lg-bg, rgba(255, 255, 255, 0.55));
+  backdrop-filter: var(--lg-blur, blur(18px) saturate(180%));
+  -webkit-backdrop-filter: var(--lg-blur, blur(18px) saturate(180%));
+  border: 1px solid var(--lg-border, rgba(255, 255, 255, 0.75));
+  box-shadow: var(--lg-shadow, 0 12px 32px rgba(0, 0, 0, 0.08));
+  border-radius: var(--lg-radius, 20px);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.game-hub-card:hover {
+  transform: translateY(-4px);
+  background: var(--lg-bg-strong, rgba(255, 255, 255, 0.72));
+}
+
+.game-hub-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.game-hub-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  background: #FFF3EB;
+  color: #F2762E;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.game-hub-card h2 {
+  margin: 0;
+  font-size: 21px;
+  color: #1F1F1F;
+}
+
+.game-hub-card p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #57534E;
+  flex: 1;
+}
+
+.game-play-btn {
+  align-self: flex-start;
+  margin-top: 6px;
+}
+
+/* Embedded Game Frame */
+.game-frame-page {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  width: 100%;
+}
+
+.game-frame-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.game-frame-bar h2 {
+  margin: 0;
+  font-size: 20px;
+  color: #1F1F1F;
+}
+
+.game-embed-iframe {
+  width: 100%;
+  height: calc(100vh - 190px);
+  min-height: 600px;
+  border: 1px solid var(--lg-border, rgba(255, 255, 255, 0.75));
+  border-radius: 20px;
+  background: transparent;
+  box-shadow: var(--lg-shadow, 0 12px 32px rgba(0, 0, 0, 0.08));
+}

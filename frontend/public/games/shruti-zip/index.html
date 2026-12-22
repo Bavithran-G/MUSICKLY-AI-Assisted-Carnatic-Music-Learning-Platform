@@ -1,0 +1,1283 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<meta name="theme-color" content="#FAF8F4">
+<title>SHRUTI ZIP · MUSICKLY</title>
+<style>
+:root{
+  --canvas:#FAF8F4;
+  --card:#FFFFFF;
+  --border:#E5E2DC;
+  --board:#F3EFE8;
+  --ink:#1E293B;
+  --ink-muted:#475569;
+  --btn:#FFFFFF;
+  --lip:#D6D1C7;
+  --ok-bg:#DCFCE7;
+  --ok:#16A34A;
+  --ok-ink:#14532D;
+  --err-bg:#FEE2E2;
+  --err:#DC2626;
+  --err-ink:#7F1D1D;
+  --ui-font:"DM Sans",system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent;user-select:none}
+body{
+  margin:0;min-height:100vh;display:grid;place-items:center;padding:34px 14px 28px;
+  background:var(--canvas);
+  font-family:var(--ui-font);
+  color:var(--ink);
+  overflow-x:hidden;
+}
+
+/* Subtle outer line-art motifs using exact slate lip token */
+.bg-mandala{
+  position:fixed;left:50%;top:50%;width:min(720px,125vw);height:min(720px,125vw);
+  transform:translate(-50%,-50%);color:var(--lip);opacity:.32;pointer-events:none;z-index:0;
+}
+.bg-tanpura{
+  position:fixed;bottom:24px;height:300px;width:96px;color:var(--lip);
+  opacity:.3;pointer-events:none;z-index:0;display:none;
+}
+.bg-tanpura.left{left:4%;transform:rotate(-6deg)}
+.bg-tanpura.right{right:4%;transform:scaleX(-1) rotate(-6deg)}
+@media(min-width:860px){.bg-tanpura{display:block}}
+
+.card{
+  position:relative;z-index:1;width:min(100%,464px);padding:16px 16px 18px;
+  border-radius:26px;background:var(--card);
+  border:1.5px solid var(--border);
+  box-shadow:0 5px 0 var(--lip);
+}
+
+/* Crisp pure white header plaque */
+.plaque{
+  position:relative;z-index:3;width:max-content;max-width:92%;margin:-36px auto 14px;
+  padding:8px 26px;border-radius:12px;
+  background:var(--card);
+  border:1.5px solid var(--border);
+  box-shadow:0 4px 0 var(--lip);
+  color:var(--ink);
+  font:700 20px/1.15 var(--ui-font);
+  letter-spacing:.14em;
+  display:flex;align-items:center;justify-content:center;
+}
+
+.meta-line{
+  display:flex;align-items:center;justify-content:space-between;gap:8px;
+  margin:0 4px 10px;color:var(--ink-muted);font:600 12px/1.25 var(--ui-font);
+  font-variant-numeric:tabular-nums;
+}
+.meta-text{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta-seed{
+  color:var(--ink);font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  font-size:11px;font-weight:700;flex:0 0 auto;
+}
+
+.toolbar{display:flex;gap:10px;align-items:center;margin:0 1px 12px}
+
+.progress-wrap{
+  position:relative;height:18px;flex:1;border:1.5px solid var(--border);border-radius:999px;
+  background:var(--board);overflow:hidden;
+  box-shadow:inset 0 2px 0 var(--border);
+}
+.progress{
+  height:100%;width:0;border-radius:999px;transition:width .2s ease;
+  background:var(--ok-bg);
+}
+.progress.has-fill{border-right:1.5px solid var(--ok)}
+.progress-text{
+  position:absolute;inset:0;display:grid;place-items:center;
+  font:700 10.5px/1 var(--ui-font);letter-spacing:.03em;color:var(--ink);
+  pointer-events:none;font-variant-numeric:tabular-nums;
+}
+.progress-text.has-fill{color:var(--ok-ink)}
+.xp-text{
+  color:var(--ink);font:700 12px/1 var(--ui-font);white-space:nowrap;
+  font-variant-numeric:tabular-nums;
+}
+
+/* Tactile 3D white/milky Undo button */
+.undo-btn{
+  width:40px;height:40px;border-radius:12px;
+  border:1.5px solid var(--lip);
+  background:var(--btn);color:var(--ink);
+  cursor:pointer;display:grid;place-items:center;flex:0 0 auto;
+  box-shadow:0 4px 0 var(--lip);
+  transition:transform .08s ease,box-shadow .08s ease,background-color .12s ease,border-color .12s ease;
+}
+.undo-btn:hover:not(:disabled){
+  background:var(--canvas);border-color:var(--ink);
+  transform:translateY(-1px);
+  box-shadow:0 5px 0 var(--lip);
+}
+.undo-btn:active:not(:disabled){
+  transform:translateY(3px);
+  box-shadow:0 1px 0 var(--lip);
+}
+.undo-btn:disabled{
+  background:var(--canvas);border-color:var(--border);color:var(--lip);
+  box-shadow:0 2px 0 var(--border);
+  cursor:not-allowed;
+}
+
+.icon{
+  width:15px;height:15px;display:block;flex:0 0 auto;
+  fill:none;stroke:currentColor;stroke-width:2.2;
+  stroke-linecap:round;stroke-linejoin:round;
+}
+.icon-lg{width:18px;height:18px}
+.icon-fill{fill:currentColor;stroke:none}
+
+.switchers{display:grid;grid-template-columns:1.35fr 1fr;gap:8px;margin-bottom:12px}
+select{
+  min-width:0;border:1.5px solid var(--lip);border-radius:10px;padding:8px 10px;
+  background:var(--btn);color:var(--ink);
+  font:600 12.5px/1.2 var(--ui-font);
+  box-shadow:0 3px 0 var(--lip);
+  outline:none;cursor:pointer;
+  transition:transform .08s ease,box-shadow .08s ease,border-color .12s ease,background-color .12s ease;
+}
+select:hover{
+  background:var(--canvas);border-color:var(--ink);
+  transform:translateY(-1px);box-shadow:0 4px 0 var(--lip);
+}
+select:active{
+  transform:translateY(2px);box-shadow:0 1px 0 var(--lip);
+}
+select:focus-visible,.pill-btn:focus-visible,.undo-btn:focus-visible,.cta-btn:focus-visible,.tile:focus-visible{
+  outline:2px solid var(--ink);outline-offset:2px;
+}
+
+/* Soft milky-cream recessed board tray */
+.board-shell{
+  position:relative;padding:15px 12px 18px;border-radius:20px;
+  background:var(--board);
+  border:1.5px solid var(--border);
+  box-shadow:inset 0 3px 0 var(--border);
+  overflow:hidden;
+}
+.flank-svg{
+  position:absolute;top:16%;height:68%;width:52px;color:var(--lip);opacity:.4;
+  pointer-events:none;z-index:0;
+}
+.flank-svg.left{left:-12px;transform:rotate(-6deg)}
+.flank-svg.right{right:-12px;transform:scaleX(-1) rotate(-6deg)}
+
+.grid-wrap{position:relative;z-index:1;max-width:366px;margin:auto;padding:4px}
+.path-svg{
+  position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none;overflow:visible;
+}
+.path-glow{
+  fill:none;stroke:var(--card);stroke-width:9;stroke-linecap:round;stroke-linejoin:round;opacity:.9;
+  transition:stroke .1s ease;
+}
+.path-line{
+  fill:none;stroke:var(--ok);stroke-width:5;stroke-linecap:round;stroke-linejoin:round;
+  transition:stroke .1s ease;
+}
+.error-segment{
+  fill:none;stroke:var(--err);stroke-width:4.5;stroke-linecap:round;stroke-dasharray:6 6;display:none;
+}
+.grid-wrap.is-error .path-glow{stroke:var(--err-bg)}
+.grid-wrap.is-error .path-line{stroke:var(--err)}
+.grid-wrap.is-error .error-segment{display:block}
+.grid-wrap.is-error .tile.visited,
+.grid-wrap.is-error .tile.current{
+  background:var(--err-bg);
+  border-color:var(--err);
+  color:var(--err-ink);
+  box-shadow:0 3px 0 var(--err);
+}
+.grid-wrap.is-error .tile.checkpoint.cp-done:after{
+  background:var(--err-bg);
+  color:var(--err-ink);
+  border-color:var(--err);
+  box-shadow:0 2px 0 var(--err);
+}
+
+.grid{
+  position:relative;z-index:2;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;
+  touch-action:none;user-select:none;
+}
+
+/* Uniform tactile 3D swara tiles (#FFFFFF fill, #D6D1C7 lip, #1E293B text) */
+.tile{
+  position:relative;aspect-ratio:1/1;width:100%;border-radius:50%;
+  border:1.5px solid var(--lip);
+  background:var(--card);
+  color:var(--ink);
+  box-shadow:0 4px 0 var(--lip);
+  display:grid;place-items:center;
+  font:700 clamp(14px,3.8vw,18px)/1 var(--ui-font);
+  cursor:pointer;padding:0;
+  transition:transform .08s ease,box-shadow .08s ease,border-color .12s ease,background-color .12s ease,color .12s ease;
+}
+.tile:hover{
+  transform:translateY(-1px);
+  border-color:var(--ink);
+  box-shadow:0 5px 0 var(--lip);
+}
+.tile:active{
+  transform:translateY(3px);
+  box-shadow:0 1px 0 var(--lip);
+}
+.tile sub{font-size:.66em;line-height:0;vertical-align:-.2em}
+
+/* Correct path & reached checkpoints: #DCFCE7 fill, #16A34A lip/border, #14532D text */
+.tile.visited{
+  background:var(--ok-bg);
+  border:2px solid var(--ok);
+  color:var(--ok-ink);
+  transform:translateY(1px);
+  box-shadow:0 3px 0 var(--ok);
+}
+.tile.visited:hover{
+  transform:translateY(0);
+  border-color:var(--ok);
+  box-shadow:0 4px 0 var(--ok);
+}
+.tile.visited:active{
+  transform:translateY(3px);
+  box-shadow:0 1px 0 var(--ok);
+}
+
+/* Active head tile on valid green path */
+.tile.current{
+  background:var(--ok-bg);
+  border:2.5px solid var(--ok);
+  color:var(--ok-ink);
+  transform:translateY(0);
+  box-shadow:0 4px 0 var(--ok);
+}
+.tile.current:hover{
+  transform:translateY(-1px);
+  box-shadow:0 5px 0 var(--ok);
+}
+.tile.current:active{
+  transform:translateY(3px);
+  box-shadow:0 1px 0 var(--ok);
+}
+
+/* Wrong-move flash: #FEE2E2 fill, #DC2626 stroke/lip, #7F1D1D text */
+.tile.wrong{
+  background:var(--err-bg)!important;
+  border-color:var(--err)!important;
+  color:var(--err-ink)!important;
+  box-shadow:0 4px 0 var(--err)!important;
+}
+.tile.shake{animation:tileShake .26s ease}
+
+@keyframes tileShake{
+  0%,100%{transform:translateX(0)}
+  25%{transform:translateX(-4px)}
+  50%{transform:translateX(4px)}
+  75%{transform:translateX(-3px)}
+}
+
+/* Initial uniform START and END badges — no numbers, no pre-highlighting */
+.tile.checkpoint:after{
+  content:attr(data-check);position:absolute;top:-7px;left:50%;transform:translateX(-50%);
+  height:18px;padding:0 6px;display:inline-flex;align-items:center;justify-content:center;border-radius:999px;
+  background:var(--card);color:var(--ink);
+  border:1.5px solid var(--lip);font:700 8.5px/1 var(--ui-font);letter-spacing:.05em;
+  box-shadow:0 2px 0 var(--lip);pointer-events:none;white-space:nowrap;
+  transition:background-color .12s ease,border-color .12s ease,color .12s ease,box-shadow .12s ease;
+}
+.tile.checkpoint.cp-done:after{
+  background:var(--ok-bg);
+  color:var(--ok-ink);border-color:var(--ok);
+  box-shadow:0 2px 0 var(--ok);
+}
+.tile.checkpoint.wrong:after{
+  background:var(--err-bg);
+  color:var(--err-ink);border-color:var(--err);
+  box-shadow:0 2px 0 var(--err);
+}
+
+.status{
+  min-height:50px;text-align:center;padding:10px 4px 8px;
+  color:var(--ink-muted);font:600 12.5px/1.4 var(--ui-font);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;
+}
+.status .hint{color:var(--err-ink);font-weight:700}
+.status .success{color:var(--ok-ink);font-weight:700}
+
+.advance-bar{
+  width:74%;height:6px;border-radius:999px;background:var(--board);
+  border:1px solid var(--border);overflow:hidden;display:none;
+}
+.advance-bar.show{display:block}
+.advance-fill{
+  height:100%;width:0;border-radius:999px;
+  background:var(--ok);transition:width linear;
+}
+
+/* Tactile 3D white/milky buttons (#FFFFFF fill, #D6D1C7 bottom lip) */
+.pill-row{display:flex;gap:8px;margin-bottom:10px}
+.pill-btn{
+  flex:1;min-height:40px;padding:0 12px;border-radius:10px;
+  border:1.5px solid var(--lip);background:var(--btn);color:var(--ink);
+  font:700 12.5px/1 var(--ui-font);cursor:pointer;
+  display:inline-flex;align-items:center;justify-content:center;gap:6px;
+  white-space:nowrap;
+  box-shadow:0 4px 0 var(--lip);
+  transition:transform .08s ease,box-shadow .08s ease,background-color .12s ease,border-color .12s ease,color .12s ease;
+}
+.pill-btn:hover:not(:disabled){
+  background:var(--canvas);border-color:var(--ink);
+  transform:translateY(-1px);
+  box-shadow:0 5px 0 var(--lip);
+}
+.pill-btn:active:not(:disabled){
+  transform:translateY(3px);
+  box-shadow:0 1px 0 var(--lip);
+}
+.pill-btn.active{
+  background:var(--ink);color:var(--card);
+  border-color:var(--ink);
+  box-shadow:0 4px 0 var(--ink-muted);
+}
+.pill-btn.active:hover:not(:disabled){
+  background:var(--ink-muted);border-color:var(--ink);
+  transform:translateY(-1px);
+  box-shadow:0 5px 0 var(--ink);
+}
+.pill-btn.active:active:not(:disabled){
+  transform:translateY(3px);
+  box-shadow:0 1px 0 var(--ink);
+}
+
+.sub-row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.sub-row .pill-btn{flex:0 0 auto;min-height:36px;padding:0 11px;font-size:11.5px;border-radius:10px}
+.sub-row select{flex:1 1 120px;min-height:36px;border-radius:10px;padding:5px 9px;font-size:11.5px}
+
+.footer-note{
+  text-align:center;color:var(--ink-muted);font:600 10.5px/1.2 var(--ui-font);
+  margin-top:14px;letter-spacing:.08em;
+}
+
+/* Solid matte Cycle Complete Overlay */
+.complete-overlay{
+  position:absolute;inset:0;z-index:20;border-radius:24px;
+  background:var(--card);
+  display:none;flex-direction:column;align-items:center;justify-content:center;
+  text-align:center;padding:24px;gap:12px;
+}
+.complete-overlay.show{display:flex}
+.complete-badge{
+  width:56px;height:56px;border-radius:16px;display:grid;place-items:center;
+  background:var(--ok-bg);border:2px solid var(--ok);
+  box-shadow:0 4px 0 var(--ok);
+  color:var(--ok-ink);
+}
+.complete-overlay h2{margin:0;color:var(--ok-ink);font:700 22px/1.2 var(--ui-font)}
+.complete-overlay p{margin:0;color:var(--ink-muted);font:500 13.5px/1.5 var(--ui-font);max-width:280px}
+.overlay-actions{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:4px}
+.cta-btn{
+  padding:10px 20px;border-radius:10px;
+  border:2px solid var(--ok);
+  background:var(--ok-bg);color:var(--ok-ink);
+  font:700 13px/1 var(--ui-font);cursor:pointer;
+  box-shadow:0 4px 0 var(--ok);
+  transition:transform .08s ease,box-shadow .08s ease,background-color .12s ease,color .12s ease;
+}
+.cta-btn:hover{
+  background:var(--ok);color:var(--card);
+  transform:translateY(-1px);
+  box-shadow:0 5px 0 var(--ok-ink);
+}
+.cta-btn:active{
+  transform:translateY(3px);
+  box-shadow:0 1px 0 var(--ok-ink);
+}
+
+@media(prefers-reduced-motion:reduce){
+  .tile,.tile.shake,.pill-btn,.undo-btn,.cta-btn,select{animation:none!important;transition:none!important}
+}
+@media(max-width:360px){
+  .card{padding:14px 10px 15px;border-radius:22px}
+  .grid{gap:7px}
+  .plaque{font-size:18px;padding:7px 20px}
+  .pill-btn{padding:0 8px;font-size:11.5px}
+}
+</style>
+</head>
+<body>
+<!-- Subtle outer mandala line-art -->
+<svg class="bg-mandala" viewBox="0 0 400 400" fill="none" stroke="currentColor" stroke-width="0.9" aria-hidden="true">
+  <circle cx="200" cy="200" r="188"/>
+  <circle cx="200" cy="200" r="154" stroke-dasharray="4 6"/>
+  <circle cx="200" cy="200" r="118"/>
+  <ellipse cx="200" cy="72" rx="16" ry="58"/>
+  <ellipse cx="200" cy="72" rx="16" ry="58" transform="rotate(30 200 200)"/>
+  <ellipse cx="200" cy="72" rx="16" ry="58" transform="rotate(60 200 200)"/>
+  <ellipse cx="200" cy="72" rx="16" ry="58" transform="rotate(90 200 200)"/>
+  <ellipse cx="200" cy="72" rx="16" ry="58" transform="rotate(120 200 200)"/>
+  <ellipse cx="200" cy="72" rx="16" ry="58" transform="rotate(150 200 200)"/>
+  <ellipse cx="200" cy="72" rx="16" ry="58" transform="rotate(180 200 200)"/>
+  <ellipse cx="200" cy="72" rx="16" ry="58" transform="rotate(210 200 200)"/>
+  <ellipse cx="200" cy="72" rx="16" ry="58" transform="rotate(240 200 200)"/>
+  <ellipse cx="200" cy="72" rx="16" ry="58" transform="rotate(270 200 200)"/>
+  <ellipse cx="200" cy="72" rx="16" ry="58" transform="rotate(300 200 200)"/>
+  <ellipse cx="200" cy="72" rx="16" ry="58" transform="rotate(330 200 200)"/>
+</svg>
+<svg class="bg-tanpura left" viewBox="0 0 80 260" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+  <path d="M40 12 C46 12,50 18,46 26 L44 32 L44 152 C56 160,66 176,66 198 C66 226,52 246,40 246 C28 246,14 226,14 198 C14 176,24 160,36 152 L36 32 L34 26 C30 18,34 12,40 12 Z"/>
+  <line x1="40" y1="30" x2="40" y2="230" stroke-width="1"/>
+  <circle cx="40" cy="198" r="10" stroke-width="1"/>
+</svg>
+<svg class="bg-tanpura right" viewBox="0 0 80 260" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+  <path d="M40 12 C46 12,50 18,46 26 L44 32 L44 152 C56 160,66 176,66 198 C66 226,52 246,40 246 C28 246,14 226,14 198 C14 176,24 160,36 152 L36 32 L34 26 C30 18,34 12,40 12 Z"/>
+  <line x1="40" y1="30" x2="40" y2="230" stroke-width="1"/>
+  <circle cx="40" cy="198" r="10" stroke-width="1"/>
+</svg>
+
+<main class="card" aria-label="Shruti Zip Carnatic music puzzle">
+  <h1 class="plaque">SHRUTI ZIP</h1>
+
+  <div class="meta-line" aria-live="polite">
+    <span class="meta-text" id="metaText">Lesson 1: Mayamalavagowla • Level 1 • Attempt #1</span>
+    <span class="meta-seed" id="seedBadge">#00000</span>
+  </div>
+
+  <div class="toolbar">
+    <div class="progress-wrap" id="progressWrap" aria-label="Puzzle progress">
+      <div class="progress" id="progress"></div>
+      <div class="progress-text" id="progressText">0 / 16</div>
+    </div>
+    <div class="xp-text" id="xpPill">0 XP</div>
+    <button class="undo-btn" id="undo" title="Undo last move (Z)" aria-label="Undo last move" disabled>
+      <svg class="icon icon-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 14L4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H11"/></svg>
+    </button>
+  </div>
+
+  <div class="switchers">
+    <select id="raga" aria-label="Choose raga">
+      <option value="Mayamalavagowla">Mayamalavagowla</option>
+      <option value="Mohanam">Mohanam</option>
+      <option value="Kalyani">Kalyani</option>
+      <option value="Suddha Saveri">Suddha Saveri</option>
+      <option value="Shree Ragam">Shree Ragam</option>
+      <option value="Ananda Bhairavi">Ananda Bhairavi</option>
+    </select>
+    <select id="lesson" aria-label="Choose pattern">
+      <option value="ascending">Arohanam</option>
+      <option value="descending">Avarohanam</option>
+    </select>
+  </div>
+
+  <section class="board-shell" aria-label="Four by four swara board">
+    <svg class="flank-svg left" viewBox="0 0 80 260" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+      <path d="M40 12 C46 12,50 18,46 26 L44 32 L44 152 C56 160,66 176,66 198 C66 226,52 246,40 246 C28 246,14 226,14 198 C14 176,24 160,36 152 L36 32 L34 26 C30 18,34 12,40 12 Z"/>
+      <line x1="40" y1="30" x2="40" y2="230" stroke-width="1"/>
+      <circle cx="40" cy="198" r="10" stroke-width="1"/>
+    </svg>
+    <svg class="flank-svg right" viewBox="0 0 80 260" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+      <path d="M40 12 C46 12,50 18,46 26 L44 32 L44 152 C56 160,66 176,66 198 C66 226,52 246,40 246 C28 246,14 226,14 198 C14 176,24 160,36 152 L36 32 L34 26 C30 18,34 12,40 12 Z"/>
+      <line x1="40" y1="30" x2="40" y2="230" stroke-width="1"/>
+      <circle cx="40" cy="198" r="10" stroke-width="1"/>
+    </svg>
+
+    <div class="grid-wrap" id="gridWrap">
+      <svg class="path-svg" id="pathSvg" aria-hidden="true">
+        <polyline id="glowLine" class="path-glow" points=""></polyline>
+        <polyline id="pathLine" class="path-line" points=""></polyline>
+        <line id="errorLine" class="error-segment" x1="0" y1="0" x2="0" y2="0"></line>
+      </svg>
+      <div class="grid" id="grid"></div>
+    </div>
+  </section>
+
+  <div class="status" id="status" aria-live="polite">
+    <div id="statusMsg">Tap START to begin • 0/16</div>
+    <div class="advance-bar" id="advanceBar"><div class="advance-fill" id="advanceFill"></div></div>
+  </div>
+
+  <div class="pill-row">
+    <button class="pill-btn" id="reset" title="Reset with fresh shape (or same layout when Same Seed is on)">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>
+      <span>Reset</span>
+    </button>
+    <button class="pill-btn" id="mute" aria-pressed="false" title="Mute or unmute audio">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+      <span>Mute</span>
+    </button>
+    <button class="pill-btn" id="replay" aria-pressed="false" title="Play audio-only raga reference phrase (Space)">
+      <svg class="icon icon-fill" viewBox="0 0 24 24" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+      <span>Replay Raga</span>
+    </button>
+  </div>
+
+  <div class="sub-row">
+    <button class="pill-btn" id="newShape" title="Generate a brand new 4x4 layout (R)">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="16 3 21 3 21 8"/><line x1="4" y1="20" x2="21" y2="3"/><polyline points="21 16 21 21 16 21"/><line x1="15" y1="15" x2="21" y2="21"/><line x1="4" y1="4" x2="9" y2="9"/></svg>
+      <span>New Shape</span>
+    </button>
+    <button class="pill-btn" id="sameSeed" aria-pressed="false" title="Retry identical layout on Reset">Same Seed</button>
+    <button class="pill-btn" id="drone" aria-pressed="false" title="Toggle Sa–Pa–Sa drone">Drone</button>
+    <select id="shruti" aria-label="Base Sa shruti">
+      <option value="136" selected>Sa · 136 Hz (C♯)</option>
+      <option value="130.81">Sa · 130.8 Hz (C)</option>
+      <option value="146.83">Sa · 146.8 Hz (D)</option>
+      <option value="261.63">Sa · 261.6 Hz (C4)</option>
+      <option value="293.66">Sa · 293.7 Hz (D4)</option>
+    </select>
+  </div>
+
+  <div class="footer-note">MUSICKLY • LISTEN • CONNECT • LEARN</div>
+
+  <div class="complete-overlay" id="completeOverlay">
+    <div class="complete-badge">
+      <svg class="icon icon-lg" style="width:28px;height:28px" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/></svg>
+    </div>
+    <h2>Raga Cycle Complete</h2>
+    <p id="completeSummary">You completed all ragas cleanly.</p>
+    <div class="overlay-actions">
+      <button class="cta-btn" id="continueBtn">Continue Endless</button>
+      <button class="pill-btn" id="playAgainBtn">Restart Level 1</button>
+    </div>
+  </div>
+</main>
+
+<script>
+(()=>{
+'use strict';
+
+const EMBEDDED={
+  base_shruti:{label:"C4 (Reference Sruti)",sa_hz:261.63},
+  lessons:[
+    {id:"sarali-1-arohanam",title:"Sarali Varisai 1 - Arohanam",raga:"Mayamalavagowla",xp_reward:50},
+    {id:"sarali-1-avarohanam",title:"Sarali Varisai 1 - Avarohanam",raga:"Mayamalavagowla",xp_reward:50}
+  ],
+  swaras:[
+    {id:"Sa",ratio:1},{id:"Ri1",ratio:1.0667},{id:"Ri2",ratio:1.125},
+    {id:"Ga2",ratio:1.2},{id:"Ga3",ratio:1.25},{id:"Ma1",ratio:1.3333},
+    {id:"Ma2",ratio:1.40625},{id:"Pa",ratio:1.5},{id:"Dha1",ratio:1.6},
+    {id:"Dha2",ratio:1.6667},{id:"Ni2",ratio:1.8},{id:"Ni3",ratio:1.875}
+  ]
+};
+
+const RAGA_ORDER=[
+  "Mayamalavagowla",
+  "Mohanam",
+  "Kalyani",
+  "Suddha Saveri",
+  "Shree Ragam",
+  "Ananda Bhairavi"
+];
+
+const RAGAS={
+  Mayamalavagowla:{
+    arohanam:["Sa","Ri1","Ga3","Ma1","Pa","Dha1","Ni3","Sa'"],
+    avarohanam:["Sa'","Ni3","Dha1","Pa","Ma1","Ga3","Ri1","Sa"],
+    // Evenly spaced 4 checkpoints (0,5,10,15) naturally land on Sa, Ga3, Pa, Sa'
+    ascending:["Sa","Ri1","Ga3","Ma1","Ri1","Ga3","Ma1","Pa","Dha1","Ma1","Pa","Dha1","Ni3","Dha1","Ni3","Sa'"],
+    descending:["Sa'","Ni3","Dha1","Pa","Ma1","Ga3","Ri1","Sa","Sa'","Ni3","Dha1","Pa","Ma1","Ga3","Ri1","Sa"],
+    ratios:{Sa:1,Ri1:1.0667,Ga3:1.25,Ma1:1.3333,Pa:1.5,Dha1:1.6,Ni3:1.875,"Sa'":2},
+    xp:50
+  },
+  Mohanam:{
+    arohanam:["Sa","Ri2","Ga3","Pa","Dha2","Sa'"],
+    avarohanam:["Sa'","Dha2","Pa","Ga3","Ri2","Sa"],
+    ascending:["Sa","Ri2","Ga3","Pa","Ri2","Ga3","Pa","Dha2","Sa'","Dha2","Pa","Ga3","Pa","Dha2","Ga3","Sa'"],
+    descending:["Sa'","Dha2","Pa","Ga3","Ri2","Sa","Sa'","Dha2","Pa","Ga3","Ri2","Sa","Dha2","Pa","Ga3","Sa"],
+    ratios:{Sa:1,Ri2:1.125,Ga3:1.25,Pa:1.5,Dha2:1.6667,"Sa'":2},
+    xp:60
+  },
+  Kalyani:{
+    arohanam:["Sa","Ri2","Ga3","Ma2","Pa","Dha2","Ni3","Sa'"],
+    avarohanam:["Sa'","Ni3","Dha2","Pa","Ma2","Ga3","Ri2","Sa"],
+    ascending:["Sa","Ri2","Ga3","Ma2","Pa","Dha2","Ni3","Sa'","Sa","Ri2","Ga3","Ma2","Pa","Dha2","Ni3","Sa'"],
+    descending:["Sa'","Ni3","Dha2","Pa","Ma2","Ga3","Ri2","Sa","Sa'","Ni3","Dha2","Pa","Ma2","Ga3","Ri2","Sa"],
+    ratios:{Sa:1,Ri2:1.125,Ga3:1.25,Ma2:1.40625,Pa:1.5,Dha2:1.6667,Ni3:1.875,"Sa'":2},
+    xp:70
+  },
+  "Suddha Saveri":{
+    arohanam:["Sa","Ri2","Ma1","Pa","Dha2","Sa'"],
+    avarohanam:["Sa'","Dha2","Pa","Ma1","Ri2","Sa"],
+    ascending:["Sa","Ri2","Ma1","Pa","Dha2","Sa'","Sa","Ri2","Ma1","Pa","Dha2","Sa'","Ma1","Pa","Dha2","Sa'"],
+    descending:["Sa'","Dha2","Pa","Ma1","Ri2","Sa","Sa'","Dha2","Pa","Ma1","Ri2","Sa","Dha2","Pa","Ma1","Sa"],
+    ratios:{Sa:1,Ri2:1.125,Ma1:1.3333,Pa:1.5,Dha2:1.6667,"Sa'":2},
+    xp:80
+  },
+  "Shree Ragam":{
+    arohanam:["Sa","Ri2","Ma1","Pa","Ni2","Sa'"],
+    avarohanam:["Sa'","Ni2","Pa","Dha2","Ni2","Pa","Ma1","Ri2","Ga2","Ri2","Sa"],
+    ascending:["Sa","Ri2","Ma1","Pa","Ni2","Sa'","Sa","Ri2","Ma1","Pa","Ni2","Sa'","Ma1","Pa","Ni2","Sa'"],
+    descending:["Sa'","Ni2","Pa","Dha2","Ni2","Pa","Ma1","Ri2","Ga2","Ri2","Sa","Ma1","Ri2","Ga2","Ri2","Sa"],
+    ratios:{Sa:1,Ri2:1.125,Ga2:1.2,Ma1:1.3333,Pa:1.5,Dha2:1.6667,Ni2:1.8,"Sa'":2},
+    xp:90
+  },
+  "Ananda Bhairavi":{
+    arohanam:["Sa","Ga2","Ri2","Ga2","Ma1","Pa","Dha2","Pa","Sa'"],
+    avarohanam:["Sa'","Ni2","Dha2","Pa","Ma1","Ga2","Ri2","Sa"],
+    ascending:["Sa","Ga2","Ri2","Ga2","Ma1","Pa","Dha2","Pa","Sa'","Sa","Ga2","Ma1","Pa","Dha2","Pa","Sa'"],
+    descending:["Sa'","Ni2","Dha2","Pa","Ma1","Ga2","Ri2","Sa","Sa'","Ni2","Dha2","Pa","Ma1","Ga2","Ri2","Sa"],
+    ratios:{Sa:1,Ri2:1.125,Ga2:1.2,Ma1:1.3333,Pa:1.5,Dha2:1.6667,Ni2:1.8,"Sa'":2},
+    xp:100
+  }
+};
+
+const labelHTML={
+  Sa:"Sa","Sa'":"Sa'",Ri1:"Ri<sub>1</sub>",Ri2:"Ri<sub>2</sub>",
+  Ga2:"Ga<sub>2</sub>",Ga3:"Ga<sub>3</sub>",Ma1:"Ma<sub>1</sub>",Ma2:"Ma<sub>2</sub>",
+  Pa:"Pa",Dha1:"Dha<sub>1</sub>",Dha2:"Dha<sub>2</sub>",Ni2:"Ni<sub>2</sub>",Ni3:"Ni<sub>3</sub>"
+};
+
+const GRID=4,CELLS=16;
+const NEIGHBORS=Array.from({length:CELLS},(_,i)=>{
+  const r=Math.floor(i/GRID),c=i%GRID,list=[];
+  if(r>0)list.push((r-1)*GRID+c);
+  if(r<GRID-1)list.push((r+1)*GRID+c);
+  if(c>0)list.push(r*GRID+c-1);
+  if(c<GRID-1)list.push(r*GRID+c+1);
+  return list;
+});
+
+function mulberry32(seed){
+  let a=seed>>>0;
+  return ()=>{
+    a|=0;a=(a+0x6d2b79f5)|0;
+    let t=Math.imul(a^(a>>>15),1|a);
+    t=(t+Math.imul(t^(t>>>7),61|t))^t;
+    return ((t^(t>>>14))>>>0)/4294967296;
+  };
+}
+function randomSeed(exclude){
+  let s=Math.floor(Math.random()*0xfffff);
+  if(window.crypto&&crypto.getRandomValues){
+    const b=new Uint32Array(1);crypto.getRandomValues(b);s=b[0]&0xfffff;
+  }
+  if(exclude!==undefined&&s===exclude)s=(s+7919)&0xfffff;
+  return s===0?104729:s;
+}
+function seedCode(seed){return (seed&0xfffff).toString(16).toUpperCase().padStart(5,'0')}
+function adjacent(a,b){return Math.abs(Math.floor(a/4)-Math.floor(b/4))+Math.abs(a%4-b%4)===1}
+function isValidPath(p){
+  if(p.length!==CELLS)return false;
+  const seen=new Set();
+  for(let i=0;i<CELLS;i++){
+    if(p[i]<0||p[i]>=CELLS||seen.has(p[i]))return false;
+    seen.add(p[i]);
+    if(i>0&&!adjacent(p[i-1],p[i]))return false;
+  }
+  return true;
+}
+function countTurns(p){
+  let t=0;
+  for(let i=2;i<p.length;i++){
+    const r0=Math.floor(p[i-2]/4),c0=p[i-2]%4;
+    const r1=Math.floor(p[i-1]/4),c1=p[i-1]%4;
+    const r2=Math.floor(p[i]/4),c2=p[i]%4;
+    if(r1-r0!==r2-r1||c1-c0!==c2-c1)t++;
+  }
+  return t;
+}
+function transformCell(idx,sym){
+  let r=Math.floor(idx/4),c=idx%4;
+  if(sym>=4)c=3-c;
+  for(let i=0;i<sym%4;i++){const nr=c;c=3-r;r=nr}
+  return r*4+c;
+}
+function difficultyFor(lvl){
+  if(lvl<=1)return {minCp:3,maxCp:4,minT:5,maxT:8,high:false};
+  if(lvl===2)return {minCp:4,maxCp:5,minT:8,maxT:11,high:false};
+  if(lvl<=5)return {minCp:5,maxCp:6,minT:10,maxT:14,high:true};
+  return {minCp:6,maxCp:6,minT:10,maxT:14,high:true};
+}
+function fallbackSnake(rng){
+  const base=[
+    [0,1,2,3,7,6,5,4,8,9,10,11,15,14,13,12],
+    [0,1,2,3,7,11,15,14,13,12,8,4,5,6,10,9],
+    [0,4,8,12,13,9,5,1,2,6,10,14,15,11,7,3]
+  ];
+  const chosen=base[Math.floor(rng()*base.length)].slice();
+  if(rng()<0.5)chosen.reverse();
+  return chosen.map(c=>transformCell(c,Math.floor(rng()*8)));
+}
+function warnsdorffCandidate(rng,maxSteps=2000){
+  const start=Math.floor(rng()*CELLS);
+  const vis=new Uint8Array(CELLS),path=new Int8Array(CELLS);
+  vis[start]=1;path[0]=start;let steps=0;
+  function deg(cell){
+    let d=0,adj=NEIGHBORS[cell];
+    for(let i=0;i<adj.length;i++)if(!vis[adj[i]])d++;
+    return d;
+  }
+  function deadEnd(depth){
+    if(depth>=CELLS-1)return false;
+    let ones=0,head=path[depth];
+    for(let c=0;c<CELLS;c++){
+      if(vis[c])continue;
+      let d=0,touches=false,adj=NEIGHBORS[c];
+      for(let i=0;i<adj.length;i++){
+        if(!vis[adj[i]]||adj[i]===head)d++;
+        if(adj[i]===head)touches=true;
+      }
+      if(d===0)return true;
+      if(d===1&&!touches){if(++ones>1)return true}
+    }
+    return false;
+  }
+  function dfs(depth){
+    if(++steps>maxSteps)return false;
+    if(depth===CELLS-1)return true;
+    const adj=NEIGHBORS[path[depth]],cands=[];
+    for(let i=0;i<adj.length;i++){
+      const n=adj[i];if(!vis[n])cands.push({n,s:deg(n)+rng()*1.15});
+    }
+    cands.sort((a,b)=>a.s-b.s);
+    for(let i=0;i<cands.length;i++){
+      const n=cands[i].n;
+      vis[n]=1;path[depth+1]=n;
+      if(!deadEnd(depth+1)&&dfs(depth+1))return true;
+      vis[n]=0;
+    }
+    return false;
+  }
+  return dfs(0)?Array.from(path):null;
+}
+function placeCheckpoints(route){
+  const startCell=route[0],endCell=route[route.length-1];
+  const map={};
+  map[startCell]=1;
+  map[endCell]=2;
+  return {map,order:[startCell,endCell]};
+}
+
+const $=id=>document.getElementById(id);
+const grid=$('grid'),gridWrap=$('gridWrap');
+
+let content=EMBEDDED;
+let level=1,attempt=1,activeSeed=randomSeed(),sameSeed=false,prevSignature='';
+let boardVals=[],checkpoints={},cpOrder=[],checkpointCount=2,activeRoute=[];
+let path=[],started=false,roundsSolved=0,totalXp=0;
+let muted=false,droneOn=false,completed=false,dragging=false;
+let audio=null,masterGain=null,droneNodes=null;
+let previewNodes=[],previewTimer=null,isPreviewing=false;
+let advanceTimer=null,lastHintAt=0,wrongTimer=null,wrongTileIdx=null;
+
+function generateBoard(seed,keepPrev){
+  const rName=$('raga').value,mode=$('lesson').value;
+  const r=RAGAS[rName],prof=difficultyFor(level),rng=mulberry32(seed);
+  let best=null,bestScore=-Infinity;
+  for(let i=0;i<14;i++){
+    const cand=warnsdorffCandidate(rng,2000);
+    if(cand&&isValidPath(cand)){
+      const t=countTurns(cand);
+      let s=0;
+      if(t>=prof.minT&&t<=prof.maxT)s=prof.high?100+t:100-Math.abs(t-(prof.minT+prof.maxT)/2);
+      else s=50-(t<prof.minT?prof.minT-t:t-prof.maxT)*10;
+      s+=rng()*0.6;
+      if(s>bestScore){bestScore=s;best=cand}
+    }
+  }
+  if(!best)best=fallbackSnake(rng);
+
+  const syms=[0,1,2,3,4,5,6,7];
+  for(let i=7;i>0;i--){const j=Math.floor(rng()*(i+1));[syms[i],syms[j]]=[syms[j],syms[i]]}
+  let route=best.map(c=>transformCell(c,syms[0]));
+  if(!keepPrev&&prevSignature&&route.join('-')===prevSignature){
+    for(let i=1;i<8;i++){
+      const alt=best.map(c=>transformCell(c,syms[i]));
+      if(alt.join('-')!==prevSignature){route=alt;break}
+    }
+  }
+
+  activeRoute=route;
+  prevSignature=route.join('-');
+  checkpointCount=2;
+  const placed=placeCheckpoints(route);
+  checkpoints=placed.map;
+  cpOrder=placed.order;
+
+  const seq=r[mode].slice(0,16);
+  if(mode==='ascending'){seq[0]='Sa';seq[15]="Sa'"}
+  else{seq[0]="Sa'";seq[15]='Sa'}
+  boardVals=new Array(16);
+  route.forEach((cellIdx,stepIdx)=>{boardVals[cellIdx]=seq[stepIdx]});
+}
+
+function clearWrongFlash(){
+  if(wrongTimer){clearTimeout(wrongTimer);wrongTimer=null}
+  gridWrap.classList.remove('is-error');
+  const errLine=$('errorLine');
+  if(errLine){errLine.setAttribute('x1','0');errLine.setAttribute('y1','0');errLine.setAttribute('x2','0');errLine.setAttribute('y2','0')}
+  if(wrongTileIdx!==null){
+    const old=grid.querySelector(`[data-index="${wrongTileIdx}"]`);
+    if(old)old.classList.remove('wrong','shake');
+    wrongTileIdx=null;
+  }
+}
+function clearTimers(){
+  if(advanceTimer){clearTimeout(advanceTimer);advanceTimer=null}
+  clearWrongFlash();
+  cancelPreview();
+  $('advanceBar').classList.remove('show');
+  $('advanceFill').style.transition='none';
+  $('advanceFill').style.width='0%';
+}
+
+function render(opts={}){
+  clearTimers();
+  if(opts.seed!==undefined)activeSeed=opts.seed;
+  if(opts.attempt!==undefined)attempt=opts.attempt;
+  generateBoard(activeSeed,Boolean(opts.keepSame));
+  completed=false;dragging=false;started=false;
+  path=[];
+
+  $('metaText').textContent=`Lesson ${level}: ${$('raga').value} • Level ${level} • Attempt #${attempt}`;
+  $('seedBadge').textContent=`#${seedCode(activeSeed)}`;
+
+  grid.innerHTML='';
+  boardVals.forEach((s,i)=>{
+    const b=document.createElement('button');
+    b.type='button';
+    b.className='tile';
+    b.dataset.index=i;
+    b.innerHTML=labelHTML[s]||s;
+    b.setAttribute('aria-label',`Tile ${i+1}, ${s}${checkpoints[i]===1?', Start':checkpoints[i]===2?', End':''}`);
+    if(checkpoints[i]){
+      b.classList.add('checkpoint');
+      b.dataset.check=checkpoints[i]===1?'START':'END';
+    }
+    grid.appendChild(b);
+  });
+  update();
+}
+
+function highestCheckpoint(){
+  if(!started)return 0;
+  let high=0;
+  for(let n=1;n<=checkpointCount;n++){
+    if(path.includes(cpOrder[n-1]))high=n;
+    else break;
+  }
+  return high;
+}
+
+function say(html){$('statusMsg').innerHTML=html}
+
+function hint(msg,cellIdx){
+  const now=performance.now();
+  if(now-lastHintAt>380){
+    lastHintAt=now;
+    playInvalid();
+    clearWrongFlash();
+    gridWrap.classList.add('is-error');
+    if(cellIdx!==undefined){
+      const el=grid.querySelector(`[data-index="${cellIdx}"]`);
+      if(el){
+        wrongTileIdx=cellIdx;
+        el.classList.remove('shake');
+        void el.offsetWidth;
+        el.classList.add('wrong','shake');
+      }
+      if(started&&path.length>0){
+        const box=gridWrap.getBoundingClientRect();
+        const fromEl=grid.querySelector(`[data-index="${path[path.length-1]}"]`);
+        const toEl=grid.querySelector(`[data-index="${cellIdx}"]`);
+        const errLine=$('errorLine');
+        if(box.width&&fromEl&&toEl&&errLine&&fromEl!==toEl){
+          const rf=fromEl.getBoundingClientRect(),rt=toEl.getBoundingClientRect();
+          errLine.setAttribute('x1',(rf.left-box.left+rf.width/2).toFixed(1));
+          errLine.setAttribute('y1',(rf.top-box.top+rf.height/2).toFixed(1));
+          errLine.setAttribute('x2',(rt.left-box.left+rt.width/2).toFixed(1));
+          errLine.setAttribute('y2',(rt.top-box.top+rt.height/2).toFixed(1));
+        }
+      }
+    }
+    wrongTimer=setTimeout(()=>clearWrongFlash(),320);
+  }
+  say(`<span class="hint">${msg}</span>`);
+}
+
+function step(i,explicit=false){
+  if(!started||completed)return;
+  const last=path[path.length-1];
+  if(i===last)return;
+  if(path.length>=2&&i===path[path.length-2]){
+    clearWrongFlash();
+    path.pop();playUndo();update();return;
+  }
+  if(!adjacent(last,i)){
+    if(explicit)hint("Move orthogonally only (up, down, left, right).",i);
+    return;
+  }
+  if(path.includes(i)){
+    if(explicit)hint("Already visited! Backtrack one tile to undo.",i);
+    return;
+  }
+  if(i===cpOrder[1]&&path.length<CELLS-1){
+    hint("Visit all other swaras before End.",i);
+    return;
+  }
+  clearWrongFlash();
+  path.push(i);
+  if(checkpoints[i])playCheckpointTone(boardVals[i]);
+  else playSwaraTone(boardVals[i]);
+  update();
+  if(path.length===16&&highestCheckpoint()===checkpointCount)onComplete();
+}
+
+function puzzleXp(){
+  const r=$('raga').value,mode=$('lesson').value;
+  const lesson=content.lessons?.find(x=>x.raga===r&&x.id.endsWith(mode==='ascending'?'arohanam':'avarohanam'));
+  const base=lesson?.xp_reward||RAGAS[r].xp||50;
+  return base+Math.max(0,level-1)*15;
+}
+
+function onComplete(){
+  cancelPreview();
+  completed=true;dragging=false;
+  const earned=puzzleXp();
+  totalXp+=earned;
+  roundsSolved++;
+  $('xpPill').textContent=`${totalXp} XP`;
+  $('undo').disabled=true;
+  playCelebration();
+
+  if(level%RAGA_ORDER.length===0){
+    say(`<span class="success">Solved! +${earned} XP — Raga cycle complete!</span>`);
+    advanceTimer=setTimeout(()=>{
+      $('completeSummary').textContent=`You solved ${roundsSolved} randomized rounds and earned ${totalXp} XP across Mayamalavagowla, Mohanam, Kalyani, Suddha Saveri, Shree Ragam, and Ananda Bhairavi.`;
+      $('completeOverlay').classList.add('show');
+    },1100);
+    return;
+  }
+
+  say(`<span class="success">Solved! +${earned} XP — Next puzzle loading...</span>`);
+  const delay=2300;
+  $('advanceBar').classList.add('show');
+  $('advanceFill').style.transition='none';
+  $('advanceFill').style.width='0%';
+  void $('advanceFill').offsetWidth;
+  $('advanceFill').style.transition=`width ${delay}ms linear`;
+  $('advanceFill').style.width='100%';
+  advanceTimer=setTimeout(()=>advanceNextLevel(),delay);
+}
+
+function advanceNextLevel(){
+  level++;
+  const rIdx=(level-1)%RAGA_ORDER.length;
+  const cycle=Math.floor((level-1)/RAGA_ORDER.length)+1;
+  $('raga').value=RAGA_ORDER[rIdx];
+  $('lesson').value=cycle%2===1?'ascending':'descending';
+  $('completeOverlay').classList.remove('show');
+  render({seed:randomSeed(activeSeed),attempt:1});
+}
+
+function update(){
+  const highCp=highestCheckpoint();
+  const head=started&&path.length?path[path.length-1]:-1;
+  grid.querySelectorAll('.tile').forEach(el=>{
+    const i=+el.dataset.index;
+    el.classList.toggle('visited',started&&path.includes(i));
+    el.classList.toggle('current',started&&i===head);
+    el.classList.toggle('cp-done',started&&Boolean(checkpoints[i]&&checkpoints[i]<=highCp));
+  });
+  const hasFill=path.length>0;
+  const pct=(path.length/16*100)+'%';
+  $('progress').style.width=pct;
+  $('progress').classList.toggle('has-fill',hasFill);
+  $('progressText').textContent=`${path.length} / 16`;
+  $('progressText').classList.toggle('has-fill',hasFill);
+  $('xpPill').textContent=`${totalXp} XP`;
+  $('undo').disabled=!started||path.length<=1||completed;
+  if(!completed){
+    if(!started){
+      say('Tap START to begin • 0/16');
+    }else if(path.length===15){
+      say(`Connect to End • Visited ${path.length}/16`);
+    }else{
+      say(`Connect Start to End • Visited ${path.length}/16`);
+    }
+  }
+  drawPath();
+}
+
+function drawPath(){
+  const box=gridWrap.getBoundingClientRect();
+  if(!box.width)return;
+  if(!started||path.length===0){
+    $('pathLine').setAttribute('points','');
+    $('glowLine').setAttribute('points','');
+    return;
+  }
+  const pts=path.map(i=>{
+    const el=grid.querySelector(`[data-index="${i}"]`);
+    if(!el)return null;
+    const r=el.getBoundingClientRect();
+    return `${(r.left-box.left+r.width/2).toFixed(1)},${(r.top-box.top+r.height/2).toFixed(1)}`;
+  }).filter(Boolean).join(' ');
+  $('pathSvg').setAttribute('viewBox',`0 0 ${box.width} ${box.height}`);
+  $('pathLine').setAttribute('points',pts);
+  $('glowLine').setAttribute('points',pts);
+}
+
+/* Web Audio API (Decoupled — Audio-Only Raga Preview) */
+function ensureAudio(){
+  if(!audio){
+    const C=window.AudioContext||window.webkitAudioContext;
+    if(!C)return null;
+    audio=new C();
+    masterGain=audio.createGain();
+    masterGain.gain.value=muted?0:.85;
+    masterGain.connect(audio.destination);
+  }
+  if(audio.state==='suspended')audio.resume().catch(()=>{});
+  return audio;
+}
+function swaraFreq(swara){
+  const r=RAGAS[$('raga').value];
+  const ratio=(r.ratios&&r.ratios[swara])||(swara==="Sa'"?2:1);
+  return Number($('shruti').value)*ratio;
+}
+function scheduleSwaraTone(swara,dur=.38,vol=.22,delay=0){
+  if(muted)return null;
+  const ctx=ensureAudio();if(!ctx)return null;
+  const now=ctx.currentTime+delay,freq=swaraFreq(swara);
+  const filter=ctx.createBiquadFilter();filter.type='lowpass';filter.frequency.setValueAtTime(Math.min(2400,freq*5),now);
+  const gain=ctx.createGain();gain.gain.setValueAtTime(.0001,now);gain.gain.linearRampToValueAtTime(vol,now+.015);gain.gain.exponentialRampToValueAtTime(.0001,now+dur);
+  const o1=ctx.createOscillator();o1.type='triangle';o1.frequency.setValueAtTime(freq,now);
+  const o2=ctx.createOscillator();o2.type='sine';o2.frequency.setValueAtTime(freq*2,now);
+  const g2=ctx.createGain();g2.gain.value=.24;
+  o1.connect(filter);o2.connect(g2);g2.connect(filter);filter.connect(gain);gain.connect(masterGain);
+  o1.start(now);o2.start(now);o1.stop(now+dur+.03);o2.stop(now+dur+.03);
+  return {oscs:[o1,o2],gain};
+}
+function playSwaraTone(swara,dur=.38,vol=.22,delay=0){
+  scheduleSwaraTone(swara,dur,vol,delay);
+}
+const ICON_PLAY='<svg class="icon icon-fill" viewBox="0 0 24 24" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"/></svg>';
+const ICON_STOP='<svg class="icon icon-fill" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="1"/></svg>';
+const ICON_VOL='<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>';
+const ICON_MUTE='<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>';
+function cancelPreview(){
+  if(previewTimer){clearTimeout(previewTimer);previewTimer=null}
+  const active=previewNodes;previewNodes=[];
+  isPreviewing=false;
+  const btn=$('replay');
+  if(btn){btn.classList.remove('active');btn.setAttribute('aria-pressed','false');btn.innerHTML=ICON_PLAY+'<span>Replay Raga</span>'}
+  if(!audio||active.length===0)return;
+  const now=audio.currentTime;
+  active.forEach(({oscs,gain})=>{
+    try{
+      gain.gain.cancelScheduledValues(now);
+      gain.gain.setValueAtTime(Math.max(gain.gain.value,.0001),now);
+      gain.gain.exponentialRampToValueAtTime(.0001,now+.025);
+    }catch(_){}
+    oscs.forEach(o=>{try{o.stop(now+.035)}catch(_){}});
+  });
+}
+function playCheckpointTone(swara){
+  if(muted)return;
+  playSwaraTone(swara,.48,.24,0);
+  const ctx=ensureAudio();if(!ctx)return;
+  const now=ctx.currentTime,osc=ctx.createOscillator(),g=ctx.createGain();
+  osc.type='sine';osc.frequency.setValueAtTime(swaraFreq(swara)*2,now+.05);
+  g.gain.setValueAtTime(.0001,now+.05);g.gain.linearRampToValueAtTime(.08,now+.08);g.gain.exponentialRampToValueAtTime(.0001,now+.38);
+  osc.connect(g);g.connect(masterGain);osc.start(now+.05);osc.stop(now+.4);
+}
+function playUndo(){
+  if(muted)return;
+  const ctx=ensureAudio();if(!ctx)return;
+  const now=ctx.currentTime,osc=ctx.createOscillator(),g=ctx.createGain();
+  osc.type='sine';osc.frequency.setValueAtTime(Number($('shruti').value)*1.5,now);
+  osc.frequency.exponentialRampToValueAtTime(Number($('shruti').value)*1.125,now+.11);
+  g.gain.setValueAtTime(.0001,now);g.gain.linearRampToValueAtTime(.09,now+.01);g.gain.exponentialRampToValueAtTime(.0001,now+.13);
+  osc.connect(g);g.connect(masterGain);osc.start(now);osc.stop(now+.15);
+}
+function playInvalid(){
+  if(muted)return;
+  const ctx=ensureAudio();if(!ctx)return;
+  const now=ctx.currentTime,osc=ctx.createOscillator(),g=ctx.createGain();
+  osc.type='triangle';osc.frequency.setValueAtTime(140,now);osc.frequency.exponentialRampToValueAtTime(90,now+.12);
+  g.gain.setValueAtTime(.0001,now);g.gain.linearRampToValueAtTime(.14,now+.01);g.gain.exponentialRampToValueAtTime(.0001,now+.14);
+  osc.connect(g);g.connect(masterGain);osc.start(now);osc.stop(now+.16);
+}
+function playCelebration(){
+  const r=RAGAS[$('raga').value],mode=$('lesson').value;
+  const seq=mode==='ascending'?r.arohanam:r.avarohanam;
+  [seq[0],seq[Math.min(1,seq.length-1)],seq[Math.min(2,seq.length-1)],seq[Math.min(4,seq.length-1)],seq[seq.length-1],mode==='ascending'?"Sa'":"Sa"].forEach((sw,idx)=>{
+    playSwaraTone(sw,idx===5?.6:.26,.2,idx*.1);
+  });
+}
+function startDrone(){
+  const ctx=ensureAudio();if(!ctx||droneNodes)return;
+  const now=ctx.currentTime,base=Number($('shruti').value);
+  const dg=ctx.createGain();dg.gain.setValueAtTime(.0001,now);dg.gain.linearRampToValueAtTime(.048,now+.5);
+  const filt=ctx.createBiquadFilter();filt.type='lowpass';filt.frequency.value=640;
+  const oscs=[{m:1,t:'triangle',g:.48},{m:1.5,t:'sine',g:.32},{m:2,t:'sine',g:.2}].map(s=>{
+    const o=ctx.createOscillator(),g=ctx.createGain();
+    o.type=s.t;o.frequency.setValueAtTime(base*s.m,now);g.gain.value=s.g;
+    o.connect(g);g.connect(filt);o.start(now);return {o,m:s.m};
+  });
+  filt.connect(dg);dg.connect(masterGain);droneNodes={oscs,dg};
+}
+function stopDrone(){
+  if(!droneNodes||!audio)return;
+  const now=audio.currentTime,{oscs,dg}=droneNodes;
+  dg.gain.cancelScheduledValues(now);dg.gain.setValueAtTime(Math.max(dg.gain.value,.0001),now);
+  dg.gain.exponentialRampToValueAtTime(.0001,now+.22);
+  oscs.forEach(({o})=>{try{o.stop(now+.25)}catch(_){}});droneNodes=null;
+}
+function retuneDrone(){
+  if(!droneNodes||!audio)return;
+  const base=Number($('shruti').value),now=audio.currentTime;
+  droneNodes.oscs.forEach(({o,m})=>o.frequency.setTargetAtTime(base*m,now,.08));
+}
+// Strictly audio-only: never modifies tiles, SVG polyline, or checkpoint halos
+function replayRaga(forceRestart=false){
+  ensureAudio();
+  if(isPreviewing&&!forceRestart){cancelPreview();return}
+  cancelPreview();
+  if(muted)return;
+  const r=RAGAS[$('raga').value],mode=$('lesson').value;
+  const phrase=mode==='ascending'?r.arohanam:r.avarohanam;
+  const stepSec=0.24,noteDur=0.36;
+  isPreviewing=true;
+  const btn=$('replay');
+  if(btn){btn.classList.add('active');btn.setAttribute('aria-pressed','true');btn.innerHTML=ICON_STOP+'<span>Stop</span>'}
+  phrase.forEach((sw,idx)=>{
+    const node=scheduleSwaraTone(sw,noteDur,.2,idx*stepSec);
+    if(node)previewNodes.push(node);
+  });
+  previewTimer=setTimeout(()=>cancelPreview(),Math.ceil((phrase.length*stepSec+0.16)*1000));
+}
+
+function indexAtPoint(x,y){
+  const el=document.elementFromPoint(x,y);
+  const tile=el?.closest('.tile');
+  return tile&&grid.contains(tile)?Number(tile.dataset.index):null;
+}
+grid.addEventListener('pointerdown',e=>{
+  if(e.button!==undefined&&e.button!==0)return;
+  ensureAudio();cancelPreview();
+  if(completed)return;
+  const idx=indexAtPoint(e.clientX,e.clientY);if(idx===null)return;
+  if(!started){
+    if(idx===cpOrder[0]){
+      clearWrongFlash();
+      started=true;
+      path=[idx];
+      dragging=true;
+      playCheckpointTone(boardVals[idx]);
+      update();
+    }else{
+      hint("Tap the START tile to begin.",idx);
+    }
+    return;
+  }
+  dragging=true;
+  if(idx===path[path.length-1]){playSwaraTone(boardVals[idx],.3,.18);return}
+  step(idx,true);
+});
+window.addEventListener('pointermove',e=>{
+  if(!dragging||!started||completed)return;
+  const idx=indexAtPoint(e.clientX,e.clientY);
+  if(idx!==null)step(idx,false);
+});
+window.addEventListener('pointerup',()=>{dragging=false});
+window.addEventListener('pointercancel',()=>{dragging=false});
+
+$('undo').addEventListener('click',()=>{
+  ensureAudio();cancelPreview();
+  if(started&&!completed&&path.length>1){path.pop();playUndo();update()}
+});
+$('reset').addEventListener('click',()=>{
+  ensureAudio();cancelPreview();
+  if(sameSeed)render({seed:activeSeed,keepSame:true});
+  else render({seed:randomSeed(activeSeed),attempt:attempt+1});
+});
+$('newShape').addEventListener('click',()=>{
+  ensureAudio();cancelPreview();
+  render({seed:randomSeed(activeSeed),attempt:attempt+1});
+});
+$('sameSeed').addEventListener('click',()=>{
+  sameSeed=!sameSeed;
+  $('sameSeed').classList.toggle('active',sameSeed);
+  $('sameSeed').setAttribute('aria-pressed',String(sameSeed));
+});
+$('replay').addEventListener('click',()=>replayRaga(false));
+$('drone').addEventListener('click',()=>{
+  ensureAudio();droneOn=!droneOn;
+  $('drone').classList.toggle('active',droneOn);
+  $('drone').setAttribute('aria-pressed',String(droneOn));
+  if(droneOn&&!muted)startDrone();else stopDrone();
+});
+$('mute').addEventListener('click',()=>{
+  ensureAudio();muted=!muted;
+  $('mute').innerHTML=(muted?ICON_MUTE+'<span>Muted</span>':ICON_VOL+'<span>Mute</span>');
+  $('mute').classList.toggle('active',muted);
+  $('mute').setAttribute('aria-pressed',String(muted));
+  if(masterGain&&audio)masterGain.gain.setTargetAtTime(muted?0:.85,audio.currentTime,.03);
+  if(muted){cancelPreview();stopDrone()}else if(droneOn)startDrone();
+});
+$('shruti').addEventListener('change',()=>{
+  ensureAudio();cancelPreview();retuneDrone();playSwaraTone('Sa',.42,.22);
+});
+$('raga').addEventListener('change',()=>{
+  ensureAudio();render({seed:randomSeed(activeSeed),attempt:1});
+  if(!muted)replayRaga(true);
+});
+$('lesson').addEventListener('change',()=>{
+  ensureAudio();render({seed:randomSeed(activeSeed),attempt:1});
+  if(!muted)replayRaga(true);
+});
+$('continueBtn').addEventListener('click',()=>{ensureAudio();advanceNextLevel()});
+$('playAgainBtn').addEventListener('click',()=>{
+  ensureAudio();
+  $('completeOverlay').classList.remove('show');
+  level=1;roundsSolved=0;totalXp=0;
+  $('raga').value=RAGA_ORDER[0];$('lesson').value='ascending';
+  render({seed:randomSeed(activeSeed),attempt:1});
+});
+
+window.addEventListener('keydown',e=>{
+  if(e.target&&(e.target.tagName==='SELECT'||e.target.tagName==='INPUT'))return;
+  if(e.key==='z'||e.key==='Z'||e.key==='Backspace'){
+    e.preventDefault();cancelPreview();
+    if(started&&!completed&&path.length>1){path.pop();playUndo();update()}
+  }else if(e.key==='r'||e.key==='R'){
+    e.preventDefault();cancelPreview();render({seed:randomSeed(activeSeed),attempt:attempt+1});
+  }else if(e.key===' '){
+    e.preventDefault();replayRaga(false);
+  }
+});
+
+if(window.ResizeObserver)new ResizeObserver(drawPath).observe(gridWrap);
+else window.addEventListener('resize',drawPath);
+
+async function loadContent(){
+  if(location.protocol!=='http:'&&location.protocol!=='https:')return;
+  for(const url of ['content.json','data/content.json']){
+    try{
+      const res=await fetch(url,{cache:'no-store'});
+      if(res.ok){
+        const incoming=await res.json();
+        if(incoming&&(Array.isArray(incoming.lessons)||Array.isArray(incoming.swaras))){
+          content={...EMBEDDED,...incoming};
+          if(Array.isArray(incoming.swaras)){
+            const ratioMap={};
+            incoming.swaras.forEach(sw=>{if(sw&&sw.id&&sw.ratio)ratioMap[sw.id]=sw.ratio});
+            RAGA_ORDER.forEach(rid=>{
+              Object.keys(RAGAS[rid].ratios).forEach(k=>{
+                if(k!=="Sa'"&&ratioMap[k])RAGAS[rid].ratios[k]=ratioMap[k];
+              });
+            });
+          }
+          break;
+        }
+      }
+    }catch(_){}
+  }
+}
+loadContent().finally(()=>render({seed:randomSeed(),attempt:1}));
+})();
+</script>
+</body>
+</html>

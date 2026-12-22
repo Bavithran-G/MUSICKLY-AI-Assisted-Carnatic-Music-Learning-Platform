@@ -14,6 +14,13 @@ import {
   Sparkles,
 } from 'lucide-react'
 import { getWorldForLevel } from './worldMapping'
+import {
+  LearnArohanam,
+  LearnAvarohanam,
+  LearnRagas,
+  LearnSwaras,
+  RagaComparison,
+} from '../../components/AcademyLearning/AcademyLearning'
 
 const LOOP_STEPS = [
   { key: 'discover', label: '1. Discover', icon: Compass },
@@ -26,6 +33,7 @@ const LOOP_STEPS = [
 
 export default function LessonLoop({
   lesson,
+  ragasList = [],
   isCompleted,
   onToggleComplete,
   onBackToPath,
@@ -120,16 +128,16 @@ export default function LessonLoop({
               <Headphones size={18} /> Listen &amp; Tune Your Ear
             </h3>
             <p className="stage-lead">
-              Before singing or playing, train your ear to recognize the swara
-              positions and rhythm of this lesson.
+              Explore synthesized Web Audio reference tones below, or use Shruti
+              Check in the dock for live voice pitch detection.
             </p>
-            <div className="unavailable-notice">
-              <Headphones size={16} />
-              <span>
-                Reference audio recordings are not yet included in this release.
-                Use Shruti Check in the sidebar to tune your pitch live!
-              </span>
-            </div>
+            <LearnSwaras />
+            {ragasList.length > 0 && (
+              <>
+                <LearnArohanam raga={ragasList[0]} />
+                <LearnAvarohanam raga={ragasList[0]} />
+              </>
+            )}
           </div>
         )}
 

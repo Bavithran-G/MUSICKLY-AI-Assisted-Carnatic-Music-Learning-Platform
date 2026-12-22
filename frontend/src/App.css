@@ -321,3 +321,107 @@
   transform: translateY(-3px);
   background: var(--lg-bg-strong) !important;
 }
+
+/* =========================================
+   macOS-Inspired Unified Design System
+   ========================================= */
+:root {
+  --mac-bg: #F5F5F7;
+  --mac-surface: rgba(255, 255, 255, 0.72);
+  --mac-surface-strong: rgba(255, 255, 255, 0.88);
+  --mac-border: rgba(255, 255, 255, 0.8);
+  --mac-text: #1D1D1F;
+  --mac-muted: #6E6E73;
+  --mac-accent: #F2762E;
+  --mac-accent-strong: #F25116;
+  --mac-shadow: 0 12px 32px rgba(0, 0, 0, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.9);
+  --mac-blur: blur(20px) saturate(180%);
+  --mac-radius: 20px;
+}
+
+[data-theme='dark'] {
+  --mac-bg: #121214;
+  --mac-surface: rgba(30, 30, 34, 0.72);
+  --mac-surface-strong: rgba(42, 42, 48, 0.88);
+  --mac-border: rgba(255, 255, 255, 0.14);
+  --mac-text: #F5F5F7;
+  --mac-muted: #A1A1A6;
+  --mac-shadow: 0 12px 32px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+.app-layout {
+  background: var(--mac-bg);
+  color: var(--mac-text);
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+[data-theme='dark'] h1,
+[data-theme='dark'] h2,
+[data-theme='dark'] h3,
+[data-theme='dark'] h4,
+[data-theme='dark'] strong {
+  color: var(--mac-text);
+}
+
+[data-theme='dark'] p,
+[data-theme='dark'] span {
+  color: inherit;
+}
+
+/* Persistent macOS Top Menu Bar */
+.mac-menubar {
+  position: sticky;
+  top: 0;
+  z-index: 800;
+  width: 100%;
+  height: 44px;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--mac-surface);
+  backdrop-filter: var(--mac-blur);
+  -webkit-backdrop-filter: var(--mac-blur);
+  border-bottom: 1px solid var(--mac-border);
+  font-size: 13px;
+}
+
+.mac-menubar-left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.mac-brand-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  color: var(--mac-text);
+}
+
+.mac-section-indicator {
+  color: var(--mac-muted);
+  font-weight: 600;
+}
+
+.mac-menubar-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.mac-icon-btn {
+  border: 1px solid var(--mac-border);
+  background: var(--mac-surface-strong);
+  color: var(--mac-text);
+  border-radius: 8px;
+  padding: 5px 8px;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+}

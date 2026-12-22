@@ -2,7 +2,11 @@
 import ShrutiCheck from './pages/ShrutiCheck/ShrutiCheck'
 import Academy from './pages/Academy/Academy'
 import PianoStudio from './pages/PianoStudio/PianoStudio'
+import GamesCorner from './pages/Games/GamesCorner'
 import SourNoteGame from './pages/Games/SourNoteGame'
+import GameFrame from './pages/Games/GameFrame'
+import SwaraLokamGame from './pages/Games/SwaraLokam/SwaraLokamGame'
+import SettingsPage from './pages/Settings/Settings'
 import FloatingDock from './components/FloatingDock/FloatingDock'
 import { NavLink, Routes, Route, useLocation, useNavigate } from 'react-router-dom'
 import { useEffect, useState } from 'react'
@@ -16,6 +20,8 @@ import {
   Mic,
   Gamepad2,
   Settings,
+  Sun,
+  Moon,
 } from 'lucide-react'
 import './App.css'
 
@@ -73,8 +79,24 @@ function Placeholder({ title }) {
 
 function App() {
   const [backendStatus, setBackendStatus] = useState('connecting')
+  const [theme, setTheme] = useState(() => localStorage.getItem('musickly_theme') || 'light')
   const location = useLocation()
   const navigate = useNavigate()
+
+  useEffect(() => {
+    document.documentElement.setAttribute('data-theme', theme)
+    localStorage.setItem('musickly_theme', theme)
+  }, [theme])
+
+  const toggleTheme = () => setTheme((t) => (t === 'light' ? 'dark' : 'light'))
+
+  const currentSection =
+    navigation.find((n) => n.path === location.pathname)?.name ||
+    (location.pathname.startsWith('/games')
+      ? 'Games'
+      : location.pathname === '/settings'
+        ? 'Settings'
+        : 'MUSICKLY')
 
   const dockItems = [
     ...navigation.map((item, idx) => ({
@@ -112,12 +134,30 @@ function App() {
   return (
     <div className="app-layout">
       <main className="main-area">
-        <header className="topbar">
-          <div className="connection-status">
-            <span className={`status-dot ${backendStatus}`} />
-            Backend: {backendStatus.toUpperCase()}
+        <header className="mac-menubar">
+          <div className="mac-menubar-left">
+            <span className="mac-brand-pill">
+              <Music2 size={16} /> MUSICKLY
+            </span>
+            <span className="mac-section-indicator">{currentSection}</span>
           </div>
-          <div className="profile">M</div>
+
+          <div className="mac-menubar-right">
+            <div className="connection-status">
+              <span className={`status-dot ${backendStatus}`} />
+              {backendStatus.toUpperCase()}
+            </div>
+            <button
+              type="button"
+              className="mac-icon-btn"
+              onClick={toggleTheme}
+              aria-label="Toggle appearance"
+            >
+              {theme === 'light' ? <Moon size={14} /> : <Sun size={14} />}
+              <span>{theme === 'light' ? 'Dark' : 'Light'}</span>
+            </button>
+            <div className="profile">M</div>
+          </div>
         </header>
 
         <Routes>
@@ -126,8 +166,22 @@ function App() {
           <Route path="/shruti" element={<ShrutiCheck />} />
           <Route path="/academy" element={<Academy />} />
           <Route path="/vocal" element={<Placeholder title="Vocal Studio" />} />
-          <Route path="/games" element={<SourNoteGame />} />
-          <Route path="/settings" element={<Placeholder title="Settings" />} />
+          <Route path="/games" element={<GamesCorner />} />
+          <Route path="/games/sour-note" element={<SourNoteGame />} />
+          <Route
+            path="/games/shruti-zip"
+            element={
+              <GameFrame title="Shruti Zip" src="/games/shruti-zip/index.html" />
+            }
+          />
+          <Route
+            path="/games/swara-lokam"
+            element={<SwaraLokamGame />}
+          />
+          <Route
+            path="/settings"
+            element={<SettingsPage theme={theme} onToggleTheme={toggleTheme} />}
+          />
         </Routes>
       </main>
 

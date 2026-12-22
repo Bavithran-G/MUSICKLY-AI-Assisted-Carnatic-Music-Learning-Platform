@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MUSICKLY – SWARA LOKAM | Carnatic Music Adventure</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Noto+Sans+Tamil:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles/theme.css" />
+  <link rel="stylesheet" href="styles/app.css" />
+  <link rel="stylesheet" href="styles/kingdom.css" />
+  <link rel="stylesheet" href="styles/games.css" />
+</head>
+<body data-theme="royal-ivory">
+  <!-- MUSICKLY Main Application Shell -->
+  <div id="musickly-shell" class="app-shell">
+    <header class="top-bar" role="banner">
+      <div class="top-bar-left">
+        <button id="brand-home-btn" class="brand-btn" type="button" aria-label="MUSICKLY Swara Lokam Home">
+          <span class="brand-emblem" aria-hidden="true">♪</span>
+          <span class="brand-text">
+            <span class="brand-main">MUSICKLY</span>
+            <span class="brand-sub">SWARA LOKAM</span>
+          </span>
+        </button>
+        <nav class="primary-nav" aria-label="Main navigation">
+          <button class="nav-pill" data-route="home" type="button">Kingdom</button>
+          <button class="nav-pill" data-route="map" type="button">Worlds</button>
+          <button class="nav-pill" data-route="minigames" type="button">Mini Games</button>
+          <button class="nav-pill" data-route="learn" type="button">Learn</button>
+          <button class="nav-pill" data-route="library" type="button">Raga Library</button>
+          <button class="nav-pill" data-route="daily" type="button">Daily</button>
+          <button class="nav-pill" data-route="rewards" type="button">Rewards</button>
+          <button class="nav-pill" data-route="admin" type="button">Admin</button>
+        </nav>
+      </div>
+
+      <div class="top-bar-right" id="hud-stats" aria-label="Player status">
+        <button id="shruti-toggle-btn" class="hud-chip hud-btn" type="button" title="Toggle Tanpura Shruti Drone" aria-pressed="false">
+          <span class="chip-icon">🪷</span>
+          <span class="chip-label" id="hud-shruti-label">Sa: C</span>
+        </button>
+        <div class="hud-chip" title="Total XP">
+          <span class="chip-icon">✨</span>
+          <span class="chip-value" id="hud-xp">0</span>
+          <span class="chip-unit">XP</span>
+        </div>
+        <div class="hud-chip" title="Musical Gems">
+          <span class="chip-icon">💎</span>
+          <span class="chip-value" id="hud-gems">0</span>
+        </div>
+        <div class="hud-chip" title="Daily Streak">
+          <span class="chip-icon">🔥</span>
+          <span class="chip-value" id="hud-streak">1</span>
+        </div>
+        <button id="hud-avatar-btn" class="avatar-chip" type="button" data-route="dashboard" title="Open Player Dashboard">
+          <span id="hud-avatar-emoji" aria-hidden="true">🦚</span>
+          <span class="avatar-lvl" id="hud-level">Lv 1</span>
+        </button>
+        <button id="settings-btn" class="icon-btn" type="button" title="Settings & Audio" aria-label="Settings">⚙️</button>
+      </div>
+    </header>
+
+    <!-- Main Dynamic View Container -->
+    <main id="app-view" class="app-view" tabindex="-1"></main>
+
+    <!-- Mobile Bottom Navigation -->
+    <nav class="mobile-nav" aria-label="Mobile navigation">
+      <button class="m-nav-btn" data-route="home" type="button"><span>🏰</span><small>Home</small></button>
+      <button class="m-nav-btn" data-route="map" type="button"><span>🗺️</span><small>Worlds</small></button>
+      <button class="m-nav-btn" data-route="minigames" type="button"><span>🎮</span><small>Games</small></button>
+      <button class="m-nav-btn" data-route="learn" type="button"><span>📖</span><small>Learn</small></button>
+      <button class="m-nav-btn" data-route="library" type="button"><span>🎵</span><small>Ragas</small></button>
+      <button class="m-nav-btn" data-route="rewards" type="button"><span>🏆</span><small>Rewards</small></button>
+    </nav>
+
+    <footer class="app-footer">
+      <span><strong>MUSICKLY</strong> – Learn. Listen. Play. Master.</span>
+      <span class="footer-dot">•</span>
+      <span>SWARA LOKAM uses the strictly approved 20-raga Carnatic dataset. Audio playback uses a live Web Audio tanpura &amp; just-intonation swara synthesizer until verified teacher recordings are attached.</span>
+    </footer>
+  </div>
+
+  <!-- Global Modal Root -->
+  <div id="modal-root" class="modal-root" aria-hidden="true"></div>
+
+  <!-- Toast Notification Root -->
+  <div id="toast-root" class="toast-root" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Modular Application Scripts (order matters; works natively on both file:// and http://) -->
+  <script src="src/data/ragas.js"></script>
+  <script src="src/data/worlds.js"></script>
+  <script src="src/data/adminData.js"></script>
+  <script src="src/engine/audio.js"></script>
+  <script src="src/engine/state.js"></script>
+  <script src="src/engine/gamification.js"></script>
+  <script src="src/engine/questions.js"></script>
+  <script src="src/ui/illustrations.js"></script>
+  <script src="src/ui/home.js"></script>
+  <script src="src/ui/map.js"></script>
+  <script src="src/ui/minigames.js"></script>
+  <script src="src/ui/levelRunner.js"></script>
+  <script src="src/ui/learning.js"></script>
+  <script src="src/ui/library.js"></script>
+  <script src="src/ui/dashboard.js"></script>
+  <script src="src/ui/admin.js"></script>
+  <script src="src/ui/app.js"></script>
+</body>
+</html>

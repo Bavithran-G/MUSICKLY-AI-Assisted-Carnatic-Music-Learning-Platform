@@ -1,0 +1,139 @@
+.mac-settings-page {
+  display: flex;
+  justify-content: center;
+}
+
+.mac-settings-window {
+  width: 100%;
+  max-width: 900px;
+  min-height: 460px;
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  background: var(--mac-surface);
+  backdrop-filter: var(--mac-blur);
+  -webkit-backdrop-filter: var(--mac-blur);
+  border: 1px solid var(--mac-border);
+  box-shadow: var(--mac-shadow);
+  border-radius: var(--mac-radius);
+  overflow: hidden;
+}
+
+@media (max-width: 720px) {
+  .mac-settings-window {
+    grid-template-columns: 1fr;
+  }
+}
+
+.mac-settings-sidebar {
+  padding: 22px 16px;
+  border-right: 1px solid var(--mac-border);
+  background: rgba(0, 0, 0, 0.02);
+}
+
+.mac-settings-sidebar h2 {
+  margin: 0 0 16px 8px;
+  font-size: 16px;
+}
+
+.mac-settings-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.mac-settings-cat {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: none;
+  background: transparent;
+  color: var(--mac-text);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  text-align: left;
+}
+
+.mac-settings-cat.active {
+  background: var(--mac-accent);
+  color: #FFFFFF;
+}
+
+.mac-settings-panel {
+  padding: 28px;
+}
+
+.settings-group h3 {
+  margin: 0 0 6px;
+  font-size: 20px;
+}
+
+.settings-desc {
+  margin: 0 0 20px;
+  font-size: 14px;
+  color: var(--mac-muted);
+}
+
+.segmented-control {
+  display: inline-flex;
+  padding: 4px;
+  border-radius: 12px;
+  background: rgba(0, 0, 0, 0.06);
+  gap: 4px;
+}
+
+.seg-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: none;
+  background: transparent;
+  color: var(--mac-text);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.seg-btn.active {
+  background: var(--mac-surface-strong);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+
+.setting-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 16px;
+  border-radius: 12px;
+  background: var(--mac-surface-strong);
+  border: 1px solid var(--mac-border);
+}
+
+.mac-toggle {
+  width: 46px;
+  height: 26px;
+  border-radius: 999px;
+  border: none;
+  background: #D1D5DB;
+  padding: 3px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  transition: background-color 0.2s;
+}
+
+.mac-toggle.on {
+  background: var(--mac-accent);
+  justify-content: flex-end;
+}
+
+.mac-toggle-knob {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #FFFFFF;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
