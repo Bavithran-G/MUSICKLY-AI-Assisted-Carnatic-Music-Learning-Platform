@@ -1,17 +1,8 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
-import {
-  BookOpen,
-  Clock,
-  Hand,
-  Music,
-  Play,
-  RotateCcw,
-  Square,
-  Target,
-  Volume2,
-} from 'lucide-react'
+import { BookOpen, Music, Volume2 } from 'lucide-react'
 import { BASE_TALAS, KONAKKOL_PATTERNS } from '../../services/talaData'
 import { playTalaBeat } from '../../services/carnaticAudio'
+import TalaDrum from '../TalaDrum/TalaDrum'
 import './TalaLearning.css'
 
 export default function TalaLearning() {
@@ -174,83 +165,14 @@ export default function TalaLearning() {
         </div>
       </div>
 
-      {/* Section 2 & 3: Audio & Interactive Practice */}
-      <div className="tala-section-card">
-        <div className="tala-section-head">
-          <h3>
-            <Target size={18} /> Audio &amp; Interactive Beat Practice
-          </h3>
-          <div className="tala-controls-row">
-            <label className="bpm-control">
-              <span>Tempo: <strong>{bpm} BPM</strong></span>
-              <input
-                type="range"
-                min="40"
-                max="160"
-                value={bpm}
-                onChange={(e) => handleBpmChange(Number(e.target.value))}
-              />
-            </label>
-            {isPlaying ? (
-              <button className="btn-danger" onClick={stopAll}>
-                <Square size={15} /> Stop
-              </button>
-            ) : (
-              <button className="btn-primary" onClick={() => startCycle(tala, bpm)}>
-                <Play size={15} /> Play Cycle
-              </button>
-            )}
-            <button className="btn-secondary" onClick={() => startCycle(tala, bpm)}>
-              <RotateCcw size={15} /> Replay
-            </button>
-          </div>
-        </div>
-
-        {/* Interactive Beat Indicators (Click any beat to hear it) */}
-        <div className="tala-beats-row">
-          {tala.pattern.map((beat, idx) => (
-            <button
-              key={idx}
-              className={`beat-circle ${beat.type} ${activeBeat === idx ? 'active' : ''}`}
-              onClick={() => {
-                playTalaBeat(beat.type)
-                setActiveBeat(idx)
-              }}
-              title={beat.gesture}
-            >
-              <span className="beat-num">{beat.label}</span>
-              <span className="beat-gesture">{beat.gesture}</span>
-            </button>
-          ))}
-        </div>
-
-        <div className="tala-practice-footer">
-          <div className="practice-telemetry">
-            <span>
-              Count:{' '}
-              <strong>
-                {activeBeat !== null ? `${activeBeat + 1} / ${tala.beats}` : `0 / ${tala.beats}`}
-              </strong>
-            </span>
-            <span>
-              <Clock size={14} /> <strong>{elapsedSec}s</strong>
-            </span>
-            <span>
-              Accuracy:{' '}
-              <strong>{avgAccuracy !== null ? `${avgAccuracy}%` : '—'}</strong>
-              {lastTapAcc !== null && ` (Last: ${lastTapAcc}%)`}
-            </span>
-          </div>
-
-          <button
-            className="btn-primary tap-along-btn"
-            disabled={!isPlaying}
-            onClick={handleTapAlong}
-          >
-            <Hand size={16} /> Tap Along to Beat
-          </button>
-        </div>
-      </div>
+      {/* Section 2 & 3: Shared Universal TalaDrum for Audio & Practice */}
+      <TalaDrum
+        talaId={tala.id}
+        bpm={bpm}
+        onBpmChange={setBpm}
+        mode="learn"
+        tapLabel="Tap Along to Beat"
+      />
 
       {/* Konakkol Patterns */}
       <div className="tala-section-card">

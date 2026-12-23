@@ -18,6 +18,7 @@ import {
 import { recordChallengeReward } from '../../services/api'
 import { playTalaBeat } from '../../services/carnaticAudio'
 import { BASE_TALAS } from '../../services/talaData'
+import TalaDrum from '../../components/TalaDrum/TalaDrum'
 import './TalaQuizArena.css'
 
 const BEST_KEY = 'musickly_tala_arena_best_v1'
@@ -453,6 +454,14 @@ export default function TalaQuizArena() {
                   <p className="arena-sub">
                     Start the cycle and tap {currentItem.tala.beats} beats in rhythm!
                   </p>
+
+                  <TalaDrum
+                    talaId={currentItem.tala.id}
+                    bpm={cfg.bpm}
+                    mode="game"
+                    hideHeader
+                    showTapButton={false}
+                  />
 
                   <div className="tala-beats-row">
                     {currentItem.tala.pattern.map((b, bIdx) => (

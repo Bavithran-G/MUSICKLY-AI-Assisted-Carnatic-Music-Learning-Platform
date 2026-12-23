@@ -1,73 +1,263 @@
-.floating-shruti-box {
+.q2-shruti-wrapper {
+  position: fixed;
+  right: 0;
+  bottom: 0;
+  z-index: 910;
+  pointer-events: none;
+}
+
+/* ============================================================
+   Quadrant II Quarter-Circle Dock (Zero shadow / zero glow)
+   ============================================================ */
+.q2-quadrant {
   position: fixed;
   right: 20px;
   bottom: 16px;
-  z-index: 910;
-  width: 120px;
-  height: 78px;
+  width: 118px;
+  height: 84px;
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  filter: none;
+  pointer-events: auto;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  transition: opacity 0.22s ease, transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform, opacity;
+}
+
+.q2-shruti-wrapper:hover .q2-quadrant,
+.q2-shruti-wrapper:focus-within .q2-quadrant,
+.q2-shruti-wrapper.is-open .q2-quadrant {
+  opacity: 0;
+  transform: scale(0.92);
+  pointer-events: none;
+}
+
+/* ============================================================
+   3D Polygonal Vintage Mahogany & Brass Shruthi Box
+   ============================================================ */
+.sb3d-scene {
+  position: relative;
+  width: 108px;
+  height: 76px;
+  perspective: 620px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sb3d-box {
+  position: relative;
+  width: 96px;
+  height: 46px;
+  transform-style: preserve-3d;
+  transform: rotateX(-16deg) rotateY(-24deg);
+}
+
+.sb3d-face {
+  position: absolute;
+  box-sizing: border-box;
+  backface-visibility: hidden;
+}
+
+/* Mahogany Wood Front */
+.sb3d-front {
+  width: 96px;
+  height: 46px;
+  transform: translateZ(20px);
+  border-radius: 3px;
+  background: linear-gradient(160deg, #6b341a 0%, #4b2210 55%, #34160a 100%);
+  border: 1px solid #2a1107;
+  padding: 4px;
+}
+
+/* Top Face + 3D Carrying Handle */
+.sb3d-top {
+  width: 96px;
+  height: 40px;
+  transform: rotateX(90deg) translateZ(20px);
+  border-radius: 2px;
+  background: linear-gradient(180deg, #7d3e20 0%, #562712 100%);
+  border: 1px solid #2a1107;
+  transform-style: preserve-3d;
+}
+
+.sb3d-handle-arch {
+  position: absolute;
+  left: 24px;
+  top: 14px;
+  width: 48px;
+  height: 16px;
+  border: 4px solid #3d1c0c;
+  border-bottom: none;
+  border-radius: 24px 24px 0 0;
+  transform: rotateX(-75deg) translateZ(6px);
+  transform-origin: bottom center;
+}
+
+.sb3d-handle-bracket {
+  position: absolute;
+  top: 15px;
+  width: 8px;
+  height: 6px;
+  background: linear-gradient(180deg, #e7c26c 0%, #9b7328 100%);
+  border-radius: 1px;
+  transform: translateZ(2px);
+}
+
+.sb3d-handle-bracket.left {
+  left: 21px;
+}
+
+.sb3d-handle-bracket.right {
+  right: 21px;
+}
+
+/* Side & Back Faces */
+.sb3d-right {
+  width: 40px;
+  height: 46px;
+  left: 28px;
+  transform: rotateY(90deg) translateZ(48px);
+  background: linear-gradient(180deg, #421d0c 0%, #2b1207 100%);
+}
+
+.sb3d-left {
+  width: 40px;
+  height: 46px;
+  left: 28px;
+  transform: rotateY(-90deg) translateZ(48px);
+  background: linear-gradient(180deg, #5c2a14 0%, #3a180b 100%);
+}
+
+.sb3d-back {
+  width: 96px;
+  height: 46px;
+  transform: rotateY(180deg) translateZ(20px);
+  background: #2b1207;
+}
+
+/* Brass Frame, Screws, Perforated Grille & Nameplate */
+.sb3d-brass-frame {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border: 1px solid rgba(214, 170, 92, 0.78);
+  border-radius: 2px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 7px;
+}
+
+.sb3d-screw {
+  position: absolute;
+  width: 3.5px;
+  height: 3.5px;
+  border-radius: 50%;
+  background: radial-gradient(circle, #f3d78a 0%, #9b7328 100%);
+}
+
+.sb3d-screw.tl { top: 2px; left: 2px; }
+.sb3d-screw.tr { top: 2px; right: 2px; }
+.sb3d-screw.bl { bottom: 2px; left: 2px; }
+.sb3d-screw.br { bottom: 2px; right: 2px; }
+
+.sb3d-grille {
+  width: 32px;
+  height: 24px;
+  border-radius: 7px;
+  border: 1px solid rgba(214, 170, 92, 0.7);
+  background-color: #1c0b05;
+  background-image:
+    radial-gradient(#5c2c16 1.2px, transparent 1.2px),
+    radial-gradient(#421d0c 1.2px, transparent 1.2px);
+  background-size: 6px 6px;
+  background-position: 0 0, 3px 3px;
+}
+
+.sb3d-nameplate {
+  padding: 3px 6px;
+  border-radius: 3px;
+  background: #1a120d;
+  border: 1px solid rgba(214, 170, 92, 0.8);
+  color: #e6c174;
+  font-size: 6.5px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  white-space: nowrap;
+}
+
+.sb3d-instrument-shadow {
+  position: absolute;
+  bottom: 6px;
+  width: 94px;
+  height: 14px;
+  border-radius: 50%;
+  background: radial-gradient(ellipse at center, rgba(0, 0, 0, 0.65) 0%, transparent 72%);
+  transform: translateZ(-22px);
+}
+
+/* ============================================================
+   Independent Floating Functional Panel (28px edge clearance)
+   ============================================================ */
+.q2-floating-panel {
+  position: fixed;
+  right: 28px;
+  bottom: 28px;
+  width: min(760px, calc(100vw - 56px));
+  height: min(440px, calc(100vh - 56px));
   border-radius: 26px;
   overflow: hidden;
-  background: rgba(255, 255, 255, 0.36);
-  backdrop-filter: blur(16px) saturate(200%);
-  -webkit-backdrop-filter: blur(16px) saturate(200%);
-  border: 1px solid rgba(255, 255, 255, 0.65);
-  box-shadow:
-    0 12px 32px rgba(0, 0, 0, 0.16),
-    inset 0 1px 1px rgba(255, 255, 255, 0.85),
-    inset 0 -1px 2px rgba(255, 255, 255, 0.45);
+  pointer-events: none;
+  opacity: 0;
+  transform: translate3d(24px, 24px, 0) scale(0.92);
   transform-origin: bottom right;
   transition:
-    width 0.28s cubic-bezier(0.22, 1, 0.36, 1),
-    height 0.28s cubic-bezier(0.22, 1, 0.36, 1),
-    box-shadow 0.28s ease;
+    opacity 0.24s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform, opacity;
 }
 
-.floating-shruti-box:hover,
-.floating-shruti-box:focus-within {
-  width: 340px;
-  height: 250px;
-  box-shadow:
-    0 18px 42px rgba(0, 0, 0, 0.24),
-    inset 0 1px 1px rgba(255, 255, 255, 0.9);
+.q2-shruti-wrapper:hover .q2-floating-panel,
+.q2-shruti-wrapper:focus-within .q2-floating-panel,
+.q2-shruti-wrapper.is-open .q2-floating-panel {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translate3d(0, 0, 0) scale(1);
 }
 
-.shruti-box-iframe {
-  width: 340px;
-  height: 250px;
+.q2-shruti-iframe {
+  width: 100%;
+  height: 100%;
   border: 0;
   display: block;
+  overflow: hidden;
   background: transparent;
-  transform: scale(0.353, 0.312);
-  transform-origin: top left;
-  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
-}
-
-.floating-shruti-box:hover .shruti-box-iframe,
-.floating-shruti-box:focus-within .shruti-box-iframe {
-  transform: scale(1);
 }
 
 @media (max-width: 768px) {
-  .floating-shruti-box {
+  .q2-quadrant {
     right: 12px;
     bottom: 98px;
     width: 96px;
-    height: 64px;
-    border-radius: 20px;
+    height: 70px;
+    padding: 0;
   }
 
-  .shruti-box-iframe {
-    transform: scale(0.282, 0.256);
+  .sb3d-scene {
+    transform: scale(0.78);
+    transform-origin: bottom right;
   }
 
-  .floating-shruti-box:hover,
-  .floating-shruti-box:focus-within {
-    width: 300px;
-    height: 220px;
-  }
-
-  .floating-shruti-box:hover .shruti-box-iframe,
-  .floating-shruti-box:focus-within .shruti-box-iframe {
-    transform: scale(0.88);
+  .q2-floating-panel {
+    right: 16px;
+    bottom: 16px;
+    width: calc(100vw - 32px);
+    height: min(470px, calc(100vh - 32px));
   }
 }

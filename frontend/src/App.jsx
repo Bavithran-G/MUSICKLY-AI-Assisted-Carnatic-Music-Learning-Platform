@@ -13,6 +13,7 @@ import SettingsPage from './pages/Settings/Settings'
 import VocalStudio from './pages/VocalStudio/VocalStudio'
 import FloatingDock from './components/FloatingDock/FloatingDock'
 import FloatingShrutiBox from './components/FloatingShrutiBox/FloatingShrutiBox'
+import { GradientWave } from './components/ui/gradient-wave'
 import { NavLink, Routes, Route, useLocation, useNavigate } from 'react-router-dom'
 import { useEffect, useState } from 'react'
 import { getApiStatus } from './services/api'
@@ -138,6 +139,7 @@ function App() {
 
   return (
     <div className="app-layout">
+      <GradientWave />
       <main className="main-area">
         <header className="mac-menubar">
           <div className="mac-menubar-left">

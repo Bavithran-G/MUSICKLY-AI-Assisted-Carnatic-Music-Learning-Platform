@@ -1,0 +1,109 @@
+.musical-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+  background: linear-gradient(180deg, #ffffff 0%, #f8f8f7 60%, #f1f1ef 100%);
+  perspective: 950px;
+}
+
+[data-theme='dark'] .musical-backdrop {
+  background: linear-gradient(160deg, #0b1c22 0%, #0e2931 55%, #12484c 100%);
+}
+
+.mb-obj {
+  position: absolute;
+  transform-style: preserve-3d;
+  will-change: transform;
+  filter: blur(2.5px);
+}
+
+/* Bare 3D Extruded Crimson / Ruby Musical Glyphs (no container background) */
+.mb-ruby-glyph {
+  display: inline-block;
+  font-size: var(--mb-size);
+  font-weight: 700;
+  line-height: 1;
+  background: linear-gradient(155deg, #b82827 0%, #861211 52%, #590a09 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 8px 14px rgba(134, 18, 17, 0.22));
+  user-select: none;
+}
+
+/* Bare 3D Mini Piano Keys */
+.mb-ruby-piano {
+  position: relative;
+  display: flex;
+  gap: 2px;
+  transform: rotateX(18deg) rotateY(-12deg);
+  filter: drop-shadow(0 10px 16px rgba(134, 18, 17, 0.18));
+}
+
+.mb-ruby-piano span {
+  width: 11px;
+  height: 36px;
+  border-radius: 3px;
+  background: linear-gradient(180deg, #ffffff 0%, #f3e4e4 100%);
+  border: 1px solid rgba(134, 18, 17, 0.28);
+}
+
+.mb-ruby-piano i {
+  position: absolute;
+  top: 0;
+  width: 7px;
+  height: 22px;
+  border-radius: 2px;
+  background: linear-gradient(180deg, #a42322 0%, #590a09 100%);
+}
+
+.mb-ruby-piano .k1 { left: 8px; }
+.mb-ruby-piano .k2 { left: 21px; }
+
+/* Bare 3D Sound Waves */
+.mb-ruby-waves {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  filter: drop-shadow(0 8px 12px rgba(134, 18, 17, 0.18));
+}
+
+.mb-ruby-waves span {
+  width: 5px;
+  border-radius: 4px;
+  background: linear-gradient(180deg, #b82827 0%, #680d0c 100%);
+}
+
+.mb-ruby-waves span:nth-child(1) { height: 14px; }
+.mb-ruby-waves span:nth-child(2) { height: 28px; }
+.mb-ruby-waves span:nth-child(3) { height: 20px; }
+.mb-ruby-waves span:nth-child(4) { height: 10px; }
+
+/* Bare 3D Staff Lines */
+.mb-ruby-staff {
+  width: var(--mb-size);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  filter: drop-shadow(0 6px 10px rgba(134, 18, 17, 0.14));
+}
+
+.mb-ruby-staff span {
+  height: 2.5px;
+  border-radius: 2px;
+  background: linear-gradient(90deg, rgba(164, 35, 34, 0.25) 0%, rgba(134, 18, 17, 0.65) 50%, rgba(164, 35, 34, 0.25) 100%);
+}
+
+@media (max-width: 768px) {
+  .mb-obj:nth-child(n + 5) {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mb-obj {
+    transform: none !important;
+  }
+}

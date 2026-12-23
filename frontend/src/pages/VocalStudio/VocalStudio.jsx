@@ -39,6 +39,7 @@ import {
   extractExpectedSwaras,
   frequencyToCarnaticSwara,
 } from '../../services/vocalPitchEngine'
+import TalaDrum from '../../components/TalaDrum/TalaDrum'
 import './VocalStudio.css'
 
 const VOCAL_STORAGE_KEY = 'musickly_vocal_practice_v1'
@@ -565,6 +566,19 @@ export default function VocalStudio() {
                   <RotateCcw size={14} /> Return to Full Exercise
                 </button>
               )}
+
+              <TalaDrum
+                talaId={
+                  activeComp.tala_id === 'TALA-RUPAKA'
+                    ? 'Rupaka'
+                    : activeComp.tala_id === 'TALA-EKA'
+                      ? 'Eka'
+                      : 'Adi'
+                }
+                mode="practice"
+                hideBeats
+                tapLabel="Tap Tala"
+              />
             </div>
           )}
 

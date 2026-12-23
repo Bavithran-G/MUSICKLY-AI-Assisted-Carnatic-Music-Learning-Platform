@@ -425,3 +425,162 @@
   font-size: 12px;
   font-weight: 600;
 }
+
+/* =========================================================
+   Palette (#0E2931, #12484C, #2B7574, #861211, #E2E2E0)
+   + Refractive Liquid Glass + Full-Window Layout
+   ========================================================= */
+:root {
+  --mac-bg: transparent;
+  --mac-surface: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.34) 0%,
+    rgba(255, 255, 255, 0.14) 55%,
+    rgba(226, 226, 224, 0.28) 100%
+  );
+  --mac-surface-strong: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.52) 0%,
+    rgba(242, 244, 244, 0.36) 100%
+  );
+  --mac-border: rgba(255, 255, 255, 0.88);
+  --mac-text: #0E2931;
+  --mac-muted: #12484C;
+  --mac-accent: #2B7574;
+  --mac-accent-strong: #12484C;
+  --mac-crimson: #861211;
+  --mac-shadow:
+    0 18px 42px rgba(14, 41, 49, 0.12),
+    0 4px 12px rgba(14, 41, 49, 0.06),
+    inset 0 2px 3px rgba(255, 255, 255, 0.98),
+    inset 2px 0 4px rgba(186, 230, 253, 0.55),
+    inset -2px 0 4px rgba(43, 117, 116, 0.28),
+    inset 0 -3px 6px rgba(255, 255, 255, 0.65);
+  --mac-blur: blur(22px) saturate(220%) contrast(106%);
+  --mac-radius: 24px;
+}
+
+[data-theme='dark'] {
+  --mac-surface: linear-gradient(145deg, rgba(18, 72, 76, 0.68) 0%, rgba(14, 41, 49, 0.78) 100%);
+  --mac-surface-strong: linear-gradient(145deg, rgba(24, 86, 90, 0.84) 0%, rgba(14, 41, 49, 0.92) 100%);
+  --mac-border: rgba(226, 226, 224, 0.22);
+  --mac-text: #F5F7F7;
+  --mac-muted: #CBD5D4;
+  --mac-shadow:
+    0 16px 38px rgba(0, 0, 0, 0.35),
+    inset 0 1px 0 rgba(255, 255, 255, 0.16);
+}
+
+.app-layout {
+  background: transparent;
+  color: var(--mac-text);
+  position: relative;
+}
+
+.main-area {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  padding-bottom: 112px;
+}
+
+.mac-menubar {
+  background: var(--mac-surface);
+  box-shadow: var(--mac-shadow);
+}
+
+.page-content {
+  width: 100%;
+  max-width: 1560px;
+  padding: 24px clamp(16px, 3vw, 44px);
+  margin: 0 auto;
+}
+
+.eyebrow {
+  color: var(--mac-accent);
+}
+
+.btn-primary,
+.btn-primary-sm,
+.tab-btn.active,
+.tab-btn:hover,
+.dock-item.active,
+.mac-settings-cat.active,
+.mac-toggle.on,
+.progress-fill {
+  background: #2B7574 !important;
+  border-color: #2B7574 !important;
+  color: #FFFFFF !important;
+}
+
+.btn-primary:hover:not(:disabled),
+.btn-primary-sm:hover:not(:disabled) {
+  background: #12484C !important;
+}
+
+.btn-secondary,
+.chip-btn,
+.badge,
+.world-progress-pill {
+  background: rgba(226, 226, 224, 0.55) !important;
+  color: #0E2931 !important;
+  border: 1px solid rgba(43, 117, 116, 0.28) !important;
+}
+
+.btn-danger,
+.hud-pill.timer.low-time {
+  background: #861211 !important;
+  color: #FFFFFF !important;
+  border-color: #861211 !important;
+}
+
+.feature-card,
+.world-section,
+.rewards-card,
+.lesson-loop-container,
+.comp-sidebar,
+.comp-viewer,
+.question-card,
+.academy-state-card,
+.saga-episode,
+.tala-section-card,
+.tala-select-card,
+.tala-drum-widget,
+.sour-card,
+.sprint-card,
+.sprint-stage-card,
+.arena-card,
+.arena-mode-card,
+.rd-start-card,
+.rd-status-strip,
+.rd-option-card,
+.vocal-library,
+.vocal-card,
+.vocal-daily-bar,
+.mode-card,
+.shruti-control-panel,
+.game-hub-card,
+.al-card,
+.al-toolbar,
+.mac-settings-window,
+.module-path-block,
+.loop-stage-card,
+.theory-card,
+.exercise-card,
+.concept-card,
+.saga-modal,
+.saga-scroll-viewport {
+  background: var(--mac-surface) !important;
+  backdrop-filter: var(--mac-blur) !important;
+  -webkit-backdrop-filter: var(--mac-blur) !important;
+  border: 1.5px solid var(--mac-border) !important;
+  box-shadow:
+    0 18px 42px rgba(14, 41, 49, 0.12),
+    0 4px 12px rgba(14, 41, 49, 0.06),
+    inset 0 2px 3px rgba(255, 255, 255, 0.98),
+    inset 3px 0 6px rgba(186, 230, 253, 0.65),
+    inset -3px 0 6px rgba(43, 117, 116, 0.3),
+    inset 0 -3px 8px rgba(255, 255, 255, 0.7),
+    inset 0 0 18px rgba(255, 255, 255, 0.35) !important;
+  border-radius: var(--mac-radius) !important;
+}
