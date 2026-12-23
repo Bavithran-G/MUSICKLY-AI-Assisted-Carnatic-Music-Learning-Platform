@@ -52,13 +52,16 @@ export function StickerPile({
   size = 1,
   gravity = 1,
   bounce = 0.3,
+  onSettled,
 }) {
   const host = useRef(null)
   const layer = useRef(null)
   const settings = useRef({ limit, size, gravity, bounce })
+  const onSettledRef = useRef(onSettled)
 
   useEffect(() => {
     settings.current = { limit, size, gravity, bounce }
+    onSettledRef.current = onSettled
   })
 
   const faces = useMemo(
@@ -264,11 +267,14 @@ export function StickerPile({
     if (reduced) {
       for (let i = 0; i < 900; i++) step(STEP)
       render(nowInit)
+      onSettledRef.current?.()
     }
 
     let frame = 0
     let then = performance.now()
     let spare = 0
+    let settledFrames = 0
+    let didSettle = false
     const tick = (now) => {
       frame = requestAnimationFrame(tick)
       const dt = Math.min(0.05, (now - then) / 1000) * 0.45
@@ -281,6 +287,21 @@ export function StickerPile({
         spare -= STEP
       }
       render(now)
+
+      if (!didSettle && now - nowInit > 700 && bodies.length > 0) {
+        const allSettled = bodies.every(
+          (b) => b.gone >= 0 || (b.y + b.r > h * 0.2 && Math.hypot(b.vx, b.vy) < 42)
+        )
+        if (allSettled) {
+          settledFrames += 1
+          if (settledFrames >= 6) {
+            didSettle = true
+            onSettledRef.current?.()
+          }
+        } else {
+          settledFrames = 0
+        }
+      }
     }
     if (!reduced) frame = requestAnimationFrame(tick)
 

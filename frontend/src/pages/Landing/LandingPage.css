@@ -3,11 +3,7 @@
   width: 100%;
   position: relative;
   overflow: hidden;
-  background-color: #ffffff;
-  background-image:
-    linear-gradient(to right, rgba(0, 0, 0, 0.05) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(0, 0, 0, 0.05) 1px, transparent 1px);
-  background-size: 36px 36px;
+  background-color: transparent;
   display: flex;
   align-items: center;
   justify-content: center;

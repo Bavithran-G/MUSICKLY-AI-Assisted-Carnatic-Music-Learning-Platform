@@ -920,12 +920,12 @@
 
         // Central configurable validation parameters
         const PITCH_TOLERANCE_HZ = 10;             // Acceptable movement range: targetFrequency ± 10 Hz (inclusive)
-        const SWARA_IN_TUNE_CENTS = 10;            // Swara intonation meter tolerance (±10 cents)
-        const PITCH_MIN_CONFIDENCE = 0.82;         // Minimum YIN periodicity confidence
-        const PITCH_CONFIRM_DURATION_MS = 250;     // Initial steady lock-in before character begins moving
+        const SWARA_IN_TUNE_CENTS = 12;            // Swara intonation meter tolerance (±12 cents)
+        const PITCH_MIN_CONFIDENCE = 0.75;         // Minimum YIN periodicity confidence
+        const PITCH_CONFIRM_DURATION_MS = 220;     // Initial steady lock-in before character begins moving
         const HOLD_COMPLETE_SECONDS = 5.5;         // Holding steady in-range pitch for 5.5s (5–7s) yields Clear!
-        const PITCH_MAX_JITTER_CENTS = 20;         // Allows natural singing vibrato while rejecting erratic speech/noise
-        const PITCH_MAX_GLIDE_CENTS_PER_SEC = 280; // Rejects rapid speech intonation sweeps while allowing vibrato
+        const PITCH_MAX_JITTER_CENTS = 30;         // Allows natural singing vibrato while rejecting erratic speech/noise
+        const PITCH_MAX_GLIDE_CENTS_PER_SEC = 320; // Rejects rapid speech intonation sweeps while allowing vibrato
         const PITCH_MAX_FRAME_GAP_MS = 260;        // Brief breath/buffer micro-gap tolerance during 5–7s hold
         const HZ_BOUNDARY_EPS = 1e-9;              // Guards IEEE-754 subtraction like 130.8 - 10
 
@@ -1557,7 +1557,7 @@
          * using log-frequency median + MAD outlier rejection + weighted geometric mean.
          */
         function estimateShruthiFromSamples(samples) {
-            if (!samples || samples.length < 16) {
+            if (!samples || samples.length < 8) {
                 return {
                     ok: false,
                     reason: `Not enough clear vocal samples (${samples ? samples.length : 0}). Please sing a steady “Sa” louder and closer to the mic.`
@@ -1569,7 +1569,7 @@
 
             // Step 1: Reject octave slips / coughs / speech bursts (> 350 cents from median)
             const roughInliers = samples.filter(s => Math.abs(calculateCents(s.freq, prelimMed)) <= 350);
-            if (roughInliers.length < 14) {
+            if (roughInliers.length < 6) {
                 return {
                     ok: false,
                     reason: 'Your pitch moved too widely during calibration. Try holding one single comfortable “Sa”.'
@@ -1584,7 +1584,7 @@
             const cutoffCents = Math.max(32, 2.5 * sigmaEst);
 
             const cleanInliers = roughInliers.filter(s => Math.abs(calculateCents(s.freq, roughMed)) <= cutoffCents);
-            if (cleanInliers.length < 12) {
+            if (cleanInliers.length < 5) {
                 return {
                     ok: false,
                     reason: 'Could not lock a steady pitch. Reduce background noise and sustain one steady note.'
@@ -1772,11 +1772,19 @@
         let calProgressValue = 0;
 
         async function ensureAudioGraph() {
-            if (audioCtx && analyser && micStream) {
+            const hasLiveTrack = Boolean(
+                micStream &&
+                micStream.active &&
+                micStream.getTracks().some(t => t.readyState === 'live')
+            );
+            if (audioCtx && analyser && hasLiveTrack) {
                 if (audioCtx.state === 'suspended') {
                     await audioCtx.resume();
                 }
                 return true;
+            }
+            if (micStream && !hasLiveTrack) {
+                teardownAudioGraph();
             }
             if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
                 throw new Error('Microphone API is unavailable in this browser.');
@@ -2473,6 +2481,7 @@
             tuningSelect.value = state.tuning;
             setWorkspaceMode(state.mode);
             resizeWaveformCanvas();
+            requestAnimationFrame(resizeWaveformCanvas);
         }
 
         function returnToSetup() {
@@ -2906,10 +2915,10 @@
 
             analyser.getFloatTimeDomainData(timeDomainBuffer);
 
-            const yinThreshold = state.isCalibrating ? 0.11 : 0.13;
+            const yinThreshold = state.isCalibrating ? 0.16 : 0.18;
             const minRms = state.isCalibrating
-                ? Math.max(0.013, tracker.getDynamicMinRms())
-                : tracker.getDynamicMinRms();
+                ? Math.max(0.005, tracker.getDynamicMinRms() * 0.8)
+                : Math.max(0.005, tracker.getDynamicMinRms() * 0.85);
 
             const raw = detectPitchYIN(timeDomainBuffer, audioCtx.sampleRate, {
                 threshold: yinThreshold,
@@ -2941,8 +2950,8 @@
                 calProgressBar.style.width = `${Math.round(progress * 100)}%`;
                 calProgressPct.textContent = `${Math.round(progress * 100)}%`;
 
-                // Strict confidence gate during calibration
-                if (raw.voiced && raw.confidence >= 0.86) {
+                // Confidence gate during calibration
+                if (raw.voiced && raw.confidence >= 0.75) {
                     calSamples.push({
                         freq: raw.freq,
                         confidence: raw.confidence,

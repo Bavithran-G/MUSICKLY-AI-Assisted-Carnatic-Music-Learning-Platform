@@ -22,6 +22,14 @@ export default function SagaMapContainer({
   const hasInitScrollRef = useRef(false)
   const animFrameRef = useRef(null)
   const [highlightActive, setHighlightActive] = useState(false)
+  const [dockReady, setDockReady] = useState(() => !window.__musicklyDockTransitioning)
+
+  useEffect(() => {
+    if (dockReady) return
+    const onDone = () => setDockReady(true)
+    window.addEventListener('musickly:dock-transition-end', onDone)
+    return () => window.removeEventListener('musickly:dock-transition-end', onDone)
+  }, [dockReady])
 
   const [previewState, setPreviewState] = useState(null) // { lessonId, levelNumber, isUnlocked, isCompleted, loading, lesson, error }
   const [lockedNotice, setLockedNotice] = useState(null)
@@ -58,9 +66,9 @@ export default function SagaMapContainer({
     return built.reverse()
   }, [modules, sequence])
 
-  // Animate a smooth scroll from top to bottom (Level 1) whenever the Saga map mounts/refreshes
+  // Medium-fast automatic scroll from top down to the user's current progress after entering Academy
   useEffect(() => {
-    if (hasInitScrollRef.current || !episodesTopToBottom.length) return
+    if (!dockReady || hasInitScrollRef.current || !episodesTopToBottom.length) return
     hasInitScrollRef.current = true
 
     const cancelAnimation = () => {
@@ -106,7 +114,7 @@ export default function SagaMapContainer({
       window.addEventListener('touchstart', cancelAnimation, { passive: true })
       window.addEventListener('keydown', cancelAnimation, { passive: true })
 
-      const durationMs = 1500
+      const durationMs = 750
       let startTime = null
 
       const step = (timestamp) => {
@@ -134,7 +142,7 @@ export default function SagaMapContainer({
       clearTimeout(startTimeout)
       cancelAnimation()
     }
-  }, [episodesTopToBottom, nextLessonId])
+  }, [dockReady, episodesTopToBottom, nextLessonId])
 
   // Smoothly scroll to current active level when Continue is clicked
   useEffect(() => {

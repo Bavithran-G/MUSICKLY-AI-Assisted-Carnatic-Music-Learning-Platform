@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { Eye, EyeOff, Loader2, Music2 } from 'lucide-react'
 import { signInUser, signUpUser } from '../../services/api'
+import { StickerPile } from '../../components/ui/sticker-pile'
 import './LandingPage.css'
 
 const FLOATING_GLYPHS = [
@@ -94,6 +95,15 @@ export default function LandingPage({ onAuthSuccess }) {
 
   return (
     <div className={`landing-shell ${exiting ? 'is-exiting' : ''}`}>
+      {/* Light-theme StickerPile background with slowed motion (only on Landing/Login) */}
+      <StickerPile
+        count={24}
+        limit={32}
+        size={0.9}
+        gravity={0.4}
+        bounce={0.22}
+      />
+
       {/* Subtle Autonomous Red Floating Musical Symbols (no circular wrappers) */}
       <div className="landing-bg-symbols" aria-hidden="true">
         {FLOATING_GLYPHS.map((g, i) => (

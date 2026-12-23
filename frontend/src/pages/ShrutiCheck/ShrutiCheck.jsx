@@ -7,7 +7,7 @@ export default function ShrutiCheck() {
         src="/shruthi-checker/index.html"
         title="Shruthi Checker"
         className="shruti-embed-iframe"
-        allow="microphone; autoplay"
+        allow="microphone *; autoplay *"
       />
     </div>
   )
