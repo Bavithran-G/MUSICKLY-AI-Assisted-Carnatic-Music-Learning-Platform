@@ -1,0 +1,135 @@
+.arena-page {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.arena-back {
+  margin-bottom: 8px;
+}
+
+.arena-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.arena-header h1 {
+  margin: 4px 0 0;
+  font-size: 28px;
+}
+
+.arena-setup {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.arena-diff-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.arena-modes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 18px;
+}
+
+.arena-mode-card {
+  text-align: left;
+  padding: 26px;
+  border-radius: 22px;
+  background: var(--mac-surface, rgba(255, 255, 255, 0.72));
+  backdrop-filter: var(--mac-blur, blur(18px));
+  border: 1px solid var(--mac-border, #E5E5E5);
+  box-shadow: var(--mac-shadow, 0 12px 32px rgba(0, 0, 0, 0.08));
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  transition: transform 0.18s ease;
+}
+
+.arena-mode-card:hover {
+  transform: translateY(-4px);
+}
+
+.arena-mode-card h2 {
+  margin: 0;
+  font-size: 21px;
+}
+
+.arena-mode-card p {
+  margin: 0;
+  font-size: 14px;
+  color: var(--mac-muted, #57534E);
+  flex: 1;
+}
+
+.arena-card {
+  background: var(--mac-surface, rgba(255, 255, 255, 0.72));
+  backdrop-filter: var(--mac-blur, blur(18px));
+  border: 1px solid var(--mac-border, #E5E5E5);
+  box-shadow: var(--mac-shadow, 0 12px 32px rgba(0, 0, 0, 0.08));
+  border-radius: 22px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.arena-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.arena-prompt {
+  margin: 0;
+  font-size: 21px;
+}
+
+.arena-sub {
+  margin: 0;
+  font-size: 14px;
+  color: var(--mac-muted, #57534E);
+}
+
+.arena-options-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 12px;
+}
+
+.arena-practical-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+}
+
+.arena-tap-btn {
+  padding: 12px 22px;
+  font-size: 15px;
+}
+
+.arena-tap-msg {
+  padding: 10px 14px;
+  border-radius: 10px;
+  background: #FFF3EB;
+  color: #C2410C;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.arena-results {
+  align-items: center;
+  text-align: center;
+}

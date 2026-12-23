@@ -1,5 +1,5 @@
 import { useNavigate } from 'react-router-dom'
-import { AudioWaveform, Compass, Grid3X3, Play, Search } from 'lucide-react'
+import { AudioWaveform, Compass, Drum, Grid3X3, Play, Search, Zap } from 'lucide-react'
 import './GamesCorner.css'
 
 const GAMES = [
@@ -38,6 +38,24 @@ const GAMES = [
     route: '/games/raga-detective',
     icon: Search,
     badge: 'Raga Ear Training',
+  },
+  {
+    id: 'swara-sprint',
+    title: 'Swara Sprint',
+    description:
+      'See the Swara. Hit the Key. Beat the Clock! Fast-paced piano pitch-recognition arcade.',
+    route: '/games/swara-sprint',
+    icon: Zap,
+    badge: 'Speed Arcade',
+  },
+  {
+    id: 'tala-quiz-arena',
+    title: 'Tala Quiz Arena',
+    description:
+      'Challenge your Tala knowledge, identify rhythmic patterns and prove your timing skills!',
+    route: '/games/tala-quiz-arena',
+    icon: Drum,
+    badge: 'Rhythm Arena',
   },
 ]
 

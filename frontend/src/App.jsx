@@ -7,6 +7,8 @@ import SourNoteGame from './pages/Games/SourNoteGame'
 import GameFrame from './pages/Games/GameFrame'
 import SwaraLokamGame from './pages/Games/SwaraLokam/SwaraLokamGame'
 import RagaDetective from './pages/Games/RagaDetective'
+import SwaraSprint from './pages/Games/SwaraSprint'
+import TalaQuizArena from './pages/Games/TalaQuizArena'
 import SettingsPage from './pages/Settings/Settings'
 import VocalStudio from './pages/VocalStudio/VocalStudio'
 import FloatingDock from './components/FloatingDock/FloatingDock'
@@ -184,6 +186,14 @@ function App() {
           <Route
             path="/games/raga-detective"
             element={<RagaDetective />}
+          />
+          <Route
+            path="/games/swara-sprint"
+            element={<SwaraSprint />}
+          />
+          <Route
+            path="/games/tala-quiz-arena"
+            element={<TalaQuizArena />}
           />
           <Route
             path="/settings"
