@@ -1,5 +1,5 @@
 import { useNavigate } from 'react-router-dom'
-import { AudioWaveform, Compass, Grid3X3, Play } from 'lucide-react'
+import { AudioWaveform, Compass, Grid3X3, Play, Search } from 'lucide-react'
 import './GamesCorner.css'
 
 const GAMES = [
@@ -25,10 +25,19 @@ const GAMES = [
     id: 'swara-lokam',
     title: 'Swara Lokam',
     description:
-      'Embark on a 7-world Carnatic adventure featuring 35 playable levels, 15 mini-games, raga library, and daily missions.',
+      'Embark on a 7-world Carnatic adventure featuring 49 magical raga door puzzles.',
     route: '/games/swara-lokam',
     icon: Compass,
     badge: '7-World Adventure',
+  },
+  {
+    id: 'raga-detective',
+    title: 'Raga Detective',
+    description:
+      'Listen to melodic phrases played live on the 3D Virtual Piano and identify the raga from four choices.',
+    route: '/games/raga-detective',
+    icon: Search,
+    badge: 'Raga Ear Training',
   },
 ]
 

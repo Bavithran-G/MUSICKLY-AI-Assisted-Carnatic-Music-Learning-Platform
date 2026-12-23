@@ -6,6 +6,7 @@ import GamesCorner from './pages/Games/GamesCorner'
 import SourNoteGame from './pages/Games/SourNoteGame'
 import GameFrame from './pages/Games/GameFrame'
 import SwaraLokamGame from './pages/Games/SwaraLokam/SwaraLokamGame'
+import RagaDetective from './pages/Games/RagaDetective'
 import SettingsPage from './pages/Settings/Settings'
 import VocalStudio from './pages/VocalStudio/VocalStudio'
 import FloatingDock from './components/FloatingDock/FloatingDock'
@@ -179,6 +180,10 @@ function App() {
           <Route
             path="/games/swara-lokam"
             element={<SwaraLokamGame />}
+          />
+          <Route
+            path="/games/raga-detective"
+            element={<RagaDetective />}
           />
           <Route
             path="/settings"

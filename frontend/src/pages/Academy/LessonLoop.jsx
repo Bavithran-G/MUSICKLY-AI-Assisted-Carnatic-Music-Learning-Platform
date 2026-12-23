@@ -1,5 +1,7 @@
 import { useState } from 'react'
+import { useNavigate } from 'react-router-dom'
 import {
+  AudioWaveform,
   Award,
   BookOpen,
   CheckCircle2,
@@ -11,15 +13,14 @@ import {
   HelpCircle,
   Mic,
   Music,
+  Piano,
   Sparkles,
 } from 'lucide-react'
-import { getWorldForLevel } from './worldMapping'
+import { getStageForModule } from './worldMapping'
 import {
   LearnArohanam,
   LearnAvarohanam,
-  LearnRagas,
   LearnSwaras,
-  RagaComparison,
 } from '../../components/AcademyLearning/AcademyLearning'
 
 const LOOP_STEPS = [
@@ -27,8 +28,7 @@ const LOOP_STEPS = [
   { key: 'listen', label: '2. Listen', icon: Headphones },
   { key: 'understand', label: '3. Understand', icon: BookOpen },
   { key: 'practice', label: '4. Practice', icon: Mic },
-  { key: 'challenge', label: '5. Challenge', icon: HelpCircle },
-  { key: 'master', label: '6. Master', icon: Award },
+  { key: 'master', label: '5. Master & Reward', icon: Award },
 ]
 
 export default function LessonLoop({
@@ -40,10 +40,17 @@ export default function LessonLoop({
   onOpenLesson,
   onOpenComposition,
   onOpenAssessment,
+  onOpenAcademyTab,
 }) {
+  const navigate = useNavigate()
   const [stepIndex, setStepIndex] = useState(0)
+  const [showFullTheory, setShowFullTheory] = useState(false)
   const currentStep = LOOP_STEPS[stepIndex].key
-  const world = getWorldForLevel(lesson.level)
+  const stage = getStageForModule(lesson.module_id)
+
+  const titleLower = `${lesson.title} ${lesson.module_title}`.toLowerCase()
+  const isTalaLesson = titleLower.includes('tala') || titleLower.includes('rhythm') || titleLower.includes('chapu')
+  const isRagaLesson = titleLower.includes('raga') || titleLower.includes('melakarta') || titleLower.includes('gamaka')
 
   const goNextStep = () => {
     if (stepIndex < LOOP_STEPS.length - 1) setStepIndex(stepIndex + 1)
@@ -53,6 +60,9 @@ export default function LessonLoop({
     if (stepIndex > 0) setStepIndex(stepIndex - 1)
   }
 
+  const theoryItems = lesson.theory || []
+  const visibleTheory = showFullTheory ? theoryItems : theoryItems.slice(0, 2)
+
   return (
     <div className="lesson-loop-container">
       <div className="lesson-top-bar">
@@ -61,7 +71,7 @@ export default function LessonLoop({
         </button>
         <div className="lesson-meta-badges">
           <span className="badge">
-            World {world.worldNumber}: {world.title}
+            Stage {stage.stageNumber}: {stage.title}
           </span>
           <span className="badge">
             <Clock size={13} /> {lesson.estimated_duration_minutes} min
@@ -74,7 +84,7 @@ export default function LessonLoop({
         <p className="lesson-subtitle">{lesson.module_title}</p>
       </div>
 
-      {/* 6-Step Interactive Loop Stepper */}
+      {/* Interactive Loop Stepper */}
       <div className="loop-stepper">
         {LOOP_STEPS.map((step, idx) => {
           const Icon = step.icon
@@ -83,9 +93,7 @@ export default function LessonLoop({
           return (
             <button
               key={step.key}
-              className={`loop-step-btn ${active ? 'active' : ''} ${
-                done ? 'done' : ''
-              }`}
+              className={`loop-step-btn ${active ? 'active' : ''} ${done ? 'done' : ''}`}
               onClick={() => setStepIndex(idx)}
             >
               <Icon size={15} />
@@ -100,18 +108,18 @@ export default function LessonLoop({
         {currentStep === 'discover' && (
           <div className="stage-content">
             <h3>
-              <Compass size={18} /> Discover What You Will Learn
+              <Compass size={18} /> Discover
             </h3>
             {lesson.learning_objectives?.length > 0 && (
               <ul className="objectives-list">
-                {lesson.learning_objectives.map((obj, idx) => (
+                {lesson.learning_objectives.slice(0, 3).map((obj, idx) => (
                   <li key={idx}>{obj}</li>
                 ))}
               </ul>
             )}
             {lesson.concepts?.length > 0 && (
               <div className="concepts-grid">
-                {lesson.concepts.map((c, idx) => (
+                {lesson.concepts.slice(0, 4).map((c, idx) => (
                   <div className="concept-card" key={idx}>
                     <strong>{c.term}</strong>
                     <p>{c.definition}</p>
@@ -125,18 +133,22 @@ export default function LessonLoop({
         {currentStep === 'listen' && (
           <div className="stage-content">
             <h3>
-              <Headphones size={18} /> Listen &amp; Tune Your Ear
+              <Headphones size={18} /> Listen &amp; Recognize
             </h3>
-            <p className="stage-lead">
-              Explore synthesized Web Audio reference tones below, or use Shruti
-              Check in the dock for live voice pitch detection.
-            </p>
             <LearnSwaras />
-            {ragasList.length > 0 && (
+            {isRagaLesson && ragasList.length > 0 && (
               <>
                 <LearnArohanam raga={ragasList[0]} />
                 <LearnAvarohanam raga={ragasList[0]} />
               </>
+            )}
+            {isTalaLesson && (
+              <button
+                className="btn-primary"
+                onClick={() => onOpenAcademyTab && onOpenAcademyTab('tala')}
+              >
+                Open Interactive Tala Lab →
+              </button>
             )}
           </div>
         )}
@@ -144,19 +156,31 @@ export default function LessonLoop({
         {currentStep === 'understand' && (
           <div className="stage-content">
             <h3>
-              <BookOpen size={18} /> Understand the Concept
+              <BookOpen size={18} /> Understand Key Points
             </h3>
-            {lesson.theory?.length > 0 ? (
-              <div className="theory-cards">
-                {lesson.theory.map((item, idx) => (
-                  <div className="theory-card" key={idx}>
-                    <h4>{item.heading}</h4>
-                    <p>{item.body}</p>
-                  </div>
-                ))}
-              </div>
+            {visibleTheory.length > 0 ? (
+              <>
+                <div className="theory-cards">
+                  {visibleTheory.map((item, idx) => (
+                    <div className="theory-card" key={idx}>
+                      <h4>{item.heading}</h4>
+                      <p>{item.body}</p>
+                    </div>
+                  ))}
+                </div>
+                {theoryItems.length > 2 && (
+                  <button
+                    className="btn-secondary"
+                    onClick={() => setShowFullTheory((s) => !s)}
+                  >
+                    {showFullTheory
+                      ? 'Show Concise Summary'
+                      : `Read ${theoryItems.length - 2} More Details`}
+                  </button>
+                )}
+              </>
             ) : (
-              <p>Continue to Practice to apply this concept.</p>
+              <p>Move to Practice to apply this concept with your voice or piano.</p>
             )}
           </div>
         )}
@@ -164,9 +188,38 @@ export default function LessonLoop({
         {currentStep === 'practice' && (
           <div className="stage-content">
             <h3>
-              <Mic size={18} /> Practice &amp; Sing
+              <Mic size={18} /> Practice With Music Buddy Tools
             </h3>
-            {lesson.practical_exercises?.length > 0 ? (
+
+            <div className="chip-row">
+              <button className="chip-btn" onClick={() => navigate('/vocal')}>
+                <Mic size={14} /> Open Vocal Studio
+              </button>
+              <button className="chip-btn" onClick={() => navigate('/shruti')}>
+                <AudioWaveform size={14} /> Open Shruti Checker
+              </button>
+              <button className="chip-btn" onClick={() => navigate('/piano')}>
+                <Piano size={14} /> Open Piano Studio
+              </button>
+              {isTalaLesson && (
+                <button
+                  className="chip-btn"
+                  onClick={() => onOpenAcademyTab && onOpenAcademyTab('tala')}
+                >
+                  Open Tala Lab
+                </button>
+              )}
+              {isRagaLesson && (
+                <button
+                  className="chip-btn"
+                  onClick={() => onOpenAcademyTab && onOpenAcademyTab('library')}
+                >
+                  Open Raga Lab
+                </button>
+              )}
+            </div>
+
+            {lesson.practical_exercises?.length > 0 && (
               <div className="exercise-cards">
                 {lesson.practical_exercises.map((ex, idx) => (
                   <div className="exercise-card" key={idx}>
@@ -177,13 +230,11 @@ export default function LessonLoop({
                   </div>
                 ))}
               </div>
-            ) : (
-              <p>Practice the swara patterns slowly with steady shruti.</p>
             )}
 
             {lesson.composition_ids?.length > 0 && (
               <div className="linked-compositions">
-                <h4>Practice Pieces</h4>
+                <h4>Linked Practice Pieces</h4>
                 <div className="chip-row">
                   {lesson.composition_ids.map((cid, idx) => (
                     <button
@@ -191,7 +242,7 @@ export default function LessonLoop({
                       className="chip-btn"
                       onClick={() => onOpenComposition(cid)}
                     >
-                      <Music size={14} /> Open Practice Piece {idx + 1}
+                      <Music size={14} /> Practice Piece {idx + 1}
                     </button>
                   ))}
                 </div>
@@ -200,34 +251,10 @@ export default function LessonLoop({
           </div>
         )}
 
-        {currentStep === 'challenge' && (
-          <div className="stage-content">
-            <h3>
-              <HelpCircle size={18} /> Challenge Yourself
-            </h3>
-            {lesson.common_mistakes?.length > 0 && (
-              <div className="mistakes-box">
-                <h4>Watch Out For Common Mistakes</h4>
-                <ul>
-                  {lesson.common_mistakes.map((m, idx) => (
-                    <li key={idx}>{m}</li>
-                  ))}
-                </ul>
-              </div>
-            )}
-            <button
-              className="btn-primary"
-              onClick={() => onOpenAssessment(lesson.level)}
-            >
-              <Sparkles size={16} /> Take Level {lesson.level} Quiz
-            </button>
-          </div>
-        )}
-
         {currentStep === 'master' && (
           <div className="stage-content">
             <h3>
-              <Award size={18} /> Master &amp; Complete
+              <Award size={18} /> Master &amp; Earn Reward
             </h3>
             {lesson.revision_points?.length > 0 && (
               <ul className="objectives-list">
@@ -236,15 +263,21 @@ export default function LessonLoop({
                 ))}
               </ul>
             )}
-            <div className="master-reward-box">
+            <div className="chip-row">
+              <button
+                className="btn-secondary"
+                onClick={() => onOpenAssessment(lesson.level)}
+              >
+                <HelpCircle size={15} /> Take Stage Challenge
+              </button>
               <button
                 className={isCompleted ? 'btn-completed' : 'btn-primary'}
                 onClick={() => onToggleComplete(lesson.lesson_id)}
               >
                 <CheckCircle2 size={16} />
                 {isCompleted
-                  ? 'Lesson Completed (+25 XP)'
-                  : 'Complete Lesson (+25 XP)'}
+                  ? 'Lesson Mastered (+25 XP)'
+                  : 'Complete & Earn +25 XP'}
               </button>
             </div>
           </div>

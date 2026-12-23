@@ -1,55 +1,77 @@
 /**
- * Maps MUSICKLY's 5 dataset levels into progressive Musical Worlds.
- * Never fabricates lessons — only organizes real modules/lessons from curriculum.json.
+ * Maps MUSICKLY's 19 dataset modules (M01..M19) into 6 progressive Learning Stages.
+ * Preserves curriculum.json as the single source of truth — never fabricates lessons.
  */
-export const MUSICAL_WORLDS = [
+export const LEARNING_STAGES = [
   {
-    worldNumber: 1,
-    level: 1,
-    title: 'Swara Valley',
-    subtitle: 'Musical Foundations',
-    difficulty: 'Absolute Beginner',
-    description: 'Discover the seven swaras, shruti, and the building blocks of Carnatic melody.',
-    accent: '#7c3aed',
+    stageNumber: 1,
+    title: 'Swara Foundations',
+    classification: 'Beginner',
+    description: 'Seven Swaras, Shruti & pitch, Sarali, Janta, Dhattu Varisais, and basic Tala.',
+    moduleIds: ['M01', 'M02', 'M03', 'M04', 'M05', 'M06'],
+    levelForQuiz: 1,
+    xpReward: 150,
+    accent: '#F2762E',
   },
   {
-    worldNumber: 2,
-    level: 2,
-    title: 'Swara Trails',
-    subtitle: 'Basic Vocal Exercises',
-    difficulty: 'Beginner',
-    description: 'Build pitch stability and vocal control through Sarali, Jantai, and Dhattu varisais.',
-    accent: '#6d28d9',
+    stageNumber: 2,
+    title: 'First Musical Compositions',
+    classification: 'Beginner',
+    description: 'Alankarams, introduction to Ragas, Geethams, and foundational Swarajatis.',
+    moduleIds: ['M07', 'M08', 'M09'],
+    levelForQuiz: 2,
+    xpReward: 200,
+    accent: '#F28D35',
   },
   {
-    worldNumber: 3,
-    level: 3,
-    title: 'Melody Mountains',
-    subtitle: 'Alankaras & Geethams',
-    difficulty: 'Intermediate',
-    description: 'Master structured tala patterns, alankaras, and your first melodic compositions.',
-    accent: '#5b21b6',
+    stageNumber: 3,
+    title: 'Rhythm & Musical Patterns',
+    classification: 'Intermediate',
+    description: 'Sapta Tala, Angas & Kriyas, Chapu Talas, Konakkol, and Jatiswaras.',
+    moduleIds: ['M10', 'M11', 'M12'],
+    levelForQuiz: 3,
+    xpReward: 250,
+    accent: '#F25116',
   },
   {
-    worldNumber: 4,
-    level: 4,
-    title: 'Raga Explorers',
-    subtitle: 'Understanding Ragas',
-    difficulty: 'Upper Intermediate',
-    description: 'Explore arohanam, avarohanam, melakartas, and janya raga identities.',
-    accent: '#4c1d95',
+    stageNumber: 4,
+    title: 'Raga Expression',
+    classification: 'Intermediate',
+    description: 'Gamakas, Raga characteristics, Varnam structure, and Varnam practice.',
+    moduleIds: ['M13', 'M14', 'M15'],
+    levelForQuiz: 3,
+    xpReward: 300,
+    accent: '#EA580C',
   },
   {
-    worldNumber: 5,
-    level: 5,
-    title: "Vidwan's Path",
-    subtitle: 'Advanced Practice',
-    difficulty: 'Advanced',
-    description: 'Develop independent musicality, gamaka awareness, and concert-level understanding.',
-    accent: '#3b0764',
+    stageNumber: 5,
+    title: 'Composition Mastery',
+    classification: 'Advanced',
+    description: 'Kriti structure, Musical Trinity, Raga Alapana, and introduction to Niraval.',
+    moduleIds: ['M16', 'M17'],
+    levelForQuiz: 4,
+    xpReward: 350,
+    accent: '#C2410C',
+  },
+  {
+    stageNumber: 6,
+    title: 'Creative Musicianship',
+    classification: 'Advanced',
+    description: 'Manodharma, Swarakalpana, Advanced Niraval, Ragam Tanam Pallavi, and concert prep.',
+    moduleIds: ['M18', 'M19'],
+    levelForQuiz: 5,
+    xpReward: 400,
+    accent: '#9A3412',
   },
 ]
 
+export function getStageForModule(moduleId) {
+  return (
+    LEARNING_STAGES.find((s) => s.moduleIds.includes(moduleId)) ||
+    LEARNING_STAGES[0]
+  )
+}
+
 export function getWorldForLevel(level) {
-  return MUSICAL_WORLDS.find((w) => w.level === level) || MUSICAL_WORLDS[0]
+  return LEARNING_STAGES[Math.max(0, Math.min(LEARNING_STAGES.length - 1, (level || 1) - 1))]
 }

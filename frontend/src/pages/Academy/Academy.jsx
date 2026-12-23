@@ -280,52 +280,34 @@ export default function Academy() {
 
       <div className="academy-tabs">
         <button
-          className={activeTab === 'path' ? 'tab-btn active' : 'tab-btn'}
+          className={activeTab === 'path' || activeTab === 'lesson' ? 'tab-btn active' : 'tab-btn'}
           onClick={() => setActiveTab('path')}
         >
           <Map size={16} /> Learning Path
         </button>
         <button
-          className={activeTab === 'lesson' ? 'tab-btn active' : 'tab-btn'}
-          onClick={() => {
-            if (!activeLesson && curriculum?.sequence?.[0]) {
-              openLesson(curriculum.sequence[0])
-            } else {
-              setActiveTab('lesson')
-            }
-          }}
-        >
-          <Sparkles size={16} /> Current Lesson
-        </button>
-        <button
           className={activeTab === 'compositions' ? 'tab-btn active' : 'tab-btn'}
           onClick={() => setActiveTab('compositions')}
         >
-          <Music size={16} /> Practice Pieces ({compositionsIndex.length})
-        </button>
-        <button
-          className={activeTab === 'assessment' ? 'tab-btn active' : 'tab-btn'}
-          onClick={() => openAssessmentForLevel(selectedLevel)}
-        >
-          <HelpCircle size={16} /> Challenges
-        </button>
-        <button
-          className={activeTab === 'rewards' ? 'tab-btn active' : 'tab-btn'}
-          onClick={() => setActiveTab('rewards')}
-        >
-          <Target size={16} /> Quests &amp; Badges
+          <Music size={16} /> Practice ({compositionsIndex.length})
         </button>
         <button
           className={activeTab === 'library' ? 'tab-btn active' : 'tab-btn'}
           onClick={() => setActiveTab('library')}
         >
-          <Music size={16} /> Raga Library &amp; Lab
+          <Sparkles size={16} /> Raga Lab
         </button>
         <button
           className={activeTab === 'tala' ? 'tab-btn active' : 'tab-btn'}
           onClick={() => setActiveTab('tala')}
         >
-          <Sparkles size={16} /> Tala Learning
+          <Music size={16} /> Tala Lab
+        </button>
+        <button
+          className={activeTab === 'rewards' ? 'tab-btn active' : 'tab-btn'}
+          onClick={() => setActiveTab('rewards')}
+        >
+          <Target size={16} /> Achievements
         </button>
       </div>
 
@@ -355,6 +337,7 @@ export default function Academy() {
               onOpenLesson={openLesson}
               onOpenComposition={openComposition}
               onOpenAssessment={openAssessmentForLevel}
+              onOpenAcademyTab={setActiveTab}
             />
           ) : null}
         </div>
