@@ -186,3 +186,31 @@ export function stopDrone() {
 export function isDroneActive() {
   return droneActive
 }
+
+/**
+ * Play a single Tala beat click using the shared singleton AudioContext.
+ * Reuses MUSICKLY's existing audio engine without overlapping or duplicating contexts.
+ */
+export function playTalaBeat(type = 'normal') {
+  const ac = ensureContext()
+  if (!ac || !masterGain) return
+
+  const now = ac.currentTime
+  const osc = ac.createOscillator()
+  const gain = ac.createGain()
+
+  osc.type = type === 'sam' ? 'triangle' : 'sine'
+  osc.frequency.setValueAtTime(
+    type === 'sam' ? 880 : type === 'wave' ? 440 : 660,
+    now
+  )
+
+  gain.gain.setValueAtTime(type === 'sam' ? 0.45 : 0.25, now)
+  gain.gain.exponentialRampToValueAtTime(0.001, now + 0.085)
+
+  osc.connect(gain)
+  gain.connect(masterGain)
+
+  osc.start(now)
+  osc.stop(now + 0.09)
+}

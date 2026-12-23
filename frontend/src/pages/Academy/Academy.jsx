@@ -33,6 +33,7 @@ import {
   RagaComparison,
   RagaLibrary,
 } from '../../components/AcademyLearning/AcademyLearning'
+import TalaLearning from '../../components/TalaLearning/TalaLearning'
 import './Academy.css'
 
 const STORAGE_KEY = 'musickly_completed_lessons_v1'
@@ -319,6 +320,12 @@ export default function Academy() {
           onClick={() => setActiveTab('library')}
         >
           <Music size={16} /> Raga Library &amp; Lab
+        </button>
+        <button
+          className={activeTab === 'tala' ? 'tab-btn active' : 'tab-btn'}
+          onClick={() => setActiveTab('tala')}
+        >
+          <Sparkles size={16} /> Tala Learning
         </button>
       </div>
 
@@ -639,6 +646,8 @@ export default function Academy() {
           <RagaComparison ragas={Object.values(ragasMap)} />
         </div>
       )}
+
+      {activeTab === 'tala' && <TalaLearning />}
     </div>
   )
 }

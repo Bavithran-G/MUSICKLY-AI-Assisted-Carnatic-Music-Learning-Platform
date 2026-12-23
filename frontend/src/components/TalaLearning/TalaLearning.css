@@ -1,0 +1,198 @@
+.tala-learning-container {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.tala-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+  gap: 12px;
+}
+
+.tala-select-card {
+  text-align: left;
+  padding: 14px 16px;
+  border-radius: 16px;
+  background: var(--mac-surface, rgba(255, 255, 255, 0.72));
+  backdrop-filter: var(--mac-blur, blur(18px));
+  border: 1px solid var(--mac-border, #E5E5E5);
+  box-shadow: var(--mac-shadow, 0 8px 20px rgba(0, 0, 0, 0.06));
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  transition: transform 0.15s, border-color 0.15s;
+}
+
+.tala-select-card.active {
+  border-color: #F2762E;
+  background: #FFF3EB;
+}
+
+.tala-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 6px;
+}
+
+.tala-structure {
+  font-size: 12px;
+  color: #78716C;
+  font-weight: 600;
+}
+
+.tala-section-card {
+  background: var(--mac-surface, rgba(255, 255, 255, 0.72));
+  backdrop-filter: var(--mac-blur, blur(18px));
+  border: 1px solid var(--mac-border, #E5E5E5);
+  box-shadow: var(--mac-shadow, 0 12px 32px rgba(0, 0, 0, 0.08));
+  border-radius: 18px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.tala-section-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.tala-section-head h3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+}
+
+.tala-desc {
+  margin: 0;
+  font-size: 14px;
+  color: var(--mac-muted, #57534E);
+}
+
+.tala-theory-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+}
+
+.tala-theory-box {
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.8);
+  border: 1px solid #E5E5E5;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 13px;
+}
+
+.tala-controls-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.bpm-control {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+}
+
+.tala-beats-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  padding: 10px 0;
+}
+
+.beat-circle {
+  min-width: 72px;
+  padding: 12px 8px;
+  border-radius: 14px;
+  border: 2px solid #E5E5E5;
+  background: #FFFFFF;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  transition: transform 0.12s, background-color 0.12s, border-color 0.12s;
+}
+
+.beat-circle.sam {
+  border-color: #F28D35;
+}
+
+.beat-circle.active {
+  background: #F2762E;
+  border-color: #F25116;
+  color: #FFFFFF;
+  transform: scale(1.08);
+}
+
+.beat-num {
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.beat-gesture {
+  font-size: 10px;
+  opacity: 0.8;
+  text-align: center;
+}
+
+.tala-practice-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding-top: 10px;
+  border-top: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+.practice-telemetry {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  font-size: 14px;
+}
+
+.practice-telemetry span {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.konakkol-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.konakkol-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 14px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.8);
+  border: 1px solid #E5E5E5;
+}
+
+.konakkol-syllables {
+  display: block;
+  font-size: 13px;
+  color: #78716C;
+}
