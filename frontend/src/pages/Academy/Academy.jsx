@@ -9,7 +9,6 @@ import {
   Map,
   Mic,
   Music,
-  Sparkles,
   Star,
   Target,
   Zap,
@@ -29,12 +28,7 @@ import {
 import SagaMapContainer from './SagaMap/SagaMapContainer'
 import LessonLoop from './LessonLoop'
 import { getStageForModule } from './worldMapping'
-import {
-  LearnSwaras,
-  RagaComparison,
-  RagaLibrary,
-} from '../../components/AcademyLearning/AcademyLearning'
-import TalaLearning from '../../components/TalaLearning/TalaLearning'
+import beginnerFlow from './beginnerFlow.json'
 import './Academy.css'
 
 const STORAGE_KEY = 'musickly_completed_lessons_v1'
@@ -54,10 +48,12 @@ export default function Academy() {
   const [ragasMap, setRagasMap] = useState({})
   const [talasMap, setTalasMap] = useState({})
   const [compositionsIndex, setCompositionsIndex] = useState([])
+  const [compositionsMap, setCompositionsMap] = useState({})
   const [loading, setLoading] = useState(true)
   const [error, setError] = useState(null)
 
   const [selectedLevel, setSelectedLevel] = useState(1)
+  const [showTeacherRules, setShowTeacherRules] = useState(false)
   const [gamification, setGamification] = useState({
     total_xp: 0,
     level_info: { level: 1, name: 'Musical Beginner', min_xp: 0, next_level: { name: 'Swara Explorer', min_xp: 100 } },
@@ -82,6 +78,8 @@ export default function Academy() {
   // Assessment state
   const [assessmentBank, setAssessmentBank] = useState(null)
   const [assessmentLoading, setAssessmentLoading] = useState(false)
+  const [assessmentFilterIds, setAssessmentFilterIds] = useState(null)
+  const [assessmentFilterTitle, setAssessmentFilterTitle] = useState(null)
   const [answers, setAnswers] = useState({})
   const [revealedQuestions, setRevealedQuestions] = useState({})
 
@@ -104,8 +102,40 @@ export default function Academy() {
           getGamificationState(),
         ])
         if (cancelled) return
-        setCurriculum(curr)
-        setCompositionsIndex(compRes.compositions || [])
+        const flowSequence = beginnerFlow.learning_flow.map((f) => f.lesson_id)
+        const flowPrereqEdges = beginnerFlow.learning_flow
+          .filter((f) => f.prerequisite)
+          .map((f) => [f.prerequisite, f.lesson_id])
+        const moduleLessonsMap = {}
+        beginnerFlow.learning_flow.forEach((f) => {
+          if (!moduleLessonsMap[f.module_id]) moduleLessonsMap[f.module_id] = []
+          moduleLessonsMap[f.module_id].push(f.lesson_id)
+        })
+        const flowModules = (curr.modules || [])
+          .filter((m) => moduleLessonsMap[m.module_id])
+          .map((m) => ({
+            ...m,
+            lesson_ids: moduleLessonsMap[m.module_id],
+          }))
+
+        setCurriculum({
+          ...curr,
+          title: beginnerFlow.title,
+          sequence: flowSequence,
+          prerequisite_edges: flowPrereqEdges,
+          modules: flowModules,
+        })
+        const allComps = compRes.compositions || []
+        const cMap = {}
+        allComps.forEach((c) => {
+          if (c.id) cMap[c.id] = c
+        })
+        setCompositionsMap(cMap)
+        setCompositionsIndex(
+          allComps.filter(
+            (c) => !String(c.kind || '').toLowerCase().includes('varisai')
+          )
+        )
         setGamification(gamState)
 
         const rMap = {}
@@ -145,7 +175,22 @@ export default function Academy() {
     return map
   }, [curriculum])
 
+  const flowById = useMemo(() => {
+    const map = {}
+    beginnerFlow.learning_flow.forEach((item) => {
+      map[item.lesson_id] = item
+    })
+    return map
+  }, [])
+
   const isLessonUnlocked = (lessonId) => {
+    if (lessonId === 'LSN-L2-M08-002') {
+      // LSN-L2-M07-014 (Mandra practice) is optional and not a required gate
+      return (
+        completedLessons.includes('LSN-L2-M07-013') ||
+        completedLessons.includes('LSN-L2-M07-014')
+      )
+    }
     const reqs = prereqMap[lessonId] || []
     return reqs.every((reqId) => completedLessons.includes(reqId))
   }
@@ -173,7 +218,29 @@ export default function Academy() {
     setLessonError(null)
     try {
       const data = await getLesson(lessonId)
-      setActiveLesson(data)
+      const flowItem = flowById[lessonId]
+      const nextStepItem = flowItem
+        ? beginnerFlow.learning_flow.find((f) => f.step === flowItem.step + 1)
+        : null
+      setActiveLesson({
+        ...data,
+        title: flowItem?.title || data.title,
+        estimated_duration_minutes:
+          flowItem?.estimated_duration_minutes || data.estimated_duration_minutes,
+        step_number: flowItem?.step,
+        teacher_says: flowItem?.teacher_says || '',
+        practice_today: flowItem?.practice_today || '',
+        is_optional: lessonId === 'LSN-L2-M07-014',
+        dataset: flowItem?.dataset || null,
+        composition_ids:
+          data.composition_ids?.length > 0
+            ? data.composition_ids
+            : flowItem?.dataset?.composition_ids || [],
+        navigation: {
+          ...(data.navigation || {}),
+          next_lesson_id: nextStepItem ? nextStepItem.lesson_id : null,
+        },
+      })
     } catch (err) {
       setLessonError(err.message || 'Unable to load lesson')
     } finally {
@@ -195,8 +262,10 @@ export default function Academy() {
     }
   }
 
-  const openAssessmentForLevel = async (level) => {
+  const openAssessmentForLevel = async (level, questionIds = null, lessonTitle = null) => {
     setSelectedLevel(level)
+    setAssessmentFilterIds(questionIds && questionIds.length > 0 ? questionIds : null)
+    setAssessmentFilterTitle(lessonTitle || null)
     setActiveTab('assessment')
     setAssessmentLoading(true)
     setAnswers({})
@@ -314,18 +383,6 @@ export default function Academy() {
           <Music size={16} /> Practice ({compositionsIndex.length})
         </button>
         <button
-          className={activeTab === 'library' ? 'tab-btn active' : 'tab-btn'}
-          onClick={() => setActiveTab('library')}
-        >
-          <Sparkles size={16} /> Raga Lab
-        </button>
-        <button
-          className={activeTab === 'tala' ? 'tab-btn active' : 'tab-btn'}
-          onClick={() => setActiveTab('tala')}
-        >
-          <Music size={16} /> Tala Lab
-        </button>
-        <button
           className={activeTab === 'rewards' ? 'tab-btn active' : 'tab-btn'}
           onClick={() => setActiveTab('rewards')}
         >
@@ -334,14 +391,40 @@ export default function Academy() {
       </div>
 
       {activeTab === 'path' && (
-        <SagaMapContainer
-          curriculum={curriculum}
-          completedLessons={completedLessons}
-          prereqMap={prereqMap}
-          isLessonUnlocked={isLessonUnlocked}
-          onOpenLesson={openLesson}
-          onOpenAssessment={openAssessmentForLevel}
-        />
+        <>
+          <div className="academy-state-card" style={{ marginBottom: 16 }}>
+            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', gap: 12, flexWrap: 'wrap' }}>
+              <div>
+                <strong>{beginnerFlow.title}</strong> ({beginnerFlow.lessons_covered})
+                <p style={{ margin: '6px 0 0' }}>{beginnerFlow.teacher_message}</p>
+              </div>
+              <button
+                type="button"
+                className="btn-secondary"
+                onClick={() => setShowTeacherRules((s) => !s)}
+              >
+                {showTeacherRules ? 'Hide Teacher Rules' : 'Teacher Rules (7)'}
+              </button>
+            </div>
+            {showTeacherRules && (
+              <ul className="objectives-list" style={{ marginTop: 12 }}>
+                {beginnerFlow.teacher_rules.map((rule, idx) => (
+                  <li key={idx}>{rule}</li>
+                ))}
+              </ul>
+            )}
+          </div>
+
+          <SagaMapContainer
+            curriculum={curriculum}
+            completedLessons={completedLessons}
+            prereqMap={prereqMap}
+            flowById={flowById}
+            isLessonUnlocked={isLessonUnlocked}
+            onOpenLesson={openLesson}
+            onOpenAssessment={openAssessmentForLevel}
+          />
+        </>
       )}
 
       {activeTab === 'lesson' && (
@@ -354,6 +437,7 @@ export default function Academy() {
             <LessonLoop
               lesson={activeLesson}
               ragasList={Object.values(ragasMap)}
+              compositionsMap={compositionsMap}
               isCompleted={completedLessons.includes(activeLesson.lesson_id)}
               onToggleComplete={toggleLessonComplete}
               onBackToPath={() => setActiveTab('path')}
@@ -476,33 +560,57 @@ export default function Academy() {
         </div>
       )}
 
-      {activeTab === 'assessment' && (
+      {activeTab === 'assessment' && (() => {
+        const allQuestions = assessmentBank?.questions || []
+        const visibleQuestions = assessmentFilterIds
+          ? allQuestions.filter((q) => assessmentFilterIds.includes(q.question_id))
+          : allQuestions.slice(0, 25)
+        return (
         <div className="academy-assessment">
           <div className="assessment-header">
             <div>
               <h2>
-                World {selectedLevel} Challenge
-                {assessmentBank?.name ? ` — ${assessmentBank.name}` : ''}
+                {assessmentFilterTitle
+                  ? `Lesson Quiz — ${assessmentFilterTitle}`
+                  : `World ${selectedLevel} Challenge${assessmentBank?.name ? ` — ${assessmentBank.name}` : ''}`}
               </h2>
-              <p>{assessmentBank?.question_count || 0} challenges available</p>
+              <p>
+                {assessmentFilterIds
+                  ? `${visibleQuestions.length} assigned questions for this lesson`
+                  : `${assessmentBank?.question_count || 0} challenges available`}
+              </p>
             </div>
-            <select
-              value={selectedLevel}
-              onChange={(e) => openAssessmentForLevel(Number(e.target.value))}
-            >
-              {[1, 2, 3, 4, 5].map((lvl) => (
-                <option key={lvl} value={lvl}>
-                  World {lvl}
-                </option>
-              ))}
-            </select>
+            <div style={{ display: 'flex', gap: 8, alignItems: 'center' }}>
+              {assessmentFilterIds && (
+                <button
+                  type="button"
+                  className="btn-secondary"
+                  onClick={() => {
+                    setAssessmentFilterIds(null)
+                    setAssessmentFilterTitle(null)
+                  }}
+                >
+                  Show All Level {selectedLevel}
+                </button>
+              )}
+              <select
+                value={selectedLevel}
+                onChange={(e) => openAssessmentForLevel(Number(e.target.value))}
+              >
+                {[1, 2, 3, 4, 5].map((lvl) => (
+                  <option key={lvl} value={lvl}>
+                    World {lvl}
+                  </option>
+                ))}
+              </select>
+            </div>
           </div>
 
           {assessmentLoading ? (
             <div className="academy-state-card">Loading challenges...</div>
           ) : (
             <div className="questions-list">
-              {(assessmentBank?.questions || []).slice(0, 25).map((q, idx) => {
+              {visibleQuestions.map((q, idx) => {
                 const isListening = q.type === 'listening'
                 const isSinging = q.type === 'singing'
                 const isRevealed = !!revealedQuestions[q.question_id]
@@ -593,7 +701,8 @@ export default function Academy() {
             </div>
           )}
         </div>
-      )}
+        )
+      })()}
 
       {activeTab === 'rewards' && (
         <div className="rewards-section">
@@ -644,16 +753,6 @@ export default function Academy() {
           </div>
         </div>
       )}
-
-      {activeTab === 'library' && (
-        <div className="academy-library-tab">
-          <LearnSwaras />
-          <RagaLibrary ragas={Object.values(ragasMap)} />
-          <RagaComparison ragas={Object.values(ragasMap)} />
-        </div>
-      )}
-
-      {activeTab === 'tala' && <TalaLearning />}
     </div>
   )
 }

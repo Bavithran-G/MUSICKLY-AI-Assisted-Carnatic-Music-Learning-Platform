@@ -8,7 +8,6 @@ import {
   ChevronLeft,
   ChevronRight,
   Clock,
-  Compass,
   Headphones,
   HelpCircle,
   Mic,
@@ -24,33 +23,59 @@ import {
 } from '../../components/AcademyLearning/AcademyLearning'
 
 const LOOP_STEPS = [
-  { key: 'discover', label: '1. Discover', icon: Compass },
-  { key: 'listen', label: '2. Listen', icon: Headphones },
+  { key: 'listen', label: '1. Hear & Hook', icon: Headphones },
+  { key: 'imitate', label: '2. Imitate & Feel', icon: Sparkles },
   { key: 'understand', label: '3. Understand', icon: BookOpen },
   { key: 'practice', label: '4. Practice', icon: Mic },
-  { key: 'master', label: '5. Master & Reward', icon: Award },
+  { key: 'master', label: '5. Quick Check & Reward', icon: Award },
 ]
 
 export default function LessonLoop({
   lesson,
   ragasList = [],
+  compositionsMap = {},
   isCompleted,
   onToggleComplete,
   onBackToPath,
   onOpenLesson,
   onOpenComposition,
   onOpenAssessment,
-  onOpenAcademyTab,
 }) {
   const navigate = useNavigate()
   const [stepIndex, setStepIndex] = useState(0)
   const [showFullTheory, setShowFullTheory] = useState(false)
+  const [showAllConcepts, setShowAllConcepts] = useState(false)
+  const [recallRevealed, setRecallRevealed] = useState(false)
   const currentStep = LOOP_STEPS[stepIndex].key
   const stage = getStageForModule(lesson.module_id)
 
   const titleLower = `${lesson.title} ${lesson.module_title}`.toLowerCase()
   const isTalaLesson = titleLower.includes('tala') || titleLower.includes('rhythm') || titleLower.includes('chapu')
-  const isRagaLesson = titleLower.includes('raga') || titleLower.includes('melakarta') || titleLower.includes('gamaka')
+  const isRagaLesson =
+    titleLower.includes('raga') ||
+    titleLower.includes('melakarta') ||
+    titleLower.includes('gamaka') ||
+    titleLower.includes('māyāmālavagowla') ||
+    titleLower.includes('mayamalavagowla')
+  const lessonRagaId = lesson.dataset?.raga_ids?.[0]
+  const activeRaga =
+    ragasList.find((r) => (r.raga_id || r.id) === lessonRagaId) ||
+    ragasList.find((r) => (r.raga_id || r.id) === 'RAGA-MAYAMALAVAGOWLA') ||
+    null
+  const lessonQuestionIds = lesson.assessment?.question_ids || lesson.dataset?.question_ids || []
+
+  const renderInstructions = (instructions) => {
+    if (Array.isArray(instructions)) {
+      return (
+        <ol className="objectives-list">
+          {instructions.map((step, i) => (
+            <li key={i}>{step}</li>
+          ))}
+        </ol>
+      )
+    }
+    return <p>{instructions}</p>
+  }
 
   const goNextStep = () => {
     if (stepIndex < LOOP_STEPS.length - 1) setStepIndex(stepIndex + 1)
@@ -62,6 +87,9 @@ export default function LessonLoop({
 
   const theoryItems = lesson.theory || []
   const visibleTheory = showFullTheory ? theoryItems : theoryItems.slice(0, 2)
+  const conceptsList = lesson.concepts || []
+  const visibleConcepts = showAllConcepts ? conceptsList : conceptsList.slice(0, 2)
+  const recallConcept = conceptsList[0] || null
 
   return (
     <div className="lesson-loop-container">
@@ -70,6 +98,10 @@ export default function LessonLoop({
           <ChevronLeft size={16} /> Back to Learning Path
         </button>
         <div className="lesson-meta-badges">
+          {lesson.step_number && (
+            <span className="badge">Step {lesson.step_number} / 49</span>
+          )}
+          {lesson.is_optional && <span className="badge">Optional</span>}
           <span className="badge">
             Stage {stage.stageNumber}: {stage.title}
           </span>
@@ -103,52 +135,71 @@ export default function LessonLoop({
         })}
       </div>
 
-      {/* Step Content */}
+      {/* Step Content (Psychology-ordered: Sound -> Imitate -> Understand -> Practice -> Recall & Reward) */}
       <div className="loop-stage-card">
-        {currentStep === 'discover' && (
-          <div className="stage-content">
-            <h3>
-              <Compass size={18} /> Discover
-            </h3>
-            {lesson.learning_objectives?.length > 0 && (
-              <ul className="objectives-list">
-                {lesson.learning_objectives.slice(0, 3).map((obj, idx) => (
-                  <li key={idx}>{obj}</li>
-                ))}
-              </ul>
-            )}
-            {lesson.concepts?.length > 0 && (
-              <div className="concepts-grid">
-                {lesson.concepts.slice(0, 4).map((c, idx) => (
-                  <div className="concept-card" key={idx}>
-                    <strong>{c.term}</strong>
-                    <p>{c.definition}</p>
-                  </div>
-                ))}
-              </div>
-            )}
-          </div>
-        )}
-
         {currentStep === 'listen' && (
           <div className="stage-content">
             <h3>
-              <Headphones size={18} /> Listen &amp; Recognize
+              <Headphones size={18} /> Hear &amp; Anchor Your Ear First
             </h3>
+            {lesson.teacher_says && (
+              <div className="theory-card">
+                <h4>Teacher Says</h4>
+                <p>{lesson.teacher_says}</p>
+              </div>
+            )}
+            {lesson.learning_objectives?.length > 0 && (
+              <ul className="objectives-list">
+                <li>
+                  <strong>Today&apos;s Goal:</strong> {lesson.learning_objectives[0]}
+                </li>
+              </ul>
+            )}
             <LearnSwaras />
-            {isRagaLesson && ragasList.length > 0 && (
+            {isRagaLesson && activeRaga && (
               <>
-                <LearnArohanam raga={ragasList[0]} />
-                <LearnAvarohanam raga={ragasList[0]} />
+                <LearnArohanam raga={activeRaga} />
+                <LearnAvarohanam raga={activeRaga} />
               </>
             )}
             {isTalaLesson && (
               <button
                 className="btn-primary"
-                onClick={() => onOpenAcademyTab && onOpenAcademyTab('tala')}
+                onClick={() => navigate('/vocal')}
               >
-                Open Interactive Tala Lab →
+                Open Tala Lab in Vocal Studio →
               </button>
+            )}
+          </div>
+        )}
+
+        {currentStep === 'imitate' && (
+          <div className="stage-content">
+            <h3>
+              <Sparkles size={18} /> Imitate &amp; Feel (Low-Stakes Echo)
+            </h3>
+            <p>
+              Before reading rules, hum or tap along with what you just heard. No grading—just
+              build comfort with the sound and pulse.
+            </p>
+            <div className="chip-row">
+              <button className="chip-btn" onClick={() => navigate('/shruti')}>
+                <AudioWaveform size={14} /> Tune with Shruti Box
+              </button>
+              <button className="chip-btn" onClick={() => navigate('/piano')}>
+                <Piano size={14} /> Echo on Piano Studio
+              </button>
+              <button className="chip-btn" onClick={() => navigate('/vocal')}>
+                <Mic size={14} /> Try in Vocal Studio
+              </button>
+            </div>
+            {lesson.practical_exercises?.length > 0 && (
+              <div className="exercise-cards">
+                <div className="exercise-card">
+                  <strong>Warm-Up: {lesson.practical_exercises[0].title}</strong>
+                  {renderInstructions(lesson.practical_exercises[0].instructions)}
+                </div>
+              </div>
             )}
           </div>
         )}
@@ -156,8 +207,31 @@ export default function LessonLoop({
         {currentStep === 'understand' && (
           <div className="stage-content">
             <h3>
-              <BookOpen size={18} /> Understand Key Points
+              <BookOpen size={18} /> Understand What You Heard
             </h3>
+            {visibleConcepts.length > 0 && (
+              <>
+                <div className="concepts-grid">
+                  {visibleConcepts.map((c, idx) => (
+                    <div className="concept-card" key={idx}>
+                      <strong>{c.term}</strong>
+                      <p>{c.definition}</p>
+                    </div>
+                  ))}
+                </div>
+                {conceptsList.length > 2 && (
+                  <button
+                    className="btn-secondary"
+                    onClick={() => setShowAllConcepts((s) => !s)}
+                  >
+                    {showAllConcepts
+                      ? 'Show Fewer Concepts'
+                      : `Show ${conceptsList.length - 2} More Concepts`}
+                  </button>
+                )}
+              </>
+            )}
+
             {visibleTheory.length > 0 ? (
               <>
                 <div className="theory-cards">
@@ -180,7 +254,9 @@ export default function LessonLoop({
                 )}
               </>
             ) : (
-              <p>Move to Practice to apply this concept with your voice or piano.</p>
+              visibleConcepts.length === 0 && (
+                <p>Move to Practice to apply this concept with your voice or piano.</p>
+              )
             )}
           </div>
         )}
@@ -188,8 +264,14 @@ export default function LessonLoop({
         {currentStep === 'practice' && (
           <div className="stage-content">
             <h3>
-              <Mic size={18} /> Practice With Music Buddy Tools
+              <Mic size={18} /> Guided Practice
             </h3>
+            {lesson.practice_today && (
+              <div className="exercise-card">
+                <strong>Today&apos;s Practice</strong>
+                <p>{lesson.practice_today}</p>
+              </div>
+            )}
 
             <div className="chip-row">
               <button className="chip-btn" onClick={() => navigate('/vocal')}>
@@ -201,22 +283,6 @@ export default function LessonLoop({
               <button className="chip-btn" onClick={() => navigate('/piano')}>
                 <Piano size={14} /> Open Piano Studio
               </button>
-              {isTalaLesson && (
-                <button
-                  className="chip-btn"
-                  onClick={() => onOpenAcademyTab && onOpenAcademyTab('tala')}
-                >
-                  Open Tala Lab
-                </button>
-              )}
-              {isRagaLesson && (
-                <button
-                  className="chip-btn"
-                  onClick={() => onOpenAcademyTab && onOpenAcademyTab('library')}
-                >
-                  Open Raga Lab
-                </button>
-              )}
             </div>
 
             {lesson.practical_exercises?.length > 0 && (
@@ -226,7 +292,7 @@ export default function LessonLoop({
                     <strong>
                       Exercise {idx + 1}: {ex.title}
                     </strong>
-                    <p>{ex.instructions}</p>
+                    {renderInstructions(ex.instructions)}
                   </div>
                 ))}
               </div>
@@ -242,10 +308,22 @@ export default function LessonLoop({
                       className="chip-btn"
                       onClick={() => onOpenComposition(cid)}
                     >
-                      <Music size={14} /> Practice Piece {idx + 1}
+                      <Music size={14} />{' '}
+                      {compositionsMap[cid]?.title || `Practice Piece ${idx + 1}`}
                     </button>
                   ))}
                 </div>
+              </div>
+            )}
+
+            {lesson.common_mistakes?.length > 0 && (
+              <div className="theory-card">
+                <h4>Common Mistakes to Avoid</h4>
+                <ul className="objectives-list">
+                  {lesson.common_mistakes.map((m, idx) => (
+                    <li key={idx}>{m}</li>
+                  ))}
+                </ul>
               </div>
             )}
           </div>
@@ -254,8 +332,24 @@ export default function LessonLoop({
         {currentStep === 'master' && (
           <div className="stage-content">
             <h3>
-              <Award size={18} /> Master &amp; Earn Reward
+              <Award size={18} /> Quick Recall &amp; Reward
             </h3>
+            {recallConcept && (
+              <div className="theory-card">
+                <h4>Quick Recall Check: What is &ldquo;{recallConcept.term}&rdquo;?</h4>
+                {recallRevealed ? (
+                  <p>{recallConcept.definition}</p>
+                ) : (
+                  <p>Try recalling it in your own words first, then reveal to verify.</p>
+                )}
+                <button
+                  className="btn-secondary"
+                  onClick={() => setRecallRevealed((r) => !r)}
+                >
+                  {recallRevealed ? 'Hide Answer' : 'Reveal Answer'}
+                </button>
+              </div>
+            )}
             {lesson.revision_points?.length > 0 && (
               <ul className="objectives-list">
                 {lesson.revision_points.map((r, idx) => (
@@ -266,9 +360,18 @@ export default function LessonLoop({
             <div className="chip-row">
               <button
                 className="btn-secondary"
-                onClick={() => onOpenAssessment(lesson.level)}
+                onClick={() =>
+                  onOpenAssessment(
+                    lesson.level,
+                    lessonQuestionIds.length > 0 ? lessonQuestionIds : null,
+                    lessonQuestionIds.length > 0 ? lesson.title : null
+                  )
+                }
               >
-                <HelpCircle size={15} /> Take Stage Challenge
+                <HelpCircle size={15} />{' '}
+                {lessonQuestionIds.length > 0
+                  ? `Take Lesson Quiz (${lessonQuestionIds.length})`
+                  : 'Take Stage Challenge'}
               </button>
               <button
                 className={isCompleted ? 'btn-completed' : 'btn-primary'}
@@ -304,6 +407,9 @@ export default function LessonLoop({
             disabled={!lesson.navigation?.next_lesson_id}
             onClick={() => {
               setStepIndex(0)
+              setShowFullTheory(false)
+              setShowAllConcepts(false)
+              setRecallRevealed(false)
               onOpenLesson(lesson.navigation.next_lesson_id)
             }}
           >

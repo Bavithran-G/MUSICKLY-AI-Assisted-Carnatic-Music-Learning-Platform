@@ -1,4 +1,5 @@
 
+import Dashboard from './pages/Dashboard/Dashboard'
 import ShrutiCheck from './pages/ShrutiCheck/ShrutiCheck'
 import Academy from './pages/Academy/Academy'
 import PianoStudio from './pages/PianoStudio/PianoStudio'
@@ -13,7 +14,7 @@ import SettingsPage from './pages/Settings/Settings'
 import VocalStudio from './pages/VocalStudio/VocalStudio'
 import FloatingDock from './components/FloatingDock/FloatingDock'
 import FloatingShrutiBox from './components/FloatingShrutiBox/FloatingShrutiBox'
-import { NavLink, Routes, Route, useLocation, useNavigate } from 'react-router-dom'
+import { Routes, Route, useLocation, useNavigate } from 'react-router-dom'
 import { useEffect, useState } from 'react'
 import { getApiStatus } from './services/api'
 import {
@@ -38,49 +39,6 @@ const navigation = [
   { name: 'Vocal Studio', path: '/vocal', icon: Mic },
   { name: 'Games', path: '/games', icon: Gamepad2 },
 ]
-
-function Dashboard() {
-  return (
-    <div className="page-content">
-      <div className="welcome">
-        <span className="eyebrow">YOUR MUSICAL JOURNEY STARTS HERE</span>
-        <h1>Feel the Music.<br />Master Every Swara.</h1>
-        <p>
-          Discover Carnatic music, improve your pitch,
-          and grow one swara at a time.
-        </p>
-      </div>
-
-      <h2 className="section-title">Explore MUSICKLY</h2>
-
-      <div className="feature-grid">
-        {navigation.slice(1).map((item) => {
-          const Icon = item.icon
-
-          return (
-            <NavLink to={item.path} className="feature-card" key={item.path}>
-              <div className="feature-icon">
-                <Icon size={25} />
-              </div>
-              <h3>{item.name}</h3>
-              <p>Explore your musical journey</p>
-            </NavLink>
-          )
-        })}
-      </div>
-    </div>
-  )
-}
-
-function Placeholder({ title }) {
-  return (
-    <div className="page-content">
-      <span className="eyebrow">MUSICKLY WORKSPACE</span>
-      <h1>{title}</h1>
-      <p>This module is under development. Stay tuned!</p>
-    </div>
-  )
-}
 
 function App() {
   const [backendStatus, setBackendStatus] = useState('connecting')
@@ -166,7 +124,7 @@ function App() {
         </header>
 
         <Routes>
-          <Route path="/" element={<Dashboard />} />
+          <Route path="/" element={<Dashboard backendStatus={backendStatus} />} />
           <Route path="/piano" element={<PianoStudio />} />
           <Route path="/shruti" element={<ShrutiCheck />} />
           <Route path="/academy" element={<Academy />} />

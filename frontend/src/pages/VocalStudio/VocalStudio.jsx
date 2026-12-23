@@ -1,20 +1,29 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import {
   Activity,
+  ArrowLeft,
   Award,
   BarChart3,
   CheckCircle2,
   Clock,
+  Drum,
   Flame,
   Mic,
   MicOff,
   Music,
   Play,
   RotateCcw,
+  Sparkles,
   Square,
   Volume2,
   AlertTriangle,
 } from 'lucide-react'
+import {
+  LearnSwaras,
+  RagaComparison,
+  RagaLibrary,
+} from '../../components/AcademyLearning/AcademyLearning'
+import TalaLearning from '../../components/TalaLearning/TalaLearning'
 import {
   getComposition,
   getCompositions,
@@ -60,6 +69,7 @@ export default function VocalStudio() {
   const [talasMap, setTalasMap] = useState({})
   const [loading, setLoading] = useState(true)
   const [error, setError] = useState('')
+  const [activeModule, setActiveModule] = useState(null) // null (hub) | 'raga_lab' | 'tala_lab' | 'sarali_varisai'
 
   // Library filters
   const [kindFilter, setKindFilter] = useState('sarali_varisai')
@@ -411,12 +421,95 @@ export default function VocalStudio() {
     )
   }
 
+  const VOCAL_MODULES = [
+    {
+      id: 'raga_lab',
+      title: 'Raga Lab',
+      badge: 'Swaras & Ragas',
+      description:
+        'Learn Sapta Swaras, explore the Carnatic Raga library, and compare Arohanam & Avarohanam scales.',
+      cta: 'Open Lab',
+      icon: Sparkles,
+    },
+    {
+      id: 'tala_lab',
+      title: 'Tala Lab',
+      badge: 'Rhythm Cycles',
+      description:
+        'Practice Adi, Rupaka, Misra Chapu, and Konakkol patterns with interactive beat visualization.',
+      cta: 'Open Lab',
+      icon: Drum,
+    },
+    {
+      id: 'sarali_varisai',
+      title: 'Sarali Varisai',
+      badge: 'Vocal Practice',
+      description:
+        'Learn and sing Sarali Varisai with live microphone pitch verification and recording analysis.',
+      cta: 'Practice Now',
+      icon: Mic,
+    },
+  ]
+
+  if (activeModule === null) {
+    return (
+      <div className="page-content vocal-hub-page">
+        <div className="vocal-hub-header">
+          <span className="eyebrow">CARNATIC VOCAL &amp; LABS</span>
+          <h1>Vocal Studio</h1>
+          <p>
+            Explore ragas, master tala rhythm cycles, and learn Sarali Varisai
+            through interactive Carnatic modules.
+          </p>
+        </div>
+
+        <div className="vocal-hub-grid">
+          {VOCAL_MODULES.map((mod) => {
+            const Icon = mod.icon
+            return (
+              <div className="vocal-hub-card" key={mod.id}>
+                <div className="vocal-hub-top">
+                  <div className="vocal-hub-icon">
+                    <Icon size={28} />
+                  </div>
+                  <span className="badge">{mod.badge}</span>
+                </div>
+
+                <h2>{mod.title}</h2>
+                <p>{mod.description}</p>
+
+                <button
+                  type="button"
+                  className="btn-primary vocal-hub-btn"
+                  onClick={() => setActiveModule(mod.id)}
+                >
+                  <Play size={16} /> {mod.cta}
+                </button>
+              </div>
+            )
+          })}
+        </div>
+      </div>
+    )
+  }
+
+  const activeModuleMeta = VOCAL_MODULES.find((m) => m.id === activeModule)
+
   return (
     <div className="page-content vocal-page">
       <div className="vocal-header">
-        <div>
-          <span className="eyebrow">LIVE VERIFICATION &amp; RECORDING ANALYSIS</span>
-          <h1>Vocal Studio</h1>
+        <div className="vocal-header-left">
+          <button
+            type="button"
+            className="btn-secondary vocal-back-btn"
+            onClick={() => setActiveModule(null)}
+          >
+            <ArrowLeft size={16} /> Back to Vocal Studio
+          </button>
+          <div>
+            <span className="eyebrow">VOCAL STUDIO · {activeModuleMeta?.badge?.toUpperCase()}</span>
+            <h1>{activeModuleMeta?.title || 'Vocal Studio'}</h1>
+          </div>
         </div>
         <div className="gamification-bar">
           <div className="stat-pill streak">
@@ -432,8 +525,24 @@ export default function VocalStudio() {
         </div>
       </div>
 
-      {/* Daily Practice Recommendations */}
-      {recommended.length > 0 && (
+      {activeModule === 'raga_lab' && (
+        <div className="vocal-module-panel">
+          <LearnSwaras />
+          <RagaLibrary ragas={Object.values(ragasMap)} />
+          <RagaComparison ragas={Object.values(ragasMap)} />
+        </div>
+      )}
+
+      {activeModule === 'tala_lab' && (
+        <div className="vocal-module-panel">
+          <TalaLearning />
+        </div>
+      )}
+
+      {activeModule === 'sarali_varisai' && (
+        <>
+          {/* Daily Practice Recommendations */}
+          {recommended.length > 0 && (
         <div className="vocal-daily-bar">
           <strong>Daily Practice Picks:</strong>
           <div className="chip-row">
@@ -761,6 +870,8 @@ export default function VocalStudio() {
           )}
         </section>
       </div>
+        </>
+      )}
     </div>
   )
 }

@@ -1,0 +1,1884 @@
+{
+ "course_id": "CARNATIC-BEGINNER-FLOW",
+ "title": "Carnatic Music: Beginner Learning Flow",
+ "level": 1,
+ "level_name": "Absolute Beginner to Beginner",
+ "lessons_covered": "LSN-L1-M01-001 to LSN-L2-M10-007 (49 lessons)",
+ "next_lesson_not_yet_uploaded": "LSN-L3-M11-001",
+ "teacher_message": "Welcome. Carnatic music is learnt slowly, by listening and copying. Do not rush. Each lesson builds on the one before. If a lesson is not clean yet, stay on it. Do not worry about being perfect today.",
+ "teacher_rules": [
+  "Listen first, then sing.",
+  "Always tune to the drone (tambura) before you sing.",
+  "Practise slowly first. Add speed only when the notes are clean.",
+  "Short practice every day (20 to 30 minutes) is better than one long session a week.",
+  "Keep your voice relaxed. If your throat hurts, stop and rest.",
+  "Your Sa is your own note. Do not copy someone else's pitch.",
+  "Do not move to the next lesson until you can sing the current one clean at the first speed."
+ ],
+ "flow_notes": [
+  "Change from the dataset: LSN-L2-M08-001 (Three kālas) is moved to step 24, right after LSN-L2-M07-001. Students need the word kāla before they sing Sarali in three kālas.",
+  "LSN-L2-M07-014 (Mandra practice) is optional. It is not in the book, so do not treat it as a required gate.",
+  "Use the original dataset sequence_number only for reference. Use the step number in this file as the study order."
+ ],
+ "learning_flow": [
+  {
+   "step": 1,
+   "lesson_id": "LSN-L1-M01-001",
+   "module_id": "M01",
+   "title": "What is Carnatic music?",
+   "dataset_sequence_number": 1,
+   "prerequisite": null,
+   "estimated_duration_minutes": 20,
+   "teacher_says": "Carnatic music is the classical music of South India. It has two main parts: raga for melody and tala for rhythm. You do not need to know everything today.",
+   "practice_today": "Listen to one 5-minute Carnatic recording. Notice the drone and the rhythm.",
+   "fix_needed": null,
+   "dataset": {
+    "lesson_file": "lessons/L1/LSN-L1-M01-001.json",
+    "level": 1,
+    "module_id": "M01",
+    "dataset_title": "What is Carnatic music?",
+    "sequence_number": 1,
+    "composition_ids": [],
+    "raga_ids": [],
+    "tala_ids": [],
+    "concept_ids": [
+     "CON-CARNATIC-MUSIC",
+     "CON-ABHYASA-GANAM",
+     "CON-SABHA-GANAM"
+    ],
+    "assessment_file": "assessments/L1_absolute_beginner.json",
+    "question_ids": [
+     "Q-L1-M01-001-01",
+     "Q-L1-M01-001-02",
+     "Q-L1-M01-001-03"
+    ],
+    "exercise_count": 1,
+    "theory_count": 3,
+    "content_basis": "mixed",
+    "verification_status": "partially_verified"
+   }
+  },
+  {
+   "step": 2,
+   "lesson_id": "LSN-L1-M01-002",
+   "module_id": "M01",
+   "title": "How Carnatic music is learnt",
+   "dataset_sequence_number": 2,
+   "prerequisite": "LSN-L1-M01-001",
+   "estimated_duration_minutes": 15,
+   "teacher_says": "Carnatic music is learnt by listening and copying a teacher. Notes help your memory, but your ears must do most of the work.",
+   "practice_today": "Write a 7-day practice plan with 20 to 30 minutes each day.",
+   "fix_needed": null,
+   "dataset": {
+    "lesson_file": "lessons/L1/LSN-L1-M01-002.json",
+    "level": 1,
+    "module_id": "M01",
+    "dataset_title": "How Carnatic music is learnt",
+    "sequence_number": 2,
+    "composition_ids": [],
+    "raga_ids": [],
+    "tala_ids": [],
+    "concept_ids": [
+     "CON-ORAL-TRADITION"
+    ],
+    "assessment_file": "assessments/L1_absolute_beginner.json",
+    "question_ids": [
+     "Q-L1-M01-002-01",
+     "Q-L1-M01-002-02",
+     "Q-L1-M01-002-03"
+    ],
+    "exercise_count": 1,
+    "theory_count": 3,
+    "content_basis": "mixed",
+    "verification_status": "partially_verified"
+   }
+  },
+  {
+   "step": 3,
+   "lesson_id": "LSN-L1-M01-003",
+   "module_id": "M01",
+   "title": "Instruments of Carnatic music",
+   "dataset_sequence_number": 3,
+   "prerequisite": "LSN-L1-M01-002",
+   "estimated_duration_minutes": 15,
+   "teacher_says": "Learn the sound of each instrument. The tambura gives the drone. The mridangam keeps the rhythm in concerts.",
+   "practice_today": "Name the instruments in three short recordings.",
+   "fix_needed": null,
+   "dataset": {
+    "lesson_file": "lessons/L1/LSN-L1-M01-003.json",
+    "level": 1,
+    "module_id": "M01",
+    "dataset_title": "Instruments of Carnatic music",
+    "sequence_number": 3,
+    "composition_ids": [],
+    "raga_ids": [],
+    "tala_ids": [],
+    "concept_ids": [],
+    "assessment_file": "assessments/L1_absolute_beginner.json",
+    "question_ids": [
+     "Q-L1-M01-003-01",
+     "Q-L1-M01-003-02",
+     "Q-L1-M01-003-03"
+    ],
+    "exercise_count": 1,
+    "theory_count": 2,
+    "content_basis": "mixed",
+    "verification_status": "partially_verified"
+   }
+  },
+  {
+   "step": 4,
+   "lesson_id": "LSN-L1-M02-001",
+   "module_id": "M02",
+   "title": "Sound, pitch and shruti",
+   "dataset_sequence_number": 4,
+   "prerequisite": "LSN-L1-M01-003",
+   "estimated_duration_minutes": 20,
+   "teacher_says": "Your Sa is your own base note. Choose a note where you can sing comfortably. Do not choose a note too high just to sound bright.",
+   "practice_today": "Find your Sa. Set your drone to it and check that you can sing Pa above and below without strain.",
+   "fix_needed": null,
+   "dataset": {
+    "lesson_file": "lessons/L1/LSN-L1-M02-001.json",
+    "level": 1,
+    "module_id": "M02",
+    "dataset_title": "Sound, pitch and shruti",
+    "sequence_number": 4,
+    "composition_ids": [],
+    "raga_ids": [],
+    "tala_ids": [],
+    "concept_ids": [
+     "CON-NADA",
+     "CON-SHRUTI",
+     "CON-SA-MOVABLE"
+    ],
+    "assessment_file": "assessments/L1_absolute_beginner.json",
+    "question_ids": [
+     "Q-L1-M02-001-01",
+     "Q-L1-M02-001-02",
+     "Q-L1-M02-001-03"
+    ],
+    "exercise_count": 1,
+    "theory_count": 3,
+    "content_basis": "mixed",
+    "verification_status": "partially_verified"
+   }
+  },
+  {
+   "step": 5,
+   "lesson_id": "LSN-L1-M02-002",
+   "module_id": "M02",
+   "title": "The tambura and singing with a drone",
+   "dataset_sequence_number": 5,
+   "prerequisite": "LSN-L1-M02-001",
+   "estimated_duration_minutes": 20,
+   "teacher_says": "Tune to the drone before every practice. Do not sing louder to hide mistakes. Listen to how your note sits against the drone.",
+   "practice_today": "Sing Sa, Pa and upper Sa for 8 counts each. Repeat 5 times.",
+   "fix_needed": null,
+   "dataset": {
+    "lesson_file": "lessons/L1/LSN-L1-M02-002.json",
+    "level": 1,
+    "module_id": "M02",
+    "dataset_title": "The tambura and singing with a drone",
+    "sequence_number": 5,
+    "composition_ids": [],
+    "raga_ids": [],
+    "tala_ids": [],
+    "concept_ids": [
+     "CON-TAMBURA"
+    ],
+    "assessment_file": "assessments/L1_absolute_beginner.json",
+    "question_ids": [
+     "Q-L1-M02-002-01",
+     "Q-L1-M02-002-02",
+     "Q-L1-M02-002-03"
+    ],
+    "exercise_count": 1,
+    "theory_count": 1,
+    "content_basis": "external",
+    "verification_status": "requires_review"
+   }
+  },
+  {
+   "step": 6,
+   "lesson_id": "LSN-L1-M02-003",
+   "module_id": "M02",
+   "title": "The seven swaras",
+   "dataset_sequence_number": 6,
+   "prerequisite": "LSN-L1-M02-002",
+   "estimated_duration_minutes": 25,
+   "teacher_says": "There are seven swaras: Sa, Ri, Ga, Ma, Pa, Da, Ni. Say each name clearly before you sing it.",
+   "practice_today": "Sing S R G M P D N Ṡ slowly in Mayamalavagowla, saying each name first.",
+   "fix_needed": "Tamil names for Ri and Ma differ between sources. Teach the solfa names first and treat the Tamil names as extra information.",
+   "dataset": {
+    "lesson_file": "lessons/L1/LSN-L1-M02-003.json",
+    "level": 1,
+    "module_id": "M02",
+    "dataset_title": "The seven swaras",
+    "sequence_number": 6,
+    "composition_ids": [],
+    "raga_ids": [],
+    "tala_ids": [],
+    "concept_ids": [
+     "CON-SWARA",
+     "CON-SAPTA-SWARAS",
+     "CON-TAMIL-SWARA-NAMES"
+    ],
+    "assessment_file": "assessments/L1_absolute_beginner.json",
+    "question_ids": [
+     "Q-L1-M02-003-01",
+     "Q-L1-M02-003-02",
+     "Q-L1-M02-003-03"
+    ],
+    "exercise_count": 1,
+    "theory_count": 2,
+    "content_basis": "book",
+    "verification_status": "partially_verified"
+   }
+  },
+  {
+   "step": 7,
+   "lesson_id": "LSN-L1-M02-004",
+   "module_id": "M02",
+   "title": "Prakriti and vikriti swaras",
+   "dataset_sequence_number": 7,
+   "prerequisite": "LSN-L1-M02-003",
+   "estimated_duration_minutes": 20,
+   "teacher_says": "Sa and Pa never change. Ri, Ga, Ma, Da and Ni can have two forms. We will study the details in Module 6, so for now just understand the idea.",
+   "practice_today": "Listen to Ri in two different ragas. Notice the change.",
+   "fix_needed": null,
+   "dataset": {
+    "lesson_file": "lessons/L1/LSN-L1-M02-004.json",
+    "level": 1,
+    "module_id": "M02",
+    "dataset_title": "Prakriti and vikriti swaras",
+    "sequence_number": 7,
+    "composition_ids": [],
+    "raga_ids": [],
+    "tala_ids": [],
+    "concept_ids": [
+     "CON-PRAKRITI-VIKRITI"
+    ],
+    "assessment_file": "assessments/L1_absolute_beginner.json",
+    "question_ids": [
+     "Q-L1-M02-004-01",
+     "Q-L1-M02-004-02",
+     "Q-L1-M02-004-03"
+    ],
+    "exercise_count": 1,
+    "theory_count": 1,
+    "content_basis": "book",
+    "verification_status": "partially_verified"
+   }
+  },
+  {
+   "step": 8,
+   "lesson_id": "LSN-L1-M02-005",
+   "module_id": "M02",
+   "title": "Practice: Sa-Pa and the scale with drone",
+   "dataset_sequence_number": 8,
+   "prerequisite": "LSN-L1-M02-004",
+   "estimated_duration_minutes": 25,
+   "teacher_says": "Hold each note evenly. If one note sounds wrong, repeat only that note 10 times with the drone.",
+   "practice_today": "Hold each swara for 4 counts going up and down. Record yourself and compare with the drone.",
+   "fix_needed": null,
+   "dataset": {
+    "lesson_file": "lessons/L1/LSN-L1-M02-005.json",
+    "level": 1,
+    "module_id": "M02",
+    "dataset_title": "Practice: Sa-Pa and the scale with drone",
+    "sequence_number": 8,
+    "composition_ids": [],
+    "raga_ids": [],
+    "tala_ids": [],
+    "concept_ids": [],
+    "assessment_file": "assessments/L1_absolute_beginner.json",
+    "question_ids": [
+     "Q-L1-M02-005-01"
+    ],
+    "exercise_count": 2,
+    "theory_count": 0,
+    "content_basis": "pedagogy",
+    "verification_status": "requires_review"
+   }
+  },
+  {
+   "step": 9,
+   "lesson_id": "LSN-L1-M03-001",
+   "module_id": "M03",
+   "title": "Sthāyis: octave registers and dots",
+   "dataset_sequence_number": 9,
+   "prerequisite": "LSN-L1-M02-005",
+   "estimated_duration_minutes": 20,
+   "teacher_says": "A dot above means the higher octave. A dot below means the lower octave. No dot means the middle octave.",
+   "practice_today": "In Sarali varisai 1, find the only Ṡ in the higher octave.",
+   "fix_needed": null,
+   "dataset": {
+    "lesson_file": "lessons/L1/LSN-L1-M03-001.json",
+    "level": 1,
+    "module_id": "M03",
+    "dataset_title": "Sthāyis: octave registers and dots",
+    "sequence_number": 9,
+    "composition_ids": [],
+    "raga_ids": [],
+    "tala_ids": [],
+    "concept_ids": [
+     "CON-STHAYI"
+    ],
+    "assessment_file": "assessments/L1_absolute_beginner.json",
+    "question_ids": [
+     "Q-L1-M03-001-01",
+     "Q-L1-M03-001-02",
+     "Q-L1-M03-001-03"
+    ],
+    "exercise_count": 1,
+    "theory_count": 1,
+    "content_basis": "book",
+    "verification_status": "partially_verified"
+   }
+  },
+  {
+   "step": 10,
+   "lesson_id": "LSN-L1-M03-002",
+   "module_id": "M03",
+   "title": "Notation symbols: commas and bars",
+   "dataset_sequence_number": 10,
+   "prerequisite": "LSN-L1-M03-001",
+   "estimated_duration_minutes": 20,
+   "teacher_says": "A comma adds one more count to a swara. A single bar divides the tala. A double bar ends one full cycle.",
+   "practice_today": "Count the aksharas in Sarali 10, line 2. The answer is 8.",
+   "fix_needed": null,
+   "dataset": {
+    "lesson_file": "lessons/L1/LSN-L1-M03-002.json",
+    "level": 1,
+    "module_id": "M03",
+    "dataset_title": "Notation symbols: commas and bars",
+    "sequence_number": 10,
+    "composition_ids": [],
+    "raga_ids": [],
+    "tala_ids": [],
+    "concept_ids": [
+     "CON-NOTATION-SYMBOLS",
+     "CON-AVARTANAM"
+    ],
+    "assessment_file": "assessments/L1_absolute_beginner.json",
+    "question_ids": [
+     "Q-L1-M03-002-01",
+     "Q-L1-M03-002-02",
+     "Q-L1-M03-002-03"
+    ],
+    "exercise_count": 1,
+    "theory_count": 2,
+    "content_basis": "book",
+    "verification_status": "partially_verified"
+   }
+  },
+  {
+   "step": 11,
+   "lesson_id": "LSN-L1-M03-003",
+   "module_id": "M03",
+   "title": "Reading your first notation line",
+   "dataset_sequence_number": 11,
+   "prerequisite": "LSN-L1-M03-002",
+   "estimated_duration_minutes": 20,
+   "teacher_says": "Read the swaras first, without the hand. Then sing them slowly, one swara per count.",
+   "practice_today": "Read Sarali 1 aloud, then sing it slowly with the drone.",
+   "fix_needed": null,
+   "dataset": {
+    "lesson_file": "lessons/L1/LSN-L1-M03-003.json",
+    "level": 1,
+    "module_id": "M03",
+    "dataset_title": "Reading your first notation line",
+    "sequence_number": 11,
+    "composition_ids": [],
+    "raga_ids": [],
+    "tala_ids": [],
+    "concept_ids": [],
+    "assessment_file": "assessments/L1_absolute_beginner.json",
+    "question_ids": [
+     "Q-L1-M03-003-01",
+     "Q-L1-M03-003-02"
+    ],
+    "exercise_count": 1,
+    "theory_count": 0,
+    "content_basis": "book",
+    "verification_status": "partially_verified"
+   }
+  },
+  {
+   "step": 12,
+   "lesson_id": "LSN-L1-M04-001",
+   "module_id": "M04",
+   "title": "Akshara and āvartanam",
+   "dataset_sequence_number": 12,
+   "prerequisite": "LSN-L1-M03-003",
+   "estimated_duration_minutes": 15,
+   "teacher_says": "An akshara is one count of the hand. An āvartanam is one full cycle of the tala.",
+   "practice_today": "Explain akshara and tala to a friend in 3 or 4 simple sentences.",
+   "fix_needed": "The lesson title says kāla, but the lesson explains only akshara and āvartanam. Kāla as speed is taught in Module 8. Rename the title or add a note.",
+   "dataset": {
+    "lesson_file": "lessons/L1/LSN-L1-M04-001.json",
+    "level": 1,
+    "module_id": "M04",
+    "dataset_title": "Akshara, kāla and āvartanam",
+    "sequence_number": 12,
+    "composition_ids": [],
+    "raga_ids": [],
+    "tala_ids": [],
+    "concept_ids": [
+     "CON-AKSHARA",
+     "CON-TALA"
+    ],
+    "assessment_file": "assessments/L1_absolute_beginner.json",
+    "question_ids": [
+     "Q-L1-M04-001-01",
+     "Q-L1-M04-001-02",
+     "Q-L1-M04-001-03"
+    ],
+    "exercise_count": 1,
+    "theory_count": 1,
+    "content_basis": "book",
+    "verification_status": "partially_verified"
+   }
+  },
+  {
+   "step": 13,
+   "lesson_id": "LSN-L1-M04-002",
+   "module_id": "M04",
+   "title": "Laghu and drutam with the hand",
+   "dataset_sequence_number": 13,
+   "prerequisite": "LSN-L1-M04-001",
+   "estimated_duration_minutes": 20,
+   "teacher_says": "Laghu is one beat and then finger counts. Drutam is one beat and then a wave of the hand. Keep the movements smooth.",
+   "practice_today": "Do laghu then drutam 10 times, counting aloud.",
+   "fix_needed": null,
+   "dataset": {
+    "lesson_file": "lessons/L1/LSN-L1-M04-002.json",
+    "level": 1,
+    "module_id": "M04",
+    "dataset_title": "Laghu and drutam with the hand",
+    "sequence_number": 13,
+    "composition_ids": [],
+    "raga_ids": [],
+    "tala_ids": [],
+    "concept_ids": [
+     "CON-LAGHU",
+     "CON-DRUTAM"
+    ],
+    "assessment_file": "assessments/L1_absolute_beginner.json",
+    "question_ids": [
+     "Q-L1-M04-002-01",
+     "Q-L1-M04-002-02",
+     "Q-L1-M04-002-03"
+    ],
+    "exercise_count": 1,
+    "theory_count": 1,
+    "content_basis": "book",
+    "verification_status": "partially_verified"
+   }
+  },
+  {
+   "step": 14,
+   "lesson_id": "LSN-L1-M04-003",
+   "module_id": "M04",
+   "title": "Ādi tala",
+   "dataset_sequence_number": 14,
+   "prerequisite": "LSN-L1-M04-002",
+   "estimated_duration_minutes": 20,
+   "teacher_says": "Ādi tala has 8 counts: 4 + 2 + 2. The first count is always a clap. Use a metronome at 60 to keep steady time.",
+   "practice_today": "Keep Ādi tala for 10 cycles at metronome speed 60.",
+   "fix_needed": null,
+   "dataset": {
+    "lesson_file": "lessons/L1/LSN-L1-M04-003.json",
+    "level": 1,
+    "module_id": "M04",
+    "dataset_title": "Ādi tala",
+    "sequence_number": 14,
+    "composition_ids": [],
+    "raga_ids": [],
+    "tala_ids": [],
+    "concept_ids": [
+     "CON-ADI-TALA"
+    ],
+    "assessment_file": "assessments/L1_absolute_beginner.json",
+    "question_ids": [
+     "Q-L1-M04-003-01",
+     "Q-L1-M04-003-02",
+     "Q-L1-M04-003-03"
+    ],
+    "exercise_count": 1,
+    "theory_count": 1,
+    "content_basis": "book",
+    "verification_status": "partially_verified"
+   }
+  },
+  {
+   "step": 15,
+   "lesson_id": "LSN-L1-M04-004",
+   "module_id": "M04",
+   "title": "Singing with tala",
+   "dataset_sequence_number": 15,
+   "prerequisite": "LSN-L1-M04-003",
+   "estimated_duration_minutes": 25,
+   "teacher_says": "Your voice and your hand must land together. Start slowly. If you make a mistake, keep going. Do not stop.",
+   "practice_today": "Sing Sarali 1 with Ādi tala, one swara per count.",
+   "fix_needed": null,
+   "dataset": {
+    "lesson_file": "lessons/L1/LSN-L1-M04-004.json",
+    "level": 1,
+    "module_id": "M04",
+    "dataset_title": "Singing with tala",
+    "sequence_number": 15,
+    "composition_ids": [],
+    "raga_ids": [],
+    "tala_ids": [],
+    "concept_ids": [],
+    "assessment_file": "assessments/L1_absolute_beginner.json",
+    "question_ids": [
+     "Q-L1-M04-004-01"
+    ],
+    "exercise_count": 1,
+    "theory_count": 0,
+    "content_basis": "book",
+    "verification_status": "partially_verified"
+   }
+  },
+  {
+   "step": 16,
+   "lesson_id": "LSN-L1-M05-001",
+   "module_id": "M05",
+   "title": "Posture, breath and akāram",
+   "dataset_sequence_number": 16,
+   "prerequisite": "LSN-L1-M04-004",
+   "estimated_duration_minutes": 20,
+   "teacher_says": "Sit straight with relaxed shoulders. Breathe low, into your belly. Sing 'aa' with an open mouth and an even sound.",
+   "practice_today": "Sing 'aa' on S, P and Ṡ for 6 counts each.",
+   "fix_needed": null,
+   "dataset": {
+    "lesson_file": "lessons/L1/LSN-L1-M05-001.json",
+    "level": 1,
+    "module_id": "M05",
+    "dataset_title": "Posture, breath and akāram",
+    "sequence_number": 16,
+    "composition_ids": [],
+    "raga_ids": [],
+    "tala_ids": [],
+    "concept_ids": [
+     "CON-AKARAM"
+    ],
+    "assessment_file": "assessments/L1_absolute_beginner.json",
+    "question_ids": [
+     "Q-L1-M05-001-01",
+     "Q-L1-M05-001-02"
+    ],
+    "exercise_count": 1,
+    "theory_count": 2,
+    "content_basis": "mixed",
+    "verification_status": "partially_verified"
+   }
+  },
+  {
+   "step": 17,
+   "lesson_id": "LSN-L1-M05-002",
+   "module_id": "M05",
+   "title": "Matching pitch",
+   "dataset_sequence_number": 17,
+   "prerequisite": "LSN-L1-M05-001",
+   "estimated_duration_minutes": 20,
+   "teacher_says": "Your job is to copy the note exactly. Listen to the whole note first. Then sing it back.",
+   "practice_today": "Ask a friend or use an app to play single swaras. Sing them back and name them.",
+   "fix_needed": null,
+   "dataset": {
+    "lesson_file": "lessons/L1/LSN-L1-M05-002.json",
+    "level": 1,
+    "module_id": "M05",
+    "dataset_title": "Matching pitch",
+    "sequence_number": 17,
+    "composition_ids": [],
+    "raga_ids": [],
+    "tala_ids": [],
+    "concept_ids": [],
+    "assessment_file": "assessments/L1_absolute_beginner.json",
+    "question_ids": [
+     "Q-L1-M05-002-01"
+    ],
+    "exercise_count": 1,
+    "theory_count": 0,
+    "content_basis": "pedagogy",
+    "verification_status": "requires_review"
+   }
+  },
+  {
+   "step": 18,
+   "lesson_id": "LSN-L1-M05-003",
+   "module_id": "M05",
+   "title": "Listening habits",
+   "dataset_sequence_number": 18,
+   "prerequisite": "LSN-L1-M05-002",
+   "estimated_duration_minutes": 15,
+   "teacher_says": "Listen to a Carnatic concert every week. Write the raga names you hear and one thing you noticed about each.",
+   "practice_today": "Choose one concert recording for this week. Start a listening log.",
+   "fix_needed": null,
+   "dataset": {
+    "lesson_file": "lessons/L1/LSN-L1-M05-003.json",
+    "level": 1,
+    "module_id": "M05",
+    "dataset_title": "Listening habits",
+    "sequence_number": 18,
+    "composition_ids": [],
+    "raga_ids": [],
+    "tala_ids": [],
+    "concept_ids": [],
+    "assessment_file": "assessments/L1_absolute_beginner.json",
+    "question_ids": [
+     "Q-L1-M05-003-01"
+    ],
+    "exercise_count": 1,
+    "theory_count": 0,
+    "content_basis": "pedagogy",
+    "verification_status": "requires_review"
+   }
+  },
+  {
+   "step": 19,
+   "lesson_id": "LSN-L2-M06-001",
+   "module_id": "M06",
+   "title": "The 12 swara sthānas",
+   "dataset_sequence_number": 19,
+   "prerequisite": "LSN-L1-M05-003",
+   "estimated_duration_minutes": 25,
+   "teacher_says": "A sthāna is an exact pitch position. There are 12 positions in the octave. Learn the table once, then use it whenever you see a name.",
+   "practice_today": "Say the 12 sthānas in order, without looking.",
+   "fix_needed": null,
+   "dataset": {
+    "lesson_file": "lessons/L2/LSN-L2-M06-001.json",
+    "level": 2,
+    "module_id": "M06",
+    "dataset_title": "The 12 swara sthānas",
+    "sequence_number": 19,
+    "composition_ids": [],
+    "raga_ids": [],
+    "tala_ids": [],
+    "concept_ids": [
+     "CON-SWARA-STHANA"
+    ],
+    "assessment_file": "assessments/L2_beginner.json",
+    "question_ids": [
+     "Q-L2-M06-001-01",
+     "Q-L2-M06-001-02",
+     "Q-L2-M06-001-03"
+    ],
+    "exercise_count": 1,
+    "theory_count": 1,
+    "content_basis": "book",
+    "verification_status": "partially_verified"
+   }
+  },
+  {
+   "step": 20,
+   "lesson_id": "LSN-L2-M06-002",
+   "module_id": "M06",
+   "title": "Sixteen names and shared notes",
+   "dataset_sequence_number": 20,
+   "prerequisite": "LSN-L2-M06-001",
+   "estimated_duration_minutes": 20,
+   "teacher_says": "There are 16 names for 12 positions, because four positions have two names. In one raga, you use only one name from each pair.",
+   "practice_today": "List the four pairs of shared names.",
+   "fix_needed": null,
+   "dataset": {
+    "lesson_file": "lessons/L2/LSN-L2-M06-002.json",
+    "level": 2,
+    "module_id": "M06",
+    "dataset_title": "Sixteen names and shared notes",
+    "sequence_number": 20,
+    "composition_ids": [],
+    "raga_ids": [],
+    "tala_ids": [],
+    "concept_ids": [
+     "CON-16-SWARA-NAMES"
+    ],
+    "assessment_file": "assessments/L2_beginner.json",
+    "question_ids": [
+     "Q-L2-M06-002-01",
+     "Q-L2-M06-002-02",
+     "Q-L2-M06-002-03"
+    ],
+    "exercise_count": 1,
+    "theory_count": 1,
+    "content_basis": "book",
+    "verification_status": "partially_verified"
+   }
+  },
+  {
+   "step": 21,
+   "lesson_id": "LSN-L2-M06-003",
+   "module_id": "M06",
+   "title": "Book labels and modern labels",
+   "dataset_sequence_number": 21,
+   "prerequisite": "LSN-L2-M06-002",
+   "estimated_duration_minutes": 25,
+   "teacher_says": "Book number 1 means the lower form. Number 2 means the higher form. Modern labels use names: R1, R2, R3, G1, G2, G3, and so on.",
+   "practice_today": "Convert the Malahari descent Ṡ D1 P M1 G2 R1 S to modern labels.",
+   "fix_needed": "The lesson cites reference/swaras.json, which is not in the upload. Confirm the file exists or remove the citation.",
+   "dataset": {
+    "lesson_file": "lessons/L2/LSN-L2-M06-003.json",
+    "level": 2,
+    "module_id": "M06",
+    "dataset_title": "Book labels and modern labels",
+    "sequence_number": 21,
+    "composition_ids": [],
+    "raga_ids": [],
+    "tala_ids": [],
+    "concept_ids": [
+     "CON-NOTATION-SCHEMES",
+     "CON-KOMAL-TEEVRA"
+    ],
+    "assessment_file": "assessments/L2_beginner.json",
+    "question_ids": [
+     "Q-L2-M06-003-01",
+     "Q-L2-M06-003-02",
+     "Q-L2-M06-003-03"
+    ],
+    "exercise_count": 1,
+    "theory_count": 1,
+    "content_basis": "book",
+    "verification_status": "partially_verified"
+   }
+  },
+  {
+   "step": 22,
+   "lesson_id": "LSN-L2-M06-004",
+   "module_id": "M06",
+   "title": "The swaras of Māyāmālavagowla",
+   "dataset_sequence_number": 22,
+   "prerequisite": "LSN-L2-M06-003",
+   "estimated_duration_minutes": 20,
+   "teacher_says": "Mayamalavagowla is the first raga you learn. Its swaras are S, R1, G3, M1, P, D1, N3. Learn this list well, because all the varisais use it.",
+   "practice_today": "Sing the ascent S R1 G3 M1 P D1 N3 Ṡ slowly with the drone.",
+   "fix_needed": "The practical exercise asks the student to explain Swara sthāna, which is the topic of M06-001. Change it to explain the swaras of Mayamalavagowla.",
+   "dataset": {
+    "lesson_file": "lessons/L2/LSN-L2-M06-004.json",
+    "level": 2,
+    "module_id": "M06",
+    "dataset_title": "The swaras of Māyāmālavagowla",
+    "sequence_number": 22,
+    "composition_ids": [],
+    "raga_ids": [],
+    "tala_ids": [],
+    "concept_ids": [],
+    "assessment_file": "assessments/L2_beginner.json",
+    "question_ids": [
+     "Q-L2-M06-004-01",
+     "Q-L2-M06-004-02"
+    ],
+    "exercise_count": 1,
+    "theory_count": 1,
+    "content_basis": "book",
+    "verification_status": "partially_verified"
+   }
+  },
+  {
+   "step": 23,
+   "lesson_id": "LSN-L2-M07-001",
+   "module_id": "M07",
+   "title": "Varisai: purpose and method",
+   "dataset_sequence_number": 23,
+   "prerequisite": "LSN-L2-M06-004",
+   "estimated_duration_minutes": 15,
+   "teacher_says": "Varisais are simple swara exercises. They train your pitch, your voice and your sense of rhythm. All varisais here are in Mayamalavagowla and Ādi tala.",
+   "practice_today": "Explain Sarali varisai in your own words.",
+   "fix_needed": null,
+   "dataset": {
+    "lesson_file": "lessons/L2/LSN-L2-M07-001.json",
+    "level": 2,
+    "module_id": "M07",
+    "dataset_title": "Varisai: purpose and method",
+    "sequence_number": 23,
+    "composition_ids": [],
+    "raga_ids": [],
+    "tala_ids": [],
+    "concept_ids": [
+     "CON-VARISAI",
+     "CON-SARALI"
+    ],
+    "assessment_file": "assessments/L2_beginner.json",
+    "question_ids": [
+     "Q-L2-M07-001-01",
+     "Q-L2-M07-001-02",
+     "Q-L2-M07-001-03"
+    ],
+    "exercise_count": 1,
+    "theory_count": 1,
+    "content_basis": "book",
+    "verification_status": "partially_verified"
+   }
+  },
+  {
+   "step": 24,
+   "lesson_id": "LSN-L2-M08-001",
+   "module_id": "M08",
+   "title": "Three kālas",
+   "dataset_sequence_number": 37,
+   "prerequisite": "LSN-L2-M07-001",
+   "estimated_duration_minutes": 20,
+   "teacher_says": "Kāla means speed. In first kāla you sing one swara per count. In second kāla, two swaras per count. In third kāla, four swaras per count. The tala never changes speed.",
+   "practice_today": "Sing Sarali 1 once in first kāla, then twice in second kāla. Keep the hand tala steady.",
+   "fix_needed": "Moved up from dataset step 37 so students learn kāla before the varisai lessons use it. For Jantai, the book's kāla table is the source. Confirm the numbers 2, 4, 8 against pages 12 and 16 of the book.",
+   "dataset": {
+    "lesson_file": "lessons/L2/LSN-L2-M08-001.json",
+    "level": 2,
+    "module_id": "M08",
+    "dataset_title": "Three kālas",
+    "sequence_number": 37,
+    "composition_ids": [],
+    "raga_ids": [],
+    "tala_ids": [],
+    "concept_ids": [
+     "CON-KALA"
+    ],
+    "assessment_file": "assessments/L2_beginner.json",
+    "question_ids": [
+     "Q-L2-M08-001-01",
+     "Q-L2-M08-001-02",
+     "Q-L2-M08-001-03"
+    ],
+    "exercise_count": 1,
+    "theory_count": 1,
+    "content_basis": "book",
+    "verification_status": "partially_verified"
+   }
+  },
+  {
+   "step": 25,
+   "lesson_id": "LSN-L2-M07-002",
+   "module_id": "M07",
+   "title": "Sarali varisai 1-4",
+   "dataset_sequence_number": 24,
+   "prerequisite": "LSN-L2-M08-001",
+   "estimated_duration_minutes": 30,
+   "teacher_says": "Sing slowly in first kāla until there are no mistakes. Speed comes last. Focus on the turn at Ṡ and the return down.",
+   "practice_today": "Sing Sarali 01 in first kāla, five clean times in a row.",
+   "fix_needed": null,
+   "dataset": {
+    "lesson_file": "lessons/L2/LSN-L2-M07-002.json",
+    "level": 2,
+    "module_id": "M07",
+    "dataset_title": "Sarali varisai 1-4",
+    "sequence_number": 24,
+    "composition_ids": [
+     "COMP-SARALI-01",
+     "COMP-SARALI-02",
+     "COMP-SARALI-03",
+     "COMP-SARALI-04"
+    ],
+    "raga_ids": [
+     "RAGA-MAYAMALAVAGOWLA"
+    ],
+    "tala_ids": [
+     "TALA-ADI"
+    ],
+    "concept_ids": [],
+    "assessment_file": "assessments/L2_beginner.json",
+    "question_ids": [
+     "Q-L2-M07-002-01",
+     "Q-L2-M07-002-02",
+     "Q-L2-M07-002-03",
+     "Q-L2-M07-002-04",
+     "Q-L2-M07-002-05",
+     "Q-L2-M07-002-06",
+     "Q-L2-M07-002-07",
+     "Q-L2-M07-002-08",
+     "Q-L2-M07-002-09",
+     "Q-L2-M07-002-10"
+    ],
+    "exercise_count": 4,
+    "theory_count": 0,
+    "content_basis": "book",
+    "verification_status": "partially_verified"
+   }
+  },
+  {
+   "step": 26,
+   "lesson_id": "LSN-L2-M07-003",
+   "module_id": "M07",
+   "title": "Sarali varisai 5-9",
+   "dataset_sequence_number": 25,
+   "prerequisite": "LSN-L2-M07-002",
+   "estimated_duration_minutes": 30,
+   "teacher_says": "Give every comma its full count. Do not rush the comma, because it is one full count of its own.",
+   "practice_today": "Sing Sarali 05 slowly, counting the commas aloud.",
+   "fix_needed": null,
+   "dataset": {
+    "lesson_file": "lessons/L2/LSN-L2-M07-003.json",
+    "level": 2,
+    "module_id": "M07",
+    "dataset_title": "Sarali varisai 5-9",
+    "sequence_number": 25,
+    "composition_ids": [
+     "COMP-SARALI-05",
+     "COMP-SARALI-06",
+     "COMP-SARALI-07",
+     "COMP-SARALI-08",
+     "COMP-SARALI-09"
+    ],
+    "raga_ids": [
+     "RAGA-MAYAMALAVAGOWLA"
+    ],
+    "tala_ids": [
+     "TALA-ADI"
+    ],
+    "concept_ids": [],
+    "assessment_file": "assessments/L2_beginner.json",
+    "question_ids": [
+     "Q-L2-M07-003-01",
+     "Q-L2-M07-003-02",
+     "Q-L2-M07-003-03",
+     "Q-L2-M07-003-04",
+     "Q-L2-M07-003-05",
+     "Q-L2-M07-003-06",
+     "Q-L2-M07-003-07",
+     "Q-L2-M07-003-08",
+     "Q-L2-M07-003-09",
+     "Q-L2-M07-003-10",
+     "Q-L2-M07-003-11",
+     "Q-L2-M07-003-12"
+    ],
+    "exercise_count": 5,
+    "theory_count": 0,
+    "content_basis": "book",
+    "verification_status": "partially_verified"
+   }
+  },
+  {
+   "step": 27,
+   "lesson_id": "LSN-L2-M07-004",
+   "module_id": "M07",
+   "title": "Sarali varisai 10-14",
+   "dataset_sequence_number": 26,
+   "prerequisite": "LSN-L2-M07-003",
+   "estimated_duration_minutes": 35,
+   "teacher_says": "These have long held notes. Keep the pitch the same from start to end. Breathe before the long note, not during it.",
+   "practice_today": "Hold P for 4 counts with the drone. Check that the pitch does not drop.",
+   "fix_needed": null,
+   "dataset": {
+    "lesson_file": "lessons/L2/LSN-L2-M07-004.json",
+    "level": 2,
+    "module_id": "M07",
+    "dataset_title": "Sarali varisai 10-14",
+    "sequence_number": 26,
+    "composition_ids": [
+     "COMP-SARALI-10",
+     "COMP-SARALI-11",
+     "COMP-SARALI-12",
+     "COMP-SARALI-13",
+     "COMP-SARALI-14"
+    ],
+    "raga_ids": [
+     "RAGA-MAYAMALAVAGOWLA"
+    ],
+    "tala_ids": [
+     "TALA-ADI"
+    ],
+    "concept_ids": [],
+    "assessment_file": "assessments/L2_beginner.json",
+    "question_ids": [
+     "Q-L2-M07-004-01",
+     "Q-L2-M07-004-02",
+     "Q-L2-M07-004-03",
+     "Q-L2-M07-004-04",
+     "Q-L2-M07-004-05",
+     "Q-L2-M07-004-06",
+     "Q-L2-M07-004-07",
+     "Q-L2-M07-004-08",
+     "Q-L2-M07-004-09",
+     "Q-L2-M07-004-10",
+     "Q-L2-M07-004-11",
+     "Q-L2-M07-004-12"
+    ],
+    "exercise_count": 5,
+    "theory_count": 0,
+    "content_basis": "book",
+    "verification_status": "partially_verified"
+   }
+  },
+  {
+   "step": 28,
+   "lesson_id": "LSN-L2-M07-005",
+   "module_id": "M07",
+   "title": "Jantai varisai: technique",
+   "dataset_sequence_number": 27,
+   "prerequisite": "LSN-L2-M07-004",
+   "estimated_duration_minutes": 15,
+   "teacher_says": "In Jantai, every swara is sung twice in a row. The second one needs a light push so that both are heard clearly.",
+   "practice_today": "Sing S S R R G G slowly with the drone. Hear both notes clearly.",
+   "fix_needed": "This lesson says the first kāla puts two swaras on each akshara. Lesson M08-001 says the first kāla is one per akshara for Sarali. Check the book's three-kāla table on pages 12 and 16 and make the wording match.",
+   "dataset": {
+    "lesson_file": "lessons/L2/LSN-L2-M07-005.json",
+    "level": 2,
+    "module_id": "M07",
+    "dataset_title": "Jantai varisai: technique",
+    "sequence_number": 27,
+    "composition_ids": [],
+    "raga_ids": [],
+    "tala_ids": [],
+    "concept_ids": [
+     "CON-JANTAI"
+    ],
+    "assessment_file": "assessments/L2_beginner.json",
+    "question_ids": [
+     "Q-L2-M07-005-01",
+     "Q-L2-M07-005-02"
+    ],
+    "exercise_count": 1,
+    "theory_count": 1,
+    "content_basis": "book",
+    "verification_status": "partially_verified"
+   }
+  },
+  {
+   "step": 29,
+   "lesson_id": "LSN-L2-M07-006",
+   "module_id": "M07",
+   "title": "Jantai varisai 1-3",
+   "dataset_sequence_number": 28,
+   "prerequisite": "LSN-L2-M07-005",
+   "estimated_duration_minutes": 30,
+   "teacher_says": "Each repeated swara must be clear. In R-S, the split group needs a small pause between the two parts.",
+   "practice_today": "Sing Jantai 01 in first kāla, then second kāla.",
+   "fix_needed": "The kāla wording is copied from Sarali. Check it against the Jantai table (see step 28).",
+   "dataset": {
+    "lesson_file": "lessons/L2/LSN-L2-M07-006.json",
+    "level": 2,
+    "module_id": "M07",
+    "dataset_title": "Jantai varisai 1-3",
+    "sequence_number": 28,
+    "composition_ids": [
+     "COMP-JANTAI-01",
+     "COMP-JANTAI-02",
+     "COMP-JANTAI-03"
+    ],
+    "raga_ids": [
+     "RAGA-MAYAMALAVAGOWLA"
+    ],
+    "tala_ids": [
+     "TALA-ADI"
+    ],
+    "concept_ids": [],
+    "assessment_file": "assessments/L2_beginner.json",
+    "question_ids": [
+     "Q-L2-M07-006-01",
+     "Q-L2-M07-006-02",
+     "Q-L2-M07-006-03",
+     "Q-L2-M07-006-04",
+     "Q-L2-M07-006-05",
+     "Q-L2-M07-006-06",
+     "Q-L2-M07-006-07",
+     "Q-L2-M07-006-08"
+    ],
+    "exercise_count": 3,
+    "theory_count": 0,
+    "content_basis": "book",
+    "verification_status": "partially_verified"
+   }
+  },
+  {
+   "step": 30,
+   "lesson_id": "LSN-L2-M07-007",
+   "module_id": "M07",
+   "title": "Jantai varisai 4-6",
+   "dataset_sequence_number": 29,
+   "prerequisite": "LSN-L2-M07-006",
+   "estimated_duration_minutes": 30,
+   "teacher_says": "Many of these start with a small rest before R. Count that rest as a full count, so the tala does not move.",
+   "practice_today": "Sing Jantai 04 slowly. Say the rest count aloud before R.",
+   "fix_needed": "The kāla wording is copied from Sarali. Check it against the Jantai table (see step 28).",
+   "dataset": {
+    "lesson_file": "lessons/L2/LSN-L2-M07-007.json",
+    "level": 2,
+    "module_id": "M07",
+    "dataset_title": "Jantai varisai 4-6",
+    "sequence_number": 29,
+    "composition_ids": [
+     "COMP-JANTAI-04",
+     "COMP-JANTAI-05",
+     "COMP-JANTAI-06"
+    ],
+    "raga_ids": [
+     "RAGA-MAYAMALAVAGOWLA"
+    ],
+    "tala_ids": [
+     "TALA-ADI"
+    ],
+    "concept_ids": [],
+    "assessment_file": "assessments/L2_beginner.json",
+    "question_ids": [
+     "Q-L2-M07-007-01",
+     "Q-L2-M07-007-02",
+     "Q-L2-M07-007-03",
+     "Q-L2-M07-007-04",
+     "Q-L2-M07-007-05",
+     "Q-L2-M07-007-06",
+     "Q-L2-M07-007-07",
+     "Q-L2-M07-007-08"
+    ],
+    "exercise_count": 3,
+    "theory_count": 0,
+    "content_basis": "book",
+    "verification_status": "partially_verified"
+   }
+  },
+  {
+   "step": 31,
+   "lesson_id": "LSN-L2-M07-008",
+   "module_id": "M07",
+   "title": "Jantai varisai 7-9",
+   "dataset_sequence_number": 30,
+   "prerequisite": "LSN-L2-M07-007",
+   "estimated_duration_minutes": 30,
+   "teacher_says": "The leaps look hard, but they follow the same count. Go slowly and listen to each new note before you sing the next one.",
+   "practice_today": "Sing Jantai 07 slowly. Then try Jantai 09 at the first kāla only.",
+   "fix_needed": "The Jantai 9 leap is mentioned here before the dhāttu (leap) lesson. Move the note to step 32 or add a short preview. The kāla wording must also be checked (see step 28).",
+   "dataset": {
+    "lesson_file": "lessons/L2/LSN-L2-M07-008.json",
+    "level": 2,
+    "module_id": "M07",
+    "dataset_title": "Jantai varisai 7-9",
+    "sequence_number": 30,
+    "composition_ids": [
+     "COMP-JANTAI-07",
+     "COMP-JANTAI-08",
+     "COMP-JANTAI-09"
+    ],
+    "raga_ids": [
+     "RAGA-MAYAMALAVAGOWLA"
+    ],
+    "tala_ids": [
+     "TALA-ADI"
+    ],
+    "concept_ids": [],
+    "assessment_file": "assessments/L2_beginner.json",
+    "question_ids": [
+     "Q-L2-M07-008-01",
+     "Q-L2-M07-008-02",
+     "Q-L2-M07-008-03",
+     "Q-L2-M07-008-04",
+     "Q-L2-M07-008-05",
+     "Q-L2-M07-008-06",
+     "Q-L2-M07-008-07",
+     "Q-L2-M07-008-08"
+    ],
+    "exercise_count": 3,
+    "theory_count": 0,
+    "content_basis": "book",
+    "verification_status": "partially_verified"
+   }
+  },
+  {
+   "step": 32,
+   "lesson_id": "LSN-L2-M07-009",
+   "module_id": "M07",
+   "title": "Dhāttu varisai",
+   "dataset_sequence_number": 31,
+   "prerequisite": "LSN-L2-M07-008",
+   "estimated_duration_minutes": 15,
+   "teacher_says": "Dhāttu means leap. The notes jump instead of moving step by step. Your ear must find each new pitch exactly.",
+   "practice_today": "Sing S R S G slowly with the drone. Check that each jump lands on the right note.",
+   "fix_needed": null,
+   "dataset": {
+    "lesson_file": "lessons/L2/LSN-L2-M07-009.json",
+    "level": 2,
+    "module_id": "M07",
+    "dataset_title": "Dhāttu varisai",
+    "sequence_number": 31,
+    "composition_ids": [],
+    "raga_ids": [],
+    "tala_ids": [],
+    "concept_ids": [
+     "CON-DHATTU"
+    ],
+    "assessment_file": "assessments/L2_beginner.json",
+    "question_ids": [
+     "Q-L2-M07-009-01",
+     "Q-L2-M07-009-02"
+    ],
+    "exercise_count": 1,
+    "theory_count": 1,
+    "content_basis": "book",
+    "verification_status": "partially_verified"
+   }
+  },
+  {
+   "step": 33,
+   "lesson_id": "LSN-L2-M07-010",
+   "module_id": "M07",
+   "title": "Dhāttu varisai 1-2",
+   "dataset_sequence_number": 32,
+   "prerequisite": "LSN-L2-M07-009",
+   "estimated_duration_minutes": 35,
+   "teacher_says": "Hit each leap cleanly. Do not slide from one note to the next.",
+   "practice_today": "Sing Dhattu 01 in first kāla, five times with no slide.",
+   "fix_needed": "The kāla wording is copied from Sarali. Confirm the Dhāttu kāla rule in the book.",
+   "dataset": {
+    "lesson_file": "lessons/L2/LSN-L2-M07-010.json",
+    "level": 2,
+    "module_id": "M07",
+    "dataset_title": "Dhāttu varisai 1-2",
+    "sequence_number": 32,
+    "composition_ids": [
+     "COMP-DHATTU-01",
+     "COMP-DHATTU-02"
+    ],
+    "raga_ids": [
+     "RAGA-MAYAMALAVAGOWLA"
+    ],
+    "tala_ids": [
+     "TALA-ADI"
+    ],
+    "concept_ids": [],
+    "assessment_file": "assessments/L2_beginner.json",
+    "question_ids": [
+     "Q-L2-M07-010-01",
+     "Q-L2-M07-010-02",
+     "Q-L2-M07-010-03",
+     "Q-L2-M07-010-04",
+     "Q-L2-M07-010-05",
+     "Q-L2-M07-010-06"
+    ],
+    "exercise_count": 2,
+    "theory_count": 0,
+    "content_basis": "book",
+    "verification_status": "partially_verified"
+   }
+  },
+  {
+   "step": 34,
+   "lesson_id": "LSN-L2-M07-011",
+   "module_id": "M07",
+   "title": "Mel sthāyi varisai: technique",
+   "dataset_sequence_number": 33,
+   "prerequisite": "LSN-L2-M07-010",
+   "estimated_duration_minutes": 15,
+   "teacher_says": "The upper octave is higher. Keep your throat relaxed. Breathe from low down. Do not push your voice up.",
+   "practice_today": "Sing Ṡ softly, then slightly louder, without changing the pitch.",
+   "fix_needed": null,
+   "dataset": {
+    "lesson_file": "lessons/L2/LSN-L2-M07-011.json",
+    "level": 2,
+    "module_id": "M07",
+    "dataset_title": "Mel sthāyi varisai: technique",
+    "sequence_number": 33,
+    "composition_ids": [],
+    "raga_ids": [],
+    "tala_ids": [],
+    "concept_ids": [
+     "CON-MEL-STHAYI"
+    ],
+    "assessment_file": "assessments/L2_beginner.json",
+    "question_ids": [
+     "Q-L2-M07-011-01",
+     "Q-L2-M07-011-02"
+    ],
+    "exercise_count": 1,
+    "theory_count": 1,
+    "content_basis": "book",
+    "verification_status": "partially_verified"
+   }
+  },
+  {
+   "step": 35,
+   "lesson_id": "LSN-L2-M07-012",
+   "module_id": "M07",
+   "title": "Mel sthāyi varisai 1-3",
+   "dataset_sequence_number": 34,
+   "prerequisite": "LSN-L2-M07-011",
+   "estimated_duration_minutes": 30,
+   "teacher_says": "Hold the top note steady for the full line. Stop if your voice becomes tight.",
+   "practice_today": "Sing Melsthayi 01 slowly. Hold Ṡ for the full count.",
+   "fix_needed": null,
+   "dataset": {
+    "lesson_file": "lessons/L2/LSN-L2-M07-012.json",
+    "level": 2,
+    "module_id": "M07",
+    "dataset_title": "Mel sthāyi varisai 1-3",
+    "sequence_number": 34,
+    "composition_ids": [
+     "COMP-MELSTHAYI-01",
+     "COMP-MELSTHAYI-02",
+     "COMP-MELSTHAYI-03"
+    ],
+    "raga_ids": [
+     "RAGA-MAYAMALAVAGOWLA"
+    ],
+    "tala_ids": [
+     "TALA-ADI"
+    ],
+    "concept_ids": [],
+    "assessment_file": "assessments/L2_beginner.json",
+    "question_ids": [
+     "Q-L2-M07-012-01",
+     "Q-L2-M07-012-02",
+     "Q-L2-M07-012-03",
+     "Q-L2-M07-012-04",
+     "Q-L2-M07-012-05",
+     "Q-L2-M07-012-06",
+     "Q-L2-M07-012-07",
+     "Q-L2-M07-012-08"
+    ],
+    "exercise_count": 3,
+    "theory_count": 0,
+    "content_basis": "book",
+    "verification_status": "partially_verified"
+   }
+  },
+  {
+   "step": 36,
+   "lesson_id": "LSN-L2-M07-013",
+   "module_id": "M07",
+   "title": "Mel sthāyi varisai 4-5",
+   "dataset_sequence_number": 35,
+   "prerequisite": "LSN-L2-M07-012",
+   "estimated_duration_minutes": 30,
+   "teacher_says": "Ṁ and Ṗ in the upper octave need the same care. Go slowly and check each note with the drone.",
+   "practice_today": "Sing Melsthayi 04 slowly, checking Ṁ and Ṗ.",
+   "fix_needed": null,
+   "dataset": {
+    "lesson_file": "lessons/L2/LSN-L2-M07-013.json",
+    "level": 2,
+    "module_id": "M07",
+    "dataset_title": "Mel sthāyi varisai 4-5",
+    "sequence_number": 35,
+    "composition_ids": [
+     "COMP-MELSTHAYI-04",
+     "COMP-MELSTHAYI-05"
+    ],
+    "raga_ids": [
+     "RAGA-MAYAMALAVAGOWLA"
+    ],
+    "tala_ids": [
+     "TALA-ADI"
+    ],
+    "concept_ids": [],
+    "assessment_file": "assessments/L2_beginner.json",
+    "question_ids": [
+     "Q-L2-M07-013-01",
+     "Q-L2-M07-013-02",
+     "Q-L2-M07-013-03",
+     "Q-L2-M07-013-04",
+     "Q-L2-M07-013-05",
+     "Q-L2-M07-013-06"
+    ],
+    "exercise_count": 2,
+    "theory_count": 0,
+    "content_basis": "book",
+    "verification_status": "partially_verified"
+   }
+  },
+  {
+   "step": 37,
+   "lesson_id": "LSN-L2-M07-014",
+   "module_id": "M07",
+   "title": "Mandra sthāyi practice (optional)",
+   "dataset_sequence_number": 36,
+   "prerequisite": "LSN-L2-M07-013",
+   "estimated_duration_minutes": 20,
+   "teacher_says": "This is an extra practice. The book does not have it. Do it only if your voice feels comfortable. Never force a low note.",
+   "practice_today": "Optional: sing down to mandra Pa slowly with the drone.",
+   "fix_needed": "This content is not from the book and is marked for teacher review. Mark it optional in the course, and do not make it a gate to the next lesson.",
+   "dataset": {
+    "lesson_file": "lessons/L2/LSN-L2-M07-014.json",
+    "level": 2,
+    "module_id": "M07",
+    "dataset_title": "Mandra sthāyi practice",
+    "sequence_number": 36,
+    "composition_ids": [],
+    "raga_ids": [],
+    "tala_ids": [],
+    "concept_ids": [
+     "CON-MANDRA-STHAYI"
+    ],
+    "assessment_file": "assessments/L2_beginner.json",
+    "question_ids": [
+     "Q-L2-M07-014-01",
+     "Q-L2-M07-014-02"
+    ],
+    "exercise_count": 1,
+    "theory_count": 1,
+    "content_basis": "external",
+    "verification_status": "requires_review"
+   }
+  },
+  {
+   "step": 38,
+   "lesson_id": "LSN-L2-M08-002",
+   "module_id": "M08",
+   "title": "Speed practice",
+   "dataset_sequence_number": 38,
+   "prerequisite": "LSN-L2-M07-014",
+   "estimated_duration_minutes": 25,
+   "teacher_says": "Change the speed of the swaras, but keep the hand tala the same. Speed changes the swaras per count, not the tala.",
+   "practice_today": "Sing Sarali 1 in first, second and third kāla, keeping the hand tala steady.",
+   "fix_needed": "The exercise says sing once, twice, four times, which is repetition. Reword it to match the definition of kāla as swaras per akshara.",
+   "dataset": {
+    "lesson_file": "lessons/L2/LSN-L2-M08-002.json",
+    "level": 2,
+    "module_id": "M08",
+    "dataset_title": "Speed practice",
+    "sequence_number": 38,
+    "composition_ids": [],
+    "raga_ids": [],
+    "tala_ids": [],
+    "concept_ids": [],
+    "assessment_file": "assessments/L2_beginner.json",
+    "question_ids": [
+     "Q-L2-M08-002-01"
+    ],
+    "exercise_count": 2,
+    "theory_count": 0,
+    "content_basis": "book",
+    "verification_status": "partially_verified"
+   }
+  },
+  {
+   "step": 39,
+   "lesson_id": "LSN-L2-M09-001",
+   "module_id": "M09",
+   "title": "The six angas",
+   "dataset_sequence_number": 39,
+   "prerequisite": "LSN-L2-M08-002",
+   "estimated_duration_minutes": 20,
+   "teacher_says": "An anga is a part of a tala. There are six: anudrutam, drutam, laghu, guru, plutam and kākapādam. The anudrutam is a single beat.",
+   "practice_today": "Name the six angas and show the anudrutam with one clap.",
+   "fix_needed": null,
+   "dataset": {
+    "lesson_file": "lessons/L2/LSN-L2-M09-001.json",
+    "level": 2,
+    "module_id": "M09",
+    "dataset_title": "The six angas",
+    "sequence_number": 39,
+    "composition_ids": [],
+    "raga_ids": [],
+    "tala_ids": [],
+    "concept_ids": [
+     "CON-ANGA",
+     "CON-ANUDRUTAM"
+    ],
+    "assessment_file": "assessments/L2_beginner.json",
+    "question_ids": [
+     "Q-L2-M09-001-01",
+     "Q-L2-M09-001-02",
+     "Q-L2-M09-001-03"
+    ],
+    "exercise_count": 1,
+    "theory_count": 0,
+    "content_basis": "book",
+    "verification_status": "partially_verified"
+   }
+  },
+  {
+   "step": 40,
+   "lesson_id": "LSN-L2-M09-002",
+   "module_id": "M09",
+   "title": "The Saptha talas",
+   "dataset_sequence_number": 40,
+   "prerequisite": "LSN-L2-M09-001",
+   "estimated_duration_minutes": 20,
+   "teacher_says": "There are seven basic talas. Each one is a pattern of angas. Write the pattern before you clap it.",
+   "practice_today": "Write the anga pattern for Dhruva and Matya.",
+   "fix_needed": null,
+   "dataset": {
+    "lesson_file": "lessons/L2/LSN-L2-M09-002.json",
+    "level": 2,
+    "module_id": "M09",
+    "dataset_title": "The Saptha talas",
+    "sequence_number": 40,
+    "composition_ids": [],
+    "raga_ids": [],
+    "tala_ids": [],
+    "concept_ids": [
+     "CON-SAPTA-TALAS"
+    ],
+    "assessment_file": "assessments/L2_beginner.json",
+    "question_ids": [
+     "Q-L2-M09-002-01",
+     "Q-L2-M09-002-02",
+     "Q-L2-M09-002-03",
+     "Q-L2-M09-002-04",
+     "Q-L2-M09-002-05",
+     "Q-L2-M09-002-06",
+     "Q-L2-M09-002-07"
+    ],
+    "exercise_count": 1,
+    "theory_count": 0,
+    "content_basis": "book",
+    "verification_status": "partially_verified"
+   }
+  },
+  {
+   "step": 41,
+   "lesson_id": "LSN-L2-M09-003",
+   "module_id": "M09",
+   "title": "Jathis and the 35 talas",
+   "dataset_sequence_number": 41,
+   "prerequisite": "LSN-L2-M09-002",
+   "estimated_duration_minutes": 20,
+   "teacher_says": "The jathi sets how many counts a laghu has: tisra 3, chatusra 4, khanda 5, misra 7, sankeerna 9.",
+   "practice_today": "Say the five jathis and their counts from memory.",
+   "fix_needed": null,
+   "dataset": {
+    "lesson_file": "lessons/L2/LSN-L2-M09-003.json",
+    "level": 2,
+    "module_id": "M09",
+    "dataset_title": "Jathis and the 35 talas",
+    "sequence_number": 41,
+    "composition_ids": [],
+    "raga_ids": [],
+    "tala_ids": [],
+    "concept_ids": [
+     "CON-JATHI"
+    ],
+    "assessment_file": "assessments/L2_beginner.json",
+    "question_ids": [
+     "Q-L2-M09-003-01",
+     "Q-L2-M09-003-02",
+     "Q-L2-M09-003-03",
+     "Q-L2-M09-003-04",
+     "Q-L2-M09-003-05",
+     "Q-L2-M09-003-06"
+    ],
+    "exercise_count": 1,
+    "theory_count": 0,
+    "content_basis": "book",
+    "verification_status": "partially_verified"
+   }
+  },
+  {
+   "step": 42,
+   "lesson_id": "LSN-L2-M09-004",
+   "module_id": "M09",
+   "title": "Counting aksharas",
+   "dataset_sequence_number": 42,
+   "prerequisite": "LSN-L2-M09-003",
+   "estimated_duration_minutes": 25,
+   "teacher_says": "Add up the angas to get the total count of a tala. Example: Chatusra Dhruva is laghu 4 + drutam 2 + laghu 4 + laghu 4, which is 14.",
+   "practice_today": "Count the aksharas of Chatusra Matya (answer: 10).",
+   "fix_needed": null,
+   "dataset": {
+    "lesson_file": "lessons/L2/LSN-L2-M09-004.json",
+    "level": 2,
+    "module_id": "M09",
+    "dataset_title": "Counting aksharas",
+    "sequence_number": 42,
+    "composition_ids": [],
+    "raga_ids": [],
+    "tala_ids": [],
+    "concept_ids": [],
+    "assessment_file": "assessments/L2_beginner.json",
+    "question_ids": [
+     "Q-L2-M09-004-01",
+     "Q-L2-M09-004-02",
+     "Q-L2-M09-004-03",
+     "Q-L2-M09-004-04",
+     "Q-L2-M09-004-05",
+     "Q-L2-M09-004-06"
+    ],
+    "exercise_count": 1,
+    "theory_count": 1,
+    "content_basis": "book",
+    "verification_status": "partially_verified"
+   }
+  },
+  {
+   "step": 43,
+   "lesson_id": "LSN-L2-M10-001",
+   "module_id": "M10",
+   "title": "Alankāram: Chatusra jathi Dhruva tala",
+   "dataset_sequence_number": 43,
+   "prerequisite": "LSN-L2-M09-004",
+   "estimated_duration_minutes": 30,
+   "teacher_says": "First clap the tala with your hand alone. Then sing the alankāram. Keep the hand steady, even when the swaras change.",
+   "practice_today": "Clap Chatusra Dhruva (14 counts) alone. Then sing the alankāram in first kāla.",
+   "fix_needed": null,
+   "dataset": {
+    "lesson_file": "lessons/L2/LSN-L2-M10-001.json",
+    "level": 2,
+    "module_id": "M10",
+    "dataset_title": "Alankāram: Chatusra jathi Dhruva tala",
+    "sequence_number": 43,
+    "composition_ids": [
+     "COMP-ALANKARA7-01-DHRUVA"
+    ],
+    "raga_ids": [
+     "RAGA-MAYAMALAVAGOWLA"
+    ],
+    "tala_ids": [
+     "TALA-DHRUVA-CHATHURASRA"
+    ],
+    "concept_ids": [
+     "CON-ALANKARAM"
+    ],
+    "assessment_file": "assessments/L2_beginner.json",
+    "question_ids": [
+     "Q-L2-M10-001-01",
+     "Q-L2-M10-001-02",
+     "Q-L2-M10-001-03",
+     "Q-L2-M10-001-04"
+    ],
+    "exercise_count": 1,
+    "theory_count": 0,
+    "content_basis": "book",
+    "verification_status": "partially_verified"
+   }
+  },
+  {
+   "step": 44,
+   "lesson_id": "LSN-L2-M10-002",
+   "module_id": "M10",
+   "title": "Alankāram: Chatusra jathi Matya tala",
+   "dataset_sequence_number": 44,
+   "prerequisite": "LSN-L2-M10-001",
+   "estimated_duration_minutes": 30,
+   "teacher_says": "Matya has 10 counts in chatusra jathi. Count the angas aloud before you sing.",
+   "practice_today": "Clap Chatusra Matya alone, then sing the alankāram in first kāla.",
+   "fix_needed": "The common mistakes list is copied from other lessons. Replace it with mistakes for this tala.",
+   "dataset": {
+    "lesson_file": "lessons/L2/LSN-L2-M10-002.json",
+    "level": 2,
+    "module_id": "M10",
+    "dataset_title": "Alankāram: Chatusra jathi Matya tala",
+    "sequence_number": 44,
+    "composition_ids": [
+     "COMP-ALANKARA7-02-MATYA"
+    ],
+    "raga_ids": [
+     "RAGA-MAYAMALAVAGOWLA"
+    ],
+    "tala_ids": [
+     "TALA-MATYA-CHATHURASRA"
+    ],
+    "concept_ids": [],
+    "assessment_file": "assessments/L2_beginner.json",
+    "question_ids": [
+     "Q-L2-M10-002-01",
+     "Q-L2-M10-002-02",
+     "Q-L2-M10-002-03",
+     "Q-L2-M10-002-04"
+    ],
+    "exercise_count": 1,
+    "theory_count": 0,
+    "content_basis": "book",
+    "verification_status": "partially_verified"
+   }
+  },
+  {
+   "step": 45,
+   "lesson_id": "LSN-L2-M10-003",
+   "module_id": "M10",
+   "title": "Alankāram: Chatusra jathi Rūpaka tala",
+   "dataset_sequence_number": 45,
+   "prerequisite": "LSN-L2-M10-002",
+   "estimated_duration_minutes": 30,
+   "teacher_says": "Rūpaka has 6 counts in chatusra jathi. It is short, so keep your count steady and do not speed up.",
+   "practice_today": "Clap Chatusra Rūpaka alone, then sing in first kāla.",
+   "fix_needed": "The common mistakes list is copied from other lessons. Replace it with mistakes for this tala.",
+   "dataset": {
+    "lesson_file": "lessons/L2/LSN-L2-M10-003.json",
+    "level": 2,
+    "module_id": "M10",
+    "dataset_title": "Alankāram: Chatusra jathi Rūpaka tala",
+    "sequence_number": 45,
+    "composition_ids": [
+     "COMP-ALANKARA7-03-RUPAKA"
+    ],
+    "raga_ids": [
+     "RAGA-MAYAMALAVAGOWLA"
+    ],
+    "tala_ids": [
+     "TALA-RUPAKA-CHATHURASRA"
+    ],
+    "concept_ids": [],
+    "assessment_file": "assessments/L2_beginner.json",
+    "question_ids": [
+     "Q-L2-M10-003-01",
+     "Q-L2-M10-003-02",
+     "Q-L2-M10-003-03",
+     "Q-L2-M10-003-04"
+    ],
+    "exercise_count": 1,
+    "theory_count": 0,
+    "content_basis": "book",
+    "verification_status": "partially_verified"
+   }
+  },
+  {
+   "step": 46,
+   "lesson_id": "LSN-L2-M10-004",
+   "module_id": "M10",
+   "title": "Alankāram: Misra jathi Jhampa tala",
+   "dataset_sequence_number": 46,
+   "prerequisite": "LSN-L2-M10-003",
+   "estimated_duration_minutes": 30,
+   "teacher_says": "Jhampa has a single beat that is easy to lose. Count it aloud at first. It has 10 counts in misra jathi.",
+   "practice_today": "Clap Misra Jhampa alone, saying the count aloud, then sing in first kāla.",
+   "fix_needed": "The common mistakes list is copied from other lessons. Replace it with mistakes for this tala.",
+   "dataset": {
+    "lesson_file": "lessons/L2/LSN-L2-M10-004.json",
+    "level": 2,
+    "module_id": "M10",
+    "dataset_title": "Alankāram: Misra jathi Jhampa tala",
+    "sequence_number": 46,
+    "composition_ids": [
+     "COMP-ALANKARA7-04-JHAMPA"
+    ],
+    "raga_ids": [
+     "RAGA-MAYAMALAVAGOWLA"
+    ],
+    "tala_ids": [
+     "TALA-JHAMPA-MISRA"
+    ],
+    "concept_ids": [],
+    "assessment_file": "assessments/L2_beginner.json",
+    "question_ids": [
+     "Q-L2-M10-004-01",
+     "Q-L2-M10-004-02",
+     "Q-L2-M10-004-03",
+     "Q-L2-M10-004-04"
+    ],
+    "exercise_count": 1,
+    "theory_count": 0,
+    "content_basis": "book",
+    "verification_status": "partially_verified"
+   }
+  },
+  {
+   "step": 47,
+   "lesson_id": "LSN-L2-M10-005",
+   "module_id": "M10",
+   "title": "Alankāram: Tisra jathi Triputa tala",
+   "dataset_sequence_number": 47,
+   "prerequisite": "LSN-L2-M10-004",
+   "estimated_duration_minutes": 30,
+   "teacher_says": "Triputa in tisra jathi has 7 counts. Count in groups of 3 and 4 so you can feel the pattern.",
+   "practice_today": "Clap Tisra Triputa alone, then sing in first kāla.",
+   "fix_needed": "The common mistakes list is copied from other lessons. Replace it with mistakes for this tala.",
+   "dataset": {
+    "lesson_file": "lessons/L2/LSN-L2-M10-005.json",
+    "level": 2,
+    "module_id": "M10",
+    "dataset_title": "Alankāram: Tisra jathi Triputa tala",
+    "sequence_number": 47,
+    "composition_ids": [
+     "COMP-ALANKARA7-05-TRIPUTA"
+    ],
+    "raga_ids": [
+     "RAGA-MAYAMALAVAGOWLA"
+    ],
+    "tala_ids": [
+     "TALA-TRIPUTA-TISRA"
+    ],
+    "concept_ids": [],
+    "assessment_file": "assessments/L2_beginner.json",
+    "question_ids": [
+     "Q-L2-M10-005-01",
+     "Q-L2-M10-005-02",
+     "Q-L2-M10-005-03",
+     "Q-L2-M10-005-04"
+    ],
+    "exercise_count": 1,
+    "theory_count": 0,
+    "content_basis": "book",
+    "verification_status": "partially_verified"
+   }
+  },
+  {
+   "step": 48,
+   "lesson_id": "LSN-L2-M10-006",
+   "module_id": "M10",
+   "title": "Alankāram: Khanda jathi Ata tala",
+   "dataset_sequence_number": 48,
+   "prerequisite": "LSN-L2-M10-005",
+   "estimated_duration_minutes": 30,
+   "teacher_says": "Ata in khanda jathi has 14 counts. Use a metronome at a slow speed at first.",
+   "practice_today": "Clap Khanda Ata alone, then sing in first kāla.",
+   "fix_needed": "The common mistakes list is copied from other lessons. Replace it with mistakes for this tala.",
+   "dataset": {
+    "lesson_file": "lessons/L2/LSN-L2-M10-006.json",
+    "level": 2,
+    "module_id": "M10",
+    "dataset_title": "Alankāram: Khanda jathi Ata tala",
+    "sequence_number": 48,
+    "composition_ids": [
+     "COMP-ALANKARA7-06-ATA"
+    ],
+    "raga_ids": [
+     "RAGA-MAYAMALAVAGOWLA"
+    ],
+    "tala_ids": [
+     "TALA-ATA-KHANDA"
+    ],
+    "concept_ids": [],
+    "assessment_file": "assessments/L2_beginner.json",
+    "question_ids": [
+     "Q-L2-M10-006-01",
+     "Q-L2-M10-006-02",
+     "Q-L2-M10-006-03",
+     "Q-L2-M10-006-04"
+    ],
+    "exercise_count": 1,
+    "theory_count": 0,
+    "content_basis": "book",
+    "verification_status": "partially_verified"
+   }
+  },
+  {
+   "step": 49,
+   "lesson_id": "LSN-L2-M10-007",
+   "module_id": "M10",
+   "title": "Alankāram: Eka (Chatusra and Sankeerna) tala",
+   "dataset_sequence_number": 49,
+   "prerequisite": "LSN-L2-M10-006",
+   "estimated_duration_minutes": 30,
+   "teacher_says": "Eka has 4 counts in chatusra jathi and 9 counts in sankeerna jathi. Both are simple to clap, but keep the count exact.",
+   "practice_today": "Clap Chatusra Eka and Sankeerna Eka. Then sing one alankāram in each.",
+   "fix_needed": "The next lesson, LSN-L3-M11-001, is not in the upload yet. Send Level 3 to continue the flow. The common mistakes list is copied from other lessons and needs replacing.",
+   "dataset": {
+    "lesson_file": "lessons/L2/LSN-L2-M10-007.json",
+    "level": 2,
+    "module_id": "M10",
+    "dataset_title": "Alankāram: Eka (Chatusra and Sankeerna) tala",
+    "sequence_number": 49,
+    "composition_ids": [
+     "COMP-ALANKARA7-07A-EKA",
+     "COMP-ALANKARA7-07B-EKA-SANKEERNA"
+    ],
+    "raga_ids": [
+     "RAGA-MAYAMALAVAGOWLA"
+    ],
+    "tala_ids": [
+     "TALA-EKA-CHATHURASRA",
+     "TALA-EKA-SANKEERNA"
+    ],
+    "concept_ids": [],
+    "assessment_file": "assessments/L2_beginner.json",
+    "question_ids": [
+     "Q-L2-M10-007-01",
+     "Q-L2-M10-007-02",
+     "Q-L2-M10-007-03",
+     "Q-L2-M10-007-04",
+     "Q-L2-M10-007-05",
+     "Q-L2-M10-007-06"
+    ],
+    "exercise_count": 1,
+    "theory_count": 0,
+    "content_basis": "book",
+    "verification_status": "partially_verified"
+   }
+  }
+ ],
+ "open_items_for_teacher_review": [
+  "Confirm the Jantai, Dhāttu and Melsthāyi kāla numbers against the book's kāla tables on pages 12 and 16.",
+  "Make the kāla wording the same in all varisai lessons (steps 25 to 38).",
+  "Replace the copied common-mistakes lists in the Module 10 alankāram lessons (steps 44 to 49).",
+  "Check reference/swaras.json, cited in LSN-L2-M06-003, or remove the citation.",
+  "Decide whether LSN-L2-M07-014 (Mandra practice) stays in the course as optional.",
+  "Send Level 3 (LSN-L3-M11-001 onward) to extend this flow."
+ ]
+}

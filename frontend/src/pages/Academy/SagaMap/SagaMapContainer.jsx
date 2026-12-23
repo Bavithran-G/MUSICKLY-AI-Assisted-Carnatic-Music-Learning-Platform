@@ -13,6 +13,7 @@ export default function SagaMapContainer({
   curriculum,
   completedLessons,
   prereqMap,
+  flowById = {},
   isLessonUnlocked,
   onOpenLesson,
   onOpenAssessment,
@@ -45,11 +46,17 @@ export default function SagaMapContainer({
     const built = LEARNING_STAGES.map((stage) => {
       const stageModules = modules.filter((m) => stage.moduleIds.includes(m.module_id))
       const rawLessons = stageModules.flatMap((m) => m.lesson_ids || [])
-      const lessonItems = rawLessons.map((lessonId, idx) => ({
-        lessonId,
-        levelNumber: levelIndexMap[lessonId] || idx + 1,
-        isMilestone: idx === rawLessons.length - 1 && rawLessons.length > 1,
-      }))
+      const lessonItems = rawLessons
+        .map((lessonId, idx) => ({
+          lessonId,
+          levelNumber: levelIndexMap[lessonId] || idx + 1,
+          isMilestone: false,
+        }))
+        .sort((a, b) => a.levelNumber - b.levelNumber)
+        .map((item, idx, arr) => ({
+          ...item,
+          isMilestone: idx === arr.length - 1 && arr.length > 1,
+        }))
       return { stage, lessonItems }
     }).filter((ep) => ep.lessonItems.length > 0)
 
@@ -111,9 +118,19 @@ export default function SagaMapContainer({
 
     try {
       const lesson = await getLesson(lessonId)
+      const flowItem = flowById[lessonId]
+      const mergedLesson = {
+        ...lesson,
+        title: flowItem?.title || lesson.title,
+        estimated_duration_minutes:
+          flowItem?.estimated_duration_minutes || lesson.estimated_duration_minutes,
+        step_number: flowItem?.step,
+        is_optional: lessonId === 'LSN-L2-M07-014',
+        dataset: flowItem?.dataset || null,
+      }
       setPreviewState((prev) =>
         prev && prev.lessonId === lessonId
-          ? { ...prev, loading: false, lesson }
+          ? { ...prev, loading: false, lesson: mergedLesson }
           : prev
       )
     } catch (err) {
@@ -238,7 +255,15 @@ export default function SagaMapContainer({
                 {previewState.lesson.estimated_duration_minutes && (
                   <div className="saga-modal-meta">
                     <Clock size={14} />{' '}
-                    <span>{previewState.lesson.estimated_duration_minutes} min</span>
+                    <span>
+                      {previewState.lesson.estimated_duration_minutes} min
+                      {previewState.lesson.dataset?.composition_ids?.length > 0
+                        ? ` · ${previewState.lesson.dataset.composition_ids.length} practice piece(s)`
+                        : ''}
+                      {previewState.lesson.dataset?.question_ids?.length > 0
+                        ? ` · ${previewState.lesson.dataset.question_ids.length} quiz question(s)`
+                        : ''}
+                    </span>
                   </div>
                 )}
 

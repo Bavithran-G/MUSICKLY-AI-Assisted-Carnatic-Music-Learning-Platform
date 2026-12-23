@@ -1,0 +1,696 @@
+.dashboard-page {
+  padding: 32px 28px 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.glass-panel {
+  background: var(--mac-surface);
+  backdrop-filter: var(--mac-blur);
+  -webkit-backdrop-filter: var(--mac-blur);
+  border: 1px solid var(--mac-border);
+  box-shadow: var(--mac-shadow);
+  border-radius: var(--mac-radius);
+}
+
+/* Hero Section */
+.dash-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.45fr) minmax(260px, 0.9fr);
+  gap: 24px;
+  padding: 28px;
+  align-items: stretch;
+}
+
+.dash-hero-copy {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.dash-hero-badges {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.dash-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  color: var(--mac-accent);
+}
+
+.dash-level-pill {
+  font-size: 12px;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(242, 118, 46, 0.14);
+  color: var(--mac-accent-strong);
+  border: 1px solid rgba(242, 118, 46, 0.25);
+}
+
+.dash-title {
+  margin: 0 0 10px;
+  font-size: clamp(26px, 3.2vw, 38px);
+  line-height: 1.15;
+  letter-spacing: -0.9px;
+  color: var(--mac-text);
+}
+
+.dash-title span {
+  color: var(--mac-accent);
+}
+
+.dash-subtitle {
+  margin: 0 0 22px;
+  color: var(--mac-muted);
+  font-size: 14.5px;
+  line-height: 1.6;
+  max-width: 580px;
+}
+
+.dash-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.dash-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 10px 16px;
+  border-radius: 12px;
+  font-size: 13.5px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform 0.18s ease, box-shadow 0.18s ease, background 0.18s ease;
+}
+
+.dash-btn:hover {
+  transform: translateY(-2px);
+}
+
+.dash-btn-primary {
+  background: linear-gradient(135deg, var(--mac-accent), var(--mac-accent-strong));
+  color: #ffffff;
+  box-shadow: 0 8px 20px rgba(242, 118, 46, 0.28);
+}
+
+.dash-btn-secondary {
+  background: var(--mac-surface-strong);
+  color: var(--mac-text);
+  border: 1px solid var(--mac-border);
+}
+
+.dash-btn-ghost {
+  background: transparent;
+  color: var(--mac-muted);
+  border: 1px solid var(--mac-border);
+}
+
+.dash-btn-ghost:hover {
+  color: var(--mac-text);
+  background: var(--mac-surface-strong);
+}
+
+/* Raga Spotlight Card inside Hero */
+.dash-hero-spotlight {
+  background: var(--mac-surface-strong);
+  border: 1px solid var(--mac-border);
+  border-radius: 16px;
+  padding: 18px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.spotlight-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.spotlight-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  color: var(--mac-accent);
+}
+
+.spotlight-status {
+  font-size: 11px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: rgba(110, 110, 115, 0.14);
+  color: var(--mac-muted);
+}
+
+.spotlight-status.online {
+  background: rgba(22, 163, 74, 0.14);
+  color: #16a34a;
+}
+
+.spotlight-name {
+  margin: 2px 0 0;
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--mac-text);
+}
+
+.spotlight-meta {
+  margin: 0;
+  font-size: 12.5px;
+  color: var(--mac-muted);
+}
+
+.spotlight-scales {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: rgba(128, 128, 128, 0.08);
+}
+
+.spotlight-scales > div {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.scale-label {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--mac-muted);
+  text-transform: uppercase;
+}
+
+.spotlight-scales code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--mac-text);
+}
+
+.spotlight-mood {
+  margin: 0;
+  font-size: 12.5px;
+  color: var(--mac-muted);
+  font-style: italic;
+}
+
+.dash-notice {
+  padding: 10px 16px;
+  border-radius: 12px;
+  background: rgba(229, 160, 0, 0.14);
+  border: 1px solid rgba(229, 160, 0, 0.3);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* KPI Stats Row */
+.dash-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.dash-stat-card {
+  padding: 18px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.stat-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.stat-label {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--mac-muted);
+}
+
+.stat-icon {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+}
+
+.stat-icon-orange {
+  background: rgba(242, 118, 46, 0.15);
+  color: #f2762e;
+}
+
+.stat-icon-amber {
+  background: rgba(234, 179, 8, 0.16);
+  color: #d97706;
+}
+
+.stat-icon-purple {
+  background: rgba(139, 92, 246, 0.15);
+  color: #8b5cf6;
+}
+
+.stat-icon-teal {
+  background: rgba(20, 184, 166, 0.15);
+  color: #0d9488;
+}
+
+.stat-value {
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  color: var(--mac-text);
+}
+
+.stat-progress-track {
+  height: 6px;
+  border-radius: 999px;
+  background: rgba(128, 128, 128, 0.16);
+  overflow: hidden;
+}
+
+.stat-progress-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--mac-accent), var(--mac-accent-strong));
+  transition: width 0.35s ease;
+}
+
+.stat-foot {
+  font-size: 12px;
+  color: var(--mac-muted);
+}
+
+/* Main Two-Column Grid */
+.dash-main-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.55fr) minmax(280px, 0.95fr);
+  gap: 24px;
+  align-items: start;
+}
+
+.dash-col-primary,
+.dash-col-secondary {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.dash-section-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.dash-section-header h2 {
+  margin: 0 0 3px;
+  font-size: 19px;
+  font-weight: 800;
+  color: var(--mac-text);
+}
+
+.dash-section-header p {
+  margin: 0;
+  font-size: 13px;
+  color: var(--mac-muted);
+}
+
+.dash-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--mac-accent);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+/* Studios Grid */
+.dash-studios-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.dash-studio-card {
+  padding: 18px;
+  text-decoration: none;
+  color: inherit;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.dash-studio-card:hover {
+  transform: translateY(-3px);
+  background: var(--mac-surface-strong);
+}
+
+.studio-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+
+.studio-icon-box {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  background: rgba(242, 118, 46, 0.14);
+  color: var(--mac-accent);
+}
+
+.accent-purple .studio-icon-box {
+  background: rgba(139, 92, 246, 0.15);
+  color: #8b5cf6;
+}
+
+.accent-teal .studio-icon-box {
+  background: rgba(20, 184, 166, 0.15);
+  color: #0d9488;
+}
+
+.accent-blue .studio-icon-box {
+  background: rgba(59, 130, 246, 0.15);
+  color: #3b82f6;
+}
+
+.accent-rose .studio-icon-box {
+  background: rgba(244, 63, 94, 0.15);
+  color: #f43f5e;
+}
+
+.studio-tag {
+  font-size: 11px;
+  font-weight: 700;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: rgba(128, 128, 128, 0.11);
+  color: var(--mac-muted);
+}
+
+.dash-studio-card h3 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 800;
+  color: var(--mac-text);
+}
+
+.dash-studio-card p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--mac-muted);
+  flex: 1;
+}
+
+.studio-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--mac-accent);
+  margin-top: 4px;
+}
+
+/* Curriculum Roadmap */
+.dash-roadmap {
+  padding: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.roadmap-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 14px;
+  border-radius: 14px;
+  text-decoration: none;
+  color: inherit;
+  transition: background 0.18s ease;
+}
+
+.roadmap-row:hover {
+  background: var(--mac-surface-strong);
+}
+
+.roadmap-badge {
+  width: 38px;
+  height: 38px;
+  border-radius: 11px;
+  display: grid;
+  place-items: center;
+  font-size: 13px;
+  font-weight: 800;
+  background: rgba(242, 118, 46, 0.14);
+  color: var(--mac-accent-strong);
+  flex-shrink: 0;
+}
+
+.roadmap-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.roadmap-title-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.roadmap-title-row strong {
+  font-size: 14.5px;
+  color: var(--mac-text);
+}
+
+.roadmap-meta {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 12px;
+  color: var(--mac-muted);
+  white-space: nowrap;
+}
+
+.roadmap-modules {
+  font-size: 12px;
+  color: var(--mac-muted);
+  margin-top: 2px;
+}
+
+.roadmap-arrow {
+  color: var(--mac-muted);
+  flex-shrink: 0;
+}
+
+.roadmap-empty {
+  padding: 16px;
+  font-size: 13px;
+  color: var(--mac-muted);
+}
+
+/* Secondary Column Cards */
+.dash-card {
+  padding: 16px;
+}
+
+.quest-list,
+.achievement-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.quest-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  border-radius: 14px;
+  background: var(--mac-surface-strong);
+  border: 1px solid var(--mac-border);
+}
+
+.quest-item.completed .quest-check {
+  color: #16a34a;
+}
+
+.quest-check {
+  color: var(--mac-muted);
+  display: flex;
+}
+
+.quest-body {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.quest-title {
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--mac-text);
+}
+
+.quest-xp {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--mac-accent);
+}
+
+.quest-go {
+  padding: 5px 11px;
+  border-radius: 8px;
+  background: rgba(242, 118, 46, 0.14);
+  color: var(--mac-accent-strong);
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.achievement-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 11px 12px;
+  border-radius: 14px;
+  background: var(--mac-surface-strong);
+  border: 1px solid var(--mac-border);
+}
+
+.achievement-item.locked {
+  opacity: 0.72;
+}
+
+.achievement-icon {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+  background: rgba(128, 128, 128, 0.14);
+  color: var(--mac-muted);
+  flex-shrink: 0;
+}
+
+.achievement-item.unlocked .achievement-icon {
+  background: rgba(242, 118, 46, 0.16);
+  color: var(--mac-accent-strong);
+}
+
+.achievement-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.achievement-title-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.achievement-title-row strong {
+  font-size: 13.5px;
+  color: var(--mac-text);
+}
+
+.achievement-cat {
+  font-size: 10.5px;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: rgba(128, 128, 128, 0.12);
+  color: var(--mac-muted);
+}
+
+.achievement-body p {
+  margin: 3px 0 0;
+  font-size: 12px;
+  line-height: 1.45;
+  color: var(--mac-muted);
+}
+
+.dash-empty-text {
+  margin: 0;
+  font-size: 13px;
+  color: var(--mac-muted);
+}
+
+/* Responsive */
+@media (max-width: 980px) {
+  .dash-hero {
+    grid-template-columns: 1fr;
+  }
+
+  .dash-stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .dash-main-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 620px) {
+  .dashboard-page {
+    padding: 20px 16px 32px;
+  }
+
+  .dash-hero {
+    padding: 20px;
+  }
+
+  .dash-stats-grid,
+  .dash-studios-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .roadmap-title-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+  }
+}
