@@ -324,19 +324,7 @@
   font-size: 15px;
 }
 
-/* Independently Scrollable Map Viewport */
-.saga-scroll-viewport {
-  height: clamp(420px, calc(100vh - 340px), 680px);
-  overflow-y: auto;
-  overflow-x: hidden;
-  padding: 12px 10px 24px;
-  border-radius: 24px;
-  border: 1px solid var(--mac-border, rgba(0, 0, 0, 0.08));
-  background: rgba(255, 255, 255, 0.25);
-  scroll-behavior: smooth;
-}
-
-.saga-scroll-viewport.highlight-active .saga-node.node-current {
+.saga-map-container.highlight-active .saga-node.node-current {
   box-shadow: 0 0 0 14px rgba(242, 81, 22, 0.35), 0 7px 0 #9A3412;
   transform: scale(1.08);
 }

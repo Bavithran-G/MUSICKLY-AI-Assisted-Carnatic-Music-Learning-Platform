@@ -456,7 +456,7 @@
     inset 2px 0 4px rgba(186, 230, 253, 0.55),
     inset -2px 0 4px rgba(43, 117, 116, 0.28),
     inset 0 -3px 6px rgba(255, 255, 255, 0.65);
-  --mac-blur: blur(22px) saturate(220%) contrast(106%);
+  --mac-blur: blur(2px) saturate(140%);
   --mac-radius: 24px;
 }
 
@@ -472,7 +472,11 @@
 }
 
 .app-layout {
-  background: transparent;
+  background-color: #ffffff;
+  background-image:
+    linear-gradient(to right, rgba(0, 0, 0, 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0, 0, 0, 0.08) 1px, transparent 1px);
+  background-size: 36px 36px;
   color: var(--mac-text);
   position: relative;
 }

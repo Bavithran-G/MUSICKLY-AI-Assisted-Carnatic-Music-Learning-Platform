@@ -339,3 +339,15 @@
   align-items: center;
   gap: 6px;
 }
+
+.vocal-studio-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.vocal-lab-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}

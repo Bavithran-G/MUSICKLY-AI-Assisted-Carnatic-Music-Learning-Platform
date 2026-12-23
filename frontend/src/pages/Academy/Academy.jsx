@@ -58,6 +58,7 @@ export default function Academy() {
   const [error, setError] = useState(null)
 
   const [selectedLevel, setSelectedLevel] = useState(1)
+  const [continueSignal, setContinueSignal] = useState(0)
   const [gamification, setGamification] = useState({
     total_xp: 0,
     level_info: { level: 1, name: 'Musical Beginner', min_xp: 0, next_level: { name: 'Swara Explorer', min_xp: 100 } },
@@ -267,7 +268,8 @@ export default function Academy() {
     <div className="page-content academy-page">
       {xpToast && <div className="xp-toast">{xpToast}</div>}
 
-      <div className="academy-header">
+      <div className="academy-sticky-top">
+        <div className="academy-header">
         <div>
           <span className="eyebrow">
             CARNATIC MUSIC ADVENTURE{activeEpisode ? ` · EPISODE ${activeEpisode.stageNumber}: ${activeEpisode.title.toUpperCase()}` : ''}
@@ -300,37 +302,24 @@ export default function Academy() {
         </div>
       </div>
 
-      <div className="academy-tabs">
+      <div className="academy-tabs" style={{ justifyContent: 'space-between', width: '100%' }}>
         <button
           className={activeTab === 'path' || activeTab === 'lesson' ? 'tab-btn active' : 'tab-btn'}
           onClick={() => setActiveTab('path')}
         >
           <Map size={16} /> Learning Path
         </button>
-        <button
-          className={activeTab === 'compositions' ? 'tab-btn active' : 'tab-btn'}
-          onClick={() => setActiveTab('compositions')}
-        >
-          <Music size={16} /> Practice ({compositionsIndex.length})
-        </button>
-        <button
-          className={activeTab === 'library' ? 'tab-btn active' : 'tab-btn'}
-          onClick={() => setActiveTab('library')}
-        >
-          <Sparkles size={16} /> Raga Lab
-        </button>
-        <button
-          className={activeTab === 'tala' ? 'tab-btn active' : 'tab-btn'}
-          onClick={() => setActiveTab('tala')}
-        >
-          <Music size={16} /> Tala Lab
-        </button>
-        <button
-          className={activeTab === 'rewards' ? 'tab-btn active' : 'tab-btn'}
-          onClick={() => setActiveTab('rewards')}
-        >
-          <Target size={16} /> Achievements
-        </button>
+
+        {activeTab === 'path' && (
+          <button
+            type="button"
+            className="btn-primary continue-btn"
+            onClick={() => setContinueSignal((s) => s + 1)}
+          >
+            <Sparkles size={16} /> Continue
+          </button>
+        )}
+      </div>
       </div>
 
       {activeTab === 'path' && (
@@ -341,6 +330,7 @@ export default function Academy() {
           isLessonUnlocked={isLessonUnlocked}
           onOpenLesson={openLesson}
           onOpenAssessment={openAssessmentForLevel}
+          continueSignal={continueSignal}
         />
       )}
 

@@ -1229,3 +1229,20 @@
   width: 160px;
   margin-bottom: 0;
 }
+
+.academy-sticky-top {
+  position: sticky;
+  top: 44px;
+  z-index: 600;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 14px 20px;
+  margin: -10px -4px 6px;
+  border-radius: 22px;
+  background: var(--mac-surface, rgba(255, 255, 255, 0.72));
+  backdrop-filter: var(--mac-blur, blur(22px) saturate(200%));
+  -webkit-backdrop-filter: var(--mac-blur, blur(22px) saturate(200%));
+  border: 1.5px solid var(--mac-border, rgba(255, 255, 255, 0.88));
+  box-shadow: var(--mac-shadow, 0 12px 32px rgba(14, 41, 49, 0.08));
+}

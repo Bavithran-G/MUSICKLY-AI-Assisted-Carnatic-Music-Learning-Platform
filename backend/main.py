@@ -4,6 +4,7 @@ from fastapi.middleware.cors import CORSMiddleware
 
 from app.api.routes.learning import router as learning_router
 from app.api.routes.gamification import router as gamification_router
+from app.api.routes.auth import router as auth_router
 
 app = FastAPI(
     title="Musickly API",
@@ -25,6 +26,7 @@ app.add_middleware(
 
 app.include_router(learning_router)
 app.include_router(gamification_router)
+app.include_router(auth_router)
 
 
 @app.get("/")

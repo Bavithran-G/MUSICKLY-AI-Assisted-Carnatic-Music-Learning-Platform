@@ -13,10 +13,10 @@ import SettingsPage from './pages/Settings/Settings'
 import VocalStudio from './pages/VocalStudio/VocalStudio'
 import FloatingDock from './components/FloatingDock/FloatingDock'
 import FloatingShrutiBox from './components/FloatingShrutiBox/FloatingShrutiBox'
-import { GradientWave } from './components/ui/gradient-wave'
+import LandingPage from './pages/Landing/LandingPage'
 import { NavLink, Routes, Route, useLocation, useNavigate } from 'react-router-dom'
 import { useEffect, useState } from 'react'
-import { getApiStatus } from './services/api'
+import { getApiStatus, fetchCurrentUser, signOutUser } from './services/api'
 import {
   Music2,
   LayoutDashboard,
@@ -28,6 +28,7 @@ import {
   Settings,
   Sun,
   Moon,
+  LogOut,
 } from 'lucide-react'
 import './App.css'
 
@@ -86,8 +87,65 @@ function Placeholder({ title }) {
 function App() {
   const [backendStatus, setBackendStatus] = useState('connecting')
   const [theme, setTheme] = useState(() => localStorage.getItem('musickly_theme') || 'light')
+  const [authToken, setAuthToken] = useState(() => localStorage.getItem('musickly_auth_token') || '')
+  const [authUser, setAuthUser] = useState(() => {
+    try {
+      const saved = localStorage.getItem('musickly_auth_user')
+      return saved ? JSON.parse(saved) : null
+    } catch {
+      return null
+    }
+  })
+  const [authChecked, setAuthChecked] = useState(() => !localStorage.getItem('musickly_auth_token'))
   const location = useLocation()
   const navigate = useNavigate()
+
+  useEffect(() => {
+    if (!authToken) {
+      setAuthChecked(true)
+      return
+    }
+    let cancelled = false
+    fetchCurrentUser(authToken)
+      .then((data) => {
+        if (cancelled) return
+        setAuthUser(data.user)
+        localStorage.setItem('musickly_auth_user', JSON.stringify(data.user))
+        setAuthChecked(true)
+      })
+      .catch(() => {
+        if (cancelled) return
+        localStorage.removeItem('musickly_auth_token')
+        localStorage.removeItem('musickly_auth_user')
+        setAuthToken('')
+        setAuthUser(null)
+        setAuthChecked(true)
+      })
+    return () => {
+      cancelled = true
+    }
+  }, [authToken])
+
+  const handleAuthSuccess = ({ token, user }) => {
+    localStorage.setItem('musickly_auth_token', token)
+    localStorage.setItem('musickly_auth_user', JSON.stringify(user))
+    setAuthToken(token)
+    setAuthUser(user)
+    setAuthChecked(true)
+    navigate('/')
+  }
+
+  const handleSignOut = async () => {
+    const tokenToRevoke = authToken
+    localStorage.removeItem('musickly_auth_token')
+    localStorage.removeItem('musickly_auth_user')
+    setAuthToken('')
+    setAuthUser(null)
+    if (tokenToRevoke) {
+      await signOutUser(tokenToRevoke).catch(() => {})
+    }
+    navigate('/')
+  }
 
   useEffect(() => {
     document.documentElement.setAttribute('data-theme', theme)
@@ -137,9 +195,18 @@ function App() {
       })
   }, [])
 
+  if (!authChecked) {
+    return null
+  }
+
+  if (!authToken) {
+    return <LandingPage onAuthSuccess={handleAuthSuccess} />
+  }
+
+  const userInitial = authUser?.email ? authUser.email.charAt(0).toUpperCase() : 'M'
+
   return (
     <div className="app-layout">
-      <GradientWave />
       <main className="main-area">
         <header className="mac-menubar">
           <div className="mac-menubar-left">
@@ -163,7 +230,17 @@ function App() {
               {theme === 'light' ? <Moon size={14} /> : <Sun size={14} />}
               <span>{theme === 'light' ? 'Dark' : 'Light'}</span>
             </button>
-            <div className="profile">M</div>
+            <button
+              type="button"
+              className="mac-icon-btn"
+              onClick={handleSignOut}
+              aria-label="Sign out"
+              title={authUser?.email ? `Sign out (${authUser.email})` : 'Sign out'}
+            >
+              <LogOut size={14} />
+              <span>Sign Out</span>
+            </button>
+            <div className="profile" title={authUser?.email || 'Musickly User'}>{userInitial}</div>
           </div>
         </header>
 

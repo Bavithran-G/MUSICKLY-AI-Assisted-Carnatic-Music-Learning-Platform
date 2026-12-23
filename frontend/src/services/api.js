@@ -83,3 +83,40 @@ export async function recordChallengeReward() {
   if (!response.ok) throw new Error('Failed to record challenge activity')
   return response.json()
 }
+
+export async function signUpUser(email, password) {
+  const response = await fetch(`${API_BASE_URL}/api/auth/signup`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ email, password }),
+  })
+  const data = await response.json()
+  if (!response.ok) throw new Error(data.detail || 'Sign up failed')
+  return data
+}
+
+export async function signInUser(email, password) {
+  const response = await fetch(`${API_BASE_URL}/api/auth/login`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ email, password }),
+  })
+  const data = await response.json()
+  if (!response.ok) throw new Error(data.detail || 'Invalid email or password')
+  return data
+}
+
+export async function fetchCurrentUser(token) {
+  const response = await fetch(`${API_BASE_URL}/api/auth/me`, {
+    headers: { Authorization: `Bearer ${token}` },
+  })
+  if (!response.ok) throw new Error('Session expired')
+  return response.json()
+}
+
+export async function signOutUser(token) {
+  await fetch(`${API_BASE_URL}/api/auth/logout`, {
+    method: 'POST',
+    headers: { Authorization: `Bearer ${token}` },
+  }).catch(() => {})
+}

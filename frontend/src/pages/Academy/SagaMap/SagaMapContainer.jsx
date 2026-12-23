@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { Clock, Lock, Play, Sparkles, X } from 'lucide-react'
 import { getLesson } from '../../../services/api'
-import { LEARNING_STAGES, getStageForModule } from '../worldMapping'
+import { LEARNING_STAGES } from '../worldMapping'
 import EpisodeSection from './EpisodeSection'
 import './SagaMap.css'
 
@@ -16,9 +16,9 @@ export default function SagaMapContainer({
   isLessonUnlocked,
   onOpenLesson,
   onOpenAssessment,
+  continueSignal = 0,
 }) {
   const nodeRefs = useRef({})
-  const scrollContainerRef = useRef(null)
   const hasInitScrollRef = useRef(false)
   const [highlightActive, setHighlightActive] = useState(false)
 
@@ -57,30 +57,25 @@ export default function SagaMapContainer({
     return built.reverse()
   }, [modules, sequence])
 
-  // Start internal scroll container at the bottom (Level 1) on initial render
+  // Start page scroll at the bottom (Level 1) on initial render
   useEffect(() => {
     if (hasInitScrollRef.current || !episodesTopToBottom.length) return
-    const container = scrollContainerRef.current
-    if (container) {
-      hasInitScrollRef.current = true
-      requestAnimationFrame(() => {
-        container.scrollTop = container.scrollHeight
-      })
-    }
+    hasInitScrollRef.current = true
+    requestAnimationFrame(() => {
+      window.scrollTo({ top: document.documentElement.scrollHeight })
+    })
   }, [episodesTopToBottom])
 
-  const scrollToActiveLevel = () => {
-    const container = scrollContainerRef.current
+  // Smoothly scroll to current active level when Continue is clicked
+  useEffect(() => {
+    if (!continueSignal) return
     const target = nodeRefs.current[nextLessonId]
-    if (!container || !target) return
-    const cRect = container.getBoundingClientRect()
-    const tRect = target.getBoundingClientRect()
-    const targetTop =
-      container.scrollTop + (tRect.top - cRect.top) - cRect.height / 2 + tRect.height / 2
-    container.scrollTo({ top: Math.max(0, targetTop), behavior: 'smooth' })
+    if (!target) return
+    target.scrollIntoView({ behavior: 'smooth', block: 'center' })
     setHighlightActive(true)
-    setTimeout(() => setHighlightActive(false), 1600)
-  }
+    const t = setTimeout(() => setHighlightActive(false), 1600)
+    return () => clearTimeout(t)
+  }, [continueSignal, nextLessonId])
 
   const registerNodeRef = (id, el) => {
     if (el) nodeRefs.current[id] = el
@@ -133,32 +128,8 @@ export default function SagaMapContainer({
     )
   }
 
-  const nextModule = modules.find((m) => (m.lesson_ids || []).includes(nextLessonId))
-  const nextStage = nextModule ? getStageForModule(nextModule.module_id) : LEARNING_STAGES[0]
-  const nextLevelNumber = sequence.indexOf(nextLessonId) + 1
-
   return (
-    <div className="saga-map-container">
-      {/* Compact Continue Learning Banner */}
-      {nextLessonId && (
-        <div className="continue-learning-card">
-          <div className="continue-info">
-            <span className="world-eyebrow">
-              CURRENT LEVEL {nextLevelNumber} · EPISODE {nextStage.stageNumber}: {nextStage.title.toUpperCase()}
-            </span>
-            <h2>{nextModule?.title || nextStage.title}</h2>
-            <p>{nextModule?.goal || nextStage.description}</p>
-          </div>
-          <button
-            type="button"
-            className="btn-primary continue-btn"
-            onClick={scrollToActiveLevel}
-          >
-            <Sparkles size={16} /> Continue Level {nextLevelNumber}
-          </button>
-        </div>
-      )}
-
+    <div className={`saga-map-container ${highlightActive ? 'highlight-active' : ''}`}>
       {/* Locked Requirement Toast */}
       {lockedNotice && (
         <div className="saga-locked-toast" role="status">
@@ -179,26 +150,21 @@ export default function SagaMapContainer({
         </div>
       )}
 
-      {/* Independently Scrollable Winding Map (Level 1 at Bottom) */}
-      <div
-        ref={scrollContainerRef}
-        className={`saga-scroll-viewport ${highlightActive ? 'highlight-active' : ''}`}
-      >
-        <div className="saga-episodes-stack">
-          {episodesTopToBottom.map(({ stage, lessonItems }) => (
-            <EpisodeSection
-              key={stage.stageNumber}
-              stage={stage}
-              lessonItems={lessonItems}
-              completedLessons={completedLessons}
-              nextLessonId={nextLessonId}
-              isLessonUnlocked={isLessonUnlocked}
-              onSelectNode={handleSelectNode}
-              onOpenAssessment={onOpenAssessment}
-              registerNodeRef={registerNodeRef}
-            />
-          ))}
-        </div>
+      {/* Winding Map Directly on Page (Level 1 at Bottom) */}
+      <div className="saga-episodes-stack">
+        {episodesTopToBottom.map(({ stage, lessonItems }) => (
+          <EpisodeSection
+            key={stage.stageNumber}
+            stage={stage}
+            lessonItems={lessonItems}
+            completedLessons={completedLessons}
+            nextLessonId={nextLessonId}
+            isLessonUnlocked={isLessonUnlocked}
+            onSelectNode={handleSelectNode}
+            onOpenAssessment={onOpenAssessment}
+            registerNodeRef={registerNodeRef}
+          />
+        ))}
       </div>
 
       {/* Lesson Preview Modal */}

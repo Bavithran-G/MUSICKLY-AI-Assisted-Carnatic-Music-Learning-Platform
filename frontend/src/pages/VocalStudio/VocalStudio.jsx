@@ -11,6 +11,7 @@ import {
   Music,
   Play,
   RotateCcw,
+  Sparkles,
   Square,
   Volume2,
   AlertTriangle,
@@ -39,7 +40,12 @@ import {
   extractExpectedSwaras,
   frequencyToCarnaticSwara,
 } from '../../services/vocalPitchEngine'
-import TalaDrum from '../../components/TalaDrum/TalaDrum'
+import TalaLearning from '../../components/TalaLearning/TalaLearning'
+import {
+  LearnSwaras,
+  RagaComparison,
+  RagaLibrary,
+} from '../../components/AcademyLearning/AcademyLearning'
 import './VocalStudio.css'
 
 const VOCAL_STORAGE_KEY = 'musickly_vocal_practice_v1'
@@ -61,6 +67,9 @@ export default function VocalStudio() {
   const [talasMap, setTalasMap] = useState({})
   const [loading, setLoading] = useState(true)
   const [error, setError] = useState('')
+
+  // Active Studio Section: 'practice' | 'raga_lab' | 'tala_lab'
+  const [studioView, setStudioView] = useState('practice')
 
   // Library filters
   const [kindFilter, setKindFilter] = useState('sarali_varisai')
@@ -433,6 +442,43 @@ export default function VocalStudio() {
         </div>
       </div>
 
+      {/* Studio Section Tabs: Practice, Raga Lab, Tala Lab */}
+      <div className="vocal-studio-tabs">
+        <button
+          type="button"
+          className={studioView === 'practice' ? 'tab-btn active' : 'tab-btn'}
+          onClick={() => setStudioView('practice')}
+        >
+          <Music size={16} /> Practice ({compositions.length})
+        </button>
+        <button
+          type="button"
+          className={studioView === 'raga_lab' ? 'tab-btn active' : 'tab-btn'}
+          onClick={() => setStudioView('raga_lab')}
+        >
+          <Sparkles size={16} /> Raga Lab
+        </button>
+        <button
+          type="button"
+          className={studioView === 'tala_lab' ? 'tab-btn active' : 'tab-btn'}
+          onClick={() => setStudioView('tala_lab')}
+        >
+          <Music size={16} /> Tala Lab
+        </button>
+      </div>
+
+      {studioView === 'raga_lab' && (
+        <div className="vocal-lab-panel">
+          <LearnSwaras />
+          <RagaLibrary ragas={Object.values(ragasMap)} />
+          <RagaComparison ragas={Object.values(ragasMap)} />
+        </div>
+      )}
+
+      {studioView === 'tala_lab' && <TalaLearning />}
+
+      {studioView === 'practice' && (
+      <>
       {/* Daily Practice Recommendations */}
       {recommended.length > 0 && (
         <div className="vocal-daily-bar">
@@ -566,19 +612,6 @@ export default function VocalStudio() {
                   <RotateCcw size={14} /> Return to Full Exercise
                 </button>
               )}
-
-              <TalaDrum
-                talaId={
-                  activeComp.tala_id === 'TALA-RUPAKA'
-                    ? 'Rupaka'
-                    : activeComp.tala_id === 'TALA-EKA'
-                      ? 'Eka'
-                      : 'Adi'
-                }
-                mode="practice"
-                hideBeats
-                tapLabel="Tap Tala"
-              />
             </div>
           )}
 
@@ -775,6 +808,8 @@ export default function VocalStudio() {
           )}
         </section>
       </div>
+      </>
+      )}
     </div>
   )
 }
