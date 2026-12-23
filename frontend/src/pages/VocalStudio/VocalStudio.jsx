@@ -23,6 +23,7 @@ import {
   getTalas,
 } from '../../services/api'
 import { useProgress } from '../../context/ProgressContext'
+import VoiceStudioMicWidget from '../../components/VoiceStudioMic/VoiceStudioMicWidget'
 import {
   SHRUTI_FREQS,
   getShruti,
@@ -315,14 +316,15 @@ export default function VocalStudio() {
     setIsRecording(false)
   }
 
-  const handleAnalyzeRecording = async () => {
-    if (!recordedBlob || !activeSequence.length) return
+  const analyzeRecordingBlob = async (blobToAnalyze) => {
+    const targetBlob = blobToAnalyze || recordedBlob
+    if (!targetBlob || !activeSequence.length) return
     setIsAnalyzing(true)
     setXpBanner('')
     try {
       const AC = window.AudioContext || window.webkitAudioContext
       const ac = new AC()
-      const arrayBuf = await recordedBlob.arrayBuffer()
+      const arrayBuf = await targetBlob.arrayBuffer()
       const audioBuf = await ac.decodeAudioData(arrayBuf)
       await ac.close()
 
@@ -365,7 +367,7 @@ export default function VocalStudio() {
         completePractice({
           activityType: 'vocal',
           activityId: compId,
-          title: selectedComp?.title || compId,
+          title: activeComp?.title || compId,
           accuracy: result.overallScore,
           durationSeconds: durationSec,
         })
@@ -628,103 +630,51 @@ export default function VocalStudio() {
             </div>
           )}
 
-          {/* Dual Workflow: Live Mic & Complete Recording Analysis */}
-          <div className="vocal-two-col">
-            {/* 1. Live Microphone Practice */}
-            <div className="vocal-card">
-              <div className="vocal-card-head">
-                <h3>
-                  <Activity size={18} /> Live Singing Verification
-                </h3>
-                <button
-                  className={isLiveMic ? 'btn-danger' : 'btn-primary'}
-                  onClick={isLiveMic ? stopLiveMic : startLiveMic}
-                >
-                  {isLiveMic ? <MicOff size={16} /> : <Mic size={16} />}
-                  {isLiveMic ? 'Stop Mic' : 'Start Live Mic'}
-                </button>
+          {/* Studio Microphone Recording & Auto-Analysis */}
+          <div className="vocal-card vocal-recorder-card">
+            {isRecording && (
+              <div className="vocal-recorder-status-row">
+                <span className="recording-live-pill">
+                  <span className="recording-live-dot" /> Recording Live
+                </span>
               </div>
+            )}
 
-              <div className="live-meter-grid">
-                <div className="meter-box">
-                  <span className="meter-label">Expected</span>
-                  <strong className="meter-val">{expectedNote?.display || '—'}</strong>
-                </div>
-                <div className="meter-box">
-                  <span className="meter-label">Detected</span>
-                  <strong className="meter-val">{detected?.display || '—'}</strong>
-                </div>
-                <div className="meter-box">
-                  <span className="meter-label">Deviation</span>
-                  <strong className="meter-val">
-                    {detected ? `${detected.cents > 0 ? '+' : ''}${Math.round(detected.cents)}¢` : '—'}
-                  </strong>
-                </div>
-              </div>
-
-              <div className={`live-status-pill ${liveStatus}`}>
-                {liveStatus === 'waiting' && 'Sing into your microphone...'}
-                {liveStatus === 'correct' && 'In Tune! Great pitch stability.'}
-                {liveStatus === 'sharp' && 'Slightly Sharp — relax pitch down.'}
-                {liveStatus === 'flat' && 'Slightly Flat — lift pitch up.'}
-                {liveStatus === 'wrong' && `Detected ${detected?.display} instead of ${expectedNote?.display}.`}
-              </div>
-
-              <div className="live-step-nav">
-                <button
-                  className="btn-secondary"
-                  disabled={targetIdx === 0}
-                  onClick={() => setTargetIdx((i) => Math.max(0, i - 1))}
-                >
-                  Prev Swara
-                </button>
-                <button
-                  className="btn-secondary"
-                  disabled={targetIdx >= activeSequence.length - 1}
-                  onClick={() => setTargetIdx((i) => Math.min(activeSequence.length - 1, i + 1))}
-                >
-                  Next Swara
-                </button>
-              </div>
+            <div className="vocal-mic-stage-wrap">
+              <VoiceStudioMicWidget
+                onBeforeStart={() => {
+                  if (isLiveMic) stopLiveMic()
+                  setMicError('')
+                  setReport(null)
+                  setXpBanner('')
+                }}
+                onStateChange={({ state }) => {
+                  setIsRecording(state === 'recording')
+                }}
+                onError={(msg) => {
+                  setIsRecording(false)
+                  setMicError(msg)
+                }}
+                onRecordingReady={({ url, blob }) => {
+                  setRecordedBlob(blob)
+                  setRecordedUrl(url)
+                  analyzeRecordingBlob(blob)
+                }}
+              />
+              <p className="vocal-mic-instruction">
+                {isRecording
+                  ? 'Sing the full exercise now — click the microphone again to stop & generate your report.'
+                  : isAnalyzing
+                    ? 'Analysing your vocal recording...'
+                    : 'Click the studio microphone to start recording. Click again to stop and generate your report.'}
+              </p>
             </div>
 
-            {/* 2. Complete Recording Analysis */}
-            <div className="vocal-card">
-              <div className="vocal-card-head">
-                <h3>
-                  <BarChart3 size={18} /> Complete Recording Analysis
-                </h3>
-                <div className="vocal-actions">
-                  <button
-                    className={isRecording ? 'btn-danger' : 'btn-primary'}
-                    onClick={isRecording ? stopRecording : startRecording}
-                  >
-                    {isRecording ? <Square size={15} /> : <Mic size={15} />}
-                    {isRecording ? 'Stop Recording' : 'Record Exercise'}
-                  </button>
-                </div>
+            {recordedUrl && !isRecording && (
+              <div className="recorded-playback">
+                <audio controls src={recordedUrl} className="vocal-audio-el" />
               </div>
-
-              {recordedUrl && (
-                <div className="recorded-playback">
-                  <audio controls src={recordedUrl} className="vocal-audio-el" />
-                  <button
-                    className="btn-primary"
-                    disabled={isAnalyzing}
-                    onClick={handleAnalyzeRecording}
-                  >
-                    {isAnalyzing ? 'Analysing...' : 'Analyse Recording'}
-                  </button>
-                </div>
-              )}
-
-              {!recordedUrl && !isRecording && (
-                <p className="vocal-hint">
-                  Record the full exercise, replay it, and submit for YIN note-by-note alignment.
-                </p>
-              )}
-              {isRecording && <div className="recording-pulse">Recording in progress...</div>}
-            </div>
+            )}
           </div>
 
           {/* Performance Report */}
@@ -771,14 +721,22 @@ export default function VocalStudio() {
                 ))}
               </div>
 
-              {/* Aligned Sequence */}
+              {/* Aligned Sequence: Expected vs Detected Swaras & Deviations */}
               <div className="aligned-row">
                 {report.aligned.slice(0, 32).map((item, idx) => (
                   <div key={idx} className={`aligned-chip ${item.status}`}>
-                    <span>{item.expected?.display || item.detected?.label || '?'}</span>
-                    {item.timestamp !== null && (
-                      <small>{item.timestamp.toFixed(1)}s</small>
-                    )}
+                    <span>
+                      {item.expected?.display || item.detected?.label || '?'}
+                      {item.detected && item.expected && item.detected.label !== item.expected.display
+                        ? ` → ${item.detected.label}`
+                        : ''}
+                    </span>
+                    <small>
+                      {item.detected
+                        ? `${item.detected.avgCents >= 0 ? '+' : ''}${item.detected.avgCents}¢`
+                        : 'missed'}
+                      {item.timestamp !== null ? ` · ${item.timestamp.toFixed(1)}s` : ''}
+                    </small>
                   </div>
                 ))}
               </div>

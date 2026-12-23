@@ -1,0 +1,116 @@
+/* Scoped styles for VoiceStudioMic from mic.zip */
+.voice-mic-host {
+  width: 100%;
+  max-width: 340px;
+  margin: 0 auto;
+}
+
+.mic-stage {
+  --voice-level: 0;
+  position: relative;
+  width: 100%;
+  aspect-ratio: 460 / 410;
+  cursor: pointer;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+
+.mic-stage:focus-visible {
+  outline: 2px solid #2b7574;
+  outline-offset: 6px;
+  border-radius: 20px;
+}
+
+.mic-glow {
+  position: absolute;
+  left: 50%;
+  top: 66%;
+  width: 240px;
+  height: 240px;
+  border-radius: 50%;
+  transform: translate(-50%, -50%) scale(calc(0.88 + var(--voice-level) * 0.48));
+  background: radial-gradient(
+    circle,
+    rgba(231, 183, 92, calc(0.18 + var(--voice-level) * 0.5)) 0%,
+    rgba(182, 106, 60, calc(0.08 + var(--voice-level) * 0.24)) 46%,
+    transparent 74%
+  );
+  pointer-events: none;
+  transition: transform 0.08s linear;
+}
+
+.studio-mic-svg {
+  position: relative;
+  z-index: 3;
+  width: 100%;
+  height: 100%;
+  display: block;
+  filter: drop-shadow(0 16px 28px rgba(14, 41, 49, 0.38));
+  transform: scale(calc(1 + var(--voice-level) * 0.022));
+  transition: transform 0.08s ease-out;
+  pointer-events: none;
+}
+
+.mic-ripple-layer,
+.mic-note-layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.mic-note-layer {
+  z-index: 4;
+}
+
+.mic-ripple {
+  position: absolute;
+  left: 50%;
+  top: 66%;
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  border: 2px solid rgba(231, 183, 92, 0.72);
+  transform: translate(-50%, -50%) scale(0.7);
+  opacity: 0;
+  animation: micRippleExpand 1.1s ease-out forwards;
+}
+
+.mic-note {
+  position: absolute;
+  font-size: 22px;
+  font-weight: 600;
+  color: #e7b75c;
+  text-shadow: 0 0 12px rgba(231, 183, 92, 0.72);
+  transform: translate(-50%, -50%) scale(0.7);
+  opacity: 0;
+  animation: micNoteFloat 1.4s cubic-bezier(0.2, 0.8, 0.35, 1) forwards;
+}
+
+@keyframes micRippleExpand {
+  0% {
+    transform: translate(-50%, -50%) scale(0.68);
+    opacity: calc(0.65 * var(--ripple-intensity, 0.8));
+  }
+  100% {
+    transform: translate(-50%, -50%) scale(2.2);
+    opacity: 0;
+  }
+}
+
+@keyframes micNoteFloat {
+  0% {
+    transform: translate(-50%, -50%) scale(0.65) rotate(0deg);
+    opacity: 0;
+  }
+  18% {
+    opacity: 0.92;
+  }
+  100% {
+    transform: translate(calc(-50% + var(--dx)), calc(-50% + var(--dy))) scale(1.05)
+      rotate(var(--rot));
+    opacity: 0;
+  }
+}

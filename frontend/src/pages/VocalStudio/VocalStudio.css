@@ -261,12 +261,12 @@
 }
 
 .waveform-box {
-  height: 64px;
+  height: 140px;
   display: flex;
   align-items: flex-end;
-  gap: 2px;
-  padding: 8px;
-  border-radius: 10px;
+  gap: 3px;
+  padding: 12px;
+  border-radius: 14px;
   background: #1F1F1F;
 }
 
@@ -350,4 +350,52 @@
   display: flex;
   flex-direction: column;
   gap: 18px;
+}
+
+/* Embedded VoiceStudioMic stage inside Complete Recording Analysis */
+.vocal-recorder-status-row {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.vocal-mic-stage-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 6px 0 4px;
+  gap: 8px;
+}
+
+.vocal-mic-instruction {
+  margin: 0;
+  font-size: 13px;
+  color: #57534e;
+  text-align: center;
+  max-width: 380px;
+}
+
+.recording-live-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: rgba(220, 38, 38, 0.12);
+  color: #b91c1c;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.recording-live-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #dc2626;
+  animation: recDotPulse 1s infinite;
+}
+
+@keyframes recDotPulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.4; transform: scale(1.25); }
 }

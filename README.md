@@ -31,22 +31,20 @@ MUSICKLY is an AI-assisted Carnatic music learning platform designed to make tra
 
 ## 🔧 Tools Used
 
-
-
 - 💻 Visual Studio Code – Development environment
 - 🌿 Git – Version control
 - 🐙 GitHub – Source code management and collaboration
 
 ## 👥 Team Members
 
-| Name             | Roll Number | Role           |
-| ---------------- | ----------- | -------------- |
+| Name             | Roll Number  | Role                             |
+| ---------------- | ------------ | -------------------------------- |
 | BAVITHRAN G      | 7376252IT124 | Team Lead & Full-Stack Developer |
-| KRISHNAKUMAR S   | 7376252AD221 | Frontend Developer & UI/UX Designer |
-| DINESH S         | 7376252AL121 | Backend Developer |
-| DHARSINI SHREE D | 7376252IT148 | AI / Audio Processing Developer |
+| KRISHNAKUMAR S   | 7376252AD221 | 3D Components& UI/UX Designer    |
+| DINESH S         | 7376252AL121 | Backend Developer                |
+| DHARSINI SHREE D | 7376252IT148 | AI / Audio Processing Developer  |
 | VARSHINI T       | 7376252IT374 | Hardware Integration & QA Tester |
-| VARSHINI M       | 7376252IT373 | Database Developer |
+| VARSHINI M       | 7376252IT373 | Database Developer               |
 
 ## 🚀 How to Run
 
@@ -56,4 +54,4 @@ To be added.
 
 🎶 **MUSICKLY – Feel the Music. Master Every Swara.**
 
-*Preserving Tradition. Empowering Music Through Technology.*
+_Preserving Tradition. Empowering Music Through Technology._
