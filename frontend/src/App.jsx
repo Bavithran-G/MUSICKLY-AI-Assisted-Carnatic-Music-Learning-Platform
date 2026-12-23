@@ -34,6 +34,10 @@ import {
   Star,
   Flame,
   Award,
+  CheckCircle2,
+  Trophy,
+  Target,
+  Play,
 } from 'lucide-react'
 import './App.css'
 
@@ -46,93 +50,234 @@ const navigation = [
   { name: 'Games', path: '/games', icon: Gamepad2 },
 ]
 
-function Dashboard() {
-  const { progress } = useProgress()
-  const levelInfo = progress.level_info || { level: 1, name: 'Musical Beginner', progress_pct: 0 }
-  const unlockedCount = (progress.achievements || []).filter((a) => a.unlocked).length
+function Dashboard({ authUser }) {
+  const { progress, loading } = useProgress()
+  const levelInfo = progress.level_info || {
+    level: 1,
+    name: 'Musical Beginner',
+    min_xp: 0,
+    next_level: { level: 2, name: 'Swara Explorer', min_xp: 100 },
+    xp_into_level: 0,
+    xp_for_next_level: 100,
+    progress_pct: 0,
+  }
+  const achievements = progress.achievements || []
+  const unlockedCount = achievements.filter((a) => a.unlocked).length
+  const dailyQuests = progress.daily_quests || []
+
+  const recentActivity = [
+    ...(progress.practice_history || []).map((p, idx) => ({
+      id: `p-${idx}-${p.created_at}`,
+      kind: (p.activity_type || 'practice').toUpperCase(),
+      title: p.title,
+      accuracy: Math.round(p.accuracy || 0),
+      xp: p.xp_earned || 0,
+      stars: null,
+      createdAt: p.created_at || '',
+    })),
+    ...(progress.quiz_history || []).map((q, idx) => ({
+      id: `q-${idx}-${q.created_at}`,
+      kind: 'GAME',
+      title: q.title,
+      accuracy: Math.round(q.accuracy || 0),
+      xp: q.xp_earned || 0,
+      stars: q.stars || 0,
+      createdAt: q.created_at || '',
+    })),
+  ]
+    .sort((a, b) => (b.createdAt > a.createdAt ? 1 : -1))
+    .slice(0, 8)
+
+  const displayName = authUser?.email ? authUser.email.split('@')[0] : 'Musician'
+  const userInitial = authUser?.email ? authUser.email.charAt(0).toUpperCase() : 'M'
+  const xpToNext = levelInfo.next_level
+    ? Math.max(0, levelInfo.next_level.min_xp - (progress.total_xp || 0))
+    : 0
 
   return (
-    <div className="page-content">
-      <div className="welcome">
-        <span className="eyebrow">YOUR MUSICAL JOURNEY STARTS HERE</span>
-        <h1>Feel the Music.<br />Master Every Swara.</h1>
-        <p>
-          Discover Carnatic music, improve your pitch,
-          and grow one swara at a time.
-        </p>
-      </div>
+    <div className="page-content user-dashboard">
+      {/* User Profile & EXP Hero Card */}
+      <section className="dash-profile-hero" aria-label="User Profile and Experience">
+        <div className="dash-profile-identity">
+          <div className="dash-avatar-lg">{userInitial}</div>
+          <div className="dash-identity-text">
+            <span className="eyebrow">MUSICKLY PLAYER PROFILE</span>
+            <h1>{displayName}</h1>
+            <p className="dash-email">{authUser?.email || 'Authenticated Learner'}</p>
+          </div>
+        </div>
 
-      <section className="dashboard-progress-strip" aria-label="Your Learning Progress">
-        <div className="dash-prog-level">
-          <span className="dash-prog-badge">
-            Lv. {levelInfo.level} · {levelInfo.name}
-          </span>
-          <div className="dash-prog-bar-wrap">
-            <div className="dash-prog-bar-track">
-              <div
-                className="dash-prog-bar-fill"
-                style={{ width: `${levelInfo.progress_pct || 0}%` }}
-              />
-            </div>
-            <span className="dash-prog-next">
+        <div className="dash-exp-box">
+          <div className="dash-exp-top">
+            <span className="dash-level-pill">
+              <Trophy size={14} /> Lv. {levelInfo.level} · {levelInfo.name}
+            </span>
+            <span className="dash-xp-total">
+              <Zap size={15} /> {progress.total_xp || 0} XP
+            </span>
+          </div>
+          <div className="dash-prog-bar-track dash-prog-bar-lg">
+            <div
+              className="dash-prog-bar-fill"
+              style={{ width: `${levelInfo.progress_pct || 0}%` }}
+            />
+          </div>
+          <div className="dash-exp-sub">
+            <span>
               {levelInfo.next_level
-                ? `${progress.total_xp} / ${levelInfo.next_level.min_xp} XP to ${levelInfo.next_level.name}`
-                : `${progress.total_xp} XP · Max Level`}
+                ? `${xpToNext} XP needed for Lv. ${levelInfo.next_level.level} (${levelInfo.next_level.name})`
+                : 'Maximum Musical Rank Achieved'}
+            </span>
+            <span>{levelInfo.progress_pct || 0}%</span>
+          </div>
+        </div>
+
+        <div className="dash-quick-actions">
+          <NavLink to="/academy" className="dash-action-btn primary">
+            <Play size={15} /> Continue Academy
+          </NavLink>
+          <NavLink to="/vocal" className="dash-action-btn">
+            <Mic size={15} /> Vocal Studio
+          </NavLink>
+          <NavLink to="/games" className="dash-action-btn">
+            <Gamepad2 size={15} /> Play Games
+          </NavLink>
+        </div>
+      </section>
+
+      {/* 4 Core KPI Cards */}
+      <section className="dash-kpi-grid" aria-label="Progress Summary">
+        <div className="dash-kpi-card">
+          <div className="dash-kpi-icon">
+            <Star size={20} />
+          </div>
+          <div className="dash-kpi-body">
+            <span className="dash-kpi-label">Earned Stars</span>
+            <strong className="dash-kpi-value">{progress.total_stars || 0}</strong>
+            <span className="dash-kpi-sub">
+              {progress.completed_lessons_count || 0} lessons · {progress.completed_courses_count || 0} courses
             </span>
           </div>
         </div>
 
-        <div className="dash-prog-metrics">
-          <div className="dash-metric">
-            <Zap size={15} />
-            <span>
-              <strong>{progress.total_xp}</strong> XP
+        <div className="dash-kpi-card">
+          <div className="dash-kpi-icon">
+            <Flame size={20} />
+          </div>
+          <div className="dash-kpi-body">
+            <span className="dash-kpi-label">Learning Streak</span>
+            <strong className="dash-kpi-value">{progress.current_streak || 0} Days</strong>
+            <span className="dash-kpi-sub">
+              Best streak: {progress.longest_streak || 0} days
             </span>
           </div>
-          <div className="dash-metric">
-            <Star size={15} />
-            <span>
-              <strong>{progress.total_stars || 0}</strong> Stars
+        </div>
+
+        <div className="dash-kpi-card">
+          <div className="dash-kpi-icon">
+            <Target size={20} />
+          </div>
+          <div className="dash-kpi-body">
+            <span className="dash-kpi-label">Avg. Accuracy</span>
+            <strong className="dash-kpi-value">{progress.average_accuracy || 0}%</strong>
+            <span className="dash-kpi-sub">
+              {(progress.practice_count || 0) + (progress.quiz_count || 0)} verified sessions
             </span>
           </div>
-          <div className="dash-metric">
-            <BookOpen size={15} />
-            <span>
-              <strong>{progress.completed_lessons_count || 0}</strong> Lessons
-            </span>
+        </div>
+
+        <div className="dash-kpi-card">
+          <div className="dash-kpi-icon">
+            <Award size={20} />
           </div>
-          <div className="dash-metric">
-            <Flame size={15} />
-            <span>
-              <strong>{progress.current_streak || 0}</strong>d Streak
-            </span>
-          </div>
-          <div className="dash-metric">
-            <Award size={15} />
-            <span>
-              <strong>{unlockedCount}</strong> Badges
+          <div className="dash-kpi-body">
+            <span className="dash-kpi-label">Achievements</span>
+            <strong className="dash-kpi-value">
+              {unlockedCount} / {achievements.length || 7}
+            </strong>
+            <span className="dash-kpi-sub">
+              {unlockedCount === 0 ? 'Complete a lesson to unlock' : 'Badges unlocked'}
             </span>
           </div>
         </div>
       </section>
 
-      <h2 className="section-title">Explore MUSICKLY</h2>
+      {/* Two-Column Details: Quests & Achievements + Recent Activity */}
+      <section className="dash-details-grid">
+        <div className="dash-panel">
+          <div className="dash-panel-head">
+            <h2>Daily Quests & Badges</h2>
+            <span className="dash-panel-tag">
+              {dailyQuests.filter((q) => q.completed).length}/{dailyQuests.length} Today
+            </span>
+          </div>
 
-      <div className="feature-grid">
-        {navigation.slice(1).map((item) => {
-          const Icon = item.icon
-
-          return (
-            <NavLink to={item.path} className="feature-card" key={item.path}>
-              <div className="feature-icon">
-                <Icon size={25} />
+          <div className="dash-quests-list">
+            {dailyQuests.map((q) => (
+              <div key={q.id} className={`dash-quest-item ${q.completed ? 'done' : ''}`}>
+                <CheckCircle2 size={16} />
+                <span className="dash-quest-title">{q.title}</span>
+                <span className="dash-quest-xp">+{q.xp} XP</span>
               </div>
-              <h3>{item.name}</h3>
-              <p>Explore your musical journey</p>
-            </NavLink>
-          )
-        })}
-      </div>
+            ))}
+          </div>
+
+          <h3 className="dash-subhead">Achievements</h3>
+          <div className="dash-badges-grid">
+            {achievements.map((ach) => (
+              <div
+                key={ach.id}
+                className={`dash-badge-card ${ach.unlocked ? 'unlocked' : 'locked'}`}
+                title={ach.description}
+              >
+                <Award size={16} />
+                <div>
+                  <strong>{ach.title}</strong>
+                  <span>{ach.description}</span>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+
+        <div className="dash-panel">
+          <div className="dash-panel-head">
+            <h2>Recent Practice & Game XP</h2>
+            <span className="dash-panel-tag">
+              {loading ? 'Syncing...' : `${recentActivity.length} Recent`}
+            </span>
+          </div>
+
+          {recentActivity.length === 0 ? (
+            <div className="dash-empty-activity">
+              <Music2 size={28} />
+              <strong>No activity recorded yet</strong>
+              <p>
+                Complete an Academy lesson, practice in Vocal or Piano Studio, or play a
+                Carnatic game to start earning XP and stars.
+              </p>
+            </div>
+          ) : (
+            <div className="dash-activity-list">
+              {recentActivity.map((item) => (
+                <div key={item.id} className="dash-activity-row">
+                  <span className="dash-activity-kind">{item.kind}</span>
+                  <div className="dash-activity-info">
+                    <strong>{item.title}</strong>
+                    <span>
+                      Accuracy: {item.accuracy}%
+                      {item.stars !== null ? ` · ${item.stars}★` : ''}
+                    </span>
+                  </div>
+                  <span className="dash-activity-xp">
+                    {item.xp > 0 ? `+${item.xp} XP` : 'Logged'}
+                  </span>
+                </div>
+              ))}
+            </div>
+          )}
+        </div>
+      </section>
     </div>
   )
 }
@@ -309,7 +454,7 @@ function App() {
         </header>
 
         <Routes>
-          <Route path="/" element={<Dashboard />} />
+          <Route path="/" element={<Dashboard authUser={authUser} />} />
           <Route path="/piano" element={<PianoStudio />} />
           <Route path="/shruti" element={<ShrutiCheck />} />
           <Route path="/academy" element={<Academy />} />
