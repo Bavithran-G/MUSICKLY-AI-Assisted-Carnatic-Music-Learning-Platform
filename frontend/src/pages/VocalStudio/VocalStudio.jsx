@@ -591,7 +591,7 @@ export default function VocalStudio() {
                     className="btn-secondary"
                     onClick={() =>
                       playSequence(
-                        activeSequence.slice(0, 16).map((s) => s.modern || s.swara),
+                        activeSequence.map((s) => s.modern || s.swara),
                         { stepMs: 460 }
                       )
                     }
@@ -601,21 +601,87 @@ export default function VocalStudio() {
                 </div>
               </div>
 
-              {/* Expected Swara Sequence */}
-              <div className="vocal-swaras-strip">
-                {activeSequence.slice(0, 32).map((s, idx) => (
-                  <button
-                    key={idx}
-                    className={`vocal-swara-chip ${idx === targetIdx ? 'target' : ''}`}
-                    onClick={() => {
-                      setTargetIdx(idx)
-                      playSwara(s.modern || s.swara, 0.45)
-                    }}
-                  >
-                    {s.display}
-                  </button>
-                ))}
-              </div>
+              {/* Complete Expected Swara Sequence (all sections & avartanams) */}
+              {!mistakeSubset && activeComp.sections?.length > 0 ? (
+                <div className="vocal-sections-list">
+                  {(() => {
+                    let runningIdx = 0
+                    return activeComp.sections.map((sec, sIdx) => (
+                      <div key={sec.section_index ?? sIdx} className="vocal-section-block">
+                        {(sec.name || activeComp.sections.length > 1) && (
+                          <div className="vocal-section-title">
+                            {sec.name || `Section ${sec.section_index ?? sIdx + 1}`}
+                          </div>
+                        )}
+                        {(sec.avartanams || []).map((av, aIdx) => {
+                          const avSwaras = []
+                          for (const seg of av.segments || []) {
+                            for (const ak of seg.aksharas || []) {
+                              for (const slot of ak.slots || []) {
+                                if (
+                                  slot.type === 'swara' &&
+                                  slot.sthana !== null &&
+                                  slot.sthana !== undefined
+                                ) {
+                                  const idx = runningIdx++
+                                  avSwaras.push({
+                                    idx,
+                                    display: slot.display || slot.swara,
+                                    playCode: slot.modern || slot.swara,
+                                  })
+                                }
+                              }
+                            }
+                          }
+                          return (
+                            <div key={av.avartanam_index ?? aIdx} className="vocal-avartanam-row">
+                              <span className="vocal-av-num">{av.avartanam_index ?? aIdx + 1}</span>
+                              <div className="vocal-av-content">
+                                <div className="vocal-swaras-strip">
+                                  {avSwaras.length > 0 ? (
+                                    avSwaras.map((sw) => (
+                                      <button
+                                        key={sw.idx}
+                                        className={`vocal-swara-chip ${sw.idx === targetIdx ? 'target' : ''}`}
+                                        onClick={() => {
+                                          setTargetIdx(sw.idx)
+                                          playSwara(sw.playCode, 0.45)
+                                        }}
+                                      >
+                                        {sw.display}
+                                      </button>
+                                    ))
+                                  ) : (
+                                    <span className="vocal-raw-line">{av.display || av.notation_line}</span>
+                                  )}
+                                </div>
+                                {av.sahitya_line && (
+                                  <div className="vocal-sahitya-line">{av.sahitya_line}</div>
+                                )}
+                              </div>
+                            </div>
+                          )
+                        })}
+                      </div>
+                    ))
+                  })()}
+                </div>
+              ) : (
+                <div className="vocal-swaras-strip">
+                  {activeSequence.map((s, idx) => (
+                    <button
+                      key={idx}
+                      className={`vocal-swara-chip ${idx === targetIdx ? 'target' : ''}`}
+                      onClick={() => {
+                        setTargetIdx(idx)
+                        playSwara(s.modern || s.swara, 0.45)
+                      }}
+                    >
+                      {s.display}
+                    </button>
+                  ))}
+                </div>
+              )}
               {mistakeSubset && (
                 <button className="btn-secondary" onClick={() => setMistakeSubset(null)}>
                   <RotateCcw size={14} /> Return to Full Exercise
@@ -723,7 +789,7 @@ export default function VocalStudio() {
 
               {/* Aligned Sequence: Expected vs Detected Swaras & Deviations */}
               <div className="aligned-row">
-                {report.aligned.slice(0, 32).map((item, idx) => (
+                {report.aligned.map((item, idx) => (
                   <div key={idx} className={`aligned-chip ${item.status}`}>
                     <span>
                       {item.expected?.display || item.detected?.label || '?'}
