@@ -1,0 +1,342 @@
+.saga-map-container {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.saga-episodes-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.saga-episode {
+  background: var(--mac-surface, rgba(255, 255, 255, 0.72));
+  backdrop-filter: var(--mac-blur, blur(18px));
+  border: 1px solid var(--mac-border, #E5E5E5);
+  box-shadow: var(--mac-shadow, 0 12px 32px rgba(0, 0, 0, 0.08));
+  border-radius: 24px;
+  padding: 24px;
+  position: relative;
+  overflow: hidden;
+}
+
+.saga-episode.episode-locked {
+  opacity: 0.75;
+}
+
+.saga-episode-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 14px;
+  padding-left: 16px;
+  border-left: 5px solid var(--ep-accent, #F2762E);
+  margin-bottom: 24px;
+}
+
+.saga-episode-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--ep-accent, #F25116);
+}
+
+.saga-episode-title h2 {
+  margin: 4px 0;
+  font-size: 22px;
+}
+
+.saga-episode-title p {
+  margin: 0;
+  font-size: 14px;
+  color: var(--mac-muted, #57534E);
+}
+
+.saga-episode-meta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.saga-ep-progress-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 12px;
+  border-radius: 999px;
+  background: #FFF3EB;
+  color: #C2410C;
+  font-weight: 700;
+  font-size: 13px;
+}
+
+/* Winding Path & SVG Trail */
+.saga-episode-path {
+  position: relative;
+  padding: 22px 0;
+}
+
+.saga-path-svg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.saga-trail {
+  fill: none;
+  stroke-width: 5;
+  stroke-linecap: round;
+  stroke-dasharray: 10 10;
+}
+
+.saga-trail-completed {
+  stroke: #16A34A;
+  stroke-dasharray: none;
+}
+
+.saga-trail-active {
+  stroke: #F2762E;
+}
+
+.saga-trail-upcoming {
+  stroke: #D6D3D1;
+}
+
+.saga-nodes-column {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 34px;
+}
+
+.saga-node-row {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  transform: translateX(var(--offset-x, 0%));
+}
+
+.saga-node-anchor {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.saga-node {
+  width: 66px;
+  height: 66px;
+  border-radius: 50%;
+  border: 3px solid #FFFFFF;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  position: relative;
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+  box-shadow: 0 7px 0 rgba(0, 0, 0, 0.16);
+}
+
+.saga-node:hover {
+  transform: translateY(-3px);
+}
+
+.saga-node:focus-visible {
+  outline: 3px solid #F25116;
+  outline-offset: 4px;
+}
+
+.saga-node-num {
+  font-size: 10px;
+  font-weight: 800;
+  line-height: 1;
+  margin-top: 2px;
+}
+
+.saga-node.node-completed {
+  background: #16A34A;
+  color: #FFFFFF;
+  box-shadow: 0 0 0 4px rgba(22, 163, 74, 0.18), 0 6px 0 #15803D;
+}
+
+.saga-node.node-current {
+  width: 78px;
+  height: 78px;
+  background: #F25116;
+  color: #FFFFFF;
+  box-shadow: 0 0 0 8px rgba(242, 81, 22, 0.22), 0 7px 0 #9A3412;
+  animation: sagaPulse 1.8s infinite ease-in-out;
+}
+
+.saga-node.node-unlocked {
+  background: #F28D35;
+  color: #FFFFFF;
+  box-shadow: 0 6px 0 #C2410C;
+}
+
+.saga-node.node-locked {
+  background: #E5E7EB;
+  color: #9CA3AF;
+  box-shadow: 0 4px 0 #D1D5DB;
+}
+
+.saga-node.node-bonus {
+  border-color: #FDE047;
+}
+
+@keyframes sagaPulse {
+  0%, 100% { box-shadow: 0 0 0 6px rgba(242, 81, 22, 0.22), 0 7px 0 #9A3412; }
+  50% { box-shadow: 0 0 0 12px rgba(242, 81, 22, 0.12), 0 7px 0 #9A3412; }
+}
+
+.saga-current-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: #1F1F1F;
+  color: #FFFFFF;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.8px;
+}
+
+.saga-bonus-tag {
+  font-size: 11px;
+  font-weight: 700;
+  color: #B45309;
+}
+
+.saga-locked-toast {
+  position: sticky;
+  top: 56px;
+  z-index: 40;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 16px;
+  border-radius: 14px;
+  background: #1F1F1F;
+  color: #FFFFFF;
+  font-size: 13px;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.22);
+}
+
+.saga-close-sm {
+  margin-left: auto;
+  border: none;
+  background: transparent;
+  color: #FFFFFF;
+  cursor: pointer;
+}
+
+/* Preview Modal */
+.saga-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background: rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(6px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 18px;
+}
+
+.saga-modal {
+  width: 100%;
+  max-width: 460px;
+  background: var(--mac-surface-strong, #FFFFFF);
+  border: 1px solid var(--mac-border, rgba(255, 255, 255, 0.8));
+  border-radius: 22px;
+  padding: 24px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  box-shadow: 0 24px 48px rgba(0, 0, 0, 0.25);
+}
+
+.saga-modal-close {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  border: none;
+  background: rgba(0, 0, 0, 0.06);
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.saga-modal h2 {
+  margin: 0;
+  font-size: 22px;
+}
+
+.saga-modal-sub {
+  margin: -8px 0 0;
+  font-size: 13px;
+  color: var(--mac-muted, #57534E);
+}
+
+.saga-modal-meta {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #57534E;
+}
+
+.saga-modal-block strong {
+  display: block;
+  font-size: 12px;
+  text-transform: uppercase;
+  color: #F25116;
+  margin-bottom: 4px;
+}
+
+.saga-modal-block p {
+  margin: 0;
+  font-size: 14px;
+}
+
+.saga-modal-cta {
+  justify-content: center;
+  padding: 12px 18px;
+  font-size: 15px;
+}
+
+/* Independently Scrollable Map Viewport */
+.saga-scroll-viewport {
+  height: clamp(420px, calc(100vh - 340px), 680px);
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding: 12px 10px 24px;
+  border-radius: 24px;
+  border: 1px solid var(--mac-border, rgba(0, 0, 0, 0.08));
+  background: rgba(255, 255, 255, 0.25);
+  scroll-behavior: smooth;
+}
+
+.saga-scroll-viewport.highlight-active .saga-node.node-current {
+  box-shadow: 0 0 0 14px rgba(242, 81, 22, 0.35), 0 7px 0 #9A3412;
+  transform: scale(1.08);
+}

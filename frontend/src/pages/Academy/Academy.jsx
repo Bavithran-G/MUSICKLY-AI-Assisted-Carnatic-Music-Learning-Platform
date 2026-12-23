@@ -26,8 +26,9 @@ import {
   getTalas,
   recordChallengeReward,
 } from '../../services/api'
-import LearningPath from './LearningPath'
+import SagaMapContainer from './SagaMap/SagaMapContainer'
 import LessonLoop from './LessonLoop'
+import { getStageForModule } from './worldMapping'
 import {
   LearnSwaras,
   RagaComparison,
@@ -249,14 +250,35 @@ export default function Academy() {
     )
   }
 
+  const totalLessons = curriculum?.sequence?.length || 0
+  const completionPct = totalLessons
+    ? Math.round((completedLessons.length / totalLessons) * 100)
+    : 0
+  const nextSeqId =
+    (curriculum?.sequence || []).find(
+      (id) => !completedLessons.includes(id) && isLessonUnlocked(id)
+    ) || curriculum?.sequence?.[0]
+  const activeMod = (curriculum?.modules || []).find((m) =>
+    (m.lesson_ids || []).includes(nextSeqId)
+  )
+  const activeEpisode = activeMod ? getStageForModule(activeMod.module_id) : null
+
   return (
     <div className="page-content academy-page">
       {xpToast && <div className="xp-toast">{xpToast}</div>}
 
       <div className="academy-header">
         <div>
-          <span className="eyebrow">CARNATIC MUSIC ADVENTURE</span>
+          <span className="eyebrow">
+            CARNATIC MUSIC ADVENTURE{activeEpisode ? ` · EPISODE ${activeEpisode.stageNumber}: ${activeEpisode.title.toUpperCase()}` : ''}
+          </span>
           <h1>MUSICKLY Academy</h1>
+          <div className="academy-overall-bar">
+            <div className="progress-track">
+              <div className="progress-fill" style={{ width: `${completionPct}%` }} />
+            </div>
+            <span>{completionPct}% Complete ({completedLessons.length}/{totalLessons})</span>
+          </div>
         </div>
 
         <div className="gamification-bar">
@@ -312,9 +334,10 @@ export default function Academy() {
       </div>
 
       {activeTab === 'path' && (
-        <LearningPath
+        <SagaMapContainer
           curriculum={curriculum}
           completedLessons={completedLessons}
+          prereqMap={prereqMap}
           isLessonUnlocked={isLessonUnlocked}
           onOpenLesson={openLesson}
           onOpenAssessment={openAssessmentForLevel}

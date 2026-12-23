@@ -106,14 +106,14 @@ export class SitarEngine {
 
     // Master output bus with gentle dynamics limiter to keep chords lush & clip-free
     this.compressor = ctx.createDynamicsCompressor();
-    this.compressor.threshold.value = -14;
-    this.compressor.knee.value = 18;
-    this.compressor.ratio.value = 4;
-    this.compressor.attack.value = 0.004;
+    this.compressor.threshold.value = -18;
+    this.compressor.knee.value = 20;
+    this.compressor.ratio.value = 6;
+    this.compressor.attack.value = 0.003;
     this.compressor.release.value = 0.14;
 
     this.masterGain = ctx.createGain();
-    this.masterGain.gain.value = 0.72;
+    this.masterGain.gain.value = 0.58;
 
     // Tumba gourd body resonant bus
     this.dryGain = ctx.createGain();
@@ -138,8 +138,8 @@ export class SitarEngine {
     this.masterGain.connect(ctx.destination);
 
     // Precompute shared sitar synthesis assets
-    this.sitarWave = createSitarPeriodicWave(ctx, 28);
-    this.jawariCurve = createJawariCurve(0.46, 1024);
+    this.sitarWave = createSitarPeriodicWave(ctx, 20);
+    this.jawariCurve = createJawariCurve(0.14, 1024);
 
     // Short bright pluck noise buffer (mizrab wire scrape)
     const noiseLen = Math.floor(ctx.sampleRate * 0.08);
@@ -204,26 +204,26 @@ export class SitarEngine {
     bridgeFilter.frequency.setValueAtTime(peakCutoff, now);
     bridgeFilter.frequency.exponentialRampToValueAtTime(Math.max(freq * 2.2, peakCutoff * 0.58), now + 0.16);
     bridgeFilter.frequency.exponentialRampToValueAtTime(Math.max(freq * 1.4, settleCutoff), now + decayTime * 0.85);
-    bridgeFilter.Q.value = 3.2;
+    bridgeFilter.Q.value = 1.1;
 
-    // Tumba gourd body resonant peak filters
+    // Gentle Tumba gourd body warmth without resonant clipping
     const bodyLow = ctx.createBiquadFilter();
     bodyLow.type = 'peaking';
     bodyLow.frequency.value = 210;
-    bodyLow.Q.value = 1.4;
-    bodyLow.gain.value = 4.2;
+    bodyLow.Q.value = 1.2;
+    bodyLow.gain.value = 1.5;
 
     const bodyMid = ctx.createBiquadFilter();
     bodyMid.type = 'peaking';
     bodyMid.frequency.value = 920;
-    bodyMid.Q.value = 2.0;
-    bodyMid.gain.value = 5.4;
+    bodyMid.Q.value = 1.4;
+    bodyMid.gain.value = 1.8;
 
     const bodyHigh = ctx.createBiquadFilter();
     bodyHigh.type = 'peaking';
     bodyHigh.frequency.value = 2350;
-    bodyHigh.Q.value = 2.4;
-    bodyHigh.gain.value = 3.8;
+    bodyHigh.Q.value = 1.4;
+    bodyHigh.gain.value = 1.2;
 
     const highpass = ctx.createBiquadFilter();
     highpass.type = 'highpass';
@@ -236,14 +236,14 @@ export class SitarEngine {
     oscMain.frequency.setValueAtTime(freq * 1.0085, now);
     oscMain.frequency.exponentialRampToValueAtTime(freq, now + 0.036);
 
-    // Secondary slightly detuned drone/sympathetic course for shimmering sitar chorus
+    // Secondary slightly detuned drone/sympathetic course for clean shimmer
     const oscSymp = ctx.createOscillator();
-    oscSymp.type = 'sawtooth';
-    oscSymp.frequency.setValueAtTime(freq * 1.0028, now);
-    oscSymp.frequency.exponentialRampToValueAtTime(freq * 1.0019, now + 0.055);
+    oscSymp.type = 'triangle';
+    oscSymp.frequency.setValueAtTime(freq * 1.0022, now);
+    oscSymp.frequency.exponentialRampToValueAtTime(freq * 1.0015, now + 0.055);
     const sympGain = ctx.createGain();
     sympGain.gain.setValueAtTime(0.0001, now);
-    sympGain.gain.linearRampToValueAtTime(0.11, now + 0.018);
+    sympGain.gain.linearRampToValueAtTime(0.07, now + 0.018);
     sympGain.gain.exponentialRampToValueAtTime(0.0008, now + decayTime * 0.92);
 
     // Taraf sympathetic octave ring (delicate high shimmer)
@@ -263,13 +263,17 @@ export class SitarEngine {
     pluckFilter.frequency.value = Math.min(6200, Math.max(1200, freq * 6));
     pluckFilter.Q.value = 1.6;
     const pluckGain = ctx.createGain();
-    pluckGain.gain.setValueAtTime(0.26 * vel, now);
-    pluckGain.gain.exponentialRampToValueAtTime(0.001, now + 0.038);
+    pluckGain.gain.setValueAtTime(0.09 * vel, now);
+    pluckGain.gain.exponentialRampToValueAtTime(0.001, now + 0.032);
+
+    const preShaper = ctx.createGain();
+    preShaper.gain.value = 0.45;
 
     // Wire up signal chain
-    oscMain.connect(shaper);
+    oscMain.connect(preShaper);
     oscSymp.connect(sympGain);
-    sympGain.connect(shaper);
+    sympGain.connect(preShaper);
+    preShaper.connect(shaper);
     oscTaraf.connect(tarafGain);
     tarafGain.connect(bridgeFilter);
 

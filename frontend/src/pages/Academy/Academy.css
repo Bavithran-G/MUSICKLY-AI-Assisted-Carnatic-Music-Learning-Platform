@@ -1214,3 +1214,18 @@
 .world-section.stage-locked {
   opacity: 0.72;
 }
+
+.academy-overall-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 8px;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--mac-muted, #57534E);
+}
+
+.academy-overall-bar .progress-track {
+  width: 160px;
+  margin-bottom: 0;
+}
