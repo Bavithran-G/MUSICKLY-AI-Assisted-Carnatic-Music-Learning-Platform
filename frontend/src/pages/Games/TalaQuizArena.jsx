@@ -15,7 +15,7 @@ import {
   XCircle,
   Zap,
 } from 'lucide-react'
-import { recordChallengeReward } from '../../services/api'
+import { useProgress } from '../../context/ProgressContext'
 import { playTalaBeat } from '../../services/carnaticAudio'
 import { BASE_TALAS } from '../../services/talaData'
 import TalaDrum from '../../components/TalaDrum/TalaDrum'
@@ -112,6 +112,7 @@ function buildPracticalDeck(count) {
 
 export default function TalaQuizArena() {
   const navigate = useNavigate()
+  const { completeQuiz } = useProgress()
   const intervalRef = useRef(null)
   const beatTimesRef = useRef([])
   const beatIdxRef = useRef(0)
@@ -298,7 +299,16 @@ export default function TalaQuizArena() {
     if (idx + 1 >= deck.length) {
       setScreen('results')
       if (correctCount > 0) {
-        recordChallengeReward()
+        const acc = deck.length > 0 ? Math.round((correctCount / deck.length) * 100) : 0
+        completeQuiz({
+          quizType: 'tala_quiz_arena',
+          quizId: `${mode}:${difficulty}`,
+          title: `Tala Quiz Arena (${mode})`,
+          score,
+          maxScore: Math.max(10, deck.length * 10),
+          accuracy: acc,
+          repeatableDaily: true,
+        })
           .then((res) => {
             if (res?.earned_xp > 0) setXpNotice(`+${res.earned_xp} XP saved!`)
           })

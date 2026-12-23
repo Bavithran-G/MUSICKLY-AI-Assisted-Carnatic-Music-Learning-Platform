@@ -12,7 +12,8 @@ import {
   Volume2,
   XCircle,
 } from 'lucide-react'
-import { getRagas, recordChallengeReward } from '../../services/api'
+import { getRagas } from '../../services/api'
+import { useProgress } from '../../context/ProgressContext'
 import { SHRUTI_FREQS, getShruti } from '../../services/carnaticAudio'
 import './RagaDetective.css'
 
@@ -87,6 +88,7 @@ function buildPhraseForRaga(raga, qIndex, diffKey) {
 
 export default function RagaDetective() {
   const navigate = useNavigate()
+  const { completeQuiz } = useProgress()
   const iframeRef = useRef(null)
   const cancelPlaybackRef = useRef(false)
 
@@ -259,7 +261,16 @@ export default function RagaDetective() {
     if (qIndex + 1 >= questionPool.length) {
       setPhase('summary')
       if (correctCount > 0) {
-        recordChallengeReward()
+        const acc = Math.round((correctCount / questionPool.length) * 100)
+        completeQuiz({
+          quizType: 'raga_detective',
+          quizId: difficulty,
+          title: `Raga Detective (${cfg.label})`,
+          score,
+          maxScore: questionPool.length * 10,
+          accuracy: acc,
+          repeatableDaily: true,
+        })
           .then((res) => {
             if (res?.earned_xp > 0) setXpNotice(`+${res.earned_xp} XP saved!`)
           })

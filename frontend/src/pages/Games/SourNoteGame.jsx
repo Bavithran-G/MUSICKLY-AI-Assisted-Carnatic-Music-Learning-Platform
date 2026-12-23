@@ -14,7 +14,8 @@ import {
   Volume2,
   XCircle,
 } from 'lucide-react'
-import { getRagas, recordChallengeReward } from '../../services/api'
+import { getRagas } from '../../services/api'
+import { useProgress } from '../../context/ProgressContext'
 import { SHRUTI_FREQS, getShruti } from '../../services/carnaticAudio'
 import './SourNoteGame.css'
 
@@ -152,6 +153,7 @@ function formatTime(secs) {
 
 export default function SourNoteGame() {
   const navigate = useNavigate()
+  const { completeQuiz } = useProgress()
   const iframeRef = useRef(null)
   const playbackCancelRef = useRef(false)
   const answerLockRef = useRef(false)
@@ -326,12 +328,21 @@ export default function SourNoteGame() {
 
         if (!completedRagas.includes(challenge.ragaId)) {
           setCompletedRagas((prev) => [...prev, challenge.ragaId])
-          recordChallengeReward()
-            .then((res) => {
-              if (res?.earned_xp > 0) setXpNotice(`+${res.earned_xp} XP earned!`)
-            })
-            .catch(() => {})
         }
+        const acc = attemptsLeft === 3 ? 100 : attemptsLeft === 2 ? 75 : 60
+        completeQuiz({
+          quizType: 'sour_note',
+          quizId: challenge.ragaId,
+          title: `Sour Note (${activeRaga?.name || challenge.ragaId})`,
+          score: attemptsLeft * 10,
+          maxScore: 30,
+          accuracy: acc,
+          repeatableDaily: false,
+        })
+          .then((res) => {
+            if (res?.earned_xp > 0) setXpNotice(`+${res.earned_xp} XP earned!`)
+          })
+          .catch(() => {})
 
         setTimeout(() => {
           playSequence(challenge.correctSequence, { stepMs: 460, startTimerAfter: false })

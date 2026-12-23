@@ -15,17 +15,15 @@ import {
   Zap,
 } from 'lucide-react'
 import {
-  completeLessonReward,
   getAssessment,
   getComposition,
   getCompositions,
   getCurriculum,
-  getGamificationState,
   getLesson,
   getRagas,
   getTalas,
-  recordChallengeReward,
 } from '../../services/api'
+import { useProgress } from '../../context/ProgressContext'
 import SagaMapContainer from './SagaMap/SagaMapContainer'
 import LessonLoop from './LessonLoop'
 import { getStageForModule } from './worldMapping'
@@ -37,18 +35,8 @@ import {
 import TalaLearning from '../../components/TalaLearning/TalaLearning'
 import './Academy.css'
 
-const STORAGE_KEY = 'musickly_completed_lessons_v1'
-
-function loadCompletedLessons() {
-  try {
-    const raw = localStorage.getItem(STORAGE_KEY)
-    return raw ? JSON.parse(raw) : []
-  } catch {
-    return []
-  }
-}
-
 export default function Academy() {
+  const { progress: gamification, completeLesson, completeChallenge } = useProgress()
   const [activeTab, setActiveTab] = useState('path') // 'path' | 'lesson' | 'compositions' | 'assessment'
   const [curriculum, setCurriculum] = useState(null)
   const [ragasMap, setRagasMap] = useState({})
@@ -59,14 +47,6 @@ export default function Academy() {
 
   const [selectedLevel, setSelectedLevel] = useState(1)
   const [continueSignal, setContinueSignal] = useState(0)
-  const [gamification, setGamification] = useState({
-    total_xp: 0,
-    level_info: { level: 1, name: 'Musical Beginner', min_xp: 0, next_level: { name: 'Swara Explorer', min_xp: 100 } },
-    current_streak: 0,
-    completed_lessons: {},
-    achievements: [],
-    daily_quests: [],
-  })
   const [xpToast, setXpToast] = useState(null)
 
   // Lesson state
@@ -97,17 +77,15 @@ export default function Academy() {
       setLoading(true)
       setError(null)
       try {
-        const [curr, compRes, ragasRes, talasRes, gamState] = await Promise.all([
+        const [curr, compRes, ragasRes, talasRes] = await Promise.all([
           getCurriculum(),
           getCompositions(),
           getRagas(),
           getTalas(),
-          getGamificationState(),
         ])
         if (cancelled) return
         setCurriculum(curr)
         setCompositionsIndex(compRes.compositions || [])
-        setGamification(gamState)
 
         const rMap = {}
         ;(ragasRes.ragas || ragasRes || []).forEach((r) => {
@@ -158,9 +136,8 @@ export default function Academy() {
 
   const toggleLessonComplete = async (lessonId) => {
     try {
-      const updated = await completeLessonReward(lessonId, 3)
-      setGamification(updated)
-      if (updated.earned_xp > 0) {
+      const updated = await completeLesson(lessonId, 3)
+      if (updated?.earned_xp > 0) {
         showToast(`+${updated.earned_xp} XP earned!`)
       }
     } catch (err) {
@@ -551,9 +528,8 @@ export default function Academy() {
                           }))
                           if (!revealedQuestions[q.question_id]) {
                             try {
-                              const updated = await recordChallengeReward()
-                              setGamification(updated)
-                              if (updated.earned_xp > 0) {
+                              const updated = await completeChallenge()
+                              if (updated?.earned_xp > 0) {
                                 showToast(`+${updated.earned_xp} XP Daily Quest!`)
                               }
                             } catch {

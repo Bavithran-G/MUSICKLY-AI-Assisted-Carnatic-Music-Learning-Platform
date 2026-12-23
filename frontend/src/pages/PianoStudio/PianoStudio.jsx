@@ -1,8 +1,13 @@
 import { useEffect, useRef } from 'react'
+import { useProgress } from '../../context/ProgressContext'
 import './PianoStudio.css'
 
 export default function PianoStudio() {
   const iframeRef = useRef(null)
+  const noteCountRef = useRef(0)
+  const sessionStartRef = useRef(Date.now())
+  const recordedSessionRef = useRef(false)
+  const { completePractice } = useProgress()
 
   const focusPiano = () => {
     const frame = iframeRef.current
@@ -17,14 +22,34 @@ export default function PianoStudio() {
   }
 
   useEffect(() => {
+    const onMessage = (event) => {
+      if (event.data?.type === 'piano_note_played' || event.data?.type === 'noteOn') {
+        noteCountRef.current += 1
+        if (noteCountRef.current >= 8 && !recordedSessionRef.current) {
+          recordedSessionRef.current = true
+          const durationSeconds = Math.max(1, Math.round((Date.now() - sessionStartRef.current) / 1000))
+          completePractice({
+            activityType: 'piano',
+            activityId: 'virtual_sitar_piano',
+            title: '3D Virtual Sitar Piano Practice',
+            accuracy: 100,
+            durationSeconds,
+          }).catch(() => {})
+        }
+      }
+    }
     const onKeyDown = () => {
       if (document.activeElement !== iframeRef.current) {
         focusPiano()
       }
     }
+    window.addEventListener('message', onMessage)
     window.addEventListener('keydown', onKeyDown)
-    return () => window.removeEventListener('keydown', onKeyDown)
-  }, [])
+    return () => {
+      window.removeEventListener('message', onMessage)
+      window.removeEventListener('keydown', onKeyDown)
+    }
+  }, [completePractice])
 
   return (
     <div className="page-content piano-studio-page">

@@ -20,6 +20,7 @@ export default function SagaMapContainer({
 }) {
   const nodeRefs = useRef({})
   const hasInitScrollRef = useRef(false)
+  const animFrameRef = useRef(null)
   const [highlightActive, setHighlightActive] = useState(false)
 
   const [previewState, setPreviewState] = useState(null) // { lessonId, levelNumber, isUnlocked, isCompleted, loading, lesson, error }
@@ -57,18 +58,91 @@ export default function SagaMapContainer({
     return built.reverse()
   }, [modules, sequence])
 
-  // Start page scroll at the bottom (Level 1) on initial render
+  // Animate a smooth scroll from top to bottom (Level 1) whenever the Saga map mounts/refreshes
   useEffect(() => {
     if (hasInitScrollRef.current || !episodesTopToBottom.length) return
     hasInitScrollRef.current = true
-    requestAnimationFrame(() => {
-      window.scrollTo({ top: document.documentElement.scrollHeight })
-    })
-  }, [episodesTopToBottom])
+
+    const cancelAnimation = () => {
+      if (animFrameRef.current) {
+        cancelAnimationFrame(animFrameRef.current)
+        animFrameRef.current = null
+      }
+      window.removeEventListener('wheel', cancelAnimation)
+      window.removeEventListener('touchstart', cancelAnimation)
+      window.removeEventListener('keydown', cancelAnimation)
+    }
+
+    const prefersReducedMotion =
+      typeof window !== 'undefined' &&
+      window.matchMedia?.('(prefers-reduced-motion: reduce)').matches
+
+    window.scrollTo({ top: 0, behavior: 'instant' })
+
+    const startTimeout = setTimeout(() => {
+      const maxScroll = Math.max(
+        0,
+        document.documentElement.scrollHeight - window.innerHeight
+      )
+      const targetNode = nextLessonId ? nodeRefs.current[nextLessonId] : null
+      let targetTop = maxScroll
+      if (targetNode) {
+        const rect = targetNode.getBoundingClientRect()
+        const centeredTop =
+          rect.top + window.scrollY - window.innerHeight / 2 + rect.height / 2
+        targetTop = Math.max(0, Math.min(maxScroll, Math.round(centeredTop)))
+      }
+
+      if (prefersReducedMotion || targetTop === 0) {
+        window.scrollTo({ top: targetTop, behavior: 'instant' })
+        if (targetNode) {
+          setHighlightActive(true)
+          setTimeout(() => setHighlightActive(false), 1400)
+        }
+        return
+      }
+
+      window.addEventListener('wheel', cancelAnimation, { passive: true })
+      window.addEventListener('touchstart', cancelAnimation, { passive: true })
+      window.addEventListener('keydown', cancelAnimation, { passive: true })
+
+      const durationMs = 1500
+      let startTime = null
+
+      const step = (timestamp) => {
+        if (startTime === null) startTime = timestamp
+        const elapsed = timestamp - startTime
+        const t = Math.min(1, elapsed / durationMs)
+        // Cubic ease-in-out
+        const eased = t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2
+        window.scrollTo(0, Math.round(targetTop * eased))
+        if (t < 1) {
+          animFrameRef.current = requestAnimationFrame(step)
+        } else {
+          cancelAnimation()
+          if (targetNode) {
+            setHighlightActive(true)
+            setTimeout(() => setHighlightActive(false), 1400)
+          }
+        }
+      }
+
+      animFrameRef.current = requestAnimationFrame(step)
+    }, 60)
+
+    return () => {
+      clearTimeout(startTimeout)
+      cancelAnimation()
+    }
+  }, [episodesTopToBottom, nextLessonId])
 
   // Smoothly scroll to current active level when Continue is clicked
   useEffect(() => {
     if (!continueSignal) return
+    if (animFrameRef.current) {
+      cancelAnimationFrame(animFrameRef.current)
+      animFrameRef.current = null
+    }
     const target = nodeRefs.current[nextLessonId]
     if (!target) return
     target.scrollIntoView({ behavior: 'smooth', block: 'center' })

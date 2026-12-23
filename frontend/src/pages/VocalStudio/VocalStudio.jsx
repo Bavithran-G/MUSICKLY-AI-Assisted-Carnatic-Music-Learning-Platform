@@ -21,8 +21,8 @@ import {
   getCompositions,
   getRagas,
   getTalas,
-  recordChallengeReward,
 } from '../../services/api'
+import { useProgress } from '../../context/ProgressContext'
 import {
   SHRUTI_FREQS,
   getShruti,
@@ -62,6 +62,7 @@ function loadVocalHistory() {
 }
 
 export default function VocalStudio() {
+  const { completePractice } = useProgress()
   const [compositions, setCompositions] = useState([])
   const [ragasMap, setRagasMap] = useState({})
   const [talasMap, setTalasMap] = useState({})
@@ -361,7 +362,13 @@ export default function VocalStudio() {
       })
 
       if (result.overallScore >= 60) {
-        recordChallengeReward()
+        completePractice({
+          activityType: 'vocal',
+          activityId: compId,
+          title: selectedComp?.title || compId,
+          accuracy: result.overallScore,
+          durationSeconds: durationSec,
+        })
           .then((res) => {
             if (res?.earned_xp > 0) setXpBanner(`Verified practice! +${res.earned_xp} XP earned`)
           })

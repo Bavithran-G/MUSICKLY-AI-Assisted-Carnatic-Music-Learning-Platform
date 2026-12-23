@@ -62,23 +62,84 @@ export function getTalas() {
   return fetchJson('/api/learning/reference/talas')
 }
 
-export function getGamificationState() {
-  return fetchJson('/api/gamification/state')
+function authHeaders(extra = {}) {
+  const token = localStorage.getItem('musickly_auth_token') || ''
+  return {
+    ...extra,
+    ...(token ? { Authorization: `Bearer ${token}` } : {}),
+  }
+}
+
+export async function getGamificationState() {
+  const response = await fetch(`${API_BASE_URL}/api/gamification/state`, {
+    headers: authHeaders(),
+  })
+  if (!response.ok) throw new Error('Failed to load user progress')
+  return response.json()
 }
 
 export async function completeLessonReward(lessonId, stars = 1) {
   const response = await fetch(`${API_BASE_URL}/api/gamification/lesson-complete`, {
     method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
+    headers: authHeaders({ 'Content-Type': 'application/json' }),
     body: JSON.stringify({ lesson_id: lessonId, stars }),
   })
   if (!response.ok) throw new Error('Failed to save lesson progress')
   return response.json()
 }
 
+export async function recordPracticeReward({
+  activityType,
+  activityId,
+  title,
+  accuracy = 0,
+  durationSeconds = 0,
+}) {
+  const response = await fetch(`${API_BASE_URL}/api/gamification/practice-complete`, {
+    method: 'POST',
+    headers: authHeaders({ 'Content-Type': 'application/json' }),
+    body: JSON.stringify({
+      activity_type: activityType,
+      activity_id: activityId,
+      title,
+      accuracy,
+      duration_seconds: durationSeconds,
+    }),
+  })
+  if (!response.ok) throw new Error('Failed to save practice progress')
+  return response.json()
+}
+
+export async function recordQuizReward({
+  quizType,
+  quizId,
+  title,
+  score = 0,
+  maxScore = 100,
+  accuracy = 0,
+  repeatableDaily = false,
+}) {
+  const response = await fetch(`${API_BASE_URL}/api/gamification/quiz-complete`, {
+    method: 'POST',
+    headers: authHeaders({ 'Content-Type': 'application/json' }),
+    body: JSON.stringify({
+      quiz_type: quizType,
+      quiz_id: quizId,
+      title,
+      score,
+      max_score: maxScore,
+      accuracy,
+      repeatable_daily: repeatableDaily,
+    }),
+  })
+  if (!response.ok) throw new Error('Failed to save quiz progress')
+  return response.json()
+}
+
 export async function recordChallengeReward() {
   const response = await fetch(`${API_BASE_URL}/api/gamification/challenge-activity`, {
     method: 'POST',
+    headers: authHeaders(),
   })
   if (!response.ok) throw new Error('Failed to record challenge activity')
   return response.json()

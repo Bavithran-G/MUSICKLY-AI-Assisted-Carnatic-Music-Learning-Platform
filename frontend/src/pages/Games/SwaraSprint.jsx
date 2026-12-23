@@ -11,7 +11,7 @@ import {
   XCircle,
   Zap,
 } from 'lucide-react'
-import { recordChallengeReward } from '../../services/api'
+import { useProgress } from '../../context/ProgressContext'
 import { SHRUTI_FREQS, getShruti } from '../../services/carnaticAudio'
 import './SwaraSprint.css'
 
@@ -81,6 +81,7 @@ function pickRandomSwara(pool, prevLabel) {
 
 export default function SwaraSprint() {
   const navigate = useNavigate()
+  const { completeQuiz } = useProgress()
   const iframeRef = useRef(null)
   const lockRef = useRef(false)
   const questionStartRef = useRef(Date.now())
@@ -145,7 +146,17 @@ export default function SwaraSprint() {
     if (timeLeft <= 0) {
       setPhase('results')
       if (correctCount > 0) {
-        recordChallengeReward()
+        const totalTries = correctCount + wrongCount
+        const acc = totalTries > 0 ? Math.round((correctCount / totalTries) * 100) : 0
+        completeQuiz({
+          quizType: 'swara_sprint',
+          quizId: difficulty,
+          title: `Swara Sprint (${cfg.label})`,
+          score,
+          maxScore: Math.max(10, totalTries * 10),
+          accuracy: acc,
+          repeatableDaily: true,
+        })
           .then((res) => {
             if (res?.earned_xp > 0) setXpNotice(`+${res.earned_xp} XP saved!`)
           })

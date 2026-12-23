@@ -588,3 +588,86 @@
     inset 0 0 18px rgba(255, 255, 255, 0.35) !important;
   border-radius: var(--mac-radius) !important;
 }
+
+/* Dashboard Per-User Progress Strip */
+.dashboard-progress-strip {
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto 32px;
+  padding: 16px 22px;
+  border-radius: 20px;
+  background: var(--lg-bg, rgba(255, 255, 255, 0.58));
+  backdrop-filter: blur(18px) saturate(180%);
+  border: 1px solid var(--lg-border, rgba(255, 255, 255, 0.78));
+  box-shadow: var(--lg-shadow, 0 12px 32px rgba(0, 0, 0, 0.08));
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.dash-prog-level {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 240px;
+  flex: 1;
+}
+
+.dash-prog-badge {
+  font-size: 13px;
+  font-weight: 800;
+  color: #861211;
+  letter-spacing: 0.2px;
+}
+
+.dash-prog-bar-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.dash-prog-bar-track {
+  width: 100%;
+  max-width: 320px;
+  height: 7px;
+  border-radius: 999px;
+  background: rgba(14, 41, 49, 0.1);
+  overflow: hidden;
+}
+
+.dash-prog-bar-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #861211, #f25116);
+  transition: width 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.dash-prog-next {
+  font-size: 11px;
+  font-weight: 600;
+  color: #57534e;
+}
+
+.dash-prog-metrics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.dash-metric {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 12px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.72);
+  border: 1px solid rgba(14, 41, 49, 0.08);
+  font-size: 12.5px;
+  color: #0e2931;
+}
+
+.dash-metric svg {
+  color: #861211;
+}

@@ -14,6 +14,7 @@ import VocalStudio from './pages/VocalStudio/VocalStudio'
 import FloatingDock from './components/FloatingDock/FloatingDock'
 import FloatingShrutiBox from './components/FloatingShrutiBox/FloatingShrutiBox'
 import LandingPage from './pages/Landing/LandingPage'
+import { ProgressProvider, useProgress } from './context/ProgressContext'
 import { NavLink, Routes, Route, useLocation, useNavigate } from 'react-router-dom'
 import { useEffect, useState } from 'react'
 import { getApiStatus, fetchCurrentUser, signOutUser } from './services/api'
@@ -29,6 +30,10 @@ import {
   Sun,
   Moon,
   LogOut,
+  Zap,
+  Star,
+  Flame,
+  Award,
 } from 'lucide-react'
 import './App.css'
 
@@ -42,6 +47,10 @@ const navigation = [
 ]
 
 function Dashboard() {
+  const { progress } = useProgress()
+  const levelInfo = progress.level_info || { level: 1, name: 'Musical Beginner', progress_pct: 0 }
+  const unlockedCount = (progress.achievements || []).filter((a) => a.unlocked).length
+
   return (
     <div className="page-content">
       <div className="welcome">
@@ -52,6 +61,60 @@ function Dashboard() {
           and grow one swara at a time.
         </p>
       </div>
+
+      <section className="dashboard-progress-strip" aria-label="Your Learning Progress">
+        <div className="dash-prog-level">
+          <span className="dash-prog-badge">
+            Lv. {levelInfo.level} · {levelInfo.name}
+          </span>
+          <div className="dash-prog-bar-wrap">
+            <div className="dash-prog-bar-track">
+              <div
+                className="dash-prog-bar-fill"
+                style={{ width: `${levelInfo.progress_pct || 0}%` }}
+              />
+            </div>
+            <span className="dash-prog-next">
+              {levelInfo.next_level
+                ? `${progress.total_xp} / ${levelInfo.next_level.min_xp} XP to ${levelInfo.next_level.name}`
+                : `${progress.total_xp} XP · Max Level`}
+            </span>
+          </div>
+        </div>
+
+        <div className="dash-prog-metrics">
+          <div className="dash-metric">
+            <Zap size={15} />
+            <span>
+              <strong>{progress.total_xp}</strong> XP
+            </span>
+          </div>
+          <div className="dash-metric">
+            <Star size={15} />
+            <span>
+              <strong>{progress.total_stars || 0}</strong> Stars
+            </span>
+          </div>
+          <div className="dash-metric">
+            <BookOpen size={15} />
+            <span>
+              <strong>{progress.completed_lessons_count || 0}</strong> Lessons
+            </span>
+          </div>
+          <div className="dash-metric">
+            <Flame size={15} />
+            <span>
+              <strong>{progress.current_streak || 0}</strong>d Streak
+            </span>
+          </div>
+          <div className="dash-metric">
+            <Award size={15} />
+            <span>
+              <strong>{unlockedCount}</strong> Badges
+            </span>
+          </div>
+        </div>
+      </section>
 
       <h2 className="section-title">Explore MUSICKLY</h2>
 
@@ -206,7 +269,8 @@ function App() {
   const userInitial = authUser?.email ? authUser.email.charAt(0).toUpperCase() : 'M'
 
   return (
-    <div className="app-layout">
+    <ProgressProvider authToken={authToken}>
+      <div className="app-layout">
       <main className="main-area">
         <header className="mac-menubar">
           <div className="mac-menubar-left">
@@ -284,6 +348,7 @@ function App() {
       <FloatingDock items={dockItems} />
       <FloatingShrutiBox />
     </div>
+    </ProgressProvider>
   )
 }
 
