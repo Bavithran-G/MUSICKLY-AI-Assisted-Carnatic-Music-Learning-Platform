@@ -14,10 +14,9 @@ import VocalStudio from './pages/VocalStudio/VocalStudio'
 import FloatingDock from './components/FloatingDock/FloatingDock'
 import FloatingShrutiBox from './components/FloatingShrutiBox/FloatingShrutiBox'
 import LandingPage from './pages/Landing/LandingPage'
-import DockTransitionSplash from './components/ui/DockTransitionSplash'
 import { ProgressProvider, useProgress } from './context/ProgressContext'
 import { NavLink, Routes, Route, useLocation, useNavigate } from 'react-router-dom'
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useState } from 'react'
 import { getApiStatus, fetchCurrentUser, signOutUser } from './services/api'
 import {
   Music2,
@@ -371,80 +370,6 @@ function App() {
         ? 'Settings'
         : 'MUSICKLY')
 
-  const [dockSplash, setDockSplash] = useState(null)
-  const [dockSplashExiting, setDockSplashExiting] = useState(false)
-  const dockTimersRef = useRef([])
-
-  const clearDockTimers = () => {
-    dockTimersRef.current.forEach((id) => clearTimeout(id))
-    dockTimersRef.current = []
-  }
-
-  const finishDockSplash = () => {
-    clearDockTimers()
-    if (dockSplash?.path) {
-      navigate(dockSplash.path)
-    }
-    setDockSplashExiting(true)
-    const cleanupId = setTimeout(() => {
-      setDockSplash(null)
-      setDockSplashExiting(false)
-      window.__musicklyDockTransitioning = false
-      window.dispatchEvent(new Event('musickly:dock-transition-end'))
-    }, 650)
-    dockTimersRef.current = [cleanupId]
-  }
-
-  const handleSplashSettled = () => {
-    clearDockTimers()
-    // Wait 1 second after all stickers touch the ground, then fade out smoothly
-    const fadeId = setTimeout(() => {
-      setDockSplashExiting(true)
-    }, 1000)
-
-    const endId = setTimeout(() => {
-      setDockSplash(null)
-      setDockSplashExiting(false)
-      window.__musicklyDockTransitioning = false
-      window.dispatchEvent(new Event('musickly:dock-transition-end'))
-    }, 1650)
-
-    dockTimersRef.current = [fadeId, endId]
-  }
-
-  const handleDockClick = (target) => {
-    clearDockTimers()
-    window.__musicklyDockTransitioning = true
-    setDockSplashExiting(false)
-    setDockSplash(target)
-
-    // Pre-mount the destination page underneath while covered by the splash
-    const navId = setTimeout(() => {
-      navigate(target.path)
-    }, 450)
-
-    // Fallback safety in case browser throttles rAF (e.g. tab hidden)
-    const fallbackId = setTimeout(() => {
-      setDockSplashExiting(true)
-      const endId = setTimeout(() => {
-        setDockSplash(null)
-        setDockSplashExiting(false)
-        window.__musicklyDockTransitioning = false
-        window.dispatchEvent(new Event('musickly:dock-transition-end'))
-      }, 650)
-      dockTimersRef.current.push(endId)
-    }, 7000)
-
-    dockTimersRef.current = [navId, fallbackId]
-  }
-
-  useEffect(() => {
-    return () => {
-      clearDockTimers()
-      window.__musicklyDockTransitioning = false
-    }
-  }, [])
-
   const dockItems = [
     ...navigation.map((item, idx) => ({
       id: item.path,
@@ -453,8 +378,7 @@ function App() {
       href: item.path,
       isActive: location.pathname === item.path,
       dividerBefore: idx === 1 || idx === 4,
-      onClick: () =>
-        handleDockClick({ path: item.path, label: item.name, icon: item.icon }),
+      onClick: () => navigate(item.path),
     })),
     {
       id: '/settings',
@@ -463,8 +387,7 @@ function App() {
       href: '/settings',
       isActive: location.pathname === '/settings',
       dividerBefore: true,
-      onClick: () =>
-        handleDockClick({ path: '/settings', label: 'Settings', icon: Settings }),
+      onClick: () => navigate('/settings'),
     },
   ]
 
@@ -569,12 +492,6 @@ function App() {
 
       <FloatingDock items={dockItems} />
       <FloatingShrutiBox />
-      <DockTransitionSplash
-        target={dockSplash}
-        exiting={dockSplashExiting}
-        onSettled={handleSplashSettled}
-        onSkip={finishDockSplash}
-      />
     </div>
     </ProgressProvider>
   )
